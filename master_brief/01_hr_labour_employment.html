@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>01 · HR, Labour and Employment — Current Affairs Master Brief</title>
+<style>
+:root{
+  --ink:#1d2433;--muted:#5b6475;--line:#d9dee7;--panel:#f6f7fb;--bg:#fff;
+  --p3:#c0262d;--p3soft:#fff4f3;--p3edge:#f3b4b0;
+  --p2:#b45309;--p2soft:#fff8eb;--p2edge:#f3d19a;
+  --p1:#64748b;--p1soft:#f8fafc;--p1edge:#d5dbe3;
+  --attn:#6d28d9;--attnsoft:#f6f1ff;--attnedge:#d9c9fb;
+  --her:#0f766e;--hersoft:#ecfbf7;--heredge:#a6e1d4;
+  --why:#1d4ed8;--whysoft:#eef4ff;
+  --view:#15803d;--viewsoft:#effaf2;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Nirmala UI","Mangal","Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:940px;margin:0 auto;padding:18px 18px 90px}
+a{color:var(--why)}
+header.page{border-bottom:3px solid var(--ink);padding-bottom:12px;margin-bottom:10px}
+.kicker{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+h1{font-size:30px;line-height:1.2;margin:6px 0 8px}
+.sub{color:var(--muted);font-size:14px}
+.sub b{color:var(--ink)}
+.series{font-size:13px;color:var(--muted);margin-top:10px;line-height:1.9}
+.series .here{background:var(--ink);color:#fff;border-radius:6px;padding:1px 7px}
+.series .soon{border:1px dashed var(--line);border-radius:6px;padding:1px 7px}
+.box{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:14px 0;background:var(--panel)}
+.box h2{border:0;margin:0 0 6px;padding:0;font-size:17px}
+.box ol,.box ul{margin:4px 0 0 20px;padding:0}
+.box li{margin:2px 0}
+.legend{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:center;font-size:14.5px}
+.badge{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.03em;padding:2px 9px;border-radius:999px;border:1px solid transparent;vertical-align:middle;white-space:nowrap;line-height:1.6}
+.badge.p3{background:var(--p3);color:#fff}
+.badge.p2{background:var(--p2soft);color:var(--p2);border-color:var(--p2edge)}
+.badge.p1{background:#f1f5f9;color:var(--p1);border-color:var(--p1edge)}
+.badge.attn{background:var(--attnsoft);color:var(--attn);border-color:var(--attnedge)}
+.badge.her{background:var(--hersoft);color:var(--her);border-color:var(--heredge)}
+.badge.tag{background:#fff;color:var(--muted);border-color:var(--line);font-weight:700}
+.toplist{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.toplist .col{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.toplist .col.red{border-color:var(--p3edge);background:var(--p3soft)}
+.toplist .col.purple{border-color:var(--attnedge);background:var(--attnsoft)}
+.toplist h3{margin:0 0 4px;font-size:15px}
+.toplist a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--muted)}
+.toolbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.97);backdrop-filter:blur(4px);border-bottom:1px solid var(--line);padding:8px 0;margin:10px 0 4px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.toolbar .lab{font-size:12.5px;color:var(--muted);font-weight:700;margin-right:2px}
+.toolbar button{font:inherit;font-size:13px;padding:5px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.toolbar button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.toolbar .sep{width:1px;height:22px;background:var(--line);margin:0 4px}
+.toolbar .count{margin-left:auto;font-size:13px;color:var(--muted)}
+h2.sec{font-size:21px;margin:30px 0 4px;padding-top:12px;border-top:2px solid var(--line)}
+.secnote{color:var(--muted);font-size:14px;margin:0 0 8px}
+.item{border:1px solid var(--line);border-left:7px solid var(--p1edge);border-radius:12px;padding:12px 16px 10px;margin:16px 0;background:#fff;break-inside:avoid}
+.item.p3{border-left-color:var(--p3);background:var(--p3soft);border-color:var(--p3edge)}
+.item.p2{border-left-color:var(--p2)}
+.item .badges{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.item h3{font-size:19px;line-height:1.35;margin:8px 0 2px}
+.meta{font-size:13px;color:var(--muted);margin-bottom:6px}
+.lbl{font-weight:800}
+.item ul{margin:4px 0 6px 20px;padding:0}
+.item li{margin:3px 0}
+.why,.watch,.view{padding:8px 12px;border-radius:8px;margin:9px 0}
+.why{background:var(--whysoft);border-left:4px solid var(--why)}
+.note{padding:8px 12px;border-radius:8px;margin:9px 0;background:#f8fafc;border-left:4px solid #94a3b8}
+.watch{background:var(--attnsoft);border-left:4px solid var(--attn)}
+.view{background:var(--viewsoft);border-left:4px solid var(--view)}
+.watch ul,.view ul,.why ul{margin:2px 0 0 18px}
+details.qa{border:1.5px dashed #94a3b8;border-radius:10px;margin:10px 0;background:#fff}
+details.qa>summary{cursor:pointer;list-style:none;padding:9px 12px;font-weight:700}
+details.qa>summary::-webkit-details-marker{display:none}
+details.qa>summary .ql{display:inline-block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:#334155;border-radius:5px;padding:1px 6px;margin-right:6px;vertical-align:2px}
+details.qa>summary .hint{font-weight:500;font-size:12.5px;color:var(--muted);margin-left:6px;white-space:nowrap}
+details.qa[open]>summary .hint{display:none}
+details.qa>summary::after{content:"▸";float:right;color:var(--muted)}
+details.qa[open]>summary::after{content:"▾"}
+.ans{padding:2px 14px 10px;border-top:1px solid var(--line)}
+.say{background:#fffdf3;border:1px solid #f1e3a6;border-radius:8px;padding:8px 10px;margin:8px 0 2px;font-style:italic}
+.say .lbl{font-style:normal}
+.terms{font-size:14px;color:#334155;margin-top:8px}
+.terms span{display:inline-block;background:#f1f5f9;border-radius:6px;padding:0 6px;margin:2px 4px 2px 0}
+.src{font-size:12.5px;color:var(--muted);margin-top:8px;word-break:break-word}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:6px}
+.done{display:inline-flex;gap:6px;align-items:center;font-size:13px;color:var(--muted);cursor:pointer;user-select:none}
+.done input{width:17px;height:17px}
+.totop{font-size:12.5px;color:var(--muted);text-decoration:none}
+.selftest details{border:1px solid var(--line);border-radius:8px;background:#fff;margin:7px 0}
+.selftest summary{cursor:pointer;padding:8px 12px;font-weight:600}
+.selftest .a{padding:0 12px 10px;color:#1f2937}
+.recap ol{margin:6px 0 0 22px}
+.recap li{margin:4px 0}
+.hidden{display:none!important}
+@media (max-width:680px){
+  body{font-size:15.5px}
+  h1{font-size:24px}
+  .item h3{font-size:17px}
+  .toplist{grid-template-columns:1fr}
+  .toolbar .count{width:100%;margin-left:0}
+}
+@media print{
+  .toolbar,.done,.totop{display:none!important}
+  .item{break-inside:avoid}
+  details.qa>summary .hint{display:none}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body data-page="ca-master-01">
+<div class="wrap">
+
+<header class="page" id="top">
+  <div class="kicker">Current affairs · Master brief · Theme 01 of 06</div>
+  <h1>HR, Labour and Employment</h1>
+  <div class="sub"><b>Covers</b> November 2025 to 8 December 2026, weighted towards October–December 2026 · <b>Last updated</b> 9 December 2026 · <b>Reading time</b> about 25 minutes, plus 10 minutes of self-test</div>
+  <div class="sub">Bank unions and wage talks are covered here because they are HR. News about the banking sector itself (rates, the IDBI sale, mergers) goes in Theme 02.</div>
+  <div class="series">Master brief:
+    <a href="00_people_and_numbers.html">00 People &amp; numbers</a>
+    <span class="here">01 HR, labour &amp; employment</span>
+    <a href="02_banking_and_psbs.html">02 Banking &amp; PSBs</a>
+    <a href="03_rbi_and_economy.html">03 RBI &amp; economy</a>
+    <a href="04_government_schemes_policy.html">04 Government schemes &amp; policy</a>
+    <a href="05_punjab_and_patiala.html">05 Punjab &amp; Patiala</a>
+    <a href="06_national_international.html">06 National &amp; international</a>
+    <a href="07_timeline_and_mixed_quiz.html">07 Timeline &amp; mixed quiz</a>
+    · <a href="../index.html">Current affairs home</a>
+  </div>
+</header>
+
+<div class="box">
+  <h2>How to use this page</h2>
+  <ol>
+    <li><b>First pass (about 10 minutes):</b> tap <b>★★★ Most likely</b> in the bar below, read only the red cards, and say each answer out loud.</li>
+    <li><b>Second pass:</b> read the ★★ cards. Read the ★ cards only if you have time.</li>
+    <li>Try each <b>Likely question</b> yourself <em>before</em> you open the answer. Speaking it out loud is how the panel will test you.</li>
+    <li>Tick <b>Revised</b> once you can explain a card without looking. Do the self-test at the bottom again two days later.</li>
+  </ol>
+</div>
+
+<div class="box">
+  <h2>What the markers mean</h2>
+  <div class="legend">
+    <span class="badge p3">★★★ MOST LIKELY</span><span>Highest chance of being asked. Know it cold and practise the answer aloud.</span>
+    <span class="badge p2">★★ IMPORTANT</span><span>Likely to come up. Know the gist and one or two numbers.</span>
+    <span class="badge p1">★ GOOD TO KNOW</span><span>Background. Read once.</span>
+    <span class="badge attn">NEEDS ATTENTION</span><span>A trap: a number that changed recently, something easily confused, or a sensitive topic. Read the purple box.</span>
+    <span class="badge her">LIKELY FOR HER</span><span>Especially likely for her: a woman candidate from Patiala joining Bank of Baroda or Bank of Maharashtra.</span>
+  </div>
+</div>
+
+<div class="toplist">
+  <div class="col red">
+    <h3>Know these cold (★★★)</h3>
+    <ol>
+      <li><a href="#a1">Five-day banking: still not approved</a></li>
+      <li><a href="#a2">13th Bipartite Settlement: first charters</a></li>
+      <li><a href="#a3">PLI for senior officers on hold</a></li>
+      <li><a href="#b1">Labour Codes one year on</a></li>
+      <li><a href="#b2">Code rules HR applies daily</a></li>
+      <li><a href="#c1">EPF ceiling now ₹25,000; interest 8.25%</a></li>
+      <li><a href="#d3">AI and jobs in banking</a></li>
+    </ol>
+  </div>
+  <div class="col purple">
+    <h3>Traps to avoid</h3>
+    <ul>
+      <li>EPF wage ceiling is <b>₹25,000</b> (from 17 Sept 2026), not ₹15,000.</li>
+      <li>Fixed-term staff get gratuity after <b>1 year</b>, not 5.</li>
+      <li>UFBU now has <b>7</b> unions, not 9.</li>
+      <li>The bank strikes were <b>deferred</b>, not withdrawn.</li>
+      <li>PLI is <b>on hold</b>, not scrapped.</li>
+      <li>The central gig-worker levy is <b>not yet in force</b>.</li>
+      <li>MGNREGA has been <b>replaced</b> by the VB-G RAM G Act.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="toolbar" role="toolbar" aria-label="Filters">
+  <span class="lab">Show:</span>
+  <button data-filter="all" class="on">All</button>
+  <button data-filter="p3">★★★ Most likely</button>
+  <button data-filter="p23">★★★ + ★★</button>
+  <button data-filter="attn">Needs attention</button>
+  <button data-filter="her">Likely for her</button>
+  <span class="sep"></span>
+  <button id="openAll">Open all answers</button>
+  <button id="closeAll">Close all</button>
+  <span class="count"><span id="shown"></span> · <span id="progress"></span></span>
+</div>
+
+<!-- ============ SECTION A ============ -->
+<section class="theme">
+<h2 class="sec">A. Bank industrial relations</h2>
+<p class="secnote">Unions, wage talks and incentives: the HR topics senior bankers on the panel care about most.</p>
+
+<article class="item p3" id="a1" data-p="3" data-attn="1" data-her="0">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">27 Jan – 8 Dec 2026</span></div>
+  <h3>Five-day banking: still not approved; strikes deferred, talks under way</h3>
+  <div class="meta">Theme: bank industrial relations</div>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>Banks currently close on the <b>2nd and 4th Saturdays</b> (since 1 Sept 2015). In 2024, IBA and the unions agreed to close <b>all Saturdays</b> in return for about <b>40 extra minutes</b> of work each weekday. This needs government approval: a notification under <b>Section 25 of the Negotiable Instruments Act</b>.</li>
+    <li>UFBU went on strike on <b>27 Jan 2026</b>. It then called strikes for 11 Sept and 28–30 Sept, and an indefinite strike from 26 Oct.</li>
+    <li>On <b>27 Sept</b>, IBA and UFBU agreed to set up a high-level committee, and the 28–30 Sept and 26 Oct strikes were <b>deferred</b>. The committee first met on <b>12 Nov 2026</b>.</li>
+    <li>On <b>8 Dec 2026</b>, UFBU met the Secretary of the Department of Financial Services (DFS). The government said it is <b>“not against”</b> five-day banking, but must weigh the effect on other sectors, so a decision <b>“cannot be taken in haste.”</b></li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> This is the biggest live industrial-relations issue in public sector banks. If it comes in, HR has to handle the staffing, branch timings and communication with unions.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li>It is <b>not approved</b>. Any “notification” going viral is fake; PIB Fact Check debunked one on 1 Oct 2026.</li>
+      <li>The strikes were <b>deferred</b>, not withdrawn.</li>
+      <li>UFBU now has <b>7 unions</b> (AIBEA, AIBOC, NCBE, AIBOA, BEFI, INBEF, INBOC). NOBW and NOBO left in Aug 2026.</li>
+      <li>RBI, LIC and central government offices already work five days a week.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“As an HR officer, are you for or against five-day banking?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>It was agreed in the 2024 wage settlement. RBI, LIC and central government offices already work five days.</li>
+        <li>Longer weekday hours, plus digital, ATM and business correspondent channels, can protect customer service.</li>
+        <li>The real concern is rural customers and small traders for whom Saturday is the only free day.</li>
+        <li>My view: a phased rollout with safeguards for service, worked out through the IBA–UFBU committee.</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “I support it, with safeguards. It was agreed in the 2024 settlement, and RBI and LIC already work five days. Forty extra minutes each weekday and our digital channels can protect service. But rural customers who bank on Saturdays need attention, so a phased rollout through the IBA–UFBU committee makes sense.”</p>
+    </div>
+  </details>
+  <div class="view"><span class="lbl">Balanced view</span>
+    <ul>
+      <li><b>For:</b> work–life balance, keeping staff, and parity with RBI and LIC.</li>
+      <li><b>Against:</b> rural customers, a rush at branches on Mondays, and other sectors asking for the same.</li>
+      <li><b>Sensible stance:</b> yes, phased, with customer service monitored.</li>
+    </ul>
+  </div>
+  <div class="terms">Hindi terms: <span>पांच दिवसीय बैंकिंग: five-day banking</span><span>हड़ताल: strike</span><span>स्थगित: deferred</span><span>द्विपक्षीय समझौता: bipartite settlement</span></div>
+  <div class="src">Sources: <a href="https://bankinginsiders.com/articles/five-day-banking-india/">BankingInsiders, 2 Dec 2026</a> · <a href="https://upstox.com/news/business-news/latest-updates/bank-unions-iba-begin-talks-on-five-day-work-week-next-meeting-to-be-held-soon/article-203401/">Upstox, 13 Nov 2026</a> · <a href="https://hellobanker.in/5-day-banking-ufbu-meets-finance-ministry-government-says-decision-cannot-be-taken-in-haste/">HelloBanker (UFBU circular 2026/43), 9 Dec 2026</a> · <a href="https://indianexpress.com/article/business/banking-and-finance/all-india-bank-strike-deferred-10896610/">Indian Express, 27 Sept 2026</a> · <a href="https://timesofindia.indiatimes.com/business/india-business/public-sector-banks-to-stay-closed-on-saturdays-pib-debunks-fake-government-notification/articleshow/134614257.cms">Times of India, 1 Oct 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p3" id="a2" data-p="3" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge tag">21 Sept &amp; 5 Dec 2026</span></div>
+  <h3>13th Bipartite Settlement: talks started early; first charters of demands submitted</h3>
+  <div class="meta">Theme: bank industrial relations</div>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>The current deal is the <b>12th Bipartite Settlement</b> for workmen and the <b>9th Joint Note</b> for officers, signed <b>8 Mar 2024</b>. It raised the wage bill by <b>17%</b> and runs to <b>31 Oct 2027</b>. Scale-I basic pay is now <b>₹48,480</b>.</li>
+    <li>On <b>21 Sept 2026</b>, the government said that, for the first time, talks on the next settlement had started early, so a deal can be reached well before <b>1 Nov 2027</b>.</li>
+    <li>On <b>5 Dec 2026</b>, two unions affiliated to the Bharatiya Mazdoor Sangh (BMS) gave IBA their charters of demands:
+      <ul>
+        <li><b>NOBW</b> (workmen, 38 points): merge DA and special allowance into basic pay, the Old Pension Scheme for staff recruited after 2010, and a gratuity ceiling of ₹40 lakh instead of ₹20 lakh.</li>
+        <li><b>NOBO</b> (officers): pay parity with central government Grade-A, RBI and LIC officers, and a “right to disconnect” after duty hours.</li>
+      </ul>
+    </li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> HR works out what the demands would cost and then implements the final settlement. Panels expect an HR candidate to explain how bank wages are fixed.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“What is a bipartite settlement, and what is IBA’s role?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>It is an industry-wide wage agreement between <b>IBA</b>, which negotiates for bank managements on their mandate, and the unions. The first one was in <b>1966</b>.</li>
+        <li>Workmen are covered by the <b>Bipartite Settlement</b>; officers by the <b>Joint Note</b>.</li>
+        <li>The 12th gave a 17% increase from 1 Nov 2022 for five years. The 13th is due from <b>1 Nov 2027</b>.</li>
+        <li>A charter is an opening position. The final deal has to balance what banks can afford, productivity and keeping talent.</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “It’s an industry-wide wage agreement negotiated every five years between IBA, on behalf of the banks, and the unions: the Bipartite Settlement for workmen and the Joint Note for officers. The 12th, signed in March 2024, gave a 17% increase and runs till October 2027. Talks for the 13th have started early, and the first charters came in on 5 December.”</p>
+    </div>
+  </details>
+  <div class="terms">Hindi terms: <span>मांग पत्र: charter of demands</span><span>वेतन संशोधन: wage revision</span><span>संयुक्त नोट: joint note</span></div>
+  <div class="src">Sources: <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2313186&amp;lang=2&amp;reg=48">PIB, 21 Sept 2026</a> · <a href="https://dailypioneer.com/india/nobw-submits-38-point-charter-for-13th-bipartite-settlement">The Pioneer, 7 Dec 2026</a> · <a href="https://bankersclub.in/nobo-charter-of-demands-10th-joint-note/">BankersClub (NOBO charter), 7 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p3" id="a3" data-p="3" data-attn="1" data-her="0">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">7 Sept 2026</span></div>
+  <h3>Performance-linked incentive for senior bank officers put on hold</h3>
+  <div class="meta">Theme: bank industrial relations · performance management</div>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>DFS’s PLI scheme of <b>19 Nov 2024</b> gave officers in <b>Scale IV and above</b> much larger potential payouts, linked to their individual performance. Staff up to Scale III are capped at about <b>15 days’ pay</b>. Unions called the gap discriminatory.</li>
+    <li>On <b>7 Sept 2026</b>, the Finance Minister met a delegation led by BMS. DFS then put PLI for <b>Scale IV–VIII for FY 2025-26 in abeyance</b>, to be taken up in the bipartite talks.</li>
+    <li>IBA has agreed to discuss a <b>modified PLI scheme</b> with UFBU, which said on 8 Dec that it would ask for that meeting.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> PLI is the main pay-for-performance tool in public sector banks, and HR designs and runs it. Most panel members are Scale IV or above, so this affects them directly.</div>
+  <div class="watch"><span class="lbl">Watch out:</span> it is <b>on hold for FY 2025-26</b>, not scrapped, and no new formula has been published. Don’t quote exact payout multiples for senior officers.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Should PLI reward individual performance or the bank’s performance?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Both. A bank-wide pool keeps teams together; an individual component rewards real contribution.</li>
+        <li>A very large gap between senior and junior incentives hurts teamwork and morale.</li>
+        <li>Targets differ by branch location, so individual targets must be fair. Watch out for pressure to mis-sell.</li>
+        <li>My design: a balanced scorecard with caps, transparent criteria and a way to appeal, agreed through bipartite talks.</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “Both. A bank-wide pool keeps everyone pulling together, and an individual component rewards real contribution. The current dispute is about the gap between senior and junior incentives, so I’d use a balanced scorecard with caps and an appeal route, agreed in the bipartite talks rather than imposed.”</p>
+    </div>
+  </details>
+  <div class="view"><span class="lbl">Balanced view</span>
+    <ul>
+      <li><b>For individual PLI:</b> accountability, and it helps attract and keep strong leaders.</li>
+      <li><b>Against:</b> branches are not equal, targets can push mis-selling, and it can feel unfair to junior staff.</li>
+      <li><b>Sensible stance:</b> a blended scorecard, negotiated rather than imposed.</li>
+    </ul>
+  </div>
+  <div class="terms">Hindi terms: <span>निष्पादन से जुड़ा प्रोत्साहन: performance-linked incentive</span><span>स्थगित: in abeyance</span></div>
+  <div class="src">Sources: <a href="https://www.livemint.com/industry/banking/govt-puts-public-sector-bank-executive-performance-pay-on-hold-amid-strike-call-11788799764696.html">Mint, 7 Sept 2026</a> · <a href="https://www.business-standard.com/markets/capital-market-news/scheme-of-pli-to-executives-of-public-sector-banks-kept-in-abeyance-in-response-to-employees-concerns-126090800399_1.html">Business Standard, 8 Sept 2026</a> · PIB release ID 2307672, 7 Sept 2026 · <a href="https://hellobanker.in/5-day-banking-ufbu-meets-finance-ministry-government-says-decision-cannot-be-taken-in-haste/">HelloBanker (UFBU circular), 9 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ SECTION B ============ -->
+<section class="theme">
+<h2 class="sec">B. The Labour Codes</h2>
+<p class="secnote">The HR expert on the panel is most likely to ask about these. Modules 12 and 13 cover the full law; this section covers what is new.</p>
+
+<article class="item p3" id="b1" data-p="3" data-attn="1" data-her="0">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">21 Nov 2025 → 2 Dec 2026</span></div>
+  <h3>Labour Codes, one year on: central rules notified, states uneven, unions still protesting</h3>
+  <div class="meta">Theme: labour law</div>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>Since <b>21 Nov 2025</b>, four Codes have replaced <b>29 central labour laws</b>: Wages, Industrial Relations, Social Security, and Occupational Safety, Health &amp; Working Conditions (OSH).</li>
+    <li>The <b>Central Rules</b> were notified on <b>8 May 2026</b>. They apply wherever the Centre is the “appropriate government”, <b>including banking and insurance</b>, so banks follow the Central Rules.</li>
+    <li><b>States:</b> the government told the Lok Sabha (20 Jul 2026) that most states had finalised or pre-published their rules. Counts differ, though: Hindustan Times (25 Nov) found only Gujarat, Uttar Pradesh and Bihar had notified <em>and</em> implemented rules under all four Codes.</li>
+    <li><b>Opposition:</b> 10 central trade unions (not BMS) held a nationwide strike on <b>12 Feb 2026</b>. CITU’s protest in Delhi (1–2 Dec) ended after the minister promised to convene the <b>Indian Labour Conference</b>, which hasn’t met since 2015.</li>
+    <li><b>Government’s one-year review</b> (Gandhinagar, 21–22 Nov): social security coverage has risen from 25 crore people (2014) to <b>101 crore</b> (2026).</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> the bank follows the Central Rules. Its outsourced vendors (security, housekeeping) and its MSME borrowers deal with each state’s own rules.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li>The Codes are <b>in force</b>. Don’t call them “proposed”.</li>
+      <li>Banks = <b>Central Rules</b>.</li>
+      <li>Counts of state rules conflict, so say “most states have notified or pre-published; implementation is uneven.”</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Are the Labour Codes pro-worker or pro-employer?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li><b>Simpler:</b> 29 laws became 4, with single registration and a single return.</li>
+        <li><b>For workers:</b> a minimum wage for everyone, appointment letters, annual health check-ups, women allowed in all shifts with safeguards, and social security for gig workers.</li>
+        <li><b>For employers:</b> fixed-term hiring, and government permission for lay-offs or closure needed only at <b>300+</b> workers (it was 100).</li>
+        <li><b>The test:</b> how states implement them, and reviving three-way dialogue between government, employers and unions through the Indian Labour Conference.</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “They try to be both. Workers gain universal minimum wages, appointment letters and social security that now reaches gig workers. Employers gain simpler compliance and more flexibility, like fixed-term hiring and the 300-worker threshold for lay-off permission. The real test is implementation, since states are uneven, and reviving dialogue through the Indian Labour Conference.”</p>
+    </div>
+  </details>
+  <div class="view"><span class="lbl">Balanced view</span>
+    <ul>
+      <li><b>For:</b> simplicity, universal minimum wages, wider social security.</li>
+      <li><b>Against:</b> easier lay-offs (300 instead of 100), stricter rules for recognising unions, uneven state rules.</li>
+      <li><b>Sensible stance:</b> a good framework that needs a review with workers and employers at the table.</li>
+    </ul>
+  </div>
+  <div class="terms">Hindi terms: <span>श्रम संहिता: labour code</span><span>त्रिपक्षीय: tripartite</span><span>भारतीय श्रम सम्मेलन: Indian Labour Conference</span></div>
+  <div class="src">Sources: <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2339467&amp;lang=2&amp;reg=3">PIB, 21 Nov 2026</a> · <a href="https://www.hindustantimes.com/india-news/one-year-since-labour-reforms-introduced-only-3-states-notify-enforce-rules-101795610492099.html">Hindustan Times, 25 Nov 2026</a> · <a href="https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU194_Vb1Me0.pdf">Lok Sabha reply, 20 Jul 2026</a> · <a href="https://knowledge.dlapiper.com/dlapiperknowledge/globalemploymentlatestdevelopments/2026/Key-considerations-of-the-notified-Central-Rules-under-Indias-Labour-Codes">DLA Piper, 18 May 2026</a> · <a href="https://www.business-standard.com/industry/news/trade-unions-hold-nationwide-strike-against-labour-codes-126021201629_1.html">Business Standard, 12 Feb 2026</a> · <a href="https://www.thehindu.com/news/cities/Delhi/citu-ends-two-day-workers-protest-in-delhi-after-meeting-with-ministers/article71770386.ece">The Hindu, 2 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p3" id="b2" data-p="3" data-attn="1" data-her="0">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">In force since 21 Nov 2025; ministry FAQs 25 Oct 2026</span></div>
+  <h3>What changed on the ground: the Code rules an HR officer applies every day</h3>
+  <div class="meta">Theme: labour law · compensation</div>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>Wages definition:</b> basic pay, DA and retaining allowance must be at least <b>50%</b> of total pay. Allowances above that limit are added back as “wages”, which raises PF and gratuity contributions.</li>
+    <li><b>Fixed-term employees</b> get gratuity after <b>1 year</b>, on a pro-rata basis. The gratuity ceiling is <b>₹20 lakh</b>.</li>
+    <li><b>Hours:</b> <b>8 a day, 48 a week</b>. A 12-hour day is allowed only within a four-day week, and overtime is paid at <b>double</b> the normal rate.</li>
+    <li><b>New rights:</b> appointment letters for all workers; free annual health check-ups for workers aged 40 and above; women may work night shifts with their consent and safety measures in place.</li>
+    <li><b>Floor wage:</b> no national floor wage has been notified yet. The Central Rules set out only how it will be fixed.</li>
+    <li><b>Close to home:</b> Punjab raised its minimum wage for unskilled workers to <b>₹13,486 a month</b> from 1 May 2026, a reported 15% increase.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> these rules drive how salaries are structured, how much is set aside for gratuity, and what outsourced guards and housekeeping staff must be paid.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li>Fixed-term gratuity = <b>1 year</b>, not 5.</li>
+      <li>The <b>floor wage is not yet notified</b>.</li>
+      <li>The four-day week is an <b>option</b> for employers, not a requirement.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“How does the new definition of wages affect employees?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>The base for PF and gratuity gets wider, so the employer’s cost goes up.</li>
+        <li>Take-home pay may dip slightly, while retirement savings improve.</li>
+        <li>HR should restructure pay openly, explain the change to staff, and budget for the higher gratuity liability.</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “Under the Code on Wages, basic pay plus DA must be at least half of total pay. If allowances go above 50%, the excess counts as wages, so PF and gratuity contributions go up. Take-home pay may dip a little, but retirement savings improve. As HR, I’d restructure pay transparently and plan for the higher gratuity liability.”</p>
+    </div>
+  </details>
+  <div class="terms">Hindi terms: <span>मजदूरी: wages</span><span>उपदान: gratuity</span><span>नियत अवधि रोजगार: fixed-term employment</span><span>अधिसमय: overtime</span></div>
+  <div class="src">Sources: <a href="https://www.labour.gov.in/static/uploads/2026/11/da640b1558a315e81e22ce5ac12f463f.pdf">Labour Ministry FAQs, 25 Oct 2026</a> · <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2192802&amp;lang=2&amp;reg=3">PIB, 22 Nov 2025</a> · <a href="https://www.hindustantimes.com/cities/chandigarh-news/labour-day-bonanza-punjab-assembly-clears-15-hike-in-minimum-wages-101777666392269.html">Hindustan Times, 2 May 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ SECTION C ============ -->
+<section class="theme">
+<h2 class="sec">C. Social security</h2>
+<p class="secnote">Numbers panels love to ask. Some changed this year.</p>
+
+<article class="item p3" id="c1" data-p="3" data-attn="1" data-her="0">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">29 Jun – 21 Nov 2026</span></div>
+  <h3>EPFO and ESIC: PF wage ceiling raised to ₹25,000; interest 8.25%; easier withdrawals pending</h3>
+  <div class="meta">Theme: social security</div>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>Wage ceiling:</b> the EPF wage ceiling went up from <b>₹15,000</b> (set in 2014) to <b>₹25,000 a month</b> from <b>17 Sept 2026</b> (notification S.O. 5109(E)), the first revision in 12 years.
+      <ul>
+        <li>About <b>51 lakh</b> more workers come under mandatory PF and pension cover.</li>
+        <li>The maximum employer contribution to EPS (8.33%) rises from ₹1,250 to <b>₹2,083</b> a month.</li>
+      </ul>
+    </li>
+    <li><b>Interest rate:</b> <b>8.25%</b> for 2025-26 (notified 1 July 2026), the third year running at 8.25%. The rate for 2026-27 has not been announced.</li>
+    <li><b>EPFO board (CBT) decisions, 19 Nov 2026,</b> approved but <b>not yet notified</b>:
+      <ul>
+        <li>the minimum PF balance a member must keep falls from 25% to <b>10%</b>;</li>
+        <li>the wait for final withdrawal after losing a job falls from 12 months to <b>2</b>;</li>
+        <li>a systematic withdrawal plan for retirees.</li>
+      </ul>
+      Average claim settlement time has fallen from 11.15 to 2.57 days.</li>
+    <li><b>New schemes:</b> the EPF, EPS and EDLI Schemes 2026 (framed under the Social Security Code) took effect on 29 June 2026.</li>
+    <li><b>ESIC unchanged:</b> wage ceiling <b>₹21,000</b> (₹25,000 for persons with disabilities); contributions <b>0.75%</b> from the employee and <b>3.25%</b> from the employer. EPS minimum pension is still <b>₹1,000</b> a month. PF withdrawal through UPI is in trials.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> these are standard HR numbers. They matter for the bank’s outsourced and contract workforce, and panels ask them to test whether you’re up to date.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li>Say <b>₹25,000</b>, not ₹15,000. Coverage depends on <b>PF wages</b> as defined in the Code, not on gross salary.</li>
+      <li>The 19 Nov decisions are <b>approved but not yet notified</b>.</li>
+      <li>ESIC’s ceiling did <b>not</b> change.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“What changed in EPF this year?” / “What is the EPF interest rate?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Wage ceiling of ₹25,000 from 17 Sept 2026: the first change since 2014, covering about 51 lakh more workers.</li>
+        <li>Interest of 8.25% for 2025-26.</li>
+        <li>Easier withdrawals approved on 19 Nov, pending notification. ESIC’s ceiling is still ₹21,000.</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “The big change is the wage ceiling: ₹25,000 a month from 17 September 2026, up from ₹15,000 set in 2014, which brings about 51 lakh more workers under mandatory PF and pension. The interest rate for 2025-26 is 8.25%. EPFO’s board has also approved easier withdrawals, keeping only 10% as a minimum balance, but that is still awaiting notification.”</p>
+    </div>
+  </details>
+  <div class="terms">Hindi terms: <span>कर्मचारी भविष्य निधि: EPF</span><span>वेतन सीमा: wage ceiling</span><span>कर्मचारी राज्य बीमा: ESI</span><span>पेंशन: pension</span></div>
+  <div class="src">Sources: <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2313829&amp;lang=2&amp;reg=48">PIB, 23 Sept 2026</a> · <a href="https://www.deloitte.com/content/dam/assets-zone1/in/en/docs/services/tax/2026/in-tax-ges-epfo-issues-faqs-on-revision-of-statutory-wage-ceiling-to-inr-25000-pm-final.pdf">Deloitte tax alert, 29 Sept 2026</a> · <a href="https://newsonair.gov.in/epfo-notifies-8-25-interest-rate-on-epf-deposits-for-fy-2025-26/">AIR, 1 Jul 2026</a> · <a href="https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2338531&amp;lang=1&amp;reg=1">PIB, 19 Nov 2026</a> · <a href="https://www.business-standard.com/finance/news/epfo-mulls-minimum-upi-withdrawals-of-1-000-eyes-december-end-rollout-126112501157_1.html">Business Standard, 25 Nov 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="c2" data-p="2" data-attn="1" data-her="0">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">Dec 2025 – Oct 2026</span></div>
+  <h3>Gig and platform workers: national board set up, central levy still awaited</h3>
+  <div class="meta">Theme: social security</div>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>The Social Security Code recognises gig and platform workers. On <b>30 Oct 2026</b>, the Labour Ministry set up a <b>22-member National Social Security Board</b> for them.</li>
+    <li>As of late October, <b>no central scheme or aggregator contribution</b> had been notified. The Code allows a contribution of 1–2% of an aggregator’s annual turnover, capped at 5% of what it pays these workers.</li>
+    <li><b>e-Shram</b> had <b>31.89 crore</b> registrations by Aug 2026, including about 11.5 lakh platform workers.</li>
+    <li><b>States are moving ahead:</b> Karnataka collects a <b>1% welfare fee</b> from aggregators, and Telangana’s law took effect on 2 June 2026.</li>
+    <li><b>Protests:</b> delivery workers struck on New Year’s Eve and again on 16 May 2026. Blinkit dropped its “10-minute delivery” branding after a meeting with the minister in January.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters:</span> gig workers are a fast-growing customer segment that needs accounts, insurance and credit, and a favourite policy topic for panels.</div>
+  <div class="watch"><span class="lbl">Watch out:</span> the <b>central levy is not in force yet</b>. Rajasthan (2023) was the first state to pass a gig-worker law.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“How should gig workers get social security?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <ul>
+        <li>Register them first, through e-Shram, linked to Aadhaar.</li>
+        <li>Fund a contributory scheme jointly from aggregators and the government.</li>
+        <li>Make benefits portable across platforms and states.</li>
+        <li>Banks can help with micro-insurance (PMJJBY, PMSBY) and loans based on cash flow rather than salary slips.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="view"><span class="lbl">Balanced view:</span> <b>For a levy:</b> platforms profit from this work. <b>Against:</b> the cost passes to customers or workers, and state and central levies may overlap. <b>Stance:</b> one portable national scheme.</div>
+  <div class="terms">Hindi terms: <span>गिग एवं प्लेटफॉर्म कामगार: gig &amp; platform workers</span><span>सामाजिक सुरक्षा: social security</span></div>
+  <div class="src">Sources: <a href="https://indianexpress.com/article/explained/explained-economics/unorganised-gig-workers-board-benefits-10945833/">Indian Express, 1 Nov 2026</a> · <a href="https://www.labour.gov.in/static/uploads/2026/11/da640b1558a315e81e22ce5ac12f463f.pdf">Labour Ministry FAQs, 25 Oct 2026</a> · <a href="https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&amp;NoteId=159705&amp;id=159705&amp;lang=1&amp;reg=6">PIB, 25 Aug 2026</a> · <a href="https://www.thehindu.com/news/cities/bangalore/karnataka-gig-workers-welfare-fee-to-be-collected-from-aggregators-from-july/article70817169.ece">The Hindu, 4 Apr 2026</a> · <a href="https://www.business-standard.com/industry/news/fuel-price-hike-gig-workers-union-calls-5-hour-nationwide-strike-today-126051600395_1.html">Business Standard, 16 May 2026</a> · <a href="https://indianexpress.com/article/business/govt-tells-quick-commerce-firms-to-drop-10-min-delivery-deadline-10472147/">Indian Express, 14 Jan 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ SECTION D ============ -->
+<section class="theme">
+<h2 class="sec">D. Jobs and the workforce</h2>
+<p class="secnote">Hiring in public sector banks, jobs data, AI, and the government’s employment schemes.</p>
+
+<article class="item p3" id="d3" data-p="3" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge tag">Jul – Oct 2026</span></div>
+  <h3>AI and jobs: slower hiring for routine roles, and a big push to reskill</h3>
+  <div class="meta">Theme: workforce · technology</div>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>IT companies, Jul–Sep 2026:</b> Wipro’s headcount fell by 6,716, while TCS (+4,258), Infosys (+4,480) and HCLTech (+6,450) added staff.</li>
+    <li><b>Private banks:</b> the combined headcount of ten large private banks fell by <b>10,114</b> in FY26. HDFC Bank cut 8,153 non-supervisory roles, added 4,810 managers and <b>trained 50,631 staff in AI</b>.</li>
+    <li><b>Government:</b> on 15 Aug 2026 the Prime Minister announced AI training for <b>one crore young people</b> within a year. The government’s new banking committee (30 Oct) has to prepare an <b>AI roadmap</b> for banks.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> AI changes how jobs are designed before it changes how many there are. HR leads the reskilling and redeployment.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Will AI reduce jobs in public sector banks?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <ul>
+        <li>So far it has slowed hiring for routine roles rather than causing mass lay-offs.</li>
+        <li>Work is shifting towards credit, risk, data, advisory and relationship roles.</li>
+        <li>HR should map which roles will change, reskill people before redeploying them, build AI literacy for all staff, and check AI hiring tools for bias.</li>
+        <li>Keep the human touch for customers who need it, such as the elderly and rural customers.</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “I see AI changing jobs more than removing them. Routine work like data entry and basic queries will shrink, while credit, risk, data and advisory roles grow. HR’s job is to map which roles change, reskill people before redeploying them, and make sure AI tools used in hiring are fair. HDFC Bank has already trained more than 50,000 staff in AI. Public sector banks need the same scale.”</p>
+    </div>
+  </details>
+  <div class="view"><span class="lbl">Balanced view:</span> <b>For:</b> productivity, fraud detection, 24×7 service. <b>Against:</b> risk to clerical jobs, customers who are less digital being left behind, and bias. <b>Stance:</b> use AI to augment people, not replace them.</div>
+  <div class="terms">Hindi terms: <span>कृत्रिम बुद्धिमत्ता: artificial intelligence</span><span>पुनः कौशल: reskilling</span><span>कौशल उन्नयन: upskilling</span></div>
+  <div class="src">Sources: <a href="https://hr.economictimes.indiatimes.com/news/industry/it-workforce-diverges-in-q2-tcs-hcltech-tech-m-infosys-add-employees-as-wipro-shrinks/135143853">ETHRWorld, 23 Oct 2026</a> · <a href="https://bfsi.economictimes.indiatimes.com/articles/ai-set-to-reshape-hiring-in-indian-banks-as-routine-roles-give-way-to-specialist-skills/134249672">ETBFSI, 15 Sept 2026</a> · <a href="https://bfsi.economictimes.indiatimes.com/articles/hdfc-bank-streamlines-workforce-by-reducing-8000-non-supervisory-jobs-while-increasing-management-roles/132329042">ETBFSI, 11 Jul 2026</a> · <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2299801&amp;lang=1&amp;reg=3">PIB, 15 Aug 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="d1" data-p="2" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge tag">30 Apr – 3 Dec 2026</span></div>
+  <h3>Record hiring in public sector banks, and a new High-Level Committee on Banking with a workforce brief</h3>
+  <div class="meta">Theme: workforce · bank HR</div>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>DFS says <b>50,552</b> candidates were selected through IBPS in FY 2025-26, up from 37,860 the year before. As on 1 July 2026, 95.84% of officer posts and 92% of award-staff (clerical and subordinate) posts were filled.</li>
+    <li>On <b>30 Oct 2026</b>, the government set up the <b>High Level Committee on Banking for Viksit Bharat</b>, chaired by former Central Vigilance Commissioner <b>Suresh N. Patel</b>, to report in six months.
+      <ul>
+        <li>Its terms include an AI roadmap and “a strategy for talent acquisition and capacity building to ensure a future-ready workforce”.</li>
+        <li>It consulted RBI and bank chiefs in Mumbai on 2–3 Dec.</li>
+      </ul>
+    </li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters:</span> setting workforce strategy for public sector banks is squarely HR’s job, and she may end up implementing this committee’s recommendations.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“If public sector banks are hiring in record numbers, why do staff complain of shortages?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <ul>
+        <li>Business and financial-inclusion work has grown faster than headcount, and retirements are heavy.</li>
+        <li>The gaps are concentrated in clerical posts and rural branches.</li>
+        <li>Fixes: staff branches on measured workload, track how many new recruits leave early, hire specialists for scarce skills (AI, cyber security, risk) at market-linked pay, make transfers transparent, and plan succession.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="terms">Hindi terms: <span>भर्ती: recruitment</span><span>कार्यबल: workforce</span><span>क्षमता निर्माण: capacity building</span></div>
+  <div class="src">Sources: <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2256951&amp;lang=2&amp;reg=3">PIB, 30 Apr 2026</a> · <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2330598&amp;lang=1&amp;reg=3">PIB, 30 Oct 2026</a> · <a href="https://www.business-standard.com/industry/banking/finmin-sets-up-high-level-panel-to-review-banking-sector-suggest-reforms-126103001851_1.html">Business Standard, 30 Oct 2026</a> · <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345314">PIB, 3 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="d2" data-p="2" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge tag">Released 10 &amp; 16 Nov 2026</span></div>
+  <h3>Jobs data: unemployment 4.9%, women’s labour force participation 35%</h3>
+  <div class="meta">Theme: employment data</div>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>PLFS monthly bulletin, October 2026</b> (released 16 Nov): the unemployment rate was <b>4.9%</b>, down from 5.2% a year earlier (urban 6.7%, rural 4.2%). Female labour force participation was <b>35.0%</b>.</li>
+    <li><b>Quarterly bulletin, Jul–Sep 2026</b> (released 10 Nov): unemployment 5.1%, female participation 34.7%, unemployment among urban women <b>8.8%</b>.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters:</span> it’s a standard question, and it ties into women’s work and the demand for credit.</div>
+  <div class="note"><span class="lbl">Note:</span> these figures use the “current weekly status” measure, for ages 15 and above. Annual “usual status” figures are different, so always name the survey and the month.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“What is India’s latest unemployment rate?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <ul>
+        <li>4.9% in October 2026, according to the monthly PLFS.</li>
+        <li>Women’s participation is about 35% and rising, but urban women still face high unemployment (8.8%).</li>
+        <li>Banks can help through credit to women entrepreneurs, self-help groups and Stand-Up India loans.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="terms">Hindi terms: <span>बेरोजगारी दर: unemployment rate</span><span>श्रम बल भागीदारी दर: labour force participation rate</span></div>
+  <div class="src">Sources: <a href="https://mospi.gov.in/uploads/latestReleases/latest_release_1794821636269_817c2262-e357-4db4-924d-486d18de277b_Monthly_Press_note_PLFS_Oct_2026.pdf">MoSPI, 16 Nov 2026</a> · <a href="https://www.mospi.gov.in/uploads/latestReleases/latest_release_1794295684925_f604faa2-d13d-4df0-b9b7-2454962048b9_Press_note_July-Sept_2026_PLFS_QB.pdf">MoSPI, 10 Nov 2026</a> · <a href="https://www.business-standard.com/economy/news/unemployment-dips-slightly-to-5-1-in-july-september-govt-survey-126111000641_1.html">Business Standard, 10 Nov 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p1" id="d4" data-p="1" data-attn="1" data-her="0">
+  <div class="badges"><span class="badge p1">★ GOOD TO KNOW</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">Jun – Nov 2026</span></div>
+  <h3>Employment schemes: PM-VBRY, the PM Internship Scheme, and the law that replaced MGNREGA</h3>
+  <div class="meta">Theme: employment schemes</div>
+  <ul>
+    <li><b>PM Viksit Bharat Rozgar Yojana</b> (the employment-linked incentive scheme): ₹99,446 crore, with a target of 3.5 crore jobs between 1 Aug 2025 and 31 Jul 2027.
+      <ul>
+        <li>By June 2026 it had paid ₹744.58 crore to 13.18 lakh first-time employees, and ₹2,068.84 crore to 67,369 employers.</li>
+        <li>Business Standard estimated first-time jobs at about a third of the target.</li>
+      </ul>
+    </li>
+    <li><b>PM Internship Scheme:</b> still a pilot. About 40,000 interns joined in round three, and a full rollout is being considered for 2027.</li>
+    <li>On <b>1 July 2026</b> the <b>VB-G RAM G Act</b> replaced MGNREGA, raising the rural work guarantee from 100 days to <b>125 days</b>.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters:</span> these benefits are paid through bank accounts by direct benefit transfer (DBT), and they are flagship schemes.</div>
+  <div class="watch"><span class="lbl">Watch out:</span> MGNREGA has been <b>replaced</b>, so use the new name. Sources give different counts of first-time jobs, so give approximate figures.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Are employment-linked incentives working?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans"><ul><li>Partly. Lakhs of first jobs have been formalised, but take-up is below target.</li><li>Hiring follows demand; incentives mainly speed up formalisation.</li><li>Combining them with skilling and credit for MSMEs would make them work better.</li></ul></div>
+  </details>
+  <div class="terms">Hindi terms: <span>रोजगार: employment</span><span>प्रशिक्षुता: internship / apprenticeship</span></div>
+  <div class="src">Sources: <a href="https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3676_RhElXy.pdf">Lok Sabha reply, 10 Aug 2026</a> · <a href="https://www.business-standard.com/economy/news/pm-vbry-scheme-meets-a-third-of-first-time-jobs-target-in-first-year-126081600494_1.html">Business Standard, 16 Aug 2026</a> · <a href="https://www.livemint.com/economy/pm-internship-scheme-pilot-govt-plans-to-roll-out-full-scheme-next-year-11793877531772.html">Mint, 6 Nov 2026</a> · <a href="https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&amp;NoteId=158510&amp;lang=1&amp;reg=3">PIB, 11 May 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ SECTION E ============ -->
+<section class="theme">
+<h2 class="sec">E. Wellbeing and women at work</h2>
+<p class="secnote">Opinion questions: the panel is judging your maturity and balance, not looking for one “right” answer.</p>
+
+<article class="item p2" id="e2" data-p="2" data-attn="0" data-her="1">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge her">LIKELY FOR HER</span><span class="badge tag">Nov 2025 – Sept 2026</span></div>
+  <h3>Menstrual leave and special leave for women</h3>
+  <div class="meta">Theme: women at work · leave policy</div>
+  <ul>
+    <li><b>Karnataka’s order (Nov 2025)</b> gives women aged 18–52 <b>one paid menstrual-leave day a month</b> in factories, shops, plantations and other establishments. On 15 Apr 2026 the High Court (Dharwad bench) ordered it to be implemented “strictly and faithfully”. A challenge by employers is pending.</li>
+    <li><b>In public sector banks</b>, women already get special leave provisions. A government release of 21 Sept 2026 lists special leave for women, including for the menstrual period, infertility treatment and adoption.</li>
+    <li><b>Related POSH ruling:</b> on 20 Jan 2026 the Supreme Court held that appeals against an Internal Committee’s findings under the POSH Act go to the appellate authority under the employee’s service rules.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters:</span> leave policy affects how well a bank keeps its women staff, and panels often ask women candidates for their view.</div>
+  <div class="note"><span class="lbl">Note:</span> it is <b>not a national law</b>; Karnataka’s is a state policy and is under challenge. In banks, the leave sits inside the wage settlement and is framed as special or sick leave.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Should menstrual leave be mandatory?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <ul>
+        <li>Yes, as a matter of health and dignity, but designed so that it is confidential and flexible.</li>
+        <li>Avoid singling women out in a way that could create hiring bias.</li>
+        <li>Public sector banks already provide special leave. Add clean washrooms, rest rooms and flexible duty in branches.</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “I support it as a health-and-dignity measure, but it has to be delivered sensibly: confidential, flexible leave that doesn’t single women out, so it doesn’t create hiring bias. Public sector banks already offer special leave for women. Combined with clean washrooms and flexible duty in branches, that’s the practical approach.”</p>
+    </div>
+  </details>
+  <div class="view"><span class="lbl">Balanced view:</span> <b>For:</b> health, dignity, real equality (the High Court’s view). <b>Against:</b> cost, stigma, possible bias against hiring women. <b>Stance:</b> confidential leave within existing entitlements.</div>
+  <div class="terms">Hindi terms: <span>मासिक धर्म अवकाश: menstrual leave</span><span>विशेष अवकाश: special leave</span></div>
+  <div class="src">Sources: <a href="https://www.thehindu.com/news/national/karnataka/karnataka-high-court-directs-state-government-to-strictly-and-faithfully-implement-menstrual-leave-policy/article70864730.ece">The Hindu, 15 Apr 2026</a> · <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2313186&amp;lang=2&amp;reg=48">PIB, 21 Sept 2026</a> · <a href="https://api.sci.gov.in/supremecourt/2025/39361/39361_2025_4_18_67590_Judgement_20-Jan-2026.pdf">Supreme Court, 2026 INSC 107</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="e1" data-p="2" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge tag">Oct – Nov 2026</span></div>
+  <h3>Work stress in banks, staff wellbeing and the “right to disconnect”</h3>
+  <div class="meta">Theme: employee wellbeing</div>
+  <ul>
+    <li>In <b>November 2026</b>, an Indian Bank branch manager in Karad (Maharashtra) died by suicide. Two colleagues were booked for alleged abetment after a note alleging harassment was found. The case renewed debate about target pressure and humiliating performance reviews in banks.</li>
+    <li>Families made similar allegations of work pressure after other workplace deaths in October–November.</li>
+    <li><b>Right to disconnect:</b> private members’ bills are pending in both Houses, and NOBO has added the demand to its charter. Neither has become law.</li>
+    <li><b>Longer workdays:</b> some states, including Gujarat and Uttar Pradesh, now allow 12-hour factory days within a 48-hour week, with the worker’s consent.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters:</span> HR owns wellbeing policy, grievance channels and how managers behave. Getting it wrong carries human, legal and reputational costs.</div>
+  <div class="note"><span class="lbl">Note:</span> the cases are under investigation, so say “alleged” and don’t name anyone. Private members’ bills are not law.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“How would you tackle target-driven stress in branches?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <ul>
+        <li>Set norms for respectful reviews, including on video calls, and a grievance channel that sits outside the reporting line.</li>
+        <li>Offer confidential counselling (an employee assistance programme) and train managers.</li>
+        <li>Base targets on data and make them realistic; no routine calls after hours.</li>
+        <li>Zero tolerance for abuse of staff, whether by managers or by customers.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="view"><span class="lbl">Balanced view on a disconnect law:</span> <b>For:</b> rest and mental health. <b>Against:</b> month-end closing and customer emergencies. <b>Stance:</b> a bank policy first, with clear exceptions.</div>
+  <div class="terms">Hindi terms: <span>कार्यस्थल तनाव: workplace stress</span><span>मानसिक स्वास्थ्य: mental health</span><span>उत्पीड़न: harassment</span></div>
+  <div class="src">Sources: <a href="https://timesofindia.indiatimes.com/city/kolhapur/karad-bank-manager-ends-life-2-colleagues-booked-on-suicide-abetment-charge/articleshow/135860256.cms">Times of India, 15 Nov 2026</a> · <a href="https://www.thehindu.com/news/national/cpim-mp-moves-right-to-disconnect-bill-in-rajya-sabha/article70600606.ece">The Hindu, 6 Feb 2026</a> · <a href="https://www.thehindu.com/news/national/uttar-pradesh/up-factories-amendment-act-enforced-allows-govt-to-extend-max-daily-working-hours-to-12/article70242691.ece">The Hindu, 5 Nov 2025</a> · <a href="https://bankersclub.in/nobo-charter-of-demands-10th-joint-note/">BankersClub (NOBO charter), 7 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ SECTION F ============ -->
+<section class="theme">
+<h2 class="sec">F. Pay and pensions</h2>
+
+<article class="item p2" id="f1" data-p="2" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge tag">3 Nov 2025 – 28 Oct 2026</span></div>
+  <h3>8th Pay Commission, central DA at 63%, and the Old Pension Scheme debate</h3>
+  <div class="meta">Theme: compensation · pensions</div>
+  <ul>
+    <li>The <b>8th Central Pay Commission</b> was constituted on <b>3 Nov 2025</b>.
+      <ul>
+        <li>Chair: <b>Justice Ranjana Prakash Desai</b>; part-time member: Prof. Pulak Ghosh; member-secretary: Pankaj Jain.</li>
+        <li>It must report within 18 months, so around May 2027.</li>
+      </ul>
+    </li>
+    <li>On 28 Oct 2026 the Cabinet raised <b>DA and dearness relief (DR) for central government employees and pensioners from 60% to 63%</b>, from 1 July 2026.</li>
+    <li>By July 2026, <b>1,18,195</b> central employees had opted for the <b>Unified Pension Scheme</b> (UPS, in force since 1 April 2025). Bank unions want the <b>Old Pension Scheme</b> back for staff recruited after April 2010, who are on NPS.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters:</span> central government pay decisions shape what bank unions demand. Note the contrast: bank pay is revised through <b>bipartite settlements every five years</b>, not by Pay Commissions.</div>
+  <div class="note"><span class="lbl">Note:</span> UPS covers <b>central government employees, not bank staff</b>. Bank DA follows the formula in the wage settlement, not the central DA rate.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Should bank staff go back to the Old Pension Scheme?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <ul>
+        <li>OPS gives certainty, but it is unfunded and expensive in the long run.</li>
+        <li>NPS is sustainable, but the pension depends on markets.</li>
+        <li>UPS adds an assured pension of 50% of average basic pay after 25 years’ service.</li>
+        <li>Middle path: an assured minimum within a funded scheme.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="terms">Hindi terms: <span>वेतन आयोग: pay commission</span><span>महंगाई भत्ता: dearness allowance</span><span>पुरानी पेंशन योजना: Old Pension Scheme</span></div>
+  <div class="src">Sources: <a href="https://www.livemint.com/money/personal-finance/8th-pay-commission-latest-news-one-year-completed-3-key-updates-on-salary-revision-pension-hike-and-fitment-factor-11793707034204.html">Mint, 3 Nov 2026</a> · <a href="https://www.pmindia.gov.in/en/news_updates/cabinet-approves-dearness-allowance-to-central-government-employees-and-dearness-relief-to-pensioners/">PM India, 28 Oct 2026</a> · <a href="https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS207_qQjySF.pdf">Lok Sabha reply, 3 Aug 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ RECAP + SELF-TEST ============ -->
+<div class="box recap" id="recap">
+  <h2>If you remember only 10 lines</h2>
+  <ol>
+    <li><b>Labour Codes:</b> in force since 21 Nov 2025; Central Rules notified 8 May 2026; <b>banks follow the Central Rules</b>.</li>
+    <li><b>Code rules:</b> wages must be ≥ 50% of pay; fixed-term gratuity after 1 year; 8 hours a day and 48 a week; overtime at double rate.</li>
+    <li><b>Social security numbers:</b> EPF ceiling <b>₹25,000</b> from 17 Sept 2026; EPF interest 8.25% (2025-26); ESIC ceiling ₹21,000.</li>
+    <li><b>Five-day banking:</b> not approved. The committee first met on 12 Nov, and on 8 Dec the government said it is “not against, but no haste”.</li>
+    <li><b>Unions and wages:</b> UFBU = 7 unions. NOBW and NOBO, which left in Aug 2026, filed charters on 5 Dec for the 13th settlement, due 1 Nov 2027.</li>
+    <li><b>PLI:</b> on hold for Scale IV–VIII for FY 2025-26 (since 7 Sept 2026).</li>
+    <li><b>Banking committee:</b> the High Level Committee on Banking for Viksit Bharat (30 Oct 2026, chair Suresh N. Patel) covers an AI roadmap and a future-ready workforce.</li>
+    <li><b>Jobs data:</b> unemployment 4.9% (Oct 2026); women’s labour force participation 35%.</li>
+    <li><b>Gig workers:</b> national board set up 30 Oct 2026; the central levy is not yet notified.</li>
+    <li><b>8th Pay Commission:</b> chaired by Justice Ranjana Prakash Desai. Central DA is 63% from 1 July 2026; bank pay is set by bipartite settlement.</li>
+  </ol>
+</div>
+
+<div class="box selftest" id="selftest">
+  <h2>Self-test: answer aloud, then tap to check</h2>
+  <details><summary>1. From what date is the EPF wage ceiling ₹25,000, and what was it before?</summary><div class="a">17 Sept 2026. Before that it was ₹15,000, set in 2014.</div></details>
+  <details><summary>2. What is the EPF interest rate for 2025-26?</summary><div class="a">8.25%, notified 1 July 2026. The 2026-27 rate is not yet announced.</div></details>
+  <details><summary>3. When did the Labour Codes come into force, and when were the Central Rules notified?</summary><div class="a">21 Nov 2025; 8 May 2026.</div></details>
+  <details><summary>4. Do banks follow central or state rules under the Codes?</summary><div class="a">Central Rules, because the Centre is the “appropriate government” for banking and insurance.</div></details>
+  <details><summary>5. After how long do fixed-term employees get gratuity, and what is the ceiling?</summary><div class="a">After 1 year, pro-rata. The ceiling is ₹20 lakh.</div></details>
+  <details><summary>6. What happened to the PLI scheme for senior bank officers?</summary><div class="a">PLI for Scale IV–VIII has been in abeyance for FY 2025-26 since 7 Sept 2026. It will be discussed in the bipartite talks.</div></details>
+  <details><summary>7. Who submitted charters on 5 Dec 2026, and for which settlement?</summary><div class="a">NOBW (workmen) and NOBO (officers), both BMS-affiliated, for the 13th Bipartite Settlement and 10th Joint Note, due from 1 Nov 2027.</div></details>
+  <details><summary>8. How many unions are in UFBU now?</summary><div class="a">Seven. NOBW and NOBO left in August 2026.</div></details>
+  <details><summary>9. Is five-day banking approved? What is the latest?</summary><div class="a">No. The IBA–UFBU committee met on 12 Nov. On 8 Dec the government said it is not against it, but the decision cannot be taken in haste.</div></details>
+  <details><summary>10. What is the latest unemployment rate and women’s labour force participation?</summary><div class="a">4.9% and 35.0%, from the PLFS monthly bulletin for October 2026 (current weekly status).</div></details>
+  <details><summary>11. Has the aggregator contribution for gig workers been notified?</summary><div class="a">Not yet. The Code allows 1–2% of turnover, capped at 5% of payouts. A national board was set up on 30 Oct 2026.</div></details>
+  <details><summary>12. Who chairs the 8th Pay Commission, and when is its report due?</summary><div class="a">Justice Ranjana Prakash Desai. The report is due around May 2027 (18 months from 3 Nov 2025).</div></details>
+  <details><summary>13. Which committee did the government set up on 30 Oct 2026, and why does it matter to HR?</summary><div class="a">The High Level Committee on Banking for Viksit Bharat, chaired by Suresh N. Patel. Its terms include an AI roadmap and a talent strategy for a future-ready workforce.</div></details>
+  <details><summary>14. What replaced MGNREGA, and how many days of work does it guarantee?</summary><div class="a">The VB-G RAM G Act, from 1 July 2026: 125 days instead of 100.</div></details>
+</div>
+
+<p class="sub">Every item was checked against official sources (PIB, RBI, MoSPI, Gazette, Sansad, IBPS) or major newspapers. Claims that only union circulars or blogs report are labelled as such. Anything that couldn’t be confirmed was left out.</p>
+
+</div>
+
+<script>
+(function(){
+  var key='ca:'+(document.body.getAttribute('data-page')||location.pathname);
+  var items=[].slice.call(document.querySelectorAll('.item'));
+  var btns=[].slice.call(document.querySelectorAll('[data-filter]'));
+  function apply(f){
+    var shown=0;
+    items.forEach(function(it){
+      var p=+it.getAttribute('data-p'),a=it.getAttribute('data-attn')==='1',h=it.getAttribute('data-her')==='1';
+      var ok=f==='all'||(f==='p3'&&p===3)||(f==='p23'&&p>=2)||(f==='attn'&&a)||(f==='her'&&h);
+      it.classList.toggle('hidden',!ok); if(ok)shown++;
+    });
+    [].forEach.call(document.querySelectorAll('section.theme'),function(s){
+      s.classList.toggle('hidden',s.querySelectorAll('.item:not(.hidden)').length===0);
+    });
+    btns.forEach(function(b){b.classList.toggle('on',b.getAttribute('data-filter')===f);});
+    document.getElementById('shown').textContent='Showing '+shown+' of '+items.length;
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.getAttribute('data-filter'));});});
+  document.getElementById('openAll').addEventListener('click',function(){[].forEach.call(document.querySelectorAll('details'),function(d){d.open=true;});});
+  document.getElementById('closeAll').addEventListener('click',function(){[].forEach.call(document.querySelectorAll('details'),function(d){d.open=false;});});
+  var prev=[];
+  window.addEventListener('beforeprint',function(){prev=[].map.call(document.querySelectorAll('details'),function(d){return d.open;});[].forEach.call(document.querySelectorAll('details'),function(d){d.open=true;});});
+  window.addEventListener('afterprint',function(){[].forEach.call(document.querySelectorAll('details'),function(d,i){d.open=!!prev[i];});});
+  var state={};try{state=JSON.parse(localStorage.getItem(key)||'{}');}catch(e){}
+  var boxes=[].slice.call(document.querySelectorAll('.done input'));
+  function upd(){var n=boxes.filter(function(b){return b.checked;}).length;document.getElementById('progress').textContent='Revised '+n+' of '+boxes.length;}
+  boxes.forEach(function(b){
+    var id=b.closest('.item').id; b.checked=!!state[id];
+    b.addEventListener('change',function(){state[id]=b.checked;try{localStorage.setItem(key,JSON.stringify(state));}catch(e){} upd();});
+  });
+  upd(); apply('all');
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>07 · Timeline and Mixed Quiz — Current Affairs Master Brief</title>
+<style>
+:root{
+  --ink:#1d2433;--muted:#5b6475;--line:#d9dee7;--panel:#f6f7fb;--bg:#fff;
+  --p3:#c0262d;--p3soft:#fff4f3;--p3edge:#f3b4b0;
+  --p2:#b45309;--p2soft:#fff8eb;--p2edge:#f3d19a;
+  --p1:#64748b;--p1soft:#f8fafc;--p1edge:#d5dbe3;
+  --attn:#6d28d9;--attnsoft:#f6f1ff;--attnedge:#d9c9fb;
+  --her:#0f766e;--hersoft:#ecfbf7;--heredge:#a6e1d4;
+  --why:#1d4ed8;--whysoft:#eef4ff;
+  --view:#15803d;--viewsoft:#effaf2;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Nirmala UI","Mangal","Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:940px;margin:0 auto;padding:18px 18px 90px}
+a{color:var(--why)}
+header.page{border-bottom:3px solid var(--ink);padding-bottom:12px;margin-bottom:10px}
+.kicker{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+h1{font-size:30px;line-height:1.2;margin:6px 0 8px}
+.sub{color:var(--muted);font-size:14px}
+.sub b{color:var(--ink)}
+.series{font-size:13px;color:var(--muted);margin-top:10px;line-height:1.9}
+.series .here{background:var(--ink);color:#fff;border-radius:6px;padding:1px 7px}
+.series .soon{border:1px dashed var(--line);border-radius:6px;padding:1px 7px}
+.box{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:14px 0;background:var(--panel)}
+.box h2{border:0;margin:0 0 6px;padding:0;font-size:17px}
+.box ol,.box ul{margin:4px 0 0 20px;padding:0}
+.box li{margin:2px 0}
+.legend{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:center;font-size:14.5px}
+.badge{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.03em;padding:2px 9px;border-radius:999px;border:1px solid transparent;vertical-align:middle;white-space:nowrap;line-height:1.6}
+.badge.p3{background:var(--p3);color:#fff}
+.badge.p2{background:var(--p2soft);color:var(--p2);border-color:var(--p2edge)}
+.badge.p1{background:#f1f5f9;color:var(--p1);border-color:var(--p1edge)}
+.badge.attn{background:var(--attnsoft);color:var(--attn);border-color:var(--attnedge)}
+.badge.her{background:var(--hersoft);color:var(--her);border-color:var(--heredge)}
+.badge.tag{background:#fff;color:var(--muted);border-color:var(--line);font-weight:700}
+.toplist{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.toplist .col{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.toplist .col.red{border-color:var(--p3edge);background:var(--p3soft)}
+.toplist .col.purple{border-color:var(--attnedge);background:var(--attnsoft)}
+.toplist h3{margin:0 0 4px;font-size:15px}
+.toplist a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--muted)}
+.toolbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.97);backdrop-filter:blur(4px);border-bottom:1px solid var(--line);padding:8px 0;margin:10px 0 4px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.toolbar .lab{font-size:12.5px;color:var(--muted);font-weight:700;margin-right:2px}
+.toolbar button{font:inherit;font-size:13px;padding:5px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.toolbar button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.toolbar .sep{width:1px;height:22px;background:var(--line);margin:0 4px}
+.toolbar .count{margin-left:auto;font-size:13px;color:var(--muted)}
+h2.sec{font-size:21px;margin:30px 0 4px;padding-top:12px;border-top:2px solid var(--line)}
+.secnote{color:var(--muted);font-size:14px;margin:0 0 8px}
+.item{border:1px solid var(--line);border-left:7px solid var(--p1edge);border-radius:12px;padding:12px 16px 10px;margin:16px 0;background:#fff;break-inside:avoid}
+.item.p3{border-left-color:var(--p3);background:var(--p3soft);border-color:var(--p3edge)}
+.item.p2{border-left-color:var(--p2)}
+.item .badges{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.item h3{font-size:19px;line-height:1.35;margin:8px 0 2px}
+.meta{font-size:13px;color:var(--muted);margin-bottom:6px}
+.lbl{font-weight:800}
+.item ul{margin:4px 0 6px 20px;padding:0}
+.item li{margin:3px 0}
+.why,.watch,.view{padding:8px 12px;border-radius:8px;margin:9px 0}
+.why{background:var(--whysoft);border-left:4px solid var(--why)}
+.note{padding:8px 12px;border-radius:8px;margin:9px 0;background:#f8fafc;border-left:4px solid #94a3b8}
+.watch{background:var(--attnsoft);border-left:4px solid var(--attn)}
+.view{background:var(--viewsoft);border-left:4px solid var(--view)}
+.watch ul,.view ul,.why ul{margin:2px 0 0 18px}
+details.qa{border:1.5px dashed #94a3b8;border-radius:10px;margin:10px 0;background:#fff}
+details.qa>summary{cursor:pointer;list-style:none;padding:9px 12px;font-weight:700}
+details.qa>summary::-webkit-details-marker{display:none}
+details.qa>summary .ql{display:inline-block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:#334155;border-radius:5px;padding:1px 6px;margin-right:6px;vertical-align:2px}
+details.qa>summary .hint{font-weight:500;font-size:12.5px;color:var(--muted);margin-left:6px;white-space:nowrap}
+details.qa[open]>summary .hint{display:none}
+details.qa>summary::after{content:"▸";float:right;color:var(--muted)}
+details.qa[open]>summary::after{content:"▾"}
+.ans{padding:2px 14px 10px;border-top:1px solid var(--line)}
+.say{background:#fffdf3;border:1px solid #f1e3a6;border-radius:8px;padding:8px 10px;margin:8px 0 2px;font-style:italic}
+.say .lbl{font-style:normal}
+.terms{font-size:14px;color:#334155;margin-top:8px}
+.terms span{display:inline-block;background:#f1f5f9;border-radius:6px;padding:0 6px;margin:2px 4px 2px 0}
+.src{font-size:12.5px;color:var(--muted);margin-top:8px;word-break:break-word}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:6px}
+.done{display:inline-flex;gap:6px;align-items:center;font-size:13px;color:var(--muted);cursor:pointer;user-select:none}
+.done input{width:17px;height:17px}
+.totop{font-size:12.5px;color:var(--muted);text-decoration:none}
+.selftest details{border:1px solid var(--line);border-radius:8px;background:#fff;margin:7px 0}
+.selftest summary{cursor:pointer;padding:8px 12px;font-weight:600}
+.selftest .a{padding:0 12px 10px;color:#1f2937}
+.recap ol{margin:6px 0 0 22px}
+.recap li{margin:4px 0}
+.hidden{display:none!important}
+/* timeline rows and quiz items (page 07 only) */
+.item.tl{padding:7px 12px;margin:6px 0;border-left-width:5px;border-radius:8px}
+.tlrow{display:grid;grid-template-columns:128px 1fr;gap:10px;align-items:start}
+.tldate{font-weight:800;font-size:14.5px;white-space:nowrap}
+.tlbody{font-size:15px}
+.tlbody .badge{font-size:10.5px;padding:0 7px;margin-right:4px}
+.go{font-size:12.5px;white-space:nowrap;margin-left:4px;text-decoration:none;border-bottom:1px dotted var(--why)}
+.item.qz{padding:6px 12px 8px;margin:8px 0}
+.item.qz details.qa{margin:4px 0}
+.item.qz .ans p{margin:6px 0}
+@media (max-width:680px){
+  body{font-size:15.5px}
+  h1{font-size:24px}
+  .item h3{font-size:17px}
+  .toplist{grid-template-columns:1fr}
+  .toolbar .count{width:100%;margin-left:0}
+  .tlrow{grid-template-columns:1fr;gap:0}
+}
+@media print{
+  .toolbar,.done,.totop{display:none!important}
+  .item{break-inside:avoid}
+  details.qa>summary .hint{display:none}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body data-page="ca-master-07">
+<div class="wrap">
+
+<header class="page" id="top">
+  <div class="kicker">Current affairs · Master brief · Revision</div>
+  <h1>Timeline and Mixed Quiz</h1>
+  <div class="sub"><b>Covers</b> November 2025 to 9 December 2026, plus the dates coming up · <b>Last updated</b> 10 December 2026 · <b>Reading time</b> about 15 minutes for the timeline and 15 minutes for the quiz</div>
+  <div class="sub">There is nothing new on this page. Every line comes from a card on pages 01–06 or the December catch-up, and the <b>→</b> link opens that card, where the full story and sources are.</div>
+  <div class="series">Master brief:
+    <a href="00_people_and_numbers.html">00 People &amp; numbers</a>
+    <a href="01_hr_labour_employment.html">01 HR, labour &amp; employment</a>
+    <a href="02_banking_and_psbs.html">02 Banking &amp; PSBs</a>
+    <a href="03_rbi_and_economy.html">03 RBI &amp; economy</a>
+    <a href="04_government_schemes_policy.html">04 Government schemes &amp; policy</a>
+    <a href="05_punjab_and_patiala.html">05 Punjab &amp; Patiala</a>
+    <a href="06_national_international.html">06 National &amp; international</a>
+    <span class="here">07 Timeline &amp; mixed quiz</span>
+    · <a href="../index.html">Current affairs home</a>
+  </div>
+</header>
+
+<div class="box">
+  <h2>How to use this page</h2>
+  <ol>
+    <li><b>Read the timeline once, month by month</b> (about 15 minutes). It lets you place any news item in time and answer “when did that happen?”</li>
+    <li><b>Before the interview,</b> tap <b>★★★ Most likely</b> in the bar below for a five-minute pass over the key dates.</li>
+    <li><b>Do the mixed quiz out loud.</b> Tick <b>Got it right</b> only when your answer was complete. Redo the rest two days later.</li>
+    <li>Tap <b>→</b> on any line to open the full card with its sources. In the timeline, the stars alone show priority.</li>
+  </ol>
+</div>
+
+<div class="box">
+  <h2>What the markers mean</h2>
+  <div class="legend">
+    <span class="badge p3">★★★ MOST LIKELY</span><span>Highest chance of being asked. Know it cold and practise the answer aloud.</span>
+    <span class="badge p2">★★ IMPORTANT</span><span>Likely to come up. Know the gist and one or two numbers.</span>
+    <span class="badge p1">★ GOOD TO KNOW</span><span>Background. Read once.</span>
+    <span class="badge attn">NEEDS ATTENTION</span><span>A trap: a number that changed recently, something easily confused, or a sensitive topic. Read the purple box.</span>
+    <span class="badge her">LIKELY FOR HER</span><span>Especially likely for her: a woman candidate from Patiala joining Bank of Baroda or Bank of Maharashtra.</span>
+  </div>
+</div>
+
+<div class="toplist">
+  <div class="col red">
+    <h3>Know these dates cold (★★★)</h3>
+    <ol>
+      <li><a href="#tl02">21 Nov 2025: Labour Codes in force</a></li>
+      <li><a href="#tl20">8 May 2026: Central Rules notified</a></li>
+      <li><a href="#tl29">6 Aug 2026: UFBU becomes 7 unions</a></li>
+      <li><a href="#tl35">17 Sept 2026: EPF ceiling ₹25,000</a></li>
+      <li><a href="#tl41">7 Oct 2026: first RBI hike, to 5.50%</a></li>
+      <li><a href="#tl43">14 Oct 2026: IDBI sale approved</a></li>
+      <li><a href="#tl66">1 &amp; 3 Dec 2026: 132nd Amendment passed</a></li>
+      <li><a href="#tl73">4 Dec 2026: repo raised to 6.00%</a></li>
+      <li><a href="#tl77">8 Dec 2026: five-day banking, “no haste”</a></li>
+    </ol>
+  </div>
+  <div class="col purple">
+    <h3>Date traps to avoid</h3>
+    <ul>
+      <li>The Labour Codes came into force on <b>21 Nov 2025</b>, but the Central Rules came only on <b>8 May 2026</b>.</li>
+      <li>The repo rate went <b>5.25%</b> (Dec 2025) → <b>5.50%</b> (7 Oct 2026) → <b>6.00%</b> (4 Dec 2026).</li>
+      <li>The EPF ceiling changed on <b>17 Sept 2026</b>. 2014 is when the old ₹15,000 was set.</li>
+      <li>The <b>131st</b> Amendment failed in April. The <b>132nd</b> passed in December but is not yet law.</li>
+      <li>The IDBI sale was approved on 14 Oct, but it is <b>not complete</b>.</li>
+      <li>The bank strikes were <b>deferred</b> on 27 Sept, not called off.</li>
+      <li>The UK trade deal is <b>in force</b> (15 Jul); the EU deal is only <b>due to be signed</b> (16 Dec).</li>
+    </ul>
+  </div>
+</div>
+
+<div class="toolbar" role="toolbar" aria-label="Filters">
+  <span class="lab">Show:</span>
+  <button data-filter="all" class="on">All</button>
+  <button data-filter="p3">★★★ Most likely</button>
+  <button data-filter="p23">★★★ + ★★</button>
+  <button data-filter="attn">Needs attention</button>
+  <button data-filter="her">Likely for her</button>
+  <span class="sep"></span>
+  <button id="openAll">Open all answers</button>
+  <button id="closeAll">Close all</button>
+  <span class="count"><span id="shown"></span> · <span id="progress"></span></span>
+</div>
+
+<!-- ============ TIMELINE A ============ -->
+<section class="theme">
+<h2 class="sec">A. Older events she must still know: Nov 2025 – Jul 2026</h2>
+<p class="secnote">Earlier events that panels still ask about, because they explain what is happening now.</p>
+
+<article class="item tl p2" id="tl01" data-p="2" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">3 Nov 2025</span><span class="tlbody"><span class="badge p2">★★</span><b>8th Pay Commission constituted</b>, chaired by Justice Ranjana Prakash Desai. Its report is due around May 2027. <a class="go" href="01_hr_labour_employment.html#f1">→ 01 HR</a></span></div></article>
+<article class="item tl p3" id="tl02" data-p="3" data-attn="1" data-her="0"><div class="tlrow"><span class="tldate">21 Nov 2025</span><span class="tlbody"><span class="badge p3">★★★</span><span class="badge attn">NEEDS ATTENTION</span><b>The four Labour Codes come into force</b>, replacing 29 central labour laws. <a class="go" href="01_hr_labour_employment.html#b1">→ 01 HR</a></span></div></article>
+<article class="item tl p2" id="tl03" data-p="2" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">5 Dec 2025</span><span class="tlbody"><span class="badge p2">★★</span><b>RBI’s last rate cut</b> takes the repo rate to <b>5.25%</b>, completing 125 bps of cuts. <a class="go" href="03_rbi_and_economy.html#ec1">→ 03 RBI</a></span></div></article>
+<article class="item tl p2" id="tl04" data-p="2" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">27 Jan 2026</span><span class="tlbody"><span class="badge p2">★★</span><b>UFBU’s nationwide bank strike</b> for the five-day week. <a class="go" href="01_hr_labour_employment.html#a1">→ 01 HR</a></span></div></article>
+<article class="item tl p2" id="tl05" data-p="2" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">27 Jan 2026</span><span class="tlbody"><span class="badge p2">★★</span><b>India–EU trade talks concluded</b>. Signing is due on 16 Dec 2026. <a class="go" href="03_rbi_and_economy.html#ec10">→ 03 RBI</a></span></div></article>
+<article class="item tl p3" id="tl06" data-p="3" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">1 Feb 2026</span><span class="tlbody"><span class="badge p3">★★★</span><b>Union Budget 2026-27</b>: a High Level Committee on Banking announced, tax slabs unchanged. The GST compensation cess also ends that day. <a class="go" href="04_government_schemes_policy.html#gs1">→ 04 Schemes</a></span></div></article>
+<article class="item tl p2" id="tl07" data-p="2" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">12 Feb 2026</span><span class="tlbody"><span class="badge p2">★★</span><b>Ten central trade unions strike nationwide</b> against the Labour Codes. BMS stays out. <a class="go" href="01_hr_labour_employment.html#b1">→ 01 HR</a></span></div></article>
+<article class="item tl p1" id="tl08" data-p="1" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">12 Feb 2026</span><span class="tlbody"><span class="badge p1">★</span><b>CPI moves to a 2024 base year</b>, replacing the 2012 base. <a class="go" href="03_rbi_and_economy.html#ec4">→ 03 RBI</a></span></div></article>
+<article class="item tl p2" id="tl09" data-p="2" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">20 Feb 2026</span><span class="tlbody"><span class="badge p2">★★</span><b>US Supreme Court strikes down the emergency-powers (IEEPA) tariffs</b>. <a class="go" href="03_rbi_and_economy.html#ec9">→ 03 RBI</a></span></div></article>
+<article class="item tl p2" id="tl10" data-p="2" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">27 Feb 2026</span><span class="tlbody"><span class="badge p2">★★</span><b>GDP moves to a 2022-23 base year</b>, replacing 2011-12. <a class="go" href="03_rbi_and_economy.html#ec5">→ 03 RBI</a></span></div></article>
+<article class="item tl p3" id="tl11" data-p="3" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">28 Feb 2026</span><span class="tlbody"><span class="badge p3">★★★</span><b>War breaks out in West Asia</b>: US and Israeli strikes on Iran, and the Strait of Hormuz largely blocked. It is the oil shock behind this year’s inflation. <a class="go" href="06_national_international.html#ni8">→ 06 National</a> <a class="go" href="03_rbi_and_economy.html#ec7">→ 03 RBI</a></span></div></article>
+<article class="item tl p1" id="tl12" data-p="1" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">8 Mar 2026</span><span class="tlbody"><span class="badge p1">★</span><b>India retains the men’s T20 World Cup</b>, beating New Zealand by 96 runs in Ahmedabad. <a class="go" href="06_national_international.html#ni12">→ 06 National</a></span></div></article>
+<article class="item tl p2" id="tl13" data-p="2" data-attn="0" data-her="1"><div class="tlrow"><span class="tldate">8 Mar 2026</span><span class="tlbody"><span class="badge p2">★★</span><span class="badge her">LIKELY FOR HER</span><b>Punjab Budget 2026-27</b>. State debt is heading for about ₹4.48 lakh crore. <a class="go" href="05_punjab_and_patiala.html#pb12">→ 05 Punjab</a></span></div></article>
+<article class="item tl p2" id="tl14" data-p="2" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">25 Mar 2026</span><span class="tlbody"><span class="badge p2">★★</span><b>RBI’s inflation target kept at 4%</b> (band of 2–6%) to 31 Mar 2031. <a class="go" href="03_rbi_and_economy.html#ec4">→ 03 RBI</a></span></div></article>
+<article class="item tl p3" id="tl15" data-p="3" data-attn="1" data-her="1"><div class="tlrow"><span class="tldate">1 Apr 2026</span><span class="tlbody"><span class="badge p3">★★★</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge her">LIKELY FOR HER</span><b>The Income-tax Act, 2025 comes into force</b>. “Tax year” replaces “previous year” and “assessment year”. <a class="go" href="04_government_schemes_policy.html#gs2">→ 04 Schemes</a></span></div></article>
+<article class="item tl p1" id="tl16" data-p="1" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">1 Apr 2026</span><span class="tlbody"><span class="badge p1">★</span><b>Deposit insurance premiums become risk-based</b>. The cover stays at ₹5 lakh. <a class="go" href="02_banking_and_psbs.html#bk9">→ 02 Banking</a></span></div></article>
+<article class="item tl p2" id="tl17" data-p="2" data-attn="1" data-her="0"><div class="tlrow"><span class="tldate">17 Apr 2026</span><span class="tlbody"><span class="badge p2">★★</span><span class="badge attn">NEEDS ATTENTION</span><b>Lok Sabha defeats the 131st Amendment Bill</b> (298–230), short of the two-thirds needed. <a class="go" href="06_national_international.html#ni1">→ 06 National</a></span></div></article>
+<article class="item tl p3" id="tl18" data-p="3" data-attn="0" data-her="1"><div class="tlrow"><span class="tldate">1 May 2026</span><span class="tlbody"><span class="badge p3">★★★</span><span class="badge her">LIKELY FOR HER</span><b>Punjab’s minimum wages rise about 15%</b>. Unskilled workers now get ₹13,486 a month. <a class="go" href="05_punjab_and_patiala.html#pb5">→ 05 Punjab</a></span></div></article>
+<article class="item tl p3" id="tl20" data-p="3" data-attn="1" data-her="0"><div class="tlrow"><span class="tldate">8 May 2026</span><span class="tlbody"><span class="badge p3">★★★</span><span class="badge attn">NEEDS ATTENTION</span><b>Central Rules notified under all four Labour Codes</b>. They apply to banks. <a class="go" href="01_hr_labour_employment.html#b1">→ 01 HR</a></span></div></article>
+<article class="item tl p2" id="tl19" data-p="2" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">9–18 May 2026</span><span class="tlbody"><span class="badge p2">★★</span><b>New state governments sworn in</b>: BJP in West Bengal, TVK in Tamil Nadu, the UDF in Kerala. <a class="go" href="06_national_international.html#ni2">→ 06 National</a></span></div></article>
+<article class="item tl p3" id="tl21" data-p="3" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">1 Jul 2026</span><span class="tlbody"><span class="badge p3">★★★</span><b>EPF interest of 8.25% for 2025-26 notified</b>, the third year running at that rate. <a class="go" href="01_hr_labour_employment.html#c1">→ 01 HR</a></span></div></article>
+<article class="item tl p2" id="tl22" data-p="2" data-attn="1" data-her="0"><div class="tlrow"><span class="tldate">1 Jul 2026</span><span class="tlbody"><span class="badge p2">★★</span><span class="badge attn">NEEDS ATTENTION</span><b>The VB-G RAM G Act replaces MGNREGA</b>, guaranteeing 125 days of work instead of 100. <a class="go" href="01_hr_labour_employment.html#d4">→ 01 HR</a></span></div></article>
+<article class="item tl p2" id="tl23" data-p="2" data-attn="0" data-her="1"><div class="tlrow"><span class="tldate">1 Jul 2026</span><span class="tlbody"><span class="badge p2">★★</span><span class="badge her">LIKELY FOR HER</span><b>Punjab launches its ₹1,000-a-month scheme for women</b>, the Mawan-Dheeyan Satkar Yojna, at Dhuri. <a class="go" href="05_punjab_and_patiala.html#pb4">→ 05 Punjab</a></span></div></article>
+<article class="item tl p2" id="tl24" data-p="2" data-attn="0" data-her="1"><div class="tlrow"><span class="tldate">1 Jul 2026</span><span class="tlbody"><span class="badge p2">★★</span><span class="badge her">LIKELY FOR HER</span><b>Debadatta Chand’s term as Bank of Baroda MD &amp; CEO extended</b> by three years. <a class="go" href="02_banking_and_psbs.html#bk12">→ 02 Banking</a></span></div></article>
+<article class="item tl p2" id="tl25" data-p="2" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">15 Jul 2026</span><span class="tlbody"><span class="badge p2">★★</span><b>The India–UK trade agreement (CETA) comes into force</b>. <a class="go" href="03_rbi_and_economy.html#ec10">→ 03 RBI</a></span></div></article>
+<article class="item tl p2" id="tl26" data-p="2" data-attn="0" data-her="1"><div class="tlrow"><span class="tldate">27 Jul 2026</span><span class="tlbody"><span class="badge p2">★★</span><span class="badge her">LIKELY FOR HER</span><b>Bank of Baroda reports a cyber incident</b>: an employee’s email account was compromised and some data was accessed. <a class="go" href="02_banking_and_psbs.html#bk12">→ 02 Banking</a></span></div></article>
+</section>
+
+<!-- ============ TIMELINE B ============ -->
+<section class="theme">
+<h2 class="sec">B. August 2026</h2>
+
+<article class="item tl p2" id="tl27" data-p="2" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">4 Aug</span><span class="tlbody"><span class="badge p2">★★</span><b>Supreme Court tells RBI to adopt a standard procedure</b> for debit holds on suspected mule accounts. <a class="go" href="02_banking_and_psbs.html#bk7">→ 02 Banking</a></span></div></article>
+<article class="item tl p3" id="tl29" data-p="3" data-attn="1" data-her="0"><div class="tlrow"><span class="tldate">6 Aug</span><span class="tlbody"><span class="badge p3">★★★</span><span class="badge attn">NEEDS ATTENTION</span><b>NOBW and NOBO removed from UFBU</b>, which now has <b>7 unions</b>. <a class="go" href="01_hr_labour_employment.html#a1">→ 01 HR</a></span></div></article>
+<article class="item tl p2" id="tl28" data-p="2" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">15 Aug</span><span class="tlbody"><span class="badge p2">★★</span><b>PM announces AI training for one crore young people</b> within a year. <a class="go" href="01_hr_labour_employment.html#d3">→ 01 HR</a></span></div></article>
+<article class="item tl p2" id="tl30" data-p="2" data-attn="0" data-her="1"><div class="tlrow"><span class="tldate">28 Aug</span><span class="tlbody"><span class="badge p2">★★</span><span class="badge her">LIKELY FOR HER</span><b>Jan Dhan turns 12</b>: 59 crore accounts, about one in four inoperative. <a class="go" href="04_government_schemes_policy.html#gs4">→ 04 Schemes</a></span></div></article>
+<article class="item tl p1" id="tl31" data-p="1" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">31 Aug – 1 Sept</span><span class="tlbody"><span class="badge p1">★</span><b>SCO summit in Bishkek</b>, marking the SCO’s 25th anniversary. <a class="go" href="06_national_international.html#ni6">→ 06 National</a></span></div></article>
+</section>
+
+<!-- ============ TIMELINE C ============ -->
+<section class="theme">
+<h2 class="sec">C. September 2026</h2>
+
+<article class="item tl p1" id="tl32" data-p="1" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">2 Sept</span><span class="tlbody"><span class="badge p1">★</span><b>Japan’s rating agency JCR upgrades India to A-</b>. <a class="go" href="03_rbi_and_economy.html#ec13">→ 03 RBI</a></span></div></article>
+<article class="item tl p3" id="tl33" data-p="3" data-attn="1" data-her="0"><div class="tlrow"><span class="tldate">7 Sept</span><span class="tlbody"><span class="badge p3">★★★</span><span class="badge attn">NEEDS ATTENTION</span><b>PLI for Scale IV–VIII bank officers put in abeyance</b> for FY 2025-26. <a class="go" href="01_hr_labour_employment.html#a3">→ 01 HR</a></span></div></article>
+<article class="item tl p2" id="tl36" data-p="2" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">9 Sept</span><span class="tlbody"><span class="badge p2">★★</span><b>Brent crude crosses $100 a barrel</b> as the fighting in West Asia flares again. <a class="go" href="06_national_international.html#ni8">→ 06 National</a></span></div></article>
+<article class="item tl p3" id="tl34" data-p="3" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">12–13 Sept</span><span class="tlbody"><span class="badge p3">★★★</span><b>BRICS summit in New Delhi</b> under India’s chairship adopts the New Delhi Declaration. <a class="go" href="06_national_international.html#ni5">→ 06 National</a></span></div></article>
+<article class="item tl p2" id="tl37" data-p="2" data-attn="1" data-her="1"><div class="tlrow"><span class="tldate">16 Sept</span><span class="tlbody"><span class="badge p2">★★</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge her">LIKELY FOR HER</span><b>PIB Fact Check declares a viral “bank merger gazette” fake</b>. It had named Bank of Maharashtra. <a class="go" href="02_banking_and_psbs.html#bk3">→ 02 Banking</a></span></div></article>
+<article class="item tl p1" id="tl38" data-p="1" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">16 Sept</span><span class="tlbody"><span class="badge p1">★</span><b>US Federal Reserve raises rates</b> for the first time since 2023. <a class="go" href="03_rbi_and_economy.html#ec14">→ 03 RBI</a></span></div></article>
+<article class="item tl p3" id="tl35" data-p="3" data-attn="1" data-her="0"><div class="tlrow"><span class="tldate">17 Sept</span><span class="tlbody"><span class="badge p3">★★★</span><span class="badge attn">NEEDS ATTENTION</span><b>EPF wage ceiling raised to ₹25,000</b> a month, from ₹15,000 (set in 2014). <a class="go" href="01_hr_labour_employment.html#c1">→ 01 HR</a></span></div></article>
+<article class="item tl p2" id="tl39" data-p="2" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">21 Sept</span><span class="tlbody"><span class="badge p2">★★</span><b>Talks on the 13th Bipartite Settlement start early</b>, for the first time. <a class="go" href="01_hr_labour_employment.html#a2">→ 01 HR</a></span></div></article>
+<article class="item tl p3" id="tl40" data-p="3" data-attn="1" data-her="0"><div class="tlrow"><span class="tldate">27 Sept</span><span class="tlbody"><span class="badge p3">★★★</span><span class="badge attn">NEEDS ATTENTION</span><b>IBA and UFBU agree to a committee on five-day banking</b>. The 28–30 Sept and 26 Oct strikes are deferred. <a class="go" href="01_hr_labour_employment.html#a1">→ 01 HR</a></span></div></article>
+<article class="item tl p2" id="tl40b" data-p="2" data-attn="0" data-her="1"><div class="tlrow"><span class="tldate">28 Sept</span><span class="tlbody"><span class="badge p2">★★</span><span class="badge her">LIKELY FOR HER</span><b>Supreme Court sets aside results in Patiala’s disputed municipal wards</b> and orders a re-poll. <a class="go" href="05_punjab_and_patiala.html#pb1">→ 05 Punjab</a></span></div></article>
+<article class="item tl p1" id="tl40c" data-p="1" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">30 Sept</span><span class="tlbody"><span class="badge p1">★</span><b>Rabi MSP for 2027-28 announced</b>: wheat at ₹2,610 a quintal. <a class="go" href="04_government_schemes_policy.html#gs13">→ 04 Schemes</a></span></div></article>
+</section>
+
+<!-- ============ TIMELINE D ============ -->
+<section class="theme">
+<h2 class="sec">D. October 2026</h2>
+
+<article class="item tl p3" id="tl41" data-p="3" data-attn="1" data-her="0"><div class="tlrow"><span class="tldate">7 Oct</span><span class="tlbody"><span class="badge p3">★★★</span><span class="badge attn">NEEDS ATTENTION</span><b>RBI raises the repo rate by 25 bps to 5.50%</b>, its first hike in nearly four years. The stance changes to “calibrated tightening”. <a class="go" href="03_rbi_and_economy.html#ec1">→ 03 RBI</a></span></div></article>
+<article class="item tl p1" id="tl42" data-p="1" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">8 Oct</span><span class="tlbody"><span class="badge p1">★</span><b>57th GST Council makes no rate changes</b>. From now on, rates will be reviewed only once a year. <a class="go" href="04_government_schemes_policy.html#gs3">→ 04 Schemes</a></span></div></article>
+<article class="item tl p3" id="tl43" data-p="3" data-attn="1" data-her="0"><div class="tlrow"><span class="tldate">14 Oct</span><span class="tlbody"><span class="badge p3">★★★</span><span class="badge attn">NEEDS ATTENTION</span><b>Cabinet approves the sale of 60.72% of IDBI Bank to Fairfax</b> for ₹52,878 crore. RBI’s approval is pending. <a class="go" href="02_banking_and_psbs.html#bk1">→ 02 Banking</a></span></div></article>
+<article class="item tl p3" id="tl44" data-p="3" data-attn="0" data-her="1"><div class="tlrow"><span class="tldate">21 Oct</span><span class="tlbody"><span class="badge p3">★★★</span><span class="badge her">LIKELY FOR HER</span><b>Nationwide financial-inclusion campaign begins</b>, with re-KYC in every panchayat. It runs to 31 Dec. <a class="go" href="04_government_schemes_policy.html#gs4">→ 04 Schemes</a></span></div></article>
+<article class="item tl p2" id="tl45" data-p="2" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">28 Oct</span><span class="tlbody"><span class="badge p2">★★</span><b>Central government DA raised to 63%</b>, from 1 Jul 2026. <a class="go" href="01_hr_labour_employment.html#f1">→ 01 HR</a></span></div></article>
+<article class="item tl p2" id="tl46" data-p="2" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">30 Oct</span><span class="tlbody"><span class="badge p2">★★</span><b>High Level Committee on Banking for Viksit Bharat set up</b>, chaired by Suresh N. Patel, with six months to report. <a class="go" href="01_hr_labour_employment.html#d1">→ 01 HR</a> <a class="go" href="02_banking_and_psbs.html#bk2">→ 02 Banking</a></span></div></article>
+<article class="item tl p2" id="tl47" data-p="2" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">30 Oct</span><span class="tlbody"><span class="badge p2">★★</span><b>National Social Security Board for gig and platform workers set up</b>. <a class="go" href="01_hr_labour_employment.html#c2">→ 01 HR</a></span></div></article>
+<article class="item tl p1" id="tl48" data-p="1" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">30 Oct</span><span class="tlbody"><span class="badge p1">★</span><b>GSLV-F18 restores NavIC</b>, India’s navigation satellite system. <a class="go" href="06_national_international.html#ni11">→ 06 National</a></span></div></article>
+</section>
+
+<!-- ============ TIMELINE E ============ -->
+<section class="theme">
+<h2 class="sec">E. November 2026</h2>
+
+<article class="item tl p2" id="tl49" data-p="2" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">3 Nov</span><span class="tlbody"><span class="badge p2">★★</span><b>US mid-term elections</b>: the Democrats win both Houses of Congress. <a class="go" href="06_national_international.html#ni9">→ 06 National</a></span></div></article>
+<article class="item tl p3" id="tl50" data-p="3" data-attn="0" data-her="1"><div class="tlrow"><span class="tldate">3 Nov</span><span class="tlbody"><span class="badge p3">★★★</span><span class="badge her">LIKELY FOR HER</span><b>Trident, her former employer, reports July–September results</b>: profit up 93%, and a ₹4,650 crore expansion approved. <a class="go" href="05_punjab_and_patiala.html#pb10">→ 05 Punjab</a></span></div></article>
+<article class="item tl p3" id="tl51" data-p="3" data-attn="0" data-her="1"><div class="tlrow"><span class="tldate">11 Nov</span><span class="tlbody"><span class="badge p3">★★★</span><span class="badge her">LIKELY FOR HER</span><b>Cabinet revives Stand-Up India until 2031</b> and renews the Mudra loan guarantee fund. <a class="go" href="04_government_schemes_policy.html#gs7">→ 04 Schemes</a> <a class="go" href="04_government_schemes_policy.html#gs6">→ 04 MSME</a></span></div></article>
+<article class="item tl p3" id="tl52" data-p="3" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">12 Nov</span><span class="tlbody"><span class="badge p3">★★★</span><b>The IBA–UFBU committee on five-day banking meets</b> for the first time. <a class="go" href="01_hr_labour_employment.html#a1">→ 01 HR</a></span></div></article>
+<article class="item tl p3" id="tl53" data-p="3" data-attn="1" data-her="0"><div class="tlrow"><span class="tldate">12 Nov</span><span class="tlbody"><span class="badge p3">★★★</span><span class="badge attn">NEEDS ATTENTION</span><b>October CPI inflation comes in at 6.1%</b>, above the 6% upper limit for the first time in two years. <a class="go" href="03_rbi_and_economy.html#ec4">→ 03 RBI</a></span></div></article>
+<article class="item tl p3" id="tl54" data-p="3" data-attn="1" data-her="1"><div class="tlrow"><span class="tldate">13 Nov</span><span class="tlbody"><span class="badge p3">★★★</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge her">LIKELY FOR HER</span><b>Data protection rules: consent managers can now register</b>. The main duties for banks and HR start on 13 May 2027. <a class="go" href="04_government_schemes_policy.html#gs10">→ 04 Schemes</a></span></div></article>
+<article class="item tl p2" id="tl55" data-p="2" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">16 Nov</span><span class="tlbody"><span class="badge p2">★★</span><b>PLFS jobs data</b>: unemployment of 4.9% in October, and women’s labour force participation of 35%. <a class="go" href="01_hr_labour_employment.html#d2">→ 01 HR</a></span></div></article>
+<article class="item tl p1" id="tl56" data-p="1" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">17 Nov</span><span class="tlbody"><span class="badge p1">★</span><b>Quad leaders’ summit in Manila</b>. <a class="go" href="06_national_international.html#ni6">→ 06 National</a></span></div></article>
+<article class="item tl p3" id="tl57" data-p="3" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">18 Nov</span><span class="tlbody"><span class="badge p3">★★★</span><b>Public sector banks post a record ₹1,09,540 crore profit</b> for April–September 2026. <a class="go" href="02_banking_and_psbs.html#bk4">→ 02 Banking</a></span></div></article>
+<article class="item tl p2" id="tl58" data-p="2" data-attn="1" data-her="0"><div class="tlrow"><span class="tldate">19 Nov</span><span class="tlbody"><span class="badge p2">★★</span><span class="badge attn">NEEDS ATTENTION</span><b>EPFO’s board approves easier PF withdrawals</b>. They are not yet notified. <a class="go" href="01_hr_labour_employment.html#c1">→ 01 HR</a></span></div></article>
+<article class="item tl p2" id="tl59" data-p="2" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">21–22 Nov</span><span class="tlbody"><span class="badge p2">★★</span><b>First-year review of the Labour Codes in Gandhinagar</b>. Social security coverage is put at 101 crore people. <a class="go" href="01_hr_labour_employment.html#b1">→ 01 HR</a></span></div></article>
+<article class="item tl p2" id="tl60" data-p="2" data-attn="1" data-her="1"><div class="tlrow"><span class="tldate">24 Nov</span><span class="tlbody"><span class="badge p2">★★</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge her">LIKELY FOR HER</span><b>SAD and BJP announce they are reuniting in Punjab</b>. Facts only. <a class="go" href="05_punjab_and_patiala.html#pb2">→ 05 Punjab</a></span></div></article>
+<article class="item tl p2" id="tl61" data-p="2" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">25 Nov</span><span class="tlbody"><span class="badge p2">★★</span><b>US proposes tariffs of up to 25% on Indian goods</b>, or 17% if a trade deal is signed. <a class="go" href="03_rbi_and_economy.html#ec9">→ 03 RBI</a></span></div></article>
+<article class="item tl p3" id="tl62" data-p="3" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">30 Nov</span><span class="tlbody"><span class="badge p3">★★★</span><b>GDP grows 7.9% in July–September</b> (Q2 2026-27). <a class="go" href="03_rbi_and_economy.html#ec5">→ 03 RBI</a></span></div></article>
+<article class="item tl p3" id="tl63" data-p="3" data-attn="1" data-her="1"><div class="tlrow"><span class="tldate">30 Nov</span><span class="tlbody"><span class="badge p3">★★★</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge her">LIKELY FOR HER</span><b>Farm-fire season ends</b> with 7,206 fires in Punjab, up 41% on 2025. <a class="go" href="05_punjab_and_patiala.html#pb6">→ 05 Punjab</a></span></div></article>
+<article class="item tl p2" id="tl64" data-p="2" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">30 Nov</span><span class="tlbody"><span class="badge p2">★★</span><b>Supreme Court tells banks to release frozen money</b> within 48 hours of a court’s refund order. <a class="go" href="02_banking_and_psbs.html#bk7">→ 02 Banking</a></span></div></article>
+</section>
+
+<!-- ============ TIMELINE F ============ -->
+<section class="theme">
+<h2 class="sec">F. December 2026, up to 9 Dec</h2>
+<p class="secnote">Full stories are in the <a href="../daily/2026-12-01_to_08_catch_up.html">1–8 December catch-up</a>.</p>
+
+<article class="item tl p3" id="tl66" data-p="3" data-attn="1" data-her="1"><div class="tlrow"><span class="tldate">1 Dec</span><span class="tlbody"><span class="badge p3">★★★</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge her">LIKELY FOR HER</span><b>Lok Sabha passes the 132nd Amendment</b> (363–166): women’s reservation and delimitation. <a class="go" href="../daily/2026-12-01_to_08_catch_up.html#r6">→ Dec catch-up</a></span></div></article>
+<article class="item tl p2" id="tl67" data-p="2" data-attn="0" data-her="1"><div class="tlrow"><span class="tldate">1 Dec</span><span class="tlbody"><span class="badge p2">★★</span><span class="badge her">LIKELY FOR HER</span><b>Punjab pays 11.60 lakh women</b> under its ₹1,000-a-month scheme. <a class="go" href="05_punjab_and_patiala.html#pb4">→ 05 Punjab</a></span></div></article>
+<article class="item tl p2" id="tl68" data-p="2" data-attn="0" data-her="1"><div class="tlrow"><span class="tldate">1 Dec</span><span class="tlbody"><span class="badge p2">★★</span><span class="badge her">LIKELY FOR HER</span><b>Census population count begins in Punjab</b>. It runs to 4 Jan 2027, ahead of most of India. <a class="go" href="05_punjab_and_patiala.html#pb14">→ 05 Punjab</a></span></div></article>
+<article class="item tl p2" id="tl69" data-p="2" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">1 Dec</span><span class="tlbody"><span class="badge p2">★★</span><b>November GST collections of ₹2.17 lakh crore</b>, up 27.2%. <a class="go" href="../daily/2026-12-01_to_08_catch_up.html#r9">→ Dec catch-up</a></span></div></article>
+<article class="item tl p2" id="tl70b" data-p="2" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">2–3 Dec</span><span class="tlbody"><span class="badge p2">★★</span><b>The banking committee consults RBI and bank chiefs</b> in Mumbai. <a class="go" href="../daily/2026-12-01_to_08_catch_up.html#r8">→ Dec catch-up</a></span></div></article>
+<article class="item tl p3" id="tl70" data-p="3" data-attn="1" data-her="1"><div class="tlrow"><span class="tldate">3 Dec</span><span class="tlbody"><span class="badge p3">★★★</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge her">LIKELY FOR HER</span><b>Rajya Sabha passes the 132nd Amendment</b> (177–65). It now needs 14 states to ratify it. <a class="go" href="../daily/2026-12-01_to_08_catch_up.html#r6">→ Dec catch-up</a></span></div></article>
+<article class="item tl p3" id="tl71" data-p="3" data-attn="1" data-her="0"><div class="tlrow"><span class="tldate">3 Dec</span><span class="tlbody"><span class="badge p3">★★★</span><span class="badge attn">NEEDS ATTENTION</span><b>Strike against the IDBI Bank sale</b> by IDBI’s unions, joined by AIBEA, AIBOA and BEFI. <a class="go" href="../daily/2026-12-01_to_08_catch_up.html#r5">→ Dec catch-up</a></span></div></article>
+<article class="item tl p2" id="tl72" data-p="2" data-attn="0" data-her="1"><div class="tlrow"><span class="tldate">3 Dec</span><span class="tlbody"><span class="badge p2">★★</span><span class="badge her">LIKELY FOR HER</span><b>Punjab raises anganwadi workers’ pay to ₹13,500</b> a month (₹7,100 for helpers). <a class="go" href="05_punjab_and_patiala.html#pb5">→ 05 Punjab</a></span></div></article>
+<article class="item tl p3" id="tl73" data-p="3" data-attn="1" data-her="0"><div class="tlrow"><span class="tldate">4 Dec</span><span class="tlbody"><span class="badge p3">★★★</span><span class="badge attn">NEEDS ATTENTION</span><b>RBI raises the repo rate by 50 bps to 6.00%</b>. RBI now projects GDP growth of 7.5% and inflation of 5.3% for 2026-27. <a class="go" href="../daily/2026-12-01_to_08_catch_up.html#r1">→ Dec catch-up</a></span></div></article>
+<article class="item tl p3" id="tl74" data-p="3" data-attn="0" data-her="1"><div class="tlrow"><span class="tldate">5 Dec</span><span class="tlbody"><span class="badge p3">★★★</span><span class="badge her">LIKELY FOR HER</span><b>Bank of Baroda’s repo-linked lending rate goes to 8.65%</b>, and Bank of Maharashtra raises its FD rates. <a class="go" href="../daily/2026-12-01_to_08_catch_up.html#r3">→ Dec catch-up</a></span></div></article>
+<article class="item tl p3" id="tl75" data-p="3" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">5 Dec</span><span class="tlbody"><span class="badge p3">★★★</span><b>NOBW and NOBO submit charters of demands</b> for the 13th Bipartite Settlement. <a class="go" href="../daily/2026-12-01_to_08_catch_up.html#r4">→ Dec catch-up</a></span></div></article>
+<article class="item tl p2" id="tl76" data-p="2" data-attn="1" data-her="1"><div class="tlrow"><span class="tldate">5 Dec</span><span class="tlbody"><span class="badge p2">★★</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge her">LIKELY FOR HER</span><b>Patiala re-poll counted</b>: AAP wins 25 of 30 wards. <a class="go" href="../daily/2026-12-01_to_08_catch_up.html#r11">→ Dec catch-up</a></span></div></article>
+<article class="item tl p3" id="tl77" data-p="3" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">8 Dec</span><span class="tlbody"><span class="badge p3">★★★</span><b>UFBU meets the DFS Secretary on five-day banking</b>. The government is “not against, but no haste”. <a class="go" href="../daily/2026-12-01_to_08_catch_up.html#r2">→ Dec catch-up</a></span></div></article>
+<article class="item tl p2" id="tl78" data-p="2" data-attn="0" data-her="1"><div class="tlrow"><span class="tldate">8 Dec</span><span class="tlbody"><span class="badge p2">★★</span><span class="badge her">LIKELY FOR HER</span><b>IBPS SO mains result out</b>, and Bank of Baroda advertises 243 posts, more than 100 of them for AI engineers. <a class="go" href="../daily/2026-12-01_to_08_catch_up.html#r7">→ Dec catch-up</a></span></div></article>
+<article class="item tl p1" id="tl79" data-p="1" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">8 Dec</span><span class="tlbody"><span class="badge p1">★</span><b>Piyush Goyal says the US trade deal is due “in the coming days”</b>. <a class="go" href="../daily/2026-12-01_to_08_catch_up.html#r14">→ Dec catch-up</a></span></div></article>
+<article class="item tl p2" id="tl80" data-p="2" data-attn="1" data-her="0"><div class="tlrow"><span class="tldate">9 Dec</span><span class="tlbody"><span class="badge p2">★★</span><span class="badge attn">NEEDS ATTENTION</span><b>Nine states have now ratified the 132nd Amendment</b>; 14 are needed. <a class="go" href="06_national_international.html#ni1">→ 06 National</a></span></div></article>
+<article class="item tl p1" id="tl81" data-p="1" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">9 Dec</span><span class="tlbody"><span class="badge p1">★</span><b>The US Fed makes its second hike of 2026</b>, to 4.00–4.25%. <a class="go" href="03_rbi_and_economy.html#ec14">→ 03 RBI</a></span></div></article>
+</section>
+
+<!-- ============ TIMELINE G ============ -->
+<section class="theme">
+<h2 class="sec">G. Coming up: dates to watch</h2>
+<p class="secnote">If any of these happens before her interview, the daily brief will cover it.</p>
+
+<article class="item tl p3" id="tl82" data-p="3" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">10–17 Dec</span><span class="tlbody"><span class="badge p3">★★★</span><b>PM’s four-nation tour</b>: the Czech Republic, Canada, the US (G20 summit in Miami, 14–15 Dec) and Belgium. <a class="go" href="06_national_international.html#ni4">→ 06 National</a></span></div></article>
+<article class="item tl p2" id="tl83" data-p="2" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">14 Dec</span><span class="tlbody"><span class="badge p2">★★</span><b>November CPI and WPI inflation data due</b>. <a class="go" href="03_rbi_and_economy.html#ec4">→ 03 RBI</a></span></div></article>
+<article class="item tl p2" id="tl84" data-p="2" data-attn="1" data-her="0"><div class="tlrow"><span class="tldate">15 Dec</span><span class="tlbody"><span class="badge p2">★★</span><span class="badge attn">NEEDS ATTENTION</span><b>SBI revises its external-benchmark lending rates</b> (it has not raised them yet). <a class="go" href="02_banking_and_psbs.html#bk6">→ 02 Banking</a></span></div></article>
+<article class="item tl p2" id="tl85" data-p="2" data-attn="1" data-her="0"><div class="tlrow"><span class="tldate">16 Dec</span><span class="tlbody"><span class="badge p2">★★</span><span class="badge attn">NEEDS ATTENTION</span><b>India–EU trade agreement due to be signed</b> in Brussels. It will not be in force yet. <a class="go" href="03_rbi_and_economy.html#ec10">→ 03 RBI</a></span></div></article>
+<article class="item tl p1" id="tl86" data-p="1" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">21–30 Dec</span><span class="tlbody"><span class="badge p1">★</span><b>Parliament’s Winter Session</b>. <a class="go" href="../daily/2026-12-01_to_08_catch_up.html#coming">→ Dec catch-up</a></span></div></article>
+<article class="item tl p1" id="tl87" data-p="1" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">31 Dec</span><span class="tlbody"><span class="badge p1">★</span><b>The financial-inclusion campaign ends</b>. António Guterres’s term as UN Secretary-General ends the same day. <a class="go" href="04_government_schemes_policy.html#gs4">→ 04 Schemes</a> <a class="go" href="06_national_international.html#ni10">→ 06 National</a></span></div></article>
+<article class="item tl p1" id="tl88" data-p="1" data-attn="0" data-her="1"><div class="tlrow"><span class="tldate">4 Jan 2027</span><span class="tlbody"><span class="badge p1">★</span><span class="badge her">LIKELY FOR HER</span><b>Census count in Punjab ends</b>. The rest of India counts from 25 Jan to 28 Feb 2027. <a class="go" href="05_punjab_and_patiala.html#pb14">→ 05 Punjab</a> <a class="go" href="04_government_schemes_policy.html#gs12">→ 04 Census</a></span></div></article>
+<article class="item tl p2" id="tl89" data-p="2" data-attn="0" data-her="1"><div class="tlrow"><span class="tldate">Mid-Mar 2027</span><span class="tlbody"><span class="badge p2">★★</span><span class="badge her">LIKELY FOR HER</span><b>Punjab assembly’s term ends</b>, so elections are due. No dates had been announced as of 9 Dec. <a class="go" href="05_punjab_and_patiala.html#pb2">→ 05 Punjab</a></span></div></article>
+<article class="item tl p2" id="tl90" data-p="2" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">1 Apr 2027</span><span class="tlbody"><span class="badge p2">★★</span><b>Banks begin expected-credit-loss (ECL) provisioning</b>. <a class="go" href="02_banking_and_psbs.html#bk10">→ 02 Banking</a></span></div></article>
+<article class="item tl p2" id="tl91" data-p="2" data-attn="0" data-her="1"><div class="tlrow"><span class="tldate">13 May 2027</span><span class="tlbody"><span class="badge p2">★★</span><span class="badge her">LIKELY FOR HER</span><b>The main DPDP duties begin</b>: consent, breach reporting, and individuals’ rights over their data. These cover employee data too. <a class="go" href="04_government_schemes_policy.html#gs10">→ 04 Schemes</a></span></div></article>
+<article class="item tl p1" id="tl92" data-p="1" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">About May 2027</span><span class="tlbody"><span class="badge p1">★</span><b>The 8th Pay Commission’s report is due</b>. <a class="go" href="01_hr_labour_employment.html#f1">→ 01 HR</a></span></div></article>
+<article class="item tl p3" id="tl93" data-p="3" data-attn="0" data-her="0"><div class="tlrow"><span class="tldate">1 Nov 2027</span><span class="tlbody"><span class="badge p3">★★★</span><b>The 13th Bipartite Settlement is due</b>. The 12th runs until 31 Oct 2027. <a class="go" href="01_hr_labour_employment.html#a2">→ 01 HR</a></span></div></article>
+</section>
+
+<!-- ============ MIXED QUIZ ============ -->
+<section class="theme" id="quiz">
+<h2 class="sec">H. Mixed quiz: 30 questions across all themes</h2>
+<p class="secnote">Answer out loud first, then tap to check. Tick <b>Got it right</b> only for complete answers. The filters above work here too; for example, tap ★★★ for the must-know questions only.</p>
+
+<article class="item qz p3" id="qz01" data-p="3" data-attn="1" data-her="0"><details class="qa"><summary><span class="ql">Q1</span>What is the repo rate now, and what were RBI’s last two moves?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>6.00%. A 25 bps hike to 5.50% on 7 Oct 2026, then a 50 bps hike to 6.00% on 4 Dec 2026.</p><a class="go" href="03_rbi_and_economy.html#ec1">→ 03 RBI</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p3" id="qz02" data-p="3" data-attn="1" data-her="0"><details class="qa"><summary><span class="ql">Q2</span>From what date is the EPF wage ceiling ₹25,000, and what was it before?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>17 Sept 2026. Before that it was ₹15,000, set in 2014.</p><a class="go" href="01_hr_labour_employment.html#c1">→ 01 HR</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p3" id="qz03" data-p="3" data-attn="1" data-her="0"><details class="qa"><summary><span class="ql">Q3</span>Who is buying 60.72% of IDBI Bank, for how much, and what is still pending?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>A Fairfax Financial Holdings company (10955230 Canada Inc.), for ₹52,878 crore (₹81 a share). The Cabinet committee approved it on 14 Oct 2026. RBI’s fit-and-proper approval of the buyer is still pending.</p><a class="go" href="02_banking_and_psbs.html#bk1">→ 02 Banking</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p3" id="qz04" data-p="3" data-attn="1" data-her="1"><details class="qa"><summary><span class="ql">Q4</span>Name four changes the 132nd Amendment makes. What is still needed before it becomes law?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>Up to 850 Lok Sabha seats; 50% more seats for every state and UT; seat shares frozen until 2051; 33% reservation for women; and the cap on assembly size raised from 500 to 650. It still needs ratification by at least 14 states (nine had ratified by 9 Dec) and the President’s assent.</p><a class="go" href="06_national_international.html#ni1">→ 06 National</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p3" id="qz05" data-p="3" data-attn="0" data-her="0"><details class="qa"><summary><span class="ql">Q5</span>Is five-day banking approved? What is the latest?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>No. IBA and UFBU agreed on 27 Sept to form a committee, which first met on 12 Nov. On 8 Dec the government told UFBU it is not against five-day banking, but the decision cannot be taken in haste.</p><a class="go" href="01_hr_labour_employment.html#a1">→ 01 HR</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p3" id="qz06" data-p="3" data-attn="0" data-her="1"><details class="qa"><summary><span class="ql">Q6</span>What is Punjab’s minimum wage for unskilled workers, since when, and which category covers MBAs?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>₹13,486 a month from 1 May 2026, a rise of about 15%. MBAs fall in Staff Category A, at ₹19,431.</p><a class="go" href="05_punjab_and_patiala.html#pb5">→ 05 Punjab</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p3" id="qz07" data-p="3" data-attn="0" data-her="0"><details class="qa"><summary><span class="ql">Q7</span>What was GDP growth in Q1 and Q2 of 2026-27, and what is the new base year?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>7.8% and 7.9%. The base year is 2022-23, in use since 27 Feb 2026. RBI projects 7.5% for the full year.</p><a class="go" href="03_rbi_and_economy.html#ec5">→ 03 RBI</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p3" id="qz08" data-p="3" data-attn="1" data-her="0"><details class="qa"><summary><span class="ql">Q8</span>What happened to the PLI scheme for senior bank officers?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>PLI for officers in Scale IV–VIII for FY 2025-26 was put in abeyance on 7 Sept 2026 and will be discussed in the bipartite talks. It is on hold, not scrapped.</p><a class="go" href="01_hr_labour_employment.html#a3">→ 01 HR</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p3" id="qz09" data-p="3" data-attn="1" data-her="1"><details class="qa"><summary><span class="ql">Q9</span>From when does the Income-tax Act, 2025 apply, and what is a “tax year”?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>From 1 Apr 2026. The tax year is the April–March year in which the income is earned, and it replaces “previous year” and “assessment year”. Income earned in FY 2025-26 is still taxed under the old Act.</p><a class="go" href="04_government_schemes_policy.html#gs2">→ 04 Schemes</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p3" id="qz10" data-p="3" data-attn="0" data-her="1"><details class="qa"><summary><span class="ql">Q10</span>How did Trident, her former employer, do in July–September 2026?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>Profit of ₹176 crore, up 93%. Its board approved a ₹4,650 crore expansion. The US accounts for about 38% of its sales.</p><a class="go" href="05_punjab_and_patiala.html#pb10">→ 05 Punjab</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p3" id="qz11" data-p="3" data-attn="1" data-her="0"><details class="qa"><summary><span class="ql">Q11</span>What were CPI inflation and food inflation in October 2026?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>CPI was 6.09% (about 6.1%), and food inflation was 8.94%. It was the first reading above 6% since October 2024. RBI’s forecast for all of 2026-27 is 5.3%.</p><a class="go" href="03_rbi_and_economy.html#ec4">→ 03 RBI</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p3" id="qz12" data-p="3" data-attn="0" data-her="0"><details class="qa"><summary><span class="ql">Q12</span>Who submitted charters of demands on 5 Dec 2026, and for which settlement?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>NOBW (workmen) and NOBO (officers), both affiliated to BMS. They are for the 13th Bipartite Settlement and the 10th Joint Note, due from 1 Nov 2027.</p><a class="go" href="01_hr_labour_employment.html#a2">→ 01 HR</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p3" id="qz13" data-p="3" data-attn="0" data-her="1"><details class="qa"><summary><span class="ql">Q13</span>How many Jan Dhan accounts are there, and what share is inoperative?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>59.09 crore (19 Aug 2026), with ₹3.17 lakh crore in deposits. About 26% (15.32 crore) were inoperative. A re-KYC campaign runs until 31 Dec 2026.</p><a class="go" href="04_government_schemes_policy.html#gs4">→ 04 Schemes</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p3" id="qz14" data-p="3" data-attn="1" data-her="1"><details class="qa"><summary><span class="ql">Q14</span>How did Punjab’s farm fires in 2026 compare with 2025 and with 2021?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>There were 7,206 fires, up 40.9% on 2025 and down 89.9% on 2021. The “90% drop” headline compares with 2021.</p><a class="go" href="05_punjab_and_patiala.html#pb6">→ 05 Punjab</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p3" id="qz15" data-p="3" data-attn="0" data-her="0"><details class="qa"><summary><span class="ql">Q15</span>Where and when is the G20 summit, and who holds the presidency next?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>Miami, 14–15 Dec 2026 (the 21st summit). The UK takes over in 2027.</p><a class="go" href="06_national_international.html#ni4">→ 06 National</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p3" id="qz16" data-p="3" data-attn="0" data-her="0"><details class="qa"><summary><span class="ql">Q16</span>What was the public sector banks’ combined profit for April–September 2026, and their gross NPA ratio?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>₹1,09,540 crore, up 16.9% and a record. Gross NPA was 1.69% and net NPA 0.33%, as of 30 Sept 2026.</p><a class="go" href="02_banking_and_psbs.html#bk4">→ 02 Banking</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p3" id="qz17" data-p="3" data-attn="1" data-her="0"><details class="qa"><summary><span class="ql">Q17</span>How many unions are in UFBU now, and why did the number change?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>Seven. NOBW and NOBO were removed on 6 Aug 2026, which is why they filed their own charters.</p><a class="go" href="01_hr_labour_employment.html#a1">→ 01 HR</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p3" id="qz18" data-p="3" data-attn="0" data-her="1"><details class="qa"><summary><span class="ql">Q18</span>Up to what salary is there no income tax under the new regime in 2026-27, and why?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>₹12.75 lakh. The rebate under Section 156 (the old 87A) makes income up to ₹12 lakh tax-free, and salaried people also get a ₹75,000 standard deduction.</p><a class="go" href="04_government_schemes_policy.html#gs2">→ 04 Schemes</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p2" id="qz19" data-p="2" data-attn="1" data-her="1"><details class="qa"><summary><span class="ql">Q19</span>Why did the Supreme Court order the Patiala re-poll, and what was the result?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>A commission found widespread obstruction of nominations in the December 2024 civic polls, so the court set aside the results on 28 Sept 2026. At the count on 5 Dec, AAP won 25 of 30 wards, BJP 3, Congress 2 and SAD none. Give facts only.</p><a class="go" href="05_punjab_and_patiala.html#pb1">→ 05 Punjab</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p3" id="qz20" data-p="3" data-attn="0" data-her="0"><details class="qa"><summary><span class="ql">Q20</span>Where was the 2026 BRICS summit, and what was the theme of India’s chairship?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>New Delhi, 12–13 Sept 2026. The theme was “Building for Resilience, Innovation, Cooperation and Sustainability”, which spells BRICS.</p><a class="go" href="06_national_international.html#ni5">→ 06 National</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p3" id="qz21" data-p="3" data-attn="1" data-her="1"><details class="qa"><summary><span class="ql">Q21</span>When does SBI pass on the December rate hike, and what did Bank of Baroda do?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>SBI revises its external-benchmark rates from 15 Dec 2026. Bank of Baroda raised its repo-linked lending rate to 8.65% from 5 Dec: the 6.00% repo rate plus a 2.65% mark-up.</p><a class="go" href="02_banking_and_psbs.html#bk6">→ 02 Banking</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p3" id="qz22" data-p="3" data-attn="1" data-her="1"><details class="qa"><summary><span class="ql">Q22</span>What are the three phases of the data-protection (DPDP) Rules?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>13 Nov 2025: definitions and the Data Protection Board. 13 Nov 2026: consent managers. 13 May 2027: the main duties, including consent, breach reporting, individuals’ rights and penalties. These apply to employee data that HR holds as well.</p><a class="go" href="04_government_schemes_policy.html#gs10">→ 04 Schemes</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p3" id="qz23" data-p="3" data-attn="1" data-her="1"><details class="qa"><summary><span class="ql">Q23</span>Which minimum wage applies to a bank’s outsourced staff: the central rate or the state rate?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>The central rate. Under the Code on Wages, the Centre is the appropriate government for banks and for their contractors.</p><a class="go" href="05_punjab_and_patiala.html#pb5">→ 05 Punjab</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p2" id="qz24" data-p="2" data-attn="0" data-her="1"><details class="qa"><summary><span class="ql">Q24</span>Who is Bank of Baroda’s MD &amp; CEO, and until when?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>Debadatta Chand. His term was extended by three years from 1 Jul 2026, to 30 Jun 2029.</p><a class="go" href="02_banking_and_psbs.html#bk12">→ 02 Banking</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p3" id="qz25" data-p="3" data-attn="1" data-her="0"><details class="qa"><summary><span class="ql">Q25</span>What is the collateral-free limit for loans to micro and small enterprises now?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>₹20 lakh for loans sanctioned or renewed from 1 Apr 2026; it was ₹10 lakh. Banks may go up to ₹25 lakh for good borrowers.</p><a class="go" href="04_government_schemes_policy.html#gs6">→ 04 Schemes</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p2" id="qz26" data-p="2" data-attn="0" data-her="0"><details class="qa"><summary><span class="ql">Q26</span>What are the latest unemployment rate and women’s labour force participation rate?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>4.9% and 35.0%, from the PLFS monthly bulletin for October 2026 (current weekly status, released 16 Nov).</p><a class="go" href="01_hr_labour_employment.html#d2">→ 01 HR</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p2" id="qz27" data-p="2" data-attn="0" data-her="1"><details class="qa"><summary><span class="ql">Q27</span>Who heads Bank of Maharashtra, and when does his term end?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>Nidhu Saxena, MD &amp; CEO. His three-year term runs to 26 Mar 2027.</p><a class="go" href="00_people_and_numbers.html">→ 00 People</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p3" id="qz28" data-p="3" data-attn="0" data-her="1"><details class="qa"><summary><span class="ql">Q28</span>Stand-Up India: what loan size, and until when has it been continued?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>Loans above ₹10 lakh and up to ₹1 crore for new enterprises set up by women and SC/ST entrepreneurs, with 85% guarantee cover. On 11 Nov 2026 the Cabinet continued it until 31 Mar 2031.</p><a class="go" href="04_government_schemes_policy.html#gs7">→ 04 Schemes</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p2" id="qz29" data-p="2" data-attn="0" data-her="0"><details class="qa"><summary><span class="ql">Q29</span>Who are the new Chief Ministers of West Bengal, Tamil Nadu and Kerala?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>Suvendu Adhikari (BJP), C. Joseph Vijay (TVK) and V.D. Satheesan (Congress-led UDF).</p><a class="go" href="06_national_international.html#ni2">→ 06 National</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+<article class="item qz p2" id="qz30" data-p="2" data-attn="0" data-her="0"><details class="qa"><summary><span class="ql">Q30</span>Who is the Secretary of the Department of Financial Services, and since when?<span class="hint">Try first, then tap</span></summary><div class="ans"><p>Sanjay Lohiya, since 1 Jun 2026. He succeeded M. Nagaraju.</p><a class="go" href="00_people_and_numbers.html">→ 00 People</a></div></details><div class="foot"><label class="done"><input type="checkbox"> Got it right</label><a class="totop" href="#quiz">↑ quiz</a></div></article>
+</section>
+
+<!-- ============ RECAP ============ -->
+<div class="box recap" id="recap">
+  <h2>If you remember only 10 dates</h2>
+  <ol>
+    <li><b>21 Nov 2025:</b> Labour Codes in force. <b>8 May 2026:</b> Central Rules notified; they apply to banks.</li>
+    <li><b>1 Apr 2026:</b> the Income-tax Act, 2025 comes into force (“tax year”).</li>
+    <li><b>6 Aug 2026:</b> UFBU becomes 7 unions after NOBW and NOBO leave.</li>
+    <li><b>7 Sept 2026:</b> PLI for Scale IV–VIII officers put on hold.</li>
+    <li><b>17 Sept 2026:</b> EPF wage ceiling raised to ₹25,000.</li>
+    <li><b>27 Sept 2026:</b> five-day banking committee agreed, strikes deferred. <b>12 Nov:</b> its first meeting.</li>
+    <li><b>7 Oct and 4 Dec 2026:</b> RBI raises the repo rate to 5.50% and then to 6.00%.</li>
+    <li><b>14 Oct 2026:</b> IDBI sale approved. <b>3 Dec:</b> strike against it.</li>
+    <li><b>30 Oct 2026:</b> the High Level Committee on Banking for Viksit Bharat is set up.</li>
+    <li><b>1 and 3 Dec 2026:</b> the 132nd Amendment passes. <b>5 Dec:</b> charters of demands. <b>8 Dec:</b> “not against, but no haste” on five-day banking.</li>
+  </ol>
+</div>
+
+<p class="sub">This page adds no new facts. Every line repeats a card on pages 00–06 or the 1–8 December catch-up, and each card lists its sources: official sources (RBI, PIB, MoSPI, the Gazette, Sansad, IBPS) or major newspapers.</p>
+
+</div>
+
+<script>
+(function(){
+  var key='ca:'+(document.body.getAttribute('data-page')||location.pathname);
+  var items=[].slice.call(document.querySelectorAll('.item'));
+  var btns=[].slice.call(document.querySelectorAll('[data-filter]'));
+  function apply(f){
+    var shown=0;
+    items.forEach(function(it){
+      var p=+it.getAttribute('data-p'),a=it.getAttribute('data-attn')==='1',h=it.getAttribute('data-her')==='1';
+      var ok=f==='all'||(f==='p3'&&p===3)||(f==='p23'&&p>=2)||(f==='attn'&&a)||(f==='her'&&h);
+      it.classList.toggle('hidden',!ok); if(ok)shown++;
+    });
+    [].forEach.call(document.querySelectorAll('section.theme'),function(s){
+      s.classList.toggle('hidden',s.querySelectorAll('.item:not(.hidden)').length===0);
+    });
+    btns.forEach(function(b){b.classList.toggle('on',b.getAttribute('data-filter')===f);});
+    document.getElementById('shown').textContent='Showing '+shown+' of '+items.length;
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.getAttribute('data-filter'));});});
+  document.getElementById('openAll').addEventListener('click',function(){[].forEach.call(document.querySelectorAll('details'),function(d){d.open=true;});});
+  document.getElementById('closeAll').addEventListener('click',function(){[].forEach.call(document.querySelectorAll('details'),function(d){d.open=false;});});
+  var prev=[];
+  window.addEventListener('beforeprint',function(){prev=[].map.call(document.querySelectorAll('details'),function(d){return d.open;});[].forEach.call(document.querySelectorAll('details'),function(d){d.open=true;});});
+  window.addEventListener('afterprint',function(){[].forEach.call(document.querySelectorAll('details'),function(d,i){d.open=!!prev[i];});});
+  var state={};try{state=JSON.parse(localStorage.getItem(key)||'{}');}catch(e){}
+  var boxes=[].slice.call(document.querySelectorAll('.done input'));
+  function upd(){var n=boxes.filter(function(b){return b.checked;}).length;document.getElementById('progress').textContent='Quiz: '+n+' of '+boxes.length+' right';}
+  boxes.forEach(function(b){
+    var id=b.closest('.item').id; b.checked=!!state[id];
+    b.addEventListener('change',function(){state[id]=b.checked;try{localStorage.setItem(key,JSON.stringify(state));}catch(e){} upd();});
+  });
+  upd(); apply('all');
+})();
+</script>
+</body>
+</html>

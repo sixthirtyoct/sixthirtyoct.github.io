@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>06 · National and International — Current Affairs Master Brief</title>
+<style>
+:root{
+  --ink:#1d2433;--muted:#5b6475;--line:#d9dee7;--panel:#f6f7fb;--bg:#fff;
+  --p3:#c0262d;--p3soft:#fff4f3;--p3edge:#f3b4b0;
+  --p2:#b45309;--p2soft:#fff8eb;--p2edge:#f3d19a;
+  --p1:#64748b;--p1soft:#f8fafc;--p1edge:#d5dbe3;
+  --attn:#6d28d9;--attnsoft:#f6f1ff;--attnedge:#d9c9fb;
+  --her:#0f766e;--hersoft:#ecfbf7;--heredge:#a6e1d4;
+  --why:#1d4ed8;--whysoft:#eef4ff;
+  --view:#15803d;--viewsoft:#effaf2;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Nirmala UI","Mangal","Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:940px;margin:0 auto;padding:18px 18px 90px}
+a{color:var(--why)}
+header.page{border-bottom:3px solid var(--ink);padding-bottom:12px;margin-bottom:10px}
+.kicker{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+h1{font-size:30px;line-height:1.2;margin:6px 0 8px}
+.sub{color:var(--muted);font-size:14px}
+.sub b{color:var(--ink)}
+.series{font-size:13px;color:var(--muted);margin-top:10px;line-height:1.9}
+.series .here{background:var(--ink);color:#fff;border-radius:6px;padding:1px 7px}
+.series .soon{border:1px dashed var(--line);border-radius:6px;padding:1px 7px}
+.box{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:14px 0;background:var(--panel)}
+.box h2{border:0;margin:0 0 6px;padding:0;font-size:17px}
+.box ol,.box ul{margin:4px 0 0 20px;padding:0}
+.box li{margin:2px 0}
+.legend{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:center;font-size:14.5px}
+.badge{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.03em;padding:2px 9px;border-radius:999px;border:1px solid transparent;vertical-align:middle;white-space:nowrap;line-height:1.6}
+.badge.p3{background:var(--p3);color:#fff}
+.badge.p2{background:var(--p2soft);color:var(--p2);border-color:var(--p2edge)}
+.badge.p1{background:#f1f5f9;color:var(--p1);border-color:var(--p1edge)}
+.badge.attn{background:var(--attnsoft);color:var(--attn);border-color:var(--attnedge)}
+.badge.her{background:var(--hersoft);color:var(--her);border-color:var(--heredge)}
+.badge.tag{background:#fff;color:var(--muted);border-color:var(--line);font-weight:700}
+.toplist{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.toplist .col{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.toplist .col.red{border-color:var(--p3edge);background:var(--p3soft)}
+.toplist .col.purple{border-color:var(--attnedge);background:var(--attnsoft)}
+.toplist h3{margin:0 0 4px;font-size:15px}
+.toplist a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--muted)}
+.toolbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.97);backdrop-filter:blur(4px);border-bottom:1px solid var(--line);padding:8px 0;margin:10px 0 4px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.toolbar .lab{font-size:12.5px;color:var(--muted);font-weight:700;margin-right:2px}
+.toolbar button{font:inherit;font-size:13px;padding:5px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.toolbar button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.toolbar .sep{width:1px;height:22px;background:var(--line);margin:0 4px}
+.toolbar .count{margin-left:auto;font-size:13px;color:var(--muted)}
+h2.sec{font-size:21px;margin:30px 0 4px;padding-top:12px;border-top:2px solid var(--line)}
+.secnote{color:var(--muted);font-size:14px;margin:0 0 8px}
+.item{border:1px solid var(--line);border-left:7px solid var(--p1edge);border-radius:12px;padding:12px 16px 10px;margin:16px 0;background:#fff;break-inside:avoid}
+.item.p3{border-left-color:var(--p3);background:var(--p3soft);border-color:var(--p3edge)}
+.item.p2{border-left-color:var(--p2)}
+.item .badges{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.item h3{font-size:19px;line-height:1.35;margin:8px 0 2px}
+.meta{font-size:13px;color:var(--muted);margin-bottom:6px}
+.lbl{font-weight:800}
+.item ul{margin:4px 0 6px 20px;padding:0}
+.item li{margin:3px 0}
+.why,.watch,.view{padding:8px 12px;border-radius:8px;margin:9px 0}
+.why{background:var(--whysoft);border-left:4px solid var(--why)}
+.note{padding:8px 12px;border-radius:8px;margin:9px 0;background:#f8fafc;border-left:4px solid #94a3b8}
+.watch{background:var(--attnsoft);border-left:4px solid var(--attn)}
+.view{background:var(--viewsoft);border-left:4px solid var(--view)}
+.watch ul,.view ul,.why ul{margin:2px 0 0 18px}
+details.qa{border:1.5px dashed #94a3b8;border-radius:10px;margin:10px 0;background:#fff}
+details.qa>summary{cursor:pointer;list-style:none;padding:9px 12px;font-weight:700}
+details.qa>summary::-webkit-details-marker{display:none}
+details.qa>summary .ql{display:inline-block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:#334155;border-radius:5px;padding:1px 6px;margin-right:6px;vertical-align:2px}
+details.qa>summary .hint{font-weight:500;font-size:12.5px;color:var(--muted);margin-left:6px;white-space:nowrap}
+details.qa[open]>summary .hint{display:none}
+details.qa>summary::after{content:"▸";float:right;color:var(--muted)}
+details.qa[open]>summary::after{content:"▾"}
+.ans{padding:2px 14px 10px;border-top:1px solid var(--line)}
+.say{background:#fffdf3;border:1px solid #f1e3a6;border-radius:8px;padding:8px 10px;margin:8px 0 2px;font-style:italic}
+.say .lbl{font-style:normal}
+.terms{font-size:14px;color:#334155;margin-top:8px}
+.terms span{display:inline-block;background:#f1f5f9;border-radius:6px;padding:0 6px;margin:2px 4px 2px 0}
+.src{font-size:12.5px;color:var(--muted);margin-top:8px;word-break:break-word}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:6px}
+.done{display:inline-flex;gap:6px;align-items:center;font-size:13px;color:var(--muted);cursor:pointer;user-select:none}
+.done input{width:17px;height:17px}
+.totop{font-size:12.5px;color:var(--muted);text-decoration:none}
+.selftest details{border:1px solid var(--line);border-radius:8px;background:#fff;margin:7px 0}
+.selftest summary{cursor:pointer;padding:8px 12px;font-weight:600}
+.selftest .a{padding:0 12px 10px;color:#1f2937}
+.recap ol{margin:6px 0 0 22px}
+.recap li{margin:4px 0}
+.hidden{display:none!important}
+@media (max-width:680px){
+  body{font-size:15.5px}
+  h1{font-size:24px}
+  .item h3{font-size:17px}
+  .toplist{grid-template-columns:1fr}
+  .toolbar .count{width:100%;margin-left:0}
+}
+@media print{
+  .toolbar,.done,.totop{display:none!important}
+  .item{break-inside:avoid}
+  details.qa>summary .hint{display:none}
+  a{color:inherit;text-decoration:none}
+}
+.more{padding:8px 12px;border-radius:8px;margin:9px 0;background:#f8fafc;border:1px dashed var(--line);font-size:14px}
+.note ul{margin:2px 0 0 18px}
+</style>
+</head>
+<body data-page="ca-master-06">
+<div class="wrap">
+
+<header class="page" id="top">
+  <div class="kicker">Current affairs · Master brief · Theme 06 of 06</div>
+  <h1>National and International</h1>
+  <div class="sub"><b>Covers</b> November 2025 to 9 December 2026, weighted towards August–December 2026 · <b>Last updated</b> 10 December 2026 · <b>Reading time</b> about 25 minutes, plus 10 minutes of self-test</div>
+  <div class="sub">Political topics are given as facts only. The economics of trade deals, oil and tariffs is in Theme 03; this page covers the diplomatic and national side.</div>
+  <div class="series">Master brief:
+    <a href="00_people_and_numbers.html">00 People &amp; numbers</a>
+    <a href="01_hr_labour_employment.html">01 HR, labour &amp; employment</a>
+    <a href="02_banking_and_psbs.html">02 Banking &amp; PSBs</a>
+    <a href="03_rbi_and_economy.html">03 RBI &amp; economy</a>
+    <a href="04_government_schemes_policy.html">04 Government schemes &amp; policy</a>
+    <a href="05_punjab_and_patiala.html">05 Punjab &amp; Patiala</a>
+    <span class="here">06 National &amp; international</span>
+    <a href="07_timeline_and_mixed_quiz.html">07 Timeline &amp; mixed quiz</a>
+    · <a href="../index.html">Current affairs home</a>
+  </div>
+</header>
+
+<div class="box">
+  <h2>How to use this page</h2>
+  <ol>
+    <li><b>First pass (about 10 minutes):</b> tap <b>★★★ Most likely</b> in the bar below, read only the four red cards, and say each answer out loud.</li>
+    <li><b>Second pass:</b> read the ★★ cards. Read the ★ cards only if you have time.</li>
+    <li>Try each <b>Likely question</b> yourself <em>before</em> you open the answer. On political topics (the amendment, the elections, the US, West Asia), give facts and stay neutral.</li>
+    <li>Tick <b>Revised</b> once you can explain a card without looking. The G20 summit (14–15 Dec) and the EU trade deal signing will make news after this page; check the daily brief.</li>
+  </ol>
+</div>
+
+<div class="box">
+  <h2>What the markers mean</h2>
+  <div class="legend">
+    <span class="badge p3">★★★ MOST LIKELY</span><span>Highest chance of being asked. Know it cold and practise the answer aloud.</span>
+    <span class="badge p2">★★ IMPORTANT</span><span>Likely to come up. Know the gist and one or two numbers.</span>
+    <span class="badge p1">★ GOOD TO KNOW</span><span>Background. Read once.</span>
+    <span class="badge attn">NEEDS ATTENTION</span><span>A trap: a number that changed recently, something easily confused, or a sensitive topic. Read the purple box.</span>
+    <span class="badge her">LIKELY FOR HER</span><span>Especially likely for her: a woman candidate from Patiala joining Bank of Baroda or Bank of Maharashtra.</span>
+  </div>
+</div>
+
+<div class="toplist">
+  <div class="col red">
+    <h3>Know these cold (★★★)</h3>
+    <ol>
+      <li><a href="#ni1">132nd Amendment: women’s quota and up to 850 seats</a></li>
+      <li><a href="#ni4">PM’s tour and the G20 in Miami (14–15 Dec)</a></li>
+      <li><a href="#ni5">BRICS summit in New Delhi under India’s chair</a></li>
+      <li><a href="#ni8">West Asia war: September flare-up and India</a></li>
+    </ol>
+  </div>
+  <div class="col purple">
+    <h3>Traps to avoid</h3>
+    <ul>
+      <li>The 132nd Amendment is <b>not yet law</b>: 9 of the 14 states needed had ratified by 9 Dec.</li>
+      <li>April’s defeated Bill was the <b>131st</b>; December’s is the <b>132nd</b>.</li>
+      <li>Kerala is officially <b>Keralam</b> from 25 Aug 2026.</li>
+      <li>UK trade deal <b>in force</b> (15 Jul); EU deal <b>concluded but not yet signed</b>.</li>
+      <li>Gaganyaan’s first uncrewed flight has <b>not flown</b> yet.</li>
+      <li>No new UN Secretary-General has been <b>chosen</b> yet.</li>
+      <li>No Bharat Ratna was announced in <b>2025 or 2026</b>.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="toolbar" role="toolbar" aria-label="Filters">
+  <span class="lab">Show:</span>
+  <button data-filter="all" class="on">All</button>
+  <button data-filter="p3">★★★ Most likely</button>
+  <button data-filter="p23">★★★ + ★★</button>
+  <button data-filter="attn">Needs attention</button>
+  <button data-filter="her">Likely for her</button>
+  <span class="sep"></span>
+  <button id="openAll">Open all answers</button>
+  <button id="closeAll">Close all</button>
+  <span class="count"><span id="shown"></span> · <span id="progress"></span></span>
+</div>
+
+<!-- ============ SECTION A ============ -->
+<section class="theme">
+<h2 class="sec">A. Parliament, the states and the courts</h2>
+<p class="secnote">The amendment is the item most likely to be put to a woman candidate. For the elections and court rulings, know the headline facts.</p>
+
+<article class="item p3" id="ni1" data-p="3" data-attn="1" data-her="1">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge her">LIKELY FOR HER</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">17 Apr – 9 Dec 2026</span></div>
+  <h3>Women’s reservation and delimitation: the 132nd Amendment passes Parliament and now awaits the states</h3>
+  <div class="meta">Theme: Parliament · women’s representation</div>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>April:</b> on <b>17 Apr 2026</b> the Lok Sabha defeated the <b>Constitution (131st Amendment) Bill</b>, <b>298–230</b>, short of the <b>352</b> (two-thirds) needed. It would have redrawn seats on the 2011 Census.</li>
+    <li><b>December:</b> the <b>Constitution (132nd Amendment) Bill, 2026</b> passed the Lok Sabha on <b>1 Dec (363–166)</b> and the Rajya Sabha on <b>3 Dec (177–65)</b>, with two companion Bills. DMK and NCP (SP), which opposed the April Bill, backed this one.</li>
+    <li><b>What it does:</b>
+      <ul>
+        <li>the Lok Sabha can grow to <b>850</b> seats (815 from states, 35 from UTs), from a cap of 550;</li>
+        <li>every state and UT gets <b>50% more seats</b>, so each keeps its share, and shares are frozen until <b>2051</b>;</li>
+        <li>the cap on a state assembly rises from 500 to <b>650</b>;</li>
+        <li><b>33% reservation for women</b> (the 2023 law) starts after the first delimitation, without waiting for the next Census. Boundaries will use the 2011 Census.</li>
+      </ul>
+    </li>
+    <li><b>What’s next:</b> at least <b>14 of 28 states</b> must ratify it; then the President signs and a Delimitation Commission is set up. <b>9 states</b> had ratified by 9 Dec: Andhra Pradesh, Assam, Bihar, Madhya Pradesh, Manipur, Maharashtra, Arunachal Pradesh, Meghalaya and Mizoram. Nagaland, Sikkim and Tripura were due to vote on 11 Dec.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> it would give women a third of the seats in Parliament and the assemblies. It is a likely question for a woman candidate, and it leads into gender diversity in banking: how many women reach branch-head and senior roles, and which HR policies help them stay and rise.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li>It is <b>not yet law</b>: state ratification and the President’s assent are pending.</li>
+      <li>April = <b>131st</b> (defeated). December = <b>132nd</b> (passed).</li>
+      <li>The 33% quota was enacted in 2023 (the 106th Amendment, Nari Shakti Vandan Adhiniyam). This Bill makes it start sooner.</li>
+      <li>Stay neutral: in April the opposition objected over the effect on southern and smaller states.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Parliament has passed the women’s reservation and delimitation amendment. What does it do, and how would you improve gender diversity in a bank?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Up to 850 Lok Sabha seats; 50% more for every state; shares frozen till 2051; one-third of seats for women after delimitation.</li>
+        <li>Passed on 1 and 3 Dec; needs 14 states (9 by 9 Dec) and the President’s assent.</li>
+        <li>In a bank: childcare support, posting couples together, safe transfer policies, mentoring women officers, return-to-work support after maternity, strict POSH compliance.</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “It brings one-third reservation for women into effect after the next delimitation, and raises every state’s seats by 50% so no state loses its share. Parliament passed it on 1 and 3 December; it becomes law once 14 states ratify it and the President signs, and nine had ratified by 9 December. In a bank I’d back the same goal with practical steps: childcare support, posting couples together, safe transfer policies and mentoring women officers for leadership.”</p>
+    </div>
+  </details>
+  <div class="view"><span class="lbl">Balanced view:</span> <b>Supporters:</b> long-pending empowerment, and the uniform 50% rise protects every state’s share. <b>Critics:</b> it was rushed, and there are concerns about how boundaries will be redrawn. <b>Sensible stance:</b> neutral and factual.</div>
+  <div class="more">Daily brief: <a href="../daily/2026-12-01_to_08_catch_up.html#r6">Catch-up 1–8 Dec, the votes in Parliament</a></div>
+  <div class="terms">Hindi terms: <span>महिला आरक्षण: women’s reservation</span><span>परिसीमन: delimitation</span><span>अनुसमर्थन: ratification</span><span>संविधान संशोधन: constitutional amendment</span></div>
+  <div class="src">Sources: <a href="https://www.thehindu.com/news/national/united-opposition-defeats-constitutional-amendment-bill-for-womens-quota/article70874431.ece">The Hindu, 17 Apr 2026</a> · <a href="https://www.livelaw.in/top-stories/delimitation-how-constitution-132nd-amendment-bill-differs-from-april-bill-560378">LiveLaw, 28 Nov 2026</a> · <a href="https://prsindia.org/billtrack/the-constitution-132nd-amendment-bill-2026">PRS Legislative Research, bill summary (Bills of 30 Nov 2026)</a> · <a href="https://indianexpress.com/article/india/rajya-sabha-clears-womens-reservation-delimitation-bills-50-percent-more-mps-mlas-10989937/">Indian Express, 3 Dec 2026</a> · <a href="https://newsonair.gov.in/mizoram-meghalaya-arunachal-pradesh-ratify-constitution-132nd-amendment-bill-2026/">All India Radio, 9 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="ni2" data-p="2" data-attn="1" data-her="0">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">Polls Apr; CMs sworn in 9–18 May 2026</span></div>
+  <h3>The 2026 state elections: BJP wins West Bengal, Vijay’s TVK takes Tamil Nadu, UDF returns in Kerala</h3>
+  <div class="meta">Theme: state politics (facts only)</div>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>West Bengal:</b> BJP won <b>207 of 294</b> seats, ousting the Trinamool Congress, in power since 2011. <b>Suvendu Adhikari</b> was sworn in on <b>9 May</b> as the state’s first BJP Chief Minister.</li>
+    <li><b>Tamil Nadu:</b> actor Vijay’s new party, <b>TVK</b>, won <b>108 of 234</b>, short of the 118 majority mark: the state’s first hung assembly. With Congress support, <b>C. Joseph Vijay</b> became Chief Minister, breaking the long DMK–AIADMK hold on power.</li>
+    <li><b>Kerala:</b> the Congress-led UDF won <b>102 of 140</b> (LDF 35, BJP 3), returning after a decade. <b>V.D. Satheesan</b> was sworn in on <b>18 May</b>.</li>
+    <li><b>Assam:</b> the BJP-led NDA won <b>102 of 126</b> (BJP 82) in the 9 Apr poll. <b>Himanta Biswa Sarma</b> began a second term on <b>12 May</b>, the first non-Congress leader in Assam to win two terms in a row.</li>
+    <li><b>Puducherry:</b> the AINRC-led NDA kept power. <b>N. Rangasamy</b> was sworn in on <b>13 May</b> for a record fifth time.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters:</span> state governments work with banks on welfare payments, state schemes and the State Level Bankers’ Committee, and their assemblies vote on ratifying the 132nd Amendment.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li>Kerala was renamed <b>Keralam</b> from <b>25 Aug 2026</b> under the Kerala (Alteration of Name) Act, 2026.</li>
+      <li>TVK does <b>not</b> have a majority on its own; the government depends on allies.</li>
+      <li>Give only facts. Don’t comment on parties or leaders.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Which states had elections this year, and who are the new Chief Ministers?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <ul>
+        <li>Four states and one UT voted in April; results came in early May.</li>
+        <li>West Bengal: Suvendu Adhikari (BJP, first time). Tamil Nadu: C. Joseph Vijay (TVK). Kerala, now Keralam: V.D. Satheesan (Congress-led UDF).</li>
+        <li>Assam: Himanta Biswa Sarma (second term). Puducherry: N. Rangasamy (fifth term).</li>
+      </ul>
+    </div>
+  </details>
+  <div class="terms">Hindi terms: <span>विधानसभा चुनाव: assembly election</span><span>मुख्यमंत्री: chief minister</span><span>त्रिशंकु विधानसभा: hung assembly</span></div>
+  <div class="src">Sources: <a href="https://www.thehindu.com/data/state-assembly-election-results-crime-report-findings-and-more-the-week-in-5-charts/article70954093.ece">The Hindu, 12 May 2026</a> (West Bengal, Tamil Nadu) · <a href="https://www.thehindu.com/elections/assam-assembly/himanta-biswa-sarma-assam-cm-swearing-in-on-may-12-2026/article70968621.ece">The Hindu, 12 May 2026</a> (Assam) · <a href="https://www.thehindu.com/elections/puducherry-assembly/rangasamy-takes-oath-as-puducherry-cm-for-5th-time/article70972612.ece">The Hindu, 13 May 2026</a> (Puducherry) · <a href="https://www.hindustantimes.com/india-news/satheesan-20-member-udf-cabinet-take-oath-101779133779832.html">Hindustan Times, 19 May 2026</a> (Kerala) · <a href="https://www.thehindu.com/news/national/kerala/govt-notifies-keralam-as-new-name-for-state-effective-tuesday/article71389972.ece">The Hindu, 25 Aug 2026</a> (Keralam)</div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="ni3" data-p="2" data-attn="0" data-her="1">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge her">LIKELY FOR HER</span><span class="badge tag">13 Jan – 27 May 2026</span></div>
+  <h3>Supreme Court in 2026: first passive euthanasia, menstrual health as a right, electoral-roll revision upheld</h3>
+  <div class="meta">Theme: the courts (outside labour law)</div>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>13 Jan, anti-corruption law:</b> two judges split on <b>Section 17A</b> of the Prevention of Corruption Act, which needs prior approval before police probe a public servant’s official decisions. Justice B.V. Nagarathna would strike it down; Justice K.V. Viswanathan upheld it if approval follows the Lokpal’s or Lokayukta’s advice. A larger Bench will decide.</li>
+    <li><b>30 Jan, menstrual health:</b> part of the <b>right to life (Article 21)</b>. All schools, government and private, must give girls working toilets and free sanitary pads, within <b>three months</b>.</li>
+    <li><b>11 Mar, passive euthanasia:</b> for the first time the Court allowed life support to be withdrawn for a named patient, <b>Harish Rana</b>, in a vegetative state for 13 years. It treated tube feeding as medical treatment and urged the Centre to make a law.</li>
+    <li><b>27 May, electoral rolls:</b> a Bench of Chief Justice <b>Surya Kant</b> and Justice Joymalya Bagchi upheld the Election Commission’s <b>Special Intensive Revision (SIR)</b> of voter lists, including a limited inquiry into citizenship.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters:</span> Section 17A was added in 2018 partly to protect bankers’ honest commercial decisions, and public sector bank officers are public servants under that law, so the larger Bench’s ruling matters to every credit officer. The menstrual-health ruling ties in with policies for women staff.</div>
+  <div class="note"><span class="lbl">Note:</span> a split verdict decides nothing, so Section 17A stays in force until the larger Bench rules.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Which Supreme Court judgment of this year do you think is most important, and why?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <ul>
+        <li>Pick one and explain it simply. Menstrual health: dignity, and keeping girls in school.</li>
+        <li>Passive euthanasia: dying with dignity is part of Article 21, with medical boards as safeguards.</li>
+        <li>As a future banker: Section 17A, which weighs protection for honest credit decisions against the fight on corruption.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Related: <a href="01_hr_labour_employment.html#e2">Master brief 01, Menstrual leave and special leave for women</a></div>
+  <div class="terms">Hindi terms: <span>निष्क्रिय इच्छामृत्यु: passive euthanasia</span><span>मासिक धर्म स्वास्थ्य: menstrual health</span><span>मतदाता सूची: electoral roll</span><span>पूर्व अनुमोदन: prior approval</span></div>
+  <div class="src">Sources: <a href="https://indianexpress.com/article/legal-news/supreme-court-delivers-split-verdict-on-prior-approval-clause-in-anti-graft-law-10472209/">Indian Express, 13 Jan 2026</a> · <a href="https://www.thehindu.com/news/national/supreme-court-on-menstrual-health-sanitary-pads-toilets-private-govt-schools/article70569703.ece">The Hindu, 30 Jan 2026</a> · <a href="https://www.sci.gov.in/landmark-judgment-summaries/">Supreme Court of India, judgment summaries (rulings of 11 Mar and 27 May 2026)</a> · <a href="https://newsonair.gov.in/supreme-court-upholds-legality-of-ecis-special-intensive-revision-of-electoral-rolls/">All India Radio, 27 May 2026</a> · <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=1600786">PIB, 28 Jan 2020</a> (Section 17A and bankers)</div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ SECTION B ============ -->
+<section class="theme">
+<h2 class="sec">B. India and the world: summits and deals</h2>
+<p class="secnote">India chaired BRICS this year, and the PM is at the G20 while interviews begin. Trade is the thread running through all of it.</p>
+
+<article class="item p3" id="ni4" data-p="3" data-attn="1" data-her="0">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">10–17 Dec 2026</span></div>
+  <h3>The PM’s four-nation tour and the G20 summit in Miami: trade and investment are the common thread</h3>
+  <div class="meta">Theme: summits and diplomacy</div>
+  <p class="lbl">What happened (announced 8 Dec)</p>
+  <ul>
+    <li><b>Czech Republic, 10–11 Dec:</b> the first visit by an Indian PM since the country became independent in 1993.</li>
+    <li><b>Canada, 11–12 Dec:</b> the PM’s first bilateral visit since 2015, after this year’s reset in ties. Talks on a trade deal (CEPA), energy and security; the target is <b>$50 billion</b> of trade by 2030.</li>
+    <li><b>United States (Miami):</b> the <b>21st G20 summit, 14–15 Dec</b>, hosted by President Trump, with sessions on growth and deregulation, energy, and innovation (AI). It is the PM’s 13th G20 summit. The <b>UK</b> takes over the presidency in 2027. The outcome text, the “Doral Declaration”, was still being negotiated.</li>
+    <li><b>Belgium (Brussels), 16–17 Dec:</b> talks with EU leaders and all 27 member states. India hopes to <b>sign the India–EU free trade agreement</b> there.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> G20 members produce over <b>85%</b> of world GDP and <b>75%</b> of world trade. The deals on this tour set market access for exporters, many of them bank borrowers.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li>The summit is on <b>14–15 Dec</b>, after this page was written. Check the news for the declaration and for any Modi–Trump meeting, which had not been confirmed as of 8 Dec.</li>
+      <li>South Africa, a founding G20 member, was <b>not invited</b> by the US host.</li>
+      <li>The EU deal was <b>concluded</b> in January but is <b>not yet signed</b>.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“The Prime Minister is at the G20 in Miami this week. What is on the agenda, and what does India want?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>The US agenda: deregulation, energy and AI. India brings digital public infrastructure and the AI Impact Summit it hosted in February.</li>
+        <li>India’s priorities: countering terror financing, energy security, safety of seafarers, critical minerals, resilient supply chains, food security.</li>
+        <li>India speaks for the Global South: affordable finance, debt relief, access to technology.</li>
+        <li>The tour’s theme is trade: the EU signing in Brussels, talks with Canada, and the US deal close.</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “The tour’s common thread is trade and investment. At the G20 in Miami on 14 and 15 December, the US has put growth through deregulation, energy and AI on the agenda, and India brings its experience of digital public infrastructure and the AI summit it hosted in February. India will also push Global South priorities such as affordable finance, energy security and the safety of seafarers. And in Brussels, India hopes to sign the free trade agreement with the EU.”</p>
+    </div>
+  </details>
+  <div class="more">Daily brief: <a href="../daily/2026-12-01_to_08_catch_up.html#r14">Catch-up 1–8 Dec, the US trade deal and the tour</a></div>
+  <div class="terms">Hindi terms: <span>शिखर सम्मेलन: summit</span><span>अध्यक्षता: presidency</span><span>मुक्त व्यापार समझौता: free trade agreement</span><span>प्रवासी भारतीय: Indian diaspora</span></div>
+  <div class="src">Sources: <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346862&amp;lang=2&amp;reg=48">PIB, 8 Dec 2026</a> · <a href="https://ebs.publicnow.com/view/41551BC01910F99E78DAA3868379F2B7C63AD1C2">MEA special briefing transcript, 8 Dec 2026</a> (via PublicNow) · <a href="https://www.hindustantimes.com/india-news/pm-modi-to-visit-us-for-g20-summit-mea-announces-four-nation-tour-from-december-10-to-17-101796649131528.html">Hindustan Times, 7 Dec 2026</a> · <a href="https://apnews.com/article/south-africa-g20-trump-united-states-53506d08b9c0f1f7cb14b89489b1de43">AP, 7 Dec 2026</a> (South Africa)</div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p3" id="ni5" data-p="3" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge tag">12–13 Sept 2026</span></div>
+  <h3>BRICS under India’s chair: the New Delhi summit, with Xi and Putin, adopts the New Delhi Declaration</h3>
+  <div class="meta">Theme: summits and diplomacy</div>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>India held the BRICS chair in 2026, its <b>fourth</b> time. The theme, <b>“Building for Resilience, Innovation, Cooperation and Sustainability”</b>, spells out BRICS.</li>
+    <li>The <b>18th BRICS summit</b> met in New Delhi on <b>12–13 Sept 2026</b>. China’s <b>Xi Jinping</b> and Russia’s <b>Vladimir Putin</b> were among the leaders who attended.</li>
+    <li>On 12 Sept they adopted the <b>New Delhi Declaration</b> by consensus. It:
+      <ul>
+        <li>condemned “in the strongest terms” the <b>Pahalgam terror attack</b> of 22 Apr 2025;</li>
+        <li>backed faster, cheaper <b>cross-border payments</b>, trade in members’ <b>local currencies</b>, and a bigger role for the <b>New Development Bank</b>;</li>
+        <li>voiced serious concern about unilateral tariffs, and called for “maximum restraint” in West Asia;</li>
+        <li>welcomed a <b>BRICS Incubator Network</b> for start-ups.</li>
+      </ul>
+    </li>
+    <li>Over 400 BRICS meetings were held in 30 Indian cities during the year. <b>China</b> chairs BRICS in 2027.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> BRICS work on payment links and local-currency trade affects how banks settle cross-border trade. Hosting rival powers at one table showed India’s convening power.</div>
+  <div class="note"><span class="lbl">Note:</span> the declaration talks about local currencies and payment links. It does not announce a common BRICS currency.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“India chaired BRICS this year. What came out of the New Delhi summit?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>India’s fourth chairship; a theme that spells BRICS; Xi and Putin attended.</li>
+        <li>A consensus declaration despite divisions over West Asia, Ukraine and tariffs.</li>
+        <li>Terrorism: the Pahalgam attack condemned in the strongest terms.</li>
+        <li>Finance: cross-border payments, local currencies, the New Development Bank.</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “India chaired BRICS for the fourth time, under the theme ‘Building for Resilience, Innovation, Cooperation and Sustainability’, which spells BRICS. At the New Delhi summit on 12 and 13 September, attended by Presidents Xi and Putin, members agreed the New Delhi Declaration by consensus. It condemned the Pahalgam attack and backed cheaper cross-border payments, trade in local currencies and a bigger role for the New Development Bank, which matters to banks that settle trade.”</p>
+    </div>
+  </details>
+  <div class="terms">Hindi terms: <span>स्थानीय मुद्रा: local currency</span><span>सीमा-पार भुगतान: cross-border payments</span><span>आतंकवाद: terrorism</span><span>सर्वसम्मति: consensus</span></div>
+  <div class="src">Sources: <a href="https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&amp;NoteId=159946&amp;id=159946&amp;lang=1&amp;reg=19">PIB, 10 Sept 2026</a> · <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2309505&amp;lang=1&amp;reg=48">PIB, New Delhi Declaration, 12 Sept 2026</a> · <a href="https://www.livemint.com/news/india/brics-new-delhi-declaration-10-key-takeaways-on-un-reform-global-trade-gaza-ai-and-terrorism-modi-xi-jinping-11789213133947.html">Mint, 12 Sept 2026</a> · <a href="https://newsonair.gov.in/global-leaders-praise-brics-summit-under-indias-chairmanship/">All India Radio, 14 Sept 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="ni6" data-p="2" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge tag">Feb – Nov 2026</span></div>
+  <h3>Other summits: the AI Impact Summit in Delhi, the SCO in Bishkek, the Quad in Manila, COP31 in Antalya</h3>
+  <div class="meta">Theme: summits and diplomacy</div>
+  <ul>
+    <li><b>AI Impact Summit, New Delhi, 16–21 Feb:</b> the first global AI summit held in the Global South, with more than 100 countries. Its declaration was endorsed by <b>92</b> countries and organisations.</li>
+    <li><b>SCO summit, Bishkek (Kyrgyzstan), 31 Aug–1 Sept:</b> the SCO’s 25th anniversary. The PM said conflicts cannot be resolved on the battlefield and called for no double standards on terrorism. India backed making English an official SCO language.</li>
+    <li><b>Quad summit, Manila, 17 Nov:</b> the 7th leaders’ summit, with President Trump, Australia’s Anthony Albanese and Japan’s Sanae Takaichi. New: a maritime surveillance collaboration with a joint patrol-aircraft exercise in 2027, and a Quad Business Leaders’ Forum that India will host in 2027.</li>
+    <li><b>COP31 climate summit, Antalya (Türkiye), November:</b> for the first time in years, no main political text (the “Antalya Pact”) was adopted, after the EU and others rejected a draft with no fossil-fuel roadmap. India said no single phase-out timetable can be imposed on all countries.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters:</span> these meetings shape AI rules, the safety of India’s sea trade, and climate finance, all issues banks now deal with too.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“What happened at COP31, and what is India’s position on phasing out fossil fuels?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <ul>
+        <li>No overall deal, though decisions on just transition and technology were taken.</li>
+        <li>India: transitions must be “just, orderly, equitable and nationally determined”; climate finance is developed countries’ duty (Article 9.1 of the Paris Agreement).</li>
+        <li>India opposes one-sided measures such as the EU’s carbon border tax (CBAM), and has over 170 GW of solar capacity.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="terms">Hindi terms: <span>जलवायु परिवर्तन: climate change</span><span>समुद्री सुरक्षा: maritime security</span><span>कृत्रिम बुद्धिमत्ता: artificial intelligence</span></div>
+  <div class="src">Sources: <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238195&amp;lang=1&amp;reg=3">PIB, 11 Mar 2026</a> · <a href="https://www.pmindia.gov.in/en/news_updates/pm-participates-in-the-26th-sco-summit-in-bishkek-kyrgyz-republic/">PM India, 1 Sept 2026</a> · <a href="https://www.hindustantimes.com/india-news/manila-quad-leaders-unveil-initiatives-to-boost-indo-pacific-trade-connectivity-oppose-coercion-101794943628413.html">Hindustan Times, 17 Nov 2026</a> · <a href="https://www.tribuneindia.com/news/world/quad-leaders-unveil-5-outcomes-at-manila-summit-india-to-host-business-leaders-forum-in-2027/">The Tribune, 17 Nov 2026</a> · <a href="https://indianexpress.com/article/india/india-fossil-fuel-phase-out-cop31-bhupender-yadav-10978733/">Indian Express, 25 Nov 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="ni7" data-p="2" data-attn="1" data-her="0">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">27 Jan – 20 Oct 2026</span></div>
+  <h3>Trade deals as diplomacy: UK and New Zealand deals in force, EU deal awaiting signature, US deal still open</h3>
+  <div class="meta">Theme: diplomacy · trade (the economics is in Theme 03)</div>
+  <ul>
+    <li><b>United Kingdom:</b> the trade agreement (CETA) came <b>into force on 15 Jul 2026</b>, with a pact that exempts Indian professionals on temporary UK postings from double social-security contributions for up to five years.</li>
+    <li><b>European Union:</b> talks begun in 2007 were <b>concluded on 27 Jan 2026</b>. The EU will drop tariffs on <b>99.5%</b> of items India exports to it. Signing is expected in Brussels in mid-December, then approvals on both sides; entry into force is expected around mid-2027.</li>
+    <li><b>United States:</b> a February framework cut the US tariff on Indian goods to 18%, but on <b>20 Feb</b> the US Supreme Court struck down the emergency-powers tariffs it rested on, so talks restarted.</li>
+    <li><b>New Zealand:</b> signed 27 Apr, <b>in force since 20 Oct 2026</b>. All Indian exports enter duty-free, and New Zealand will help bring <b>$20 billion</b> of investment into India.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters:</span> these deals decide market access for exporters, many of them bank borrowers, and ease work abroad for Indian professionals.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li>UK and New Zealand = <b>in force</b>. EU = <b>concluded, not yet signed</b>. US = <b>not yet signed</b>.</li>
+      <li>US tariff figures keep changing. For the latest (8 Dec), see the catch-up card linked below and Theme 03.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“How will these trade agreements help India, and what are the risks?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <ul>
+        <li>Gains: market access (99.5% of items duty-free in the EU), easier postings (UK), investment (New Zealand).</li>
+        <li>Risks: import competition for some MSMEs; EU standards and its carbon border tax.</li>
+        <li>For banks: more export credit, and helping MSMEs meet standards and rules of origin.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="view"><span class="lbl">Balanced view:</span> <b>For:</b> market access, investment, jobs in labour-intensive sectors. <b>Against:</b> competition for some small firms; non-tariff barriers. <b>Sensible stance:</b> welcome the deals and help MSMEs adjust.</div>
+  <div class="more">Economics of these deals: <a href="03_rbi_and_economy.html">Master brief 03, RBI and the economy</a> · Latest on the US deal: <a href="../daily/2026-12-01_to_08_catch_up.html#r14">Catch-up 1–8 Dec</a></div>
+  <div class="terms">Hindi terms: <span>व्यापार समझौता: trade agreement</span><span>शुल्क: tariff</span><span>निर्यातक: exporter</span></div>
+  <div class="src">Sources: <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2285085&amp;lang=2&amp;reg=48">PIB, 15 Jul 2026</a> · <a href="https://www.thehindu.com/business/Economy/india-and-eu-conclude-talks-on-mother-of-all-deals-ending-negotiations-that-started-in-2007/article70556539.ece">The Hindu, 27 Jan 2026</a> · <a href="https://economictimes.indiatimes.com/news/economy/foreign-trade/india-eu-fta-likely-to-rollout-in-mid-2027-pm-modi-to-travel-to-brussels-for-official-signing-in-december-top-eu-lawmaker/articleshow/135341725.cms">Economic Times, 30 Oct 2026</a> · <a href="https://indianexpress.com/article/explained/explained-economics/india-us-trade-deal-modify-commitments-clause-10547517/">Indian Express, 23 Feb 2026</a> · <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2325235&amp;lang=1&amp;reg=48">PIB, 19 Oct 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ SECTION C ============ -->
+<section class="theme">
+<h2 class="sec">C. Conflicts and global politics</h2>
+<p class="secnote">Facts first and no sides. Link the West Asia war to energy, inflation and banks.</p>
+
+<article class="item p3" id="ni8" data-p="3" data-attn="1" data-her="0">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">28 Feb – 2 Dec 2026</span></div>
+  <h3>The West Asia war flares again in September: what happened, and what it means for India</h3>
+  <div class="meta">Theme: global conflicts (facts only)</div>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>28 Feb 2026:</b> the US and Israel launched strikes on Iran, and Supreme Leader <b>Ali Khamenei</b> was killed. The conflict effectively closed the <b>Strait of Hormuz</b>, which carried about a fifth of the world’s oil and LNG before the war.</li>
+    <li><b>June–July:</b> a June truce broke down. On <b>14 Jul</b> the US reimposed a naval blockade of Iranian ports and resumed strikes.</li>
+    <li><b>September flare-up:</b> a new round of US–Iran fighting, including US strikes on Iranian oil tankers. Brent crude crossed <b>$100 a barrel</b> on 9 Sept, up over 25% since early August.</li>
+    <li><b>India’s response:</b> the Navy’s <b>Operation Urja Suraksha</b>, launched in March, escorts India-bound oil and gas tankers. On <b>2 Dec</b> the Navy chief said <b>20 warships</b> were deployed in the western Arabian Sea, and <b>33 vessels</b> carrying cargo worth over ₹16,000 crore had been helped safely through Hormuz.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> India imports more than <b>88%</b> of its crude oil, and more than half of its crude imports pass through Hormuz. Every $1 rise in the oil price adds up to <b>$2 billion</b> a year to the import bill. That feeds inflation, interest rates and the rupee, and raises costs for exporters and importers who borrow from banks.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li>A sensitive topic: describe events and don’t blame any country.</li>
+      <li>The truces <b>did not hold</b>, and the conflict was unresolved in early December. Don’t say the war is over.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“How does the West Asia conflict affect India and its banks?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Energy: over 88% import dependence; more than half of crude imports come through Hormuz; oil crossed $100 in September.</li>
+        <li>Economy: costlier oil raises inflation and the import bill, and so interest rates and loan costs.</li>
+        <li>Business: higher freight and insurance costs squeeze MSME working capital.</li>
+        <li>India’s approach: Operation Urja Suraksha at sea; restraint, dialogue and diplomacy, as in the BRICS declaration.</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “The war that began on 28 February has paused and flared up again, most recently in September, when oil crossed 100 dollars. India imports over 88% of its crude, and more than half of it comes through the Strait of Hormuz, so the big hits are fuel prices, inflation and freight costs for exporters, and that shows up in banks’ loan books. India has called for restraint and dialogue, and the Navy’s Operation Urja Suraksha has helped 33 ships through Hormuz.”</p>
+    </div>
+  </details>
+  <div class="more">Oil, inflation and the rupee: <a href="03_rbi_and_economy.html">Master brief 03, RBI and the economy</a></div>
+  <div class="terms">Hindi terms: <span>युद्धविराम: ceasefire</span><span>जलडमरूमध्य: strait</span><span>ऊर्जा सुरक्षा: energy security</span><span>नौसैनिक नाकेबंदी: naval blockade</span></div>
+  <div class="src">Sources: <a href="https://www.reuters.com/business/aerospace-defense/israel-us-launch-strikes-iran-2026-02-28/">Reuters, 28 Feb 2026</a> · <a href="https://www.reuters.com/world/middle-east/iran-says-it-struck-us-air-base-jordan-us-military-ends-five-hours-attacks-2026-07-14/">Reuters, 14 Jul 2026</a> · <a href="https://indianexpress.com/article/explained/explained-economics/brent-beyond-100-why-oil-prices-have-surged-worry-for-india-10872027/">Indian Express, 10 Sept 2026</a> · <a href="https://energy.economictimes.indiatimes.com/news/oil-and-gas/hormuz-disruption-cuts-indias-crude-supplies-by-20-lng-by-16-sp-global/134592319">ETEnergyWorld (Economic Times), 30 Sept 2026</a> · <a href="https://www.tribuneindia.com/news/world/20-indian-warships-deployed-in-western-arabian-sea-amid-conflict-navy-chief-admiral-swaminathan/">The Tribune, 2 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="ni9" data-p="2" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge tag">3 Nov 2026</span></div>
+  <h3>US mid-term elections: Democrats win both Houses of Congress. What changes for India?</h3>
+  <div class="meta">Theme: global politics (facts only)</div>
+  <ul>
+    <li>On <b>3 Nov 2026</b> the Democrats won the <b>Senate</b> (56–44, counting two independents who vote with them; a gain of nine seats) and the <b>House of Representatives</b> (258 to 173 in Reuters’ count on 5 Nov). The new Congress meets in January 2027; President Trump remains in office.</li>
+    <li><b>Trade:</b> analysts expect little change. Tariffs now rest on presidential powers such as Section 301, after the US Supreme Court struck down the emergency tariffs in February, and the India–US interim deal would be an executive agreement.</li>
+    <li><b>Visas and students:</b> Indians get an estimated <b>71%</b> of approved H-1B visas. A federal judge ruled in June 2026 that the $100,000 H-1B fee (Sept 2025) needed Congress’s approval; the government is appealing. India sent <b>3,63,019</b> students to the US in 2024-25, more than any other country.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters:</span> US tariffs and visa rules affect exporters, IT firms and families who send remittances or pay overseas fees, all bank customers.</div>
+  <div class="note"><span class="lbl">Note:</span> Congress may push back on visa fees and erratic tariffs, but immigration has support from both parties, so expect limited gains.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Will the US mid-term result help India?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <ul>
+        <li>Some help: closer scrutiny of tariffs and of large new visa fees.</li>
+        <li>Limits: the President keeps his tariff powers, and the trade deal does not need Congress.</li>
+        <li>India’s best course: a balanced deal with the US, while diversifying markets through the UK, EU and New Zealand deals.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="terms">Hindi terms: <span>मध्यावधि चुनाव: mid-term election</span><span>प्रतिनिधि सभा: House of Representatives</span><span>सीनेट: Senate</span></div>
+  <div class="src">Sources: <a href="https://www.reuters.com/graphics/US-ELECTIONS/GRAPHICS-BLOG/akpelkldzvr/">Reuters, 5 Nov 2026</a> · <a href="https://www.hindustantimes.com/world-news/what-india-will-watch-for-immigration-tariffs-in-focus-after-us-midterm-results-101793818812443.html">Hindustan Times, 4 Nov 2026</a> · <a href="https://indianexpress.com/article/explained/explained-economics/us-midterm-results-2026-democrats-trump-india-us-trade-policy-10950562/">Indian Express, 4 Nov 2026</a> · <a href="https://www.business-standard.com/opinion/editorial/democrat-control-of-congress-may-bring-limited-gains-for-india-us-ties-126110901384_1.html">Business Standard (editorial), 9 Nov 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p1" id="ni10" data-p="1" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p1">★ GOOD TO KNOW</span><span class="badge tag">Straw poll 30 Nov 2026</span></div>
+  <h3>The next UN Secretary-General: not yet chosen; Costa Rica’s Rebeca Grynspan leads the straw polls</h3>
+  <div class="meta">Theme: international organisations</div>
+  <ul>
+    <li><b>António Guterres</b>’s second term ends on <b>31 Dec 2026</b>. His successor, the 10th Secretary-General, takes office on 1 Jan 2027.</li>
+    <li>The Security Council recommends one name (at least 9 of 15 votes and no veto from a permanent member), and the General Assembly appoints (Article 97 of the UN Charter).</li>
+    <li>As of 9 Dec there was no recommendation. In the 10th straw poll (30 Nov), <b>Rebeca Grynspan</b> (Costa Rica; head of UNCTAD) led with 11 “encourage” votes, but two permanent members still discouraged her. Others include Rafael Grossi (Argentina) and Carolyn Rodrigues Birkett (Guyana). The next poll was set for 11 Dec.</li>
+    <li>By custom the post rotates between regions, and Latin America is seen as next. Grynspan would be the <b>first woman</b> to lead the UN.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters:</span> the UN chief shapes responses to wars and development finance. India wants UN reform, including a permanent Security Council seat. A first woman Secretary-General would be a milestone for gender equality.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Should the next UN Secretary-General be a woman?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <ul>
+        <li>The UN has never had a woman Secretary-General, and several strong women are in the race.</li>
+        <li>Merit and backing from all five permanent members still decide it.</li>
+        <li>For India, the priority is a reformed Security Council that represents the Global South.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="terms">Hindi terms: <span>महासचिव: Secretary-General</span><span>सुरक्षा परिषद: Security Council</span><span>महासभा: General Assembly</span></div>
+  <div class="src">Sources: <a href="https://www.un.org/pga/81/sg-selection/">UN General Assembly, selection page (as at 2 Dec 2026)</a> · <a href="https://www.reuters.com/3fec1b0a85a0/world/americas/costa-ricas-grynspan-extends-lead-informal-un-chief-poll-sources-say-2026-11-05/">Reuters, 5 Nov 2026</a> · <a href="https://www.securitycouncilreport.org/whatsinblue/2026/12/closed-consultations-on-the-selection-process-of-the-next-un-secretary-general.php">Security Council Report, 4 Dec 2026</a> (specialist UN-watching site; poll results are informal) · <a href="https://ebs.publicnow.com/view/41551BC01910F99E78DAA3868379F2B7C63AD1C2">MEA special briefing transcript, 8 Dec 2026</a> (UN reform)</div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ SECTION D ============ -->
+<section class="theme">
+<h2 class="sec">D. Space, sport, awards and disasters</h2>
+<p class="secnote">Quick facts, good for warm-up questions. Sport and awards include some strong achievements by women.</p>
+
+<article class="item p2" id="ni11" data-p="2" data-attn="1" data-her="0">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">12 Jan – 24 Nov 2026</span></div>
+  <h3>ISRO in 2026: a PSLV failure, NavIC restored, and Gaganyaan’s first uncrewed flight still awaited</h3>
+  <div class="meta">Theme: space and science</div>
+  <ul>
+    <li><b>Only three launches this year</b>, against 17 planned for 2026-27:
+      <ul>
+        <li><b>12 Jan:</b> PSLV-C62 with the EOS-N1 satellite <b>failed</b> after a third-stage problem, PSLV’s second failure in a row (after PSLV-C61 in May 2025).</li>
+        <li><b>4 Sept:</b> GSLV-F17 launched the EOS-05 earth-observation satellite.</li>
+        <li><b>30 Oct:</b> GSLV-F18 launched NVS-03, bringing India’s navigation system (NavIC) back online.</li>
+      </ul>
+    </li>
+    <li><b>PSLV comeback:</b> ISRO redesigned the third stage and says PSLV will fly again after one more ground test.</li>
+    <li><b>Gaganyaan:</b> the first uncrewed flight, <b>G1</b>, will carry the half-humanoid robot <b>Vyommitra</b>. It was targeted for October–December 2026. On 24 Nov ISRO chairman V. Narayanan said it is “not delayed” and in its final phase, but no date had been announced by 9 Dec. Two more uncrewed flights and the first crewed flight are targeted by 2027, and the Bharatiya Antariksh Station by 2035.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters:</span> satellite data feeds weather forecasts, crop estimates and navigation, which matter for farm lending and insurance. Gaganyaan is also a favourite national-pride question.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li>Gaganyaan G1 has <b>not flown</b> as of 9 Dec. India has not yet sent anyone to space on its own rocket.</li>
+      <li>Both PSLV failures were in the third stage, but ISRO says the causes were different.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“What is the status of Gaganyaan?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <ul>
+        <li>G1, uncrewed, carrying Vyommitra: in its final phase, with no date announced yet.</li>
+        <li>Then two more uncrewed flights and the first crewed flight, all targeted by 2027.</li>
+        <li>A national space station (BAS) is targeted by 2035.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="terms">Hindi terms: <span>मानव अंतरिक्ष उड़ान: human spaceflight</span><span>प्रक्षेपण यान: launch vehicle</span><span>उपग्रह: satellite</span></div>
+  <div class="src">Sources: <a href="https://www.isro.gov.in/LaunchMissions.html">ISRO launch missions list, Dec 2026</a> · <a href="https://indianexpress.com/article/india/isro-first-operational-sslv-launch-december-pslv-modified-third-stage-10977044/">Indian Express, 24 Nov 2026</a> · <a href="https://www.tribuneindia.com/news/business/gaganyaan-mission-not-delayed-preparations-in-final-phase-isro-chairman-v-narayanan/">The Tribune, 24 Nov 2026</a> · <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294771&amp;lang=1&amp;reg=22">PIB, 5 Aug 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="ni12" data-p="2" data-attn="0" data-her="1">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge her">LIKELY FOR HER</span><span class="badge tag">2 Nov 2025 – 4 Oct 2026</span></div>
+  <h3>Sport: the T20 World Cup retained, a first women’s World Cup, and fourth place at both the Commonwealth and Asian Games</h3>
+  <div class="meta">Theme: sport</div>
+  <ul>
+    <li><b>Men’s T20 World Cup, final 8 Mar 2026:</b> India beat New Zealand by <b>96 runs</b> in Ahmedabad and retained the title: its third T20 World Cup and fifth World Cup overall. Captain: <b>Suryakumar Yadav</b>. Player of the Tournament: Sanju Samson.</li>
+    <li><b>Women’s ODI World Cup, 2 Nov 2025:</b> India won its <b>first-ever</b> title, beating South Africa by 52 runs in Navi Mumbai, under captain <b>Harmanpreet Kaur</b>.</li>
+    <li><b>Commonwealth Games, Glasgow (Jul–Aug 2026):</b> India <b>4th</b>, with <b>39 medals</b> (13 gold, 17 silver, 9 bronze); boxing gave 7 golds.</li>
+    <li><b>Asian Games, Aichi-Nagoya (Japan), ended 4 Oct:</b> India <b>4th</b>, with <b>85 medals</b> (21 gold, 27 silver, 37 bronze), its second-best ever after 106 at Hangzhou in 2023. Golds in men’s and women’s cricket, kabaddi and hockey; the <b>women’s hockey team</b> ended a <b>44-year</b> wait for gold. Lovlina Borgohain won boxing gold, and archer Kumkum Mohod, 17, became the first Indian woman to win individual recurve gold.</li>
+    <li><b>FIFA World Cup (USA, Canada, Mexico):</b> Spain beat Argentina 1–0 after extra time in the final on 19 Jul, at the first 48-team World Cup.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters:</span> sports questions are common ice-breakers, and this year’s wins by women athletes lead naturally into gender diversity at work.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Which sporting achievement this year made you proud, and why?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <ul>
+        <li>The women’s hockey gold after 44 years, and India’s first women’s ODI World Cup.</li>
+        <li>Back-to-back T20 World Cup titles.</li>
+        <li>The HR lesson: teamwork, bench strength, and investing in women’s talent over many years.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="terms">Hindi terms: <span>पदक तालिका: medal tally</span><span>स्वर्ण पदक: gold medal</span><span>विश्व कप: World Cup</span></div>
+  <div class="src">Sources: <a href="https://www.thehindu.com/sport/cricket/t20-world-cup-final-a-red-letter-day-for-suryakumars-men-in-blue/article70720002.ece">The Hindu, 8 Mar 2026</a> · <a href="https://www.reuters.com/sports/cricket/india-beat-south-africa-by-52-runs-lift-maiden-womens-world-cup-title-2025-11-02/">Reuters, 2 Nov 2025</a> · <a href="https://indianexpress.com/article/sports/commonwealth-games-india-medal-tally-live-gold-silver-bronze-cwg-10813382/">Indian Express, 3 Aug 2026</a> · <a href="https://timesofindia.indiatimes.com/sports/asian-games-2026/asian-games-2026-pm-modi-congratulates-team-india-hails-determination-passion-and-remarkable-sporting-spirit/articleshow/134677719.cms">Times of India, 4 Oct 2026</a> · <a href="https://inside.fifa.com/organisation/news/spain-crowned-world-cup-2026-champions-new-york-new-jersey">FIFA, 19 Jul 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p1" id="ni13" data-p="1" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p1">★ GOOD TO KNOW</span><span class="badge tag">25 Jan – 12 Oct 2026</span></div>
+  <h3>Awards: the 2026 Nobel Prizes, the Padma Awards, and no new Bharat Ratna</h3>
+  <div class="meta">Theme: awards</div>
+  <ul>
+    <li><b>Nobel Prizes 2026</b> (announced in October):
+      <ul>
+        <li><b>Economics:</b> Robert E. Hall and Michael Woodford, “for microeconomic foundations of macroeconomic stabilisation”: models that central banks and governments use to respond to shocks such as energy crises.</li>
+        <li><b>Peace:</b> Navanethem “Navi” Pillay, a South African jurist of Indian Tamil origin and former UN human rights chief, “for her efforts to promote peace and international law”.</li>
+        <li>Physics: Francis Halzen. Chemistry: Henri B. Kagan and Kenso Soai. Medicine: Karl Deisseroth, Peter Hegemann and Georg Nagel. Literature: Anne Carson (Canada).</li>
+      </ul>
+    </li>
+    <li><b>Padma Awards 2026</b> (25 Jan): 131 awards (5 Padma Vibhushan, 13 Padma Bhushan, 113 Padma Shri), 19 to women. Banker <b>Uday Kotak</b> got the Padma Bhushan; cricketers <b>Harmanpreet Kaur</b> (Punjab) and Rohit Sharma the Padma Shri.</li>
+    <li><b>Bharat Ratna:</b> none announced in 2025 or 2026, as of 9 Dec. The latest are the five of 2024: Karpoori Thakur, L.K. Advani, Chaudhary Charan Singh, P.V. Narasimha Rao and M.S. Swaminathan.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters:</span> the economics prize is about how central banks steer the economy, directly relevant to RBI’s rate decisions this year. A banker’s Padma Bhushan and a Punjab captain’s Padma Shri are easy talking points.</div>
+  <div class="note"><span class="lbl">Note:</span> don’t describe anyone as a 2025 or 2026 Bharat Ratna recipient.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“This year’s economics Nobel went to Hall and Woodford. What was it for?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <ul>
+        <li>Models of the economy built on how households and firms behave, including how they look ahead.</li>
+        <li>When central banks communicate their plans, they shape people’s expectations and so move the economy.</li>
+        <li>Link it to RBI: inflation targeting, and how the MPC explains its decisions.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="terms">Hindi terms: <span>नोबेल पुरस्कार: Nobel Prize</span><span>पद्म पुरस्कार: Padma Awards</span><span>भारत रत्न: Bharat Ratna</span></div>
+  <div class="src">Sources: <a href="https://www.nobelprize.org/all-nobel-prizes-2026/">NobelPrize.org, all 2026 prizes, Oct 2026</a> · <a href="https://www.nobelprize.org/prizes/economic-sciences/2026/press-release/">NobelPrize.org, economics press release, 12 Oct 2026</a> · <a href="https://www.thehindu.com/news/international/navi-pillay-dedicates-nobel-prize-to-survivors-of-international-crimes/article71565315.ece">The Hindu, 9 Oct 2026</a> · <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2218547&amp;lang=1&amp;reg=3">PIB, 25 Jan 2026</a> · <a href="https://awards.gov.in/Awardee">MHA awards portal, Bharat Ratna list, Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p1" id="ni14" data-p="1" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p1">★ GOOD TO KNOW</span><span class="badge tag">28 Jan – 4 Nov 2026</span></div>
+  <h3>Disasters in 2026: extreme weather almost every day, and RBI’s new relief rules for affected borrowers</h3>
+  <div class="meta">Theme: disasters and climate risk</div>
+  <ul>
+    <li><b>Extreme weather:</b> a Centre for Science and Environment–Down To Earth report (4 Nov) found extreme weather somewhere in India on <b>251 of 273 days</b> (92%) from January to September 2026. It killed <b>3,220</b> people, hit 4.25 million hectares of crops and destroyed 1,28,334 houses; Uttar Pradesh had the most deaths (811).</li>
+    <li><b>A major accident:</b> Maharashtra’s Deputy Chief Minister <b>Ajit Pawar</b> and four others died when their chartered plane crashed while landing at Baramati on <b>28 Jan 2026</b>.</li>
+    <li><b>RBI’s calamity-relief rules</b> (issued 29 Apr, in force from <b>1 Jul 2026</b>): after a government declares a calamity, the State Level Bankers’ Committee or district committee meets within 15 days. Banks can reschedule loans, give a moratorium, convert accrued interest into a loan or give fresh finance to borrowers not more than 30 days in default. Relief must be invoked within <b>45 days</b> and put in place within <b>135 days</b>.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters:</span> disasters hit farm and MSME loans first, and the new rules spell out exactly what branches must do.</div>
+  <div class="note"><span class="lbl">Note:</span> the CSE figures combine official data with media reports, so treat them as estimates.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Floods hit a district in your zone. What will the bank do?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <ul>
+        <li>After the government’s declaration, the SLBC or district committee meets within 15 days and decides on relief.</li>
+        <li>Offer eligible borrowers rescheduling, a moratorium or fresh working capital, within the 45- and 135-day limits.</li>
+        <li>On the HR side: staff safety, extra staff for affected branches, and counselling.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="terms">Hindi terms: <span>प्राकृतिक आपदा: natural calamity</span><span>ऋण पुनर्निर्धारण: loan rescheduling</span><span>अधिस्थगन: moratorium</span></div>
+  <div class="src">Sources: <a href="https://www.cseindia.org/cse-and-down-to-earth-s-climate-india-2026-report-on-extreme-weather-events-released-13326">CSE press release, 4 Nov 2026</a> (think-tank report) · <a href="https://ecopreneur.timesofindia.com/stories/green-business/the-business-cost-of-extreme-weather-why-indias-supply-chains-need-a-climate-risk-rethink/articleshow/135625145.cms">Times of India, 8 Nov 2026</a> · <a href="https://www.thehindu.com/news/national/maharashtra/maharashtra-dy-cm-ajit-pawars-aircraft-crashes-in-baramati/article70559338.ece">The Hindu, 28 Jan 2026</a> · <a href="https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13408&amp;Mode=0">RBI notification, 29 Apr 2026</a> · <a href="https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62651">RBI press release, 29 Apr 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ RECAP + SELF-TEST ============ -->
+<div class="box recap" id="recap">
+  <h2>If you remember only 10 lines</h2>
+  <ol>
+    <li><b>132nd Amendment:</b> passed on 1 Dec (363–166) and 3 Dec (177–65). Up to 850 Lok Sabha seats, 50% more for every state, shares frozen to 2051, 33% for women after delimitation. Needs 14 states; 9 by 9 Dec. April’s 131st Bill failed (298–230).</li>
+    <li><b>New Chief Ministers:</b> West Bengal, Suvendu Adhikari (BJP’s first); Tamil Nadu, C. Joseph Vijay (TVK); Kerala (now Keralam), V.D. Satheesan; Assam, Himanta Biswa Sarma (second term); Puducherry, N. Rangasamy (fifth term).</li>
+    <li><b>Supreme Court:</b> first passive euthanasia (Harish Rana, 11 Mar); menstrual health part of Article 21 (30 Jan); SIR upheld (27 May); split verdict on Section 17A (13 Jan).</li>
+    <li><b>PM’s tour, 10–17 Dec:</b> Czech Republic, Canada, the US (G20 in Miami, 14–15 Dec; the UK presides in 2027) and Belgium, where India hopes to sign the EU deal.</li>
+    <li><b>BRICS:</b> India’s fourth chairship; the theme spells BRICS; New Delhi summit on 12–13 Sept with Xi and Putin; China chairs in 2027.</li>
+    <li><b>Other summits:</b> AI Impact Summit in Delhi (Feb), SCO in Bishkek (Aug–Sept), Quad in Manila (17 Nov), COP31 in Antalya (no main deal).</li>
+    <li><b>Trade deals:</b> UK in force 15 Jul; New Zealand in force 20 Oct; EU concluded 27 Jan, signing expected mid-December; US deal not yet signed.</li>
+    <li><b>West Asia:</b> war since 28 Feb; flared again in September (oil above $100). Operation Urja Suraksha: 20 warships, 33 ships helped through Hormuz.</li>
+    <li><b>US and UN:</b> Democrats won both Houses on 3 Nov (Senate 56–44). No new UN Secretary-General yet; Rebeca Grynspan leads.</li>
+    <li><b>Space, sport, awards:</b> Gaganyaan G1 not flown yet; India won the T20 World Cup (8 Mar) and was 4th at the CWG (39 medals) and the Asian Games (85). Nobel: Hall and Woodford (economics), Navi Pillay (peace).</li>
+  </ol>
+</div>
+
+<div class="box selftest" id="selftest">
+  <h2>Self-test: answer aloud, then tap to check</h2>
+  <details><summary>1. Which amendment Bill failed in April 2026, and what was the vote?</summary><div class="a">The Constitution (131st Amendment) Bill: 298 for and 230 against on 17 Apr, short of the 352 needed.</div></details>
+  <details><summary>2. Name four changes the 132nd Amendment makes.</summary><div class="a">Up to 850 Lok Sabha seats; 50% more seats for every state and UT; seat shares frozen until 2051; 33% reservation for women after the first delimitation. It also raises the cap on assembly size from 500 to 650.</div></details>
+  <details><summary>3. How many states must ratify it, and how many had by 9 Dec?</summary><div class="a">At least 14 of 28. Nine had ratified by 9 Dec.</div></details>
+  <details><summary>4. Who are the new Chief Ministers of West Bengal, Tamil Nadu and Kerala?</summary><div class="a">Suvendu Adhikari (BJP), C. Joseph Vijay (TVK) and V.D. Satheesan (Congress-led UDF).</div></details>
+  <details><summary>5. What is Kerala’s official name now, and since when?</summary><div class="a">Keralam, from 25 Aug 2026.</div></details>
+  <details><summary>6. What did the Supreme Court decide in the Harish Rana case?</summary><div class="a">On 11 Mar 2026 it allowed passive euthanasia for the first time: life support, including tube feeding, could be withdrawn for a man in a vegetative state for 13 years.</div></details>
+  <details><summary>7. Where and when is the G20 summit, and who holds the presidency next?</summary><div class="a">Miami, 14–15 Dec 2026 (the 21st summit). The UK takes over in 2027.</div></details>
+  <details><summary>8. What was the theme of India’s BRICS chairship?</summary><div class="a">“Building for Resilience, Innovation, Cooperation and Sustainability”, which spells BRICS. The summit was held in New Delhi on 12–13 Sept.</div></details>
+  <details><summary>9. What is the status of the India–UK and India–EU trade deals?</summary><div class="a">UK: in force since 15 Jul 2026. EU: concluded on 27 Jan 2026; signing expected in Brussels in mid-December, with entry into force around mid-2027.</div></details>
+  <details><summary>10. What is Operation Urja Suraksha?</summary><div class="a">The Navy’s operation, launched in March 2026, to escort India-bound oil and gas tankers through the Strait of Hormuz. As of 2 Dec it involved 20 warships, and 33 vessels had been helped through.</div></details>
+  <details><summary>11. Who won the US mid-term elections?</summary><div class="a">The Democrats won both Houses of Congress on 3 Nov 2026. The Senate is 56–44.</div></details>
+  <details><summary>12. Has Gaganyaan flown?</summary><div class="a">Not as of 9 Dec. The first uncrewed flight (G1, carrying Vyommitra) is in its final phase. The first crewed flight is targeted by 2027.</div></details>
+  <details><summary>13. How did India do at the 2026 Asian Games?</summary><div class="a">4th, with 85 medals (21 gold), its second-best ever. The women’s hockey team won gold after 44 years.</div></details>
+  <details><summary>14. Who won the 2026 economics Nobel, and for what?</summary><div class="a">Robert E. Hall and Michael Woodford, “for microeconomic foundations of macroeconomic stabilisation”.</div></details>
+  <details><summary>15. Who leads the race for UN Secretary-General?</summary><div class="a">Rebeca Grynspan of Costa Rica, but no one had been recommended as of 9 Dec. Guterres’s term ends on 31 Dec 2026.</div></details>
+</div>
+
+<p class="sub">Every item was checked against official sources (PIB, MEA, RBI, ISRO, the Supreme Court, the UN, Prasar Bharati’s All India Radio) or major newspapers and agencies (The Hindu, Indian Express, Hindustan Times, Business Standard, Mint, The Tribune, Times of India, Economic Times, Reuters). Sources outside that list (LiveLaw, PRS, Security Council Report, CSE, AP, FIFA, NobelPrize.org) are named in each card’s source line. Anything that couldn’t be confirmed was left out.</p>
+
+</div>
+
+<script>
+(function(){
+  var key='ca:'+(document.body.getAttribute('data-page')||location.pathname);
+  var items=[].slice.call(document.querySelectorAll('.item'));
+  var btns=[].slice.call(document.querySelectorAll('[data-filter]'));
+  function apply(f){
+    var shown=0;
+    items.forEach(function(it){
+      var p=+it.getAttribute('data-p'),a=it.getAttribute('data-attn')==='1',h=it.getAttribute('data-her')==='1';
+      var ok=f==='all'||(f==='p3'&&p===3)||(f==='p23'&&p>=2)||(f==='attn'&&a)||(f==='her'&&h);
+      it.classList.toggle('hidden',!ok); if(ok)shown++;
+    });
+    [].forEach.call(document.querySelectorAll('section.theme'),function(s){
+      s.classList.toggle('hidden',s.querySelectorAll('.item:not(.hidden)').length===0);
+    });
+    btns.forEach(function(b){b.classList.toggle('on',b.getAttribute('data-filter')===f);});
+    document.getElementById('shown').textContent='Showing '+shown+' of '+items.length;
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.getAttribute('data-filter'));});});
+  document.getElementById('openAll').addEventListener('click',function(){[].forEach.call(document.querySelectorAll('details'),function(d){d.open=true;});});
+  document.getElementById('closeAll').addEventListener('click',function(){[].forEach.call(document.querySelectorAll('details'),function(d){d.open=false;});});
+  var prev=[];
+  window.addEventListener('beforeprint',function(){prev=[].map.call(document.querySelectorAll('details'),function(d){return d.open;});[].forEach.call(document.querySelectorAll('details'),function(d){d.open=true;});});
+  window.addEventListener('afterprint',function(){[].forEach.call(document.querySelectorAll('details'),function(d,i){d.open=!!prev[i];});});
+  var state={};try{state=JSON.parse(localStorage.getItem(key)||'{}');}catch(e){}
+  var boxes=[].slice.call(document.querySelectorAll('.done input'));
+  function upd(){var n=boxes.filter(function(b){return b.checked;}).length;document.getElementById('progress').textContent='Revised '+n+' of '+boxes.length;}
+  boxes.forEach(function(b){
+    var id=b.closest('.item').id; b.checked=!!state[id];
+    b.addEventListener('change',function(){state[id]=b.checked;try{localStorage.setItem(key,JSON.stringify(state));}catch(e){} upd();});
+  });
+  upd(); apply('all');
+})();
+</script>
+</body>
+</html>

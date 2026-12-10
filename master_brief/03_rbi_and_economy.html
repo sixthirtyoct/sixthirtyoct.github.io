@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>03 · RBI and the Economy — Current Affairs Master Brief</title>
+<style>
+:root{
+  --ink:#1d2433;--muted:#5b6475;--line:#d9dee7;--panel:#f6f7fb;--bg:#fff;
+  --p3:#c0262d;--p3soft:#fff4f3;--p3edge:#f3b4b0;
+  --p2:#b45309;--p2soft:#fff8eb;--p2edge:#f3d19a;
+  --p1:#64748b;--p1soft:#f8fafc;--p1edge:#d5dbe3;
+  --attn:#6d28d9;--attnsoft:#f6f1ff;--attnedge:#d9c9fb;
+  --her:#0f766e;--hersoft:#ecfbf7;--heredge:#a6e1d4;
+  --why:#1d4ed8;--whysoft:#eef4ff;
+  --view:#15803d;--viewsoft:#effaf2;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Nirmala UI","Mangal","Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:940px;margin:0 auto;padding:18px 18px 90px}
+a{color:var(--why)}
+header.page{border-bottom:3px solid var(--ink);padding-bottom:12px;margin-bottom:10px}
+.kicker{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+h1{font-size:30px;line-height:1.2;margin:6px 0 8px}
+.sub{color:var(--muted);font-size:14px}
+.sub b{color:var(--ink)}
+.series{font-size:13px;color:var(--muted);margin-top:10px;line-height:1.9}
+.series .here{background:var(--ink);color:#fff;border-radius:6px;padding:1px 7px}
+.series .soon{border:1px dashed var(--line);border-radius:6px;padding:1px 7px}
+.box{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:14px 0;background:var(--panel)}
+.box h2{border:0;margin:0 0 6px;padding:0;font-size:17px}
+.box ol,.box ul{margin:4px 0 0 20px;padding:0}
+.box li{margin:2px 0}
+.legend{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:center;font-size:14.5px}
+.badge{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.03em;padding:2px 9px;border-radius:999px;border:1px solid transparent;vertical-align:middle;white-space:nowrap;line-height:1.6}
+.badge.p3{background:var(--p3);color:#fff}
+.badge.p2{background:var(--p2soft);color:var(--p2);border-color:var(--p2edge)}
+.badge.p1{background:#f1f5f9;color:var(--p1);border-color:var(--p1edge)}
+.badge.attn{background:var(--attnsoft);color:var(--attn);border-color:var(--attnedge)}
+.badge.her{background:var(--hersoft);color:var(--her);border-color:var(--heredge)}
+.badge.tag{background:#fff;color:var(--muted);border-color:var(--line);font-weight:700}
+.toplist{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.toplist .col{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.toplist .col.red{border-color:var(--p3edge);background:var(--p3soft)}
+.toplist .col.purple{border-color:var(--attnedge);background:var(--attnsoft)}
+.toplist h3{margin:0 0 4px;font-size:15px}
+.toplist a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--muted)}
+.toolbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.97);backdrop-filter:blur(4px);border-bottom:1px solid var(--line);padding:8px 0;margin:10px 0 4px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.toolbar .lab{font-size:12.5px;color:var(--muted);font-weight:700;margin-right:2px}
+.toolbar button{font:inherit;font-size:13px;padding:5px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.toolbar button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.toolbar .sep{width:1px;height:22px;background:var(--line);margin:0 4px}
+.toolbar .count{margin-left:auto;font-size:13px;color:var(--muted)}
+h2.sec{font-size:21px;margin:30px 0 4px;padding-top:12px;border-top:2px solid var(--line)}
+.secnote{color:var(--muted);font-size:14px;margin:0 0 8px}
+.item{border:1px solid var(--line);border-left:7px solid var(--p1edge);border-radius:12px;padding:12px 16px 10px;margin:16px 0;background:#fff;break-inside:avoid}
+.item.p3{border-left-color:var(--p3);background:var(--p3soft);border-color:var(--p3edge)}
+.item.p2{border-left-color:var(--p2)}
+.item .badges{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.item h3{font-size:19px;line-height:1.35;margin:8px 0 2px}
+.meta{font-size:13px;color:var(--muted);margin-bottom:6px}
+.lbl{font-weight:800}
+.item ul{margin:4px 0 6px 20px;padding:0}
+.item li{margin:3px 0}
+.why,.watch,.view{padding:8px 12px;border-radius:8px;margin:9px 0}
+.why{background:var(--whysoft);border-left:4px solid var(--why)}
+.note{padding:8px 12px;border-radius:8px;margin:9px 0;background:#f8fafc;border-left:4px solid #94a3b8}
+.watch{background:var(--attnsoft);border-left:4px solid var(--attn)}
+.view{background:var(--viewsoft);border-left:4px solid var(--view)}
+.watch ul,.view ul,.why ul{margin:2px 0 0 18px}
+details.qa{border:1.5px dashed #94a3b8;border-radius:10px;margin:10px 0;background:#fff}
+details.qa>summary{cursor:pointer;list-style:none;padding:9px 12px;font-weight:700}
+details.qa>summary::-webkit-details-marker{display:none}
+details.qa>summary .ql{display:inline-block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:#334155;border-radius:5px;padding:1px 6px;margin-right:6px;vertical-align:2px}
+details.qa>summary .hint{font-weight:500;font-size:12.5px;color:var(--muted);margin-left:6px;white-space:nowrap}
+details.qa[open]>summary .hint{display:none}
+details.qa>summary::after{content:"▸";float:right;color:var(--muted)}
+details.qa[open]>summary::after{content:"▾"}
+.ans{padding:2px 14px 10px;border-top:1px solid var(--line)}
+.say{background:#fffdf3;border:1px solid #f1e3a6;border-radius:8px;padding:8px 10px;margin:8px 0 2px;font-style:italic}
+.say .lbl{font-style:normal}
+.terms{font-size:14px;color:#334155;margin-top:8px}
+.terms span{display:inline-block;background:#f1f5f9;border-radius:6px;padding:0 6px;margin:2px 4px 2px 0}
+.src{font-size:12.5px;color:var(--muted);margin-top:8px;word-break:break-word}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:6px}
+.done{display:inline-flex;gap:6px;align-items:center;font-size:13px;color:var(--muted);cursor:pointer;user-select:none}
+.done input{width:17px;height:17px}
+.totop{font-size:12.5px;color:var(--muted);text-decoration:none}
+.selftest details{border:1px solid var(--line);border-radius:8px;background:#fff;margin:7px 0}
+.selftest summary{cursor:pointer;padding:8px 12px;font-weight:600}
+.selftest .a{padding:0 12px 10px;color:#1f2937}
+.recap ol{margin:6px 0 0 22px}
+.recap li{margin:4px 0}
+.hidden{display:none!important}
+@media (max-width:680px){
+  body{font-size:15.5px}
+  h1{font-size:24px}
+  .item h3{font-size:17px}
+  .toplist{grid-template-columns:1fr}
+  .toolbar .count{width:100%;margin-left:0}
+}
+@media print{
+  .toolbar,.done,.totop{display:none!important}
+  .item{break-inside:avoid}
+  details.qa>summary .hint{display:none}
+  a{color:inherit;text-decoration:none}
+}
+.more{padding:8px 12px;border-radius:8px;margin:9px 0;background:#f8fafc;border:1px dashed var(--line);font-size:14px}
+.note ul{margin:2px 0 0 18px}
+</style>
+</head>
+<body data-page="ca-master-03">
+<div class="wrap">
+
+<header class="page" id="top">
+  <div class="kicker">Current affairs · Master brief · Theme 03 of 06</div>
+  <h1>RBI and the Economy</h1>
+  <div class="sub"><b>Covers</b> January to 9 December 2026, weighted towards October–December, with 2025 background where it explains today · <b>Last updated</b> 10 December 2026 · <b>Reading time</b> about 25 minutes, plus 10 minutes of self-test</div>
+  <div class="sub">People (the Governor and MPC members) and the current-numbers card are in Theme 00. Bank-specific news (results, the IDBI sale, Bank of Baroda and Bank of Maharashtra) is in Theme 02, and Budget announcements are in Theme 04. This page explains the economy in plain words and always links it back to banks.</div>
+  <div class="series">Master brief:
+    <a href="00_people_and_numbers.html">00 People &amp; numbers</a>
+    <a href="01_hr_labour_employment.html">01 HR, labour &amp; employment</a>
+    <a href="02_banking_and_psbs.html">02 Banking &amp; PSBs</a>
+    <span class="here">03 RBI &amp; economy</span>
+    <a href="04_government_schemes_policy.html">04 Government schemes &amp; policy</a>
+    <a href="05_punjab_and_patiala.html">05 Punjab &amp; Patiala</a>
+    <a href="06_national_international.html">06 National &amp; international</a>
+    <a href="07_timeline_and_mixed_quiz.html">07 Timeline &amp; mixed quiz</a>
+    · <a href="../index.html">Current affairs home</a>
+  </div>
+</header>
+
+<div class="box">
+  <h2>How to use this page</h2>
+  <ol>
+    <li><b>First pass (about 10 minutes):</b> tap <b>★★★ Most likely</b> in the bar below, read only the red cards, and say each answer out loud.</li>
+    <li><b>Second pass:</b> read the ★★ cards. Read the ★ card only if you have time.</li>
+    <li>Try each <b>Likely question</b> yourself <em>before</em> you open the answer. Always finish an economics answer with what it means for a bank: that is what a panel of bankers listens for.</li>
+    <li>Tick <b>Revised</b> once you can explain a card without looking. Do the self-test at the bottom again two days later.</li>
+  </ol>
+</div>
+
+<div class="box">
+  <h2>What the markers mean</h2>
+  <div class="legend">
+    <span class="badge p3">★★★ MOST LIKELY</span><span>Highest chance of being asked. Know it cold and practise the answer aloud.</span>
+    <span class="badge p2">★★ IMPORTANT</span><span>Likely to come up. Know the gist and one or two numbers.</span>
+    <span class="badge p1">★ GOOD TO KNOW</span><span>Background. Read once.</span>
+    <span class="badge attn">NEEDS ATTENTION</span><span>A trap: a number that changed recently, something easily confused, or a sensitive topic. Read the purple box.</span>
+    <span class="badge her">LIKELY FOR HER</span><span>Especially likely for her: a woman candidate from Patiala joining Bank of Baroda or Bank of Maharashtra.</span>
+  </div>
+</div>
+
+<div class="toplist">
+  <div class="col red">
+    <h3>Know these cold (★★★)</h3>
+    <ol>
+      <li><a href="#ec1">Repo 6.00%: two hikes after 125 bps of cuts</a></li>
+      <li><a href="#ec3">Loans growing faster than deposits</a></li>
+      <li><a href="#ec4">Inflation 6.1%, food almost 9%</a></li>
+      <li><a href="#ec5">GDP 7.9% on the new 2022-23 base</a></li>
+      <li><a href="#ec7">The West Asia war and oil</a></li>
+      <li><a href="#ec9">US tariffs and the trade deal</a></li>
+    </ol>
+  </div>
+  <div class="col purple">
+    <h3>Traps to avoid</h3>
+    <ul>
+      <li>Repo is <b>6.00%</b> after two <b>hikes</b>; the stance is <b>calibrated tightening</b>.</li>
+      <li>CRR is still <b>3%</b> and SLR <b>18%</b>; only the daily CRR minimum changed (to 99%).</li>
+      <li><b>6.1%</b> is October’s actual inflation; <b>5.3%</b> is RBI’s full-year forecast.</li>
+      <li>CPI’s base year is now <b>2024</b>; GDP, IIP and WPI use <b>2022-23</b>.</li>
+      <li>RBI forecasts <b>7.5%</b> growth this year; the IMF says <b>7.0%</b>.</li>
+      <li>The US deal is <b>not signed</b>; <b>17%</b> applies only with a deal.</li>
+      <li>The UK deal is <b>in force</b>; the EU deal is only <b>due to be signed on 16 Dec</b>.</li>
+      <li>The rupee’s record low (96.96) was in <b>May</b>, not October.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="toolbar" role="toolbar" aria-label="Filters">
+  <span class="lab">Show:</span>
+  <button data-filter="all" class="on">All</button>
+  <button data-filter="p3">★★★ Most likely</button>
+  <button data-filter="p23">★★★ + ★★</button>
+  <button data-filter="attn">Needs attention</button>
+  <button data-filter="her">Likely for her</button>
+  <span class="sep"></span>
+  <button id="openAll">Open all answers</button>
+  <button id="closeAll">Close all</button>
+  <span class="count"><span id="shown"></span> · <span id="progress"></span></span>
+</div>
+
+<!-- ============ SECTION A ============ -->
+<section class="theme">
+<h2 class="sec">A. RBI’s rate cycle and bank liquidity</h2>
+<p class="secnote">The economics questions a panel of bankers is most likely to ask: what RBI did, why, and what it means for loans and deposits.</p>
+
+<article class="item p3" id="ec1" data-p="3" data-attn="1" data-her="0">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">Feb 2025 – 4 Dec 2026</span></div>
+  <h3>RBI’s U-turn: 125 bps of cuts in 2025, then two hikes take the repo rate to 6.00%</h3>
+  <div class="meta">Theme: monetary policy</div>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>Cutting (2025):</b> with inflation at record lows, the Monetary Policy Committee (MPC) cut the repo rate by <b>125 bps</b>, from <b>6.50% to 5.25%</b>. The last cut came on <b>5 Dec 2025</b>.</li>
+    <li><b>Waiting (Feb–Aug 2026):</b> the rate stayed at <b>5.25%</b>, with a neutral stance, at all four meetings. From April, RBI was watching the oil shock from the West Asia war, and later the weak monsoon and El Niño.</li>
+    <li><b>7 Oct 2026:</b> a unanimous <b>25 bps hike to 5.50%</b>, RBI’s first rise in nearly four years. The stance changed from neutral to <b>“calibrated tightening”</b>: RBI said rate cuts are “off the table” for now, so the next move can only be a hike or a pause.</li>
+    <li><b>4 Dec 2026:</b> a bigger <b>50 bps hike to 6.00%</b>. The SDF rate is now 5.75%, and the MSF rate and Bank Rate are 6.25%. RBI said it had to “act decisively”, and that how far and how long it tightens “will depend on incoming data”.</li>
+    <li><b>RBI’s reasons:</b> CPI inflation reached <b>6.1% in October</b>, above the 6% upper limit for the first time in two years. Core inflation rose from 3.7% at the start of the year to 4.5%, and more than half the CPI basket is rising faster than 4%. Growth is strong enough to absorb higher rates: <b>7.9%</b> in July–September.</li>
+    <li><b>Forecasts for 2026-27 (4 Dec):</b> GDP growth <b>7.5%</b> (raised from 7.1%) and CPI inflation <b>5.3%</b> (raised from 5.2%), with 6.3% in October–December and 6.1% in January–March.</li>
+    <li><b>Passing it on:</b> in October, after the first hike, banks raised rates on <b>fresh deposits by 21 bps</b>, faster than rates on fresh loans (12 bps).</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> every rate decision reaches customers through the branch. Repo-linked loans reset quickly (Bank of Baroda raised its repo-linked lending rate to 8.65% from 5 Dec), EMIs rise, and banks compete harder for deposits. Branch staff must be briefed to explain EMI changes and new deposit offers, and business targets shift with margins.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li>These are <b>hikes</b>, not cuts: <b>+75 bps</b> since October (25 + 50).</li>
+      <li>The stance is <b>calibrated tightening</b>, not “neutral” or “withdrawal of accommodation”.</li>
+      <li><b>6.1%</b> is October’s actual inflation; <b>5.3%</b> is RBI’s forecast for the whole year.</li>
+      <li>The MPC decides only the repo rate. CRR and SLR are decided by RBI itself (next card).</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Why did RBI raise rates in October and December, after cutting all through 2025?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>In 2025, record-low inflation gave RBI room to cut 125 bps to support growth.</li>
+        <li>In 2026, the oil shock and an El Niño-hit monsoon pushed food and fuel prices up. In October inflation crossed 6% and began spreading to core items.</li>
+        <li>Growth is strong (7.9% in Q2), so RBI can tighten without choking the economy.</li>
+        <li>Acting early keeps people’s inflation expectations anchored, hence the bigger 50 bps step in December.</li>
+        <li>For banks: loans reprice fast, competition for deposits rises, and loan quality needs watching.</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “Because the situation reversed. In 2025 inflation was at record lows, so RBI cut the repo rate by 125 basis points to 5.25%. In 2026 the oil shock from the West Asia war and a weak El Niño monsoon pushed food and fuel prices up, and in October inflation crossed RBI’s 6% upper limit and started spreading to core items. With growth still strong at 7.9%, RBI raised rates by 25 basis points in October and 50 in December, to 6%, to keep inflation expectations in check.”</p>
+    </div>
+  </details>
+  <div class="view"><span class="lbl">Balanced view:</span> <b>For the hikes:</b> inflation is now broad-based, growth is strong, and expectations must not drift up. <b>Against:</b> much of the price rise comes from oil and the weather, which rate hikes cannot fix, and rural demand is already weak. <b>Sensible stance:</b> RBI is right to stop the spread to other prices, while the government tackles supply through buffer stocks and imports.</div>
+  <div class="more">More detail: <a href="../daily/2026-12-01_to_08_catch_up.html#r1">Catch-up, RBI raises repo to 6.00%</a> · <a href="../daily/2026-12-01_to_08_catch_up.html#r3">Catch-up, how Bank of Baroda and Bank of Maharashtra passed it on</a></div>
+  <div class="terms">Hindi terms: <span>रेपो दर: repo rate</span><span>मौद्रिक नीति समिति: Monetary Policy Committee</span><span>नीतिगत रुख: policy stance</span><span>आधार अंक: basis points</span></div>
+  <div class="src">Sources: <a href="https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64117">RBI Governor’s statement, 4 Dec 2026</a> · <a href="https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63744">RBI Governor’s statement, 7 Oct 2026</a> · <a href="https://www.thehindu.com/business/Economy/rbi-hikes-repo-rate-by-25-basis-points-to-55/article71554369.ece">The Hindu, 7 Oct 2026</a> · <a href="https://www.thehindubusinessline.com/money-and-banking/rbi-mpc-meet-monetary-policy-committee-meeting-august-2026-live-updates/article71306717.ece">BusinessLine, 5 Aug 2026</a> · <a href="https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61750">RBI Governor’s statement, 5 Dec 2025</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="ec2" data-p="2" data-attn="1" data-her="0">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">Jun 2025 – 4 Dec 2026</span></div>
+  <h3>CRR still 3%, SLR still 18%: how RBI soaked up surplus cash without changing the ratios</h3>
+  <div class="meta">Theme: liquidity · reserve ratios</div>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>The 2025 cut:</b> on 6 Jun 2025 RBI cut the <b>cash reserve ratio (CRR)</b> by 100 bps, from 4% to <b>3%</b> of banks’ deposits (net demand and time liabilities), in four steps between 6 Sept and 29 Nov 2025. That released about <b>₹2.5 lakh crore</b> for banks to lend. It has stayed at 3% since, and the <b>SLR</b> is unchanged at <b>18%</b>.</li>
+    <li><b>Too much cash in 2026:</b> in August and September, dollars raised under RBI’s FCNR(B) deposit scheme (see the rupee card) flooded the system. Between the August and October meetings the surplus averaged <b>₹5.9 lakh crore a day</b>.</li>
+    <li><b>How RBI drained it:</b> 55 reverse repo auctions and <b>₹1 lakh crore</b> of bond sales (open market operations). Then, on <b>9 Oct 2026</b>, it raised the minimum CRR balance banks must hold <b>every day</b> from 90% to <b>99%</b> of the requirement, from 16 Oct. The CRR rate itself stayed at 3%.</li>
+    <li><b>Now:</b> the surplus fell to about <b>₹1.1 lakh crore</b> a day in November, as festive cash withdrawals and government balances also absorbed money. The overnight call rate has traded about 10 bps above the repo rate, and three-month certificate of deposit (CD) rates averaged 7.33%, up from 6.34%.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> liquidity decides how fast a rate change reaches loans and deposits, and how much banks pay for funds. Tighter cash is one reason banks are now chasing deposits harder, which shows up in branch targets.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li>CRR (<b>3%</b>) and SLR (<b>18%</b>) did <b>not</b> change in 2026. Only the <b>daily minimum</b> CRR balance changed, from 90% to 99%.</li>
+      <li>CRR and SLR are set by <b>RBI</b>, not by the MPC, which decides only the repo rate.</li>
+      <li>CRR is cash kept with RBI and earns no interest. SLR assets, mostly government bonds, are held by the bank itself.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“What are CRR and SLR today, and how is RBI managing liquidity?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>CRR is 3% of net demand and time liabilities, kept as cash with RBI. SLR is 18%, held in safe liquid assets.</li>
+        <li>The 2025 CRR cut released about ₹2.5 lakh crore to support lending.</li>
+        <li>In 2026, RBI chose fine-tuning tools (reverse repos, bond sales and a 99% daily CRR floor) rather than raising the CRR itself.</li>
+        <li>The surplus has shrunk from about ₹5.9 lakh crore to ₹1.1 lakh crore a day, so the rate hikes are now passing through.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="terms">Hindi terms: <span>नकद आरक्षित अनुपात: cash reserve ratio</span><span>सांविधिक तरलता अनुपात: statutory liquidity ratio</span><span>तरलता: liquidity</span><span>खुले बाज़ार परिचालन: open market operations</span></div>
+  <div class="src">Sources: <a href="https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=60605">RBI Governor’s statement, 6 Jun 2025</a> · <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13736&amp;Mode=0">RBI circular, 9 Oct 2026</a> · <a href="https://www.business-standard.com/economy/news/rbi-tightens-liquidity-after-rate-rise-raises-daily-crr-maintenance-to-99-126100901382_1.html">Business Standard, 9 Oct 2026</a> · <a href="https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63744">RBI Governor’s statement, 7 Oct 2026</a> · <a href="https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64117">RBI Governor’s statement, 4 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p3" id="ec3" data-p="3" data-attn="0" data-her="1">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge her">LIKELY FOR HER</span><span class="badge tag">Data to 15 Nov 2026</span></div>
+  <h3>Loans are growing faster than deposits, and banks are paying more to fund them</h3>
+  <div class="meta">Theme: bank credit and deposits (the big picture; bank-by-bank news is in Theme 02)</div>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>The gap:</b> in the year to <b>15 Nov 2026</b>, bank credit grew <b>19.3%</b> but deposits grew only <b>16.4%</b>. The gap of about <b>290 bps</b> compares with 118 bps a year earlier. Outstanding credit is ₹231.12 lakh crore and deposits ₹280.47 lakh crore.</li>
+    <li><b>Partly a low base:</b> a year earlier, credit had grown only 11.6%. But the demand is broad-based: industry, MSMEs and agriculture are all borrowing more.</li>
+    <li><b>Banks are stretched:</b> since April they have lent about <b>₹96 of every ₹100</b> of new deposits, against ₹75 a year ago, according to CareEdge Ratings. The credit-deposit ratio is <b>82.4%</b>, close to May’s peak of 82.7%. This is despite huge FCNR(B) deposit inflows.</li>
+    <li><b>Costlier funding:</b> banks are filling the gap with <b>certificates of deposit</b>. CD issuance jumped 48% in the fortnight to 15 Nov, and the lowest CD rate rose from 5.50% to 6.85%.</li>
+    <li><b>Her banks:</b> <b>Bank of Maharashtra</b> raised fixed-deposit rates by up to <b>125 bps</b> from 5 Dec, and <b>Bank of Baroda</b> raised its repo-linked lending rate to <b>8.65%</b>.</li>
+    <li><b>Health is good:</b> banks’ gross NPAs were <b>1.52%</b> and their capital adequacy ratio 17.63% in September 2026.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> deposits are raised by people at branches. A funding squeeze means deposit drives, CASA targets and incentive schemes, which HR helps design and staff must deliver. The risk is excessive target pressure on branch staff, so targets have to be realistic.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Credit is growing faster than deposits. Why does it matter, and what should banks do?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Loan demand (about 19%) is outrunning deposits (about 16%), so banks have less room to fund new loans from deposits alone.</li>
+        <li>They are borrowing through costlier certificates of deposit, which squeezes margins.</li>
+        <li>Answers: compete on deposit rates (as Bank of Maharashtra did), push low-cost CASA and retail deposits through branches and digital channels, and use longer-term bonds (RBI has proposed general-purpose bonds for banks).</li>
+        <li>HR’s part: train staff to sell deposits well, reward retail deposit growth, and keep targets fair.</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “Bank credit is growing about 19% while deposits are growing about 16%, so banks have lent roughly 96 rupees of every 100 rupees of new deposits this year. The gap is being filled with costlier certificates of deposit, which hurts margins. The real answer is stronger retail and CASA deposit growth, and Bank of Maharashtra has already raised FD rates by up to 1.25 percentage points. As an HR officer, I would back that with good training and fair, realistic deposit targets for branches.”</p>
+    </div>
+  </details>
+  <div class="more">Related: <a href="../daily/2026-12-01_to_08_catch_up.html#r3">Catch-up, banks pass on the hike</a> · <a href="../daily/2026-12-01_to_08_catch_up.html#r13">Catch-up, RBI’s draft rules on bank bonds</a> · <a href="01_hr_labour_employment.html#e1">Master brief 01, work stress and targets</a></div>
+  <div class="terms">Hindi terms: <span>ऋण वृद्धि: credit growth</span><span>जमा संग्रहण: deposit mobilisation</span><span>ऋण-जमा अनुपात: credit-deposit ratio</span><span>जमा प्रमाणपत्र: certificate of deposit</span></div>
+  <div class="src">Sources: <a href="https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64117">RBI Governor’s statement, 4 Dec 2026</a> · <a href="https://newsonair.gov.in/bank-credit-grows-19-3-year-on-year-till-mid-november-2026-rbi-report/">All India Radio, 4 Dec 2026</a> · <a href="https://bfsi.economictimes.indiatimes.com/articles/bank-credit-growth-outpaces-deposit-growth-by-290-bps-report/136363234">ETBFSI (IANS, citing a CareEdge Ratings report), 2 Dec 2026</a> · <a href="https://www.business-standard.com/industry/banking/bank-of-maharashtra-hikes-fd-rates-by-up-to-125-bps-after-rbi-rate-hike-126120401215_1.html">Business Standard, 4 Dec 2026</a> · <a href="https://www.bseindia.com/xml-data/corpfiling/AttachHis/3ccfec8b-f40c-4d34-9b3b-6920ec68a3a4.pdf">Bank of Baroda filing to BSE, 4 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ SECTION B ============ -->
+<section class="theme">
+<h2 class="sec">B. Inflation and growth</h2>
+<p class="secnote">The two numbers every panel asks for. Both are now measured on new base years, so quote the new figures.</p>
+
+<article class="item p3" id="ec4" data-p="3" data-attn="1" data-her="0">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">12 Feb – 12 Nov 2026</span></div>
+  <h3>Inflation crosses 6%: food prices up almost 9%, and price rises are spreading</h3>
+  <div class="meta">Theme: inflation</div>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>A new yardstick:</b> since <b>12 Feb 2026</b>, the Consumer Price Index (CPI) has used <b>2024</b> as its base year instead of 2012. The basket now has <b>358 items</b> (up from 299), weighted by the 2023-24 household spending survey, and includes new items such as streaming services. Food and beverages carry about <b>37%</b> of the weight.</li>
+    <li><b>The climb:</b> inflation rose from <b>2.75%</b> in January, the first reading on the new series, to 5.54% in September and <b>6.09% in October</b>. That is the first reading above RBI’s 6% upper limit since October 2024.</li>
+    <li><b>Food is the main driver:</b> food inflation was <b>8.94%</b> in October (9.09% in villages). Onion prices were up <b>116%</b> on a year earlier, and garlic 61%. Rural inflation (6.63%) is higher than urban (5.41%).</li>
+    <li><b>It is spreading:</b> core inflation (excluding food and fuel) rose from 3.7% at the start of 2026 to <b>4.5%</b> in October, and more than half the basket is rising faster than 4%. Because retail fuel prices have been held steady, fuel inflation in the CPI is only about 5.5%.</li>
+    <li><b>Wholesale prices are hotter:</b> WPI inflation (base 2022-23) was <b>12.29%</b> in October, led by fuel and power at 32.84%.</li>
+    <li><b>The target is unchanged:</b> on <b>25 Mar 2026</b> the government kept RBI’s target at <b>4%, with a band of 2–6%</b>, for another five years, to 31 Mar 2031.</li>
+    <li><b>Next data:</b> November’s CPI and WPI figures are due on <b>14 Dec 2026</b>.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> inflation drives interest rates, and so EMIs and deposit returns. It also feeds into dearness allowance and the next wage round, because unions point to the cost of living when they negotiate. A deposit earning less than inflation loses real value, which is why banks are raising deposit rates.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li><b>6.09% (about 6.1%)</b> is October’s actual figure; <b>5.3%</b> is RBI’s forecast for 2026-27.</li>
+      <li>The CPI base is <b>2024</b>; GDP, IIP and WPI use <b>2022-23</b>. Don’t compare new figures with old-series figures.</li>
+      <li>RBI targets <b>CPI</b>, not WPI. WPI (12.3%) is much higher because of fuel.</li>
+      <li>The 4% target (band 2–6%) was <b>renewed</b> in March 2026, not changed.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Inflation has crossed 6%. Why, and what is being done about it?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Two supply shocks: oil after the West Asia war, and food after El Niño and the weakest monsoon in 11 years.</li>
+        <li>Now spreading: core inflation is 4.5%, and more than half the basket is above 4%.</li>
+        <li>RBI has raised rates by 75 bps. The government is releasing buffer stocks of onions and pulses, allowing duty-free pulse imports, and has cut fuel excise.</li>
+        <li>RBI expects inflation to stay near or above 6% for three quarters and to ease from January–March 2027.</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “Retail inflation was 6.1% in October, above RBI’s 6% upper limit for the first time in two years. Food is the main driver at almost 9%, because El Niño weakened the monsoon, but core inflation has also risen to 4.5%, so price rises are spreading. RBI has raised the repo rate by 75 basis points since October, and the government is releasing buffer stocks of onions and pulses. RBI expects inflation to stay close to 6% for a few months and then ease.”</p>
+    </div>
+  </details>
+  <div class="terms">Hindi terms: <span>मुद्रास्फीति (महंगाई): inflation</span><span>उपभोक्ता मूल्य सूचकांक: consumer price index</span><span>खाद्य मुद्रास्फीति: food inflation</span><span>आधार वर्ष: base year</span></div>
+  <div class="src">Sources: <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335416&amp;lang=1&amp;reg=3">MoSPI via PIB, 12 Nov 2026</a> · <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2227012&amp;lang=1&amp;reg=3">MoSPI via PIB, 12 Feb 2026</a> · <a href="https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64117">RBI Governor’s statement, 4 Dec 2026</a> · <a href="https://www.thehindu.com/business/Economy/govt-asks-rbi-to-maintain-retail-inflation-at-4-till-mar-2031/article70785251.ece">The Hindu, 25 Mar 2026</a> · <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2336762&amp;lang=1&amp;reg=3">Commerce Ministry via PIB (WPI), 16 Nov 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p3" id="ec5" data-p="3" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge tag">27 Feb – 4 Dec 2026</span></div>
+  <h3>GDP grows 7.9% in July–September, measured on the new 2022-23 base</h3>
+  <div class="meta">Theme: growth · national accounts</div>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>New base year:</b> on <b>27 Feb 2026</b>, the Ministry of Statistics (MoSPI) moved GDP from a <b>2011-12</b> base to <b>2022-23</b>, a recent “normal” year after COVID. The new series uses more GST and other administrative data, and better methods.</li>
+    <li><b>Last year:</b> the economy grew <b>7.8%</b> in 2025-26, according to MoSPI’s latest estimate.</li>
+    <li><b>This year so far:</b> <b>7.8%</b> in April–June and <b>7.9%</b> in July–September (released <b>30 Nov</b>), so <b>7.9%</b> for the first half. Nominal GDP, which includes price rises, grew <b>12.5%</b> in Q2.</li>
+    <li><b>What drove Q2:</b> manufacturing (real gross value added up 9.3%), construction (9.8%) and financial, real estate and professional services (11.8%). Investment (gross fixed capital formation) grew 10.4% and private consumption 7.1%. The <b>primary sector (farming and mining) grew only 1.2%</b>, hit by the weak monsoon.</li>
+    <li><b>Forecasts for 2026-27:</b> RBI says <b>7.5%</b> (raised on 4 Dec from 7.1%) and expects some slowing later in the year (7.5% in October–December, 7.1% in January–March). The IMF says <b>7.0%</b> (October, up from 6.4% in July), keeping India among the fastest-growing major economies.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> fast growth is why loan demand is so strong (credit is up about 19%), and growing business needs more trained staff in credit, MSME and retail lending. Weak farm output is the warning sign for agricultural loans and rural branches.</div>
+  <div class="note"><span class="lbl">Note:</span> quote real growth (7.9%). Nominal growth (12.5%) is higher only because it includes inflation. Figures on the new 2022-23 base cannot be compared directly with old-series figures.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“How is the Indian economy doing?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>GDP grew 7.9% in Q2 and 7.8% in Q1. RBI projects 7.5% for the year, the IMF 7.0%.</li>
+        <li>Manufacturing, services and investment are strong; farming is weak.</li>
+        <li>Risks: inflation above 6%, oil prices, US tariffs and El Niño.</li>
+        <li>For banks: strong credit demand, but watch for stress in rural lending.</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “Growth is strong. GDP grew 7.9% in July–September, after 7.8% in the first quarter, on the new 2022-23 base year. Manufacturing, services and investment are leading, while farming grew only about 1% because of the weak monsoon. RBI expects 7.5% for the full year and the IMF 7%. The main risks are inflation above 6%, oil prices and trade tensions.”</p>
+    </div>
+  </details>
+  <div class="terms">Hindi terms: <span>सकल घरेलू उत्पाद: gross domestic product</span><span>सकल मूल्य वर्धन: gross value added</span><span>सकल स्थिर पूंजी निर्माण: gross fixed capital formation</span><span>आधार वर्ष: base year</span></div>
+  <div class="src">Sources: <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758&amp;lang=1&amp;reg=48">MoSPI via PIB, 30 Nov 2026</a> · <a href="https://www.mospi.gov.in/uploads/latestreleasesfiles/1772189988424-Press%20Note%20on%20New%20Series%20of%20GDP%20Estimates%20with%20Base%20Year%202022-23_27022026.pdf">MoSPI, 27 Feb 2026</a> · <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2306033&amp;lang=1&amp;reg=3">PIB, 2 Sept 2026</a> · <a href="https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64117">RBI Governor’s statement, 4 Dec 2026</a> · <a href="https://indianexpress.com/article/business/imf-india-growth-forecast-global-outlook-10918816/">Indian Express, 13 Oct 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="ec6" data-p="2" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge tag">22 Sept 2025 – 3 Dec 2026</span></div>
+  <h3>GST, PMI and factory output: strong numbers, helped by a low base</h3>
+  <div class="meta">Theme: monthly indicators</div>
+  <ul>
+    <li><b>“GST 2.0”:</b> from <b>22 Sept 2025</b>, GST moved from four main rates (5, 12, 18 and 28%) to two, <b>5% and 18%</b>, plus a <b>40%</b> rate for a few luxury and “sin” goods. Many daily-use items, small cars, cement and medicines became cheaper.</li>
+    <li><b>Collections:</b> growth slowed in the months after the cut, so last year’s base is low. In 2026 revenue recovered: a record <b>₹2.43 lakh crore</b> in April, and <b>₹2,16,548 crore</b> gross in November (<b>+27.2%</b>). Net of refunds, November rose a more modest <b>16.8%</b> to ₹1,77,682 crore. From April to November, gross GST grew <b>14.8%</b>; GST on imports (+30.7%) grew much faster than domestic GST (+9.1%).</li>
+    <li><b>PMI, November 2026:</b> manufacturing <b>55.7</b> (a nine-month high) and services <b>56.0</b>. A reading above 50 means the sector is expanding.</li>
+    <li><b>Factory output (IIP), October 2026:</b> up <b>13.2%</b>, the highest in the new series (base 2022-23). Manufacturing grew 14.3%, and all 23 industry groups grew. Part of this is a base effect: output had shrunk 0.9% in October 2025.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters:</span> these monthly numbers show banks where loan demand is coming from (manufacturing, capital goods, consumer durables), and they tell RBI whether the economy can take higher rates.</div>
+  <div class="note"><span class="lbl">Note:</span> this autumn’s headline growth rates are flattered by a low base from late 2025, so quote net GST growth and the April–November total alongside the monthly headline. GST rate changes themselves are covered in Master brief 04.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Did the 2025 GST rate cut hurt government revenue?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <ul>
+        <li>Briefly: growth slowed in the months right after the cut.</li>
+        <li>Collections have since recovered: a record in April 2026, and above ₹2 lakh crore in five months of this financial year.</li>
+        <li>April–November gross GST is up 14.8%, but imports (boosted by oil prices) are doing much of the work; domestic GST is up 9.1%.</li>
+        <li>Lower rates support spending, and two main rates are simpler to comply with.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Background: <a href="04_government_schemes_policy.html">Master brief 04, GST changes and the Budget</a></div>
+  <div class="terms">Hindi terms: <span>वस्तु एवं सेवा कर: goods and services tax</span><span>कर दरों का युक्तिकरण: rate rationalisation</span><span>औद्योगिक उत्पादन सूचकांक: index of industrial production</span></div>
+  <div class="src">Sources: <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2163555&amp;lang=1&amp;reg=20">PIB (56th GST Council), 3 Sept 2025</a> · <a href="https://www.livemint.com/economy/india-gst-collections-november-2026-rise-27-percent-11796102689947.html">Mint, 1 Dec 2026</a> · <a href="https://www.mospi.gov.in/uploads/latestreleasesfiles/1796035229328-IIP%20Press%20Release%20October%202026.pdf">MoSPI (IIP), 30 Nov 2026</a> · <a href="https://www.livemint.com/economy/factory-output-series-high-october-festive-shift-base-effect-diwaly-holiday-manufacturing-capital-goods-economists-11796030017507.html">Mint, 30 Nov 2026</a> · <a href="https://economictimes.indiatimes.com/news/economy/indicators/indias-services-activity-at-5-mth-high-in-nov-on-strong-demand/articleshow/136432822.cms">Economic Times, 3 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ SECTION C ============ -->
+<section class="theme">
+<h2 class="sec">C. Oil, weather and food prices</h2>
+<p class="secnote">The two supply shocks behind this year’s inflation: a war that disrupted oil, and El Niño, which weakened the monsoon.</p>
+
+<article class="item p3" id="ec7" data-p="3" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge tag">28 Feb – 4 Dec 2026</span></div>
+  <h3>The West Asia war and oil: the shock behind this year’s inflation</h3>
+  <div class="meta">Theme: oil · external shocks</div>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>The war:</b> a war involving the US and Iran broke out on <b>28 Feb 2026</b>, and shipping through the <b>Strait of Hormuz</b> was largely blocked. India imports nearly 90% of its crude oil, and a large share of that crude, and most of its LPG imports, normally pass through the strait.</li>
+    <li><b>The price spike:</b> the Indian basket of crude jumped from <b>$69 a barrel in February to $136.68 in March</b>.</li>
+    <li><b>Cushioning consumers:</b> in March the government cut excise duty on petrol and diesel by <b>₹10 a litre</b>. Oil companies held pump prices for over two months, then raised them four times from <b>15 May</b>, the first rises in four years. In Delhi, petrol went from ₹94.77 to <b>₹102.12</b> a litre and diesel from ₹87.67 to <b>₹95.20</b>.</li>
+    <li><b>Truce, then re-escalation:</b> a ceasefire in April eased prices for a while. In <b>September</b> the fighting flared again, including strikes on tankers, and Brent crude crossed <b>$100</b> on 9 Sept. The Indian basket averaged <b>$116.1</b> in September and <b>$119.9</b> in October.</li>
+    <li><b>Now:</b> the basket eased to an average of <b>$93.3 in November</b>, but there is no settlement yet, and markets swing between hopes of a lasting deal and fears of fresh disruption.</li>
+    <li><b>The cost to India:</b> higher inflation, a wider current account deficit (2.0% of GDP in July–September), pressure on the rupee, and lost excise revenue. Bank of Baroda estimates that a sustained $1 rise in crude adds about <b>₹18,000 crore</b> a year to India’s import bill.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> oil drives inflation, and so interest rates. It squeezes borrowers that use a lot of fuel, such as transporters, and importers need more working capital. The September flare-up was a key reason for RBI’s October hike.</div>
+  <div class="note"><span class="lbl">Note:</span> pump prices <b>were</b> raised in May 2026 (by about ₹7.4–7.5 a litre in Delhi) and have been held since, which is why fuel inflation in the CPI is low. Describe the conflict factually and don’t take sides.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“How has the West Asia conflict affected India’s economy?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>An oil-price shock: the basket went from $69 to over $130 in March, and back above $100 in September–October.</li>
+        <li>The government cushioned it with a ₹10 excise cut and gradual pump-price rises.</li>
+        <li>The results: higher inflation, a wider current account deficit, rupee pressure and lower tax revenue. RBI raised rates.</li>
+        <li>Resilience: growth was still 7.9% in Q2, and prices eased in November.</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “It has been the biggest shock of the year. The war that began on 28 February disrupted the Strait of Hormuz, and India’s crude basket jumped from about 69 dollars a barrel to over 130 in March. The government cut excise duty by ₹10 a litre and pump prices were raised only gradually, but costlier oil pushed up inflation and the import bill and weakened the rupee. When fighting flared again in September, crude went back above 100 dollars, which is one reason RBI raised rates. Prices eased in November, but the risk remains.”</p>
+    </div>
+  </details>
+  <div class="terms">Hindi terms: <span>कच्चा तेल: crude oil</span><span>पश्चिम एशिया संघर्ष: West Asia conflict</span><span>उत्पाद शुल्क: excise duty</span><span>चालू खाता घाटा: current account deficit</span></div>
+  <div class="src">Sources: <a href="https://indianexpress.com/article/business/petrol-diesel-price-hike-fourth-increase-2-weeks-10706230/">Indian Express, 25 May 2026</a> · <a href="https://www.thehindubusinessline.com/blexplainer/what-is-the-us-iran-peace-deal-what-it-means-for-india/article70838386.ece">BusinessLine, 8 Apr 2026</a> · <a href="https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1917_DdMutH.pdf">Lok Sabha reply, 30 Jul 2026</a> · <a href="https://www.livemint.com/economy/oil-india-s-old-bugbear-is-back-to-haunt-economy-as-brent-crosses-100barrel-11788961077108.html">Mint, 9 Sept 2026</a> · <a href="https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64117">RBI Governor’s statement, 4 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="ec8" data-p="2" data-attn="0" data-her="1">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge her">LIKELY FOR HER</span><span class="badge tag">30 Sept – 4 Dec 2026</span></div>
+  <h3>El Niño and the driest monsoon in 11 years: smaller harvests and dearer food</h3>
+  <div class="meta">Theme: agriculture · food prices</div>
+  <ul>
+    <li><b>Monsoon:</b> June–September rainfall was <b>13% below normal</b> (759.4 mm against 868.6 mm), the driest season since 2015. June alone was more than 35% short.</li>
+    <li><b>El Niño:</b> the warming of the Pacific that weakens Indian rain was very strong this year. Its index reached <b>+2.46°C</b> in August–October, the highest on record, and IMD says it may last until <b>May 2027</b>.</li>
+    <li><b>Kharif harvest:</b> the first estimate (26 Nov) puts kharif foodgrain output at <b>167.14 million tonnes</b>, <b>3.6% lower</b> than last year’s first estimate. Drought-like conditions hit Maharashtra, Karnataka, Telangana and Andhra Pradesh. This follows a record 378.5 million tonnes of foodgrain in 2025-26.</li>
+    <li><b>Rabi sowing:</b> about <b>9% behind</b> last year at the end of November, with low reservoirs and November rain 28% below normal. Wheat sowing in <b>Punjab</b>, Haryana and Uttar Pradesh has held up; Rajasthan has seen a big drop.</li>
+    <li><b>Food prices and rural stress:</b> food inflation reached 8.94% in October. The government is selling buffer-stock onions at <b>₹35 a kg</b> and allows duty-free imports of tur and urad until 31 Mar 2027. Rural households seeking work under VB-G RAM G, the scheme that replaced MGNREGA, rose <b>76%</b> in October.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters:</span> a poor harvest makes crop loans harder to repay, slows rural deposits and spending, and keeps food inflation, and so interest rates, high. Rural branches feel it first. As a candidate from Punjab, she can use the state’s wheat and paddy as her examples.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“How will El Niño affect the economy and banks?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <ul>
+        <li>A smaller kharif harvest and slower rabi sowing mean higher food prices, so RBI keeps rates high.</li>
+        <li>Weaker farm incomes slow rural demand and raise the risk of stress in crop loans; demand for rural work is already up sharply.</li>
+        <li>Punjab’s wheat sowing has held up so far; the worst-hit states are in the west and south.</li>
+        <li>Banks can help with timely renewal of crop loans, crop insurance, and credit for irrigation and storage.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Related: <a href="../daily/2026-12-01_to_08_catch_up.html#r12">Catch-up, Punjab paddy procurement and farm fires</a> · <a href="01_hr_labour_employment.html#d4">Master brief 01, VB-G RAM G</a></div>
+  <div class="terms">Hindi terms: <span>अल नीनो: El Niño</span><span>मानसून: monsoon</span><span>रबी फसल: rabi crop</span><span>बफर स्टॉक: buffer stock</span></div>
+  <div class="src">Sources: <a href="https://indianexpress.com/article/india/india-driest-monsoon-decade-el-nino-rainfall-deficit-10900646/">Indian Express, 30 Sept 2026</a> · <a href="https://www.thehindubusinessline.com/economy/agri-business/el-nino-may-persist-till-may-2027-but-above-normal-dec-rain-in-north-west-may-narrow-rabi-sowing-deficit/article71761907.ece">BusinessLine, 30 Nov 2026</a> · <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2342093&amp;lang=1&amp;reg=1">PIB, 26 Nov 2026</a> · <a href="https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64117">RBI Governor’s statement, 4 Dec 2026</a> · <a href="https://www.hindustantimes.com/india-news/food-inflation-bites-centre-expected-to-turn-to-old-playbook-to-cool-prices-101794876864823.html">Hindustan Times, 17 Nov 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ SECTION D ============ -->
+<section class="theme">
+<h2 class="sec">D. Trade, tariffs and the rupee</h2>
+<p class="secnote">Live stories: the US deal could be concluded any day, and the EU deal is due to be signed on 16 December. Check the daily brief for updates.</p>
+
+<article class="item p3" id="ec9" data-p="3" data-attn="1" data-her="0">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">Aug 2025 – 8 Dec 2026</span></div>
+  <h3>US tariffs: from 50% down to about 10%, and a trade deal “in the coming days”</h3>
+  <div class="meta">Theme: trade · tariffs</div>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>August 2025:</b> the US put a <b>50%</b> tariff on most Indian goods: a 25% “reciprocal” tariff plus a 25% penalty for buying Russian oil.</li>
+    <li><b>February 2026:</b> after a call between President Trump and PM Modi, the two sides agreed a <b>framework for an interim trade deal</b>. The US removed the 25% Russian-oil penalty after India committed to stop buying Russian oil, and said the reciprocal rate would fall to <b>18%</b>. India agreed to cut tariffs on US industrial goods and many farm products.</li>
+    <li><b>20 Feb 2026:</b> the <b>US Supreme Court</b> ruled that the emergency law used for these tariffs (IEEPA) does not allow the President to impose them. Those tariffs fell away, and most Indian goods now face a baseline US tariff of about <b>10%</b>.</li>
+    <li><b>25 Nov 2026:</b> after a new investigation into “excess industrial capacity”, the US proposed tariffs of <b>up to 25%</b> on Indian goods, capped at <b>17%</b> if India signs a trade deal. This is a proposal, not yet in force. India says it has no structural excess capacity.</li>
+    <li><b>8 Dec 2026:</b> Commerce Minister <b>Piyush Goyal</b> said the deal is likely to be concluded “in the coming days”, but there is no deadline. What matters, he said, is that India’s rate is lower than its competitors’: the US has proposed 18% for Bangladesh, Cambodia and Indonesia, and 20% for Vietnam. The PM is in the US for the G20 summit on 14–15 Dec.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> tariffs decide whether export orders keep coming to MSME exporters, who are large employers. Their cash flows decide whether export-credit and MSME loans are repaid, so a deal at 17% would ease pressure on banks’ MSME books as well as on exporters.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li>The deal is <b>not signed</b> as of 9 Dec 2026.</li>
+      <li><b>17%</b> applies only <b>with</b> a deal; up to <b>25%</b> is proposed without one; about <b>10%</b> applies today. Steel and aluminium face separate US tariffs.</li>
+      <li>The 18% rate agreed in February was overtaken by the US Supreme Court ruling.</li>
+      <li>Trade talks are political: stick to the facts and don’t take sides.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“What is the status of the India–US trade deal?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Tariffs went from 50% (August 2025) to about 10% today, after the February framework and the US Supreme Court ruling.</li>
+        <li>The US has now proposed up to 25% under a new investigation, or 17% with a deal.</li>
+        <li>Talks are in the final stage with no deadline; a signing has not been announced.</li>
+        <li>What matters is India’s rate compared with competitors such as Vietnam (20%) and Bangladesh (18%).</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “It’s close, but not signed. In August 2025 the US put 50% tariffs on Indian goods, including a penalty for buying Russian oil. A framework deal in February removed that penalty, and after the US Supreme Court struck down those tariffs, most Indian goods face about 10% today. In November the US proposed up to 25% under a new investigation, falling to 17% if we sign a deal, which would be lower than rivals such as Vietnam. On 8 December the Commerce Minister said the deal should be concluded in the coming days.”</p>
+    </div>
+  </details>
+  <div class="more">Background: <a href="../daily/2026-12-01_to_08_catch_up.html#r14">Catch-up, the trade deal and the PM’s tour</a></div>
+  <div class="terms">Hindi terms: <span>शुल्क (टैरिफ): tariff</span><span>व्यापार समझौता: trade agreement</span><span>निर्यातक: exporter</span><span>प्रतिस्पर्धी देश: competitor countries</span></div>
+  <div class="src">Sources: <a href="https://www.whitehouse.gov/fact-sheets/2026/02/fact-sheet-the-united-states-and-india-announce-historic-trade-deal/">White House fact sheet, 9 Feb 2026</a> · <a href="https://www.hindustantimes.com/india-news/us-top-court-quashes-trumps-tariff-orders-does-it-mean-zero-tariff-on-india-101771602440755.html">Hindustan Times, 20 Feb 2026</a> · <a href="https://www.investing.com/news/forex-news/us-to-cap-india-tariff-at-17-if-trade-deal-is-reached-ustr-says-5051317">Reuters (via Investing.com), 25 Nov 2026</a> · <a href="https://www.thehindu.com/news/national/india-us-trade-deal-likely-to-be-concluded-in-coming-days-goyal/article71791003.ece">The Hindu, 8 Dec 2026</a> · <a href="https://www.livemint.com/economy/india-likely-to-conclude-trade-deal-negotiations-with-us-soon-is-new-delhi-seeking-a-discounted-tariff-what-we-know-11796786856726.html">Mint, 9 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="ec10" data-p="2" data-attn="1" data-her="0">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">15 Jul – 16 Dec 2026</span></div>
+  <h3>Trade pacts: the UK deal is in force, the EU deal is due to be signed on 16 Dec, and exports hit a record</h3>
+  <div class="meta">Theme: trade agreements · exports</div>
+  <ul>
+    <li><b>India–UK:</b> the Comprehensive Economic and Trade Agreement (CETA), signed on 24 Jul 2025, <b>came into force on 15 Jul 2026</b>. It gives zero-duty access to the UK for nearly <b>99%</b> of India’s exports, while 90% of UK goods get lower or zero tariffs in India.</li>
+    <li><b>A social-security pact for staff:</b> the <b>Double Contribution Convention</b> came into force the same day. Employees moving between the UK and India, and their employers, pay social security contributions in only one country at a time, for up to five years.</li>
+    <li><b>India–EU:</b> talks were concluded on <b>27 Jan 2026</b> at the 16th India–EU summit. It is the largest trade deal either side has ever concluded, covering trade of about €180 billion a year. The EU Council approved signing on <b>9 Dec</b>, and the deal is due to be <b>signed on 16 Dec 2026</b> in Brussels. It takes effect only after the European Parliament consents and both sides complete their approvals. Separate talks on an investment-protection agreement continue.</li>
+    <li><b>Exports:</b> merchandise exports hit a record <b>$49.47 billion in October 2026</b> (+45%), led by petroleum products, electronics, engineering goods, and gems and jewellery. Imports also hit a record ($89.35 billion), so the goods trade deficit was $39.88 billion. Goods exports for April–October rose 22% to $309 billion.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> trade deals bring more export orders to MSMEs, and so more demand for export credit and forex services. The UK convention is an HR point in itself: staff posted between the two countries no longer pay social security twice.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li>UK deal: <b>in force</b> since 15 Jul 2026. EU deal: <b>not yet signed</b> (due 16 Dec) and <b>not yet in force</b>.</li>
+      <li>October’s record export value was helped by high oil prices: petroleum product exports more than doubled.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“What do the trade agreements with the UK and the EU mean for India?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <ul>
+        <li>Zero or lower tariffs for Indian goods in two large markets; the EU deal covers close to a quarter of world GDP.</li>
+        <li>They spread India’s exports across more markets at a time of uncertainty over US tariffs.</li>
+        <li>The UK convention saves double social-security payments for staff posted between the two countries.</li>
+        <li>For banks: more export credit, trade finance and forex business from MSME exporters.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="terms">Hindi terms: <span>मुक्त व्यापार समझौता: free trade agreement</span><span>निर्यात: exports</span><span>व्यापार घाटा: trade deficit</span><span>अनुसमर्थन: ratification</span></div>
+  <div class="src">Sources: <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2285085&amp;lang=1&amp;reg=3">PIB, 15 Jul 2026</a> · <a href="https://www.gov.uk/government/news/historic-uk-india-free-trade-agreement-is-now-in-effect">GOV.UK, 17 Jul 2026</a> · <a href="https://www.business.gov.uk/campaign/alive-with-opportunity/the-uk-india-trade-deal/">UK government business guide (business.gov.uk), updated 10 Oct 2026</a> · <a href="https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/">Council of the EU, 9 Dec 2026</a> · <a href="https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335914&amp;lang=1&amp;reg=1">PIB (trade data), 13 Nov 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="ec11" data-p="2" data-attn="1" data-her="0">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">May – 9 Dec 2026</span></div>
+  <h3>The rupee: from near 97 back to about 92.5 a dollar with RBI’s help; reserves just under $700 billion</h3>
+  <div class="meta">Theme: rupee · forex reserves</div>
+  <ul>
+    <li><b>The fall:</b> costly oil and foreign investors selling Indian shares pushed the rupee to a <b>record low of 96.96</b> a dollar in <b>May 2026</b>. By early October it had lost more than 7% this year and was back near that low.</li>
+    <li><b>RBI’s defence, June:</b> a special <b>swap window</b> let banks raise 3–5-year <b>FCNR(B)</b> foreign-currency deposits from non-resident Indians and swap the dollars with RBI, which in effect bore the hedging cost. These deposits were also exempt from CRR and SLR. Banks raised <b>$132.98 billion</b> by 31 Aug; with company foreign borrowings, inflows reached $143.6 billion.</li>
+    <li><b>10 Oct:</b> curbs on speculation: a 20% “foreign exchange risk reserve” on certain hedging contracts above $2 million, a cut in the limit for deals without a genuine underlying exposure from $100 million to $5 million, and a ban on re-booking cancelled contracts.</li>
+    <li><b>12 Oct:</b> a special dollar window let Indian Oil, BPCL and HPCL buy dollars directly from RBI instead of the market.</li>
+    <li><b>Recovery:</b> foreign portfolio investors put in a net <b>$17.8 billion</b> in November, and the rupee closed at about <b>92.5</b> to the dollar on 9 Dec.</li>
+    <li><b>Reserves:</b> <b>$699.4 billion</b> on 27 Nov 2026, enough for about <b>10 months of imports</b>. RBI says it lets the rupee move with economic fundamentals and steps in only to curb excessive volatility.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> banks were the front line of RBI’s defence of the rupee. Branches and NRI desks raised the FCNR(B) deposits, and treasury teams handle importers’ hedging under the new rules. A weaker rupee also makes imported inputs costlier for borrowers.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li>The record low (<b>96.96</b>) was in <b>May</b>. In October the rupee came close again but did not break it.</li>
+      <li>Reserves are <b>just under $700 billion</b> (27 Nov), so don’t say “over $700 billion”.</li>
+      <li>RBI does not target a level for the rupee.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Why did the rupee weaken this year, and what did RBI do?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <ul>
+        <li>Causes: a bigger oil import bill, foreign investors selling Indian shares, and a strong dollar.</li>
+        <li>RBI’s response: the FCNR(B) swap window (about $133 billion), curbs on speculative hedging, a dollar window for oil companies, and intervention.</li>
+        <li>Now: the rupee is steadier at about 92–93 to the dollar as foreign money returns; reserves are about $699 billion.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="terms">Hindi terms: <span>विदेशी मुद्रा भंडार: foreign exchange reserves</span><span>मूल्यह्रास: depreciation</span><span>हस्तक्षेप: intervention</span><span>अनिवासी भारतीय: non-resident Indian</span></div>
+  <div class="src">Sources: <a href="https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64117">RBI Governor’s statement, 4 Dec 2026</a> · <a href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63638">RBI press release, 21 Sept 2026</a> · <a href="https://www.business-standard.com/finance/news/rbi-opens-fcnr-b-swap-window-to-attract-foreign-currency-deposits-126060900723_1.html">Business Standard, 9 Jun 2026</a> · <a href="https://uk.marketscreener.com/news/how-india-has-sought-to-defend-the-slumping-rupee-ce785ddcdc80f323">Reuters (via MarketScreener), 12 Oct 2026</a> · <a href="https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-flat-forward-premiums-slip-with-focus-turning-to-fed-decision/articleshow/136589157.cms">Economic Times (Reuters), 9 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ SECTION E ============ -->
+<section class="theme">
+<h2 class="sec">E. Government finances and the wider world</h2>
+<p class="secnote">Fiscal numbers only (Budget announcements are in Theme 04), plus the outside view: credit ratings and the US Federal Reserve.</p>
+
+<article class="item p2" id="ec12" data-p="2" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge tag">1 Feb – 30 Nov 2026</span></div>
+  <h3>Government finances: a 4.3% deficit target, squeezed by the oil shock and helped by a record RBI payout</h3>
+  <div class="meta">Theme: fiscal numbers</div>
+  <ul>
+    <li><b>Budget targets (1 Feb 2026):</b> a fiscal deficit of <b>4.3% of GDP</b> in 2026-27, down from 4.4% in 2025-26. Central government debt is to fall to <b>55.6% of GDP</b> from 56.1%, on the way to <b>50 ± 1% by 2030-31</b>. Debt is now the main anchor, with the deficit as the tool to get there. Gross market borrowing is budgeted at ₹17.2 lakh crore.</li>
+    <li><b>The squeeze:</b> after the ₹10-a-litre fuel excise cut in late March, excise collections fell <b>21%</b> in April–October, and income tax grew only about 5%. By October the deficit had reached <b>₹9.54 lakh crore, 56.3% of the full-year target</b>, against 52.6% at the same point last year. Capital spending is up 14%.</li>
+    <li><b>The cushions:</b> RBI paid the government a record surplus of <b>₹2,86,588 crore</b> for 2025-26 (approved 22 May 2026). Customs revenue is up 28%, and disinvestment, including the IDBI Bank sale, should add more.</li>
+    <li><b>Outlook:</b> ICRA says the deficit could overshoot the target by up to ₹1.5 lakh crore. Fitch (August) expected the 4.3% target to be met, with savings elsewhere offsetting the fuel relief.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters:</span> banks hold large amounts of government bonds, partly to meet the 18% SLR. Heavier government borrowing tends to push bond yields up, which affects banks’ treasury income and the cost of loans.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“What is the fiscal deficit target for 2026-27, and is it on track?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <ul>
+        <li>4.3% of GDP, with debt at 55.6% of GDP and a goal of 50 ± 1% by 2030-31.</li>
+        <li>Pressure: the fuel excise cut and slow income-tax growth; 56.3% of the target was used up by October.</li>
+        <li>Support: a record RBI surplus of about ₹2.87 lakh crore, customs revenue and disinvestment.</li>
+        <li>Views differ: Fitch expected the target to be met, while ICRA warns of a possible overshoot.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Related: <a href="../daily/2026-12-01_to_08_catch_up.html#r5">Catch-up, the IDBI Bank sale</a> · <a href="04_government_schemes_policy.html">Master brief 04, Budget 2026-27 announcements</a></div>
+  <div class="terms">Hindi terms: <span>राजकोषीय घाटा: fiscal deficit</span><span>ऋण-जीडीपी अनुपात: debt-to-GDP ratio</span><span>पूंजीगत व्यय: capital expenditure</span><span>अधिशेष हस्तांतरण: surplus transfer</span></div>
+  <div class="src">Sources: <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221455&amp;lang=1&amp;reg=3">PIB (Budget highlights), 1 Feb 2026</a> · <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221389&amp;lang=1&amp;reg=6">PIB (fiscal policy statements), 1 Feb 2026</a> · <a href="https://www.business-standard.com/economy/news/india-s-april-october-fiscal-deficit-at-56-3-of-2026-27-target-govt-data-126113000773_1.html">Business Standard, 30 Nov 2026</a> · <a href="https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62789">RBI, 22 May 2026</a> · <a href="https://www.fitchratings.com/research/sovereigns/fitch-affirms-india-at-bbb-outlook-stable-11-08-2026">Fitch Ratings, 11 Aug 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p1" id="ec13" data-p="1" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p1">★ GOOD TO KNOW</span><span class="badge tag">14 Aug 2025 – 2 Sept 2026</span></div>
+  <h3>Sovereign ratings: S&amp;P’s 2025 upgrade, a Japanese “A-” in 2026, Fitch and Moody’s unchanged</h3>
+  <div class="meta">Theme: credit ratings</div>
+  <ul>
+    <li><b>S&amp;P:</b> upgraded India to <b>BBB</b> from BBB- on <b>14 Aug 2025</b>, its first upgrade of India in 18 years, citing strong growth, fiscal consolidation and better-quality spending. Morningstar DBRS had upgraded India to BBB in May 2025.</li>
+    <li><b>JCR (Japan Credit Rating Agency):</b> upgraded India to <b>A-</b> from BBB+ on <b>2 Sept 2026</b>, citing growth of around 7%, better-quality spending and a sounder banking system.</li>
+    <li><b>Fitch:</b> affirmed <b>BBB-</b> with a stable outlook on <b>11 Aug 2026</b>. It praised growth but flagged high government debt: 84.4% of GDP for the Centre and states together.</li>
+    <li><b>Moody’s:</b> kept India at <b>Baa3</b> with a stable outlook, while warning in April 2026 that a long West Asia conflict could slow growth and raise inflation.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters:</span> a better rating lowers the cost at which the government and Indian banks borrow abroad, through bonds and foreign loans. A downgrade would raise it.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“What is India’s sovereign credit rating?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <ul>
+        <li>BBB from S&amp;P, BBB- from Fitch and Baa3 from Moody’s: all investment grade, with stable outlooks. JCR rates India A-.</li>
+        <li>Strengths: fast growth, a strong external position and a healthier banking system.</li>
+        <li>Weaknesses: high government debt and interest costs, and low income per person.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="terms">Hindi terms: <span>साख निर्धारण (क्रेडिट रेटिंग): credit rating</span><span>निवेश श्रेणी: investment grade</span><span>संप्रभु: sovereign</span></div>
+  <div class="src">Sources: <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2156501&amp;lang=2&amp;reg=48">PIB, 14 Aug 2025</a> · <a href="https://www.thehindu.com/business/Economy/sp-global-upgrades-indias-rating-after-18-years-to-bbb-cites-economic-resilience-fiscal-consolidation/article69932705.ece">The Hindu, 14 Aug 2025</a> · <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2306033&amp;lang=1&amp;reg=3">PIB, 2 Sept 2026</a> · <a href="https://www.fitchratings.com/research/sovereigns/fitch-affirms-india-at-bbb-outlook-stable-11-08-2026">Fitch Ratings, 11 Aug 2026</a> · <a href="https://www.livemint.com/economy/moodys-india-rating-india-sovereign-rating-11775489523053.html">Mint, 6 Apr 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="ec14" data-p="2" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge tag">16 Sept – 9 Dec 2026</span></div>
+  <h3>The US Fed is raising rates too: its second hike of 2026 came on 9 December</h3>
+  <div class="meta">Theme: global central banks</div>
+  <ul>
+    <li><b>16 Sept 2026:</b> the US Federal Reserve, under Chair <b>Kevin Warsh</b>, raised its policy rate by 25 bps to <b>3.75–4.00%</b>, its first rise since 2023. Warsh said inflation “is too high and has been for too long”.</li>
+    <li><b>9 Dec 2026</b> (US time; just after midnight in India): another 25 bps, to <b>4.00–4.25%</b>, by a 12–0 vote. The Fed said “inflation remains elevated”, and markets expect more tightening into early 2027.</li>
+    <li><b>A global pattern:</b> in October RBI noted that rising energy and food prices were “prompting monetary policy tightening by major central banks”. RBI is tightening alongside others, not alone.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to banking:</span> when US rates rise, money tends to move towards the dollar, which puts pressure on the rupee and on foreign investment in India. The gap between Indian and US rates also affects how attractive NRI foreign-currency deposits are, and what Indian companies pay for foreign loans.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“How do US Fed decisions affect India?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <ul>
+        <li>Capital flows and the rupee: higher US rates strengthen the dollar and can pull money out of India.</li>
+        <li>RBI sets rates for Indian conditions, but a narrow gap with US rates adds pressure on the rupee.</li>
+        <li>Costs: Indian companies’ dollar loans get more expensive.</li>
+        <li>Now: both are tightening, the Fed to 4.00–4.25% and RBI to 6.00%.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="terms">Hindi terms: <span>फेडरल रिज़र्व: US Federal Reserve</span><span>ब्याज दर अंतर: interest-rate gap</span><span>पूंजी प्रवाह: capital flows</span></div>
+  <div class="src">Sources: <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm">Federal Reserve, 16 Sept 2026</a> · <a href="https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20260916.pdf">Federal Reserve (Chair’s press conference), 16 Sept 2026</a> · <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">Federal Reserve, 9 Dec 2026</a> · <a href="https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63744">RBI Governor’s statement, 7 Oct 2026</a> · <a href="https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-flat-forward-premiums-slip-with-focus-turning-to-fed-decision/articleshow/136589157.cms">Economic Times (Reuters), 9 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ RECAP + SELF-TEST ============ -->
+<div class="box recap" id="recap">
+  <h2>If you remember only 10 lines</h2>
+  <ol>
+    <li><b>Repo rate 6.00%</b> (4 Dec 2026): +25 bps on 7 Oct and +50 bps on 4 Dec, after 125 bps of cuts in 2025 (6.50% to 5.25%). Stance: <b>calibrated tightening</b>. SDF 5.75%; MSF and Bank Rate 6.25%.</li>
+    <li><b>RBI’s 2026-27 forecasts:</b> GDP 7.5%, CPI 5.3%. <b>CRR 3%</b> and <b>SLR 18%</b> unchanged; the daily CRR minimum rose to 99% from 16 Oct.</li>
+    <li><b>Inflation 6.09%</b> in October (food 8.94%, core 4.5%); new CPI base <b>2024</b>; the 4% (2–6%) target was renewed to March 2031; WPI 12.29%.</li>
+    <li><b>GDP 7.9%</b> in Q2 and 7.8% in Q1, on the new <b>2022-23</b> base (since 27 Feb 2026); the IMF forecasts 7.0%.</li>
+    <li><b>Credit +19.3% vs deposits +16.4%</b> (15 Nov); banks are borrowing through CDs; Bank of Maharashtra raised FD rates by up to 125 bps.</li>
+    <li><b>Oil:</b> war from 28 Feb; basket $69 to $136.68 in March; ₹10 excise cut; pump prices up about ₹7.5 in May; re-escalation in September; $93.3 average in November.</li>
+    <li><b>El Niño:</b> monsoon 13% below normal; kharif foodgrain down 3.6%; rabi sowing about 9% behind; Punjab’s wheat sowing has held up.</li>
+    <li><b>US tariffs:</b> 50% (Aug 2025) to about 10% now; proposed up to 25%, or 17% with a deal; deal “in the coming days” (8 Dec), not signed.</li>
+    <li><b>UK deal in force</b> (15 Jul 2026); <b>EU deal</b> to be signed 16 Dec; record exports of $49.47 billion in October. Rupee about 92.5 (record low 96.96 in May); reserves $699.4 billion.</li>
+    <li><b>Fiscal deficit target 4.3%</b>; debt 55.6%, aiming for 50 ± 1% by 2030-31; record RBI surplus of ₹2.87 lakh crore. The US Fed is at 4.00–4.25% after a 9 Dec hike.</li>
+  </ol>
+</div>
+
+<div class="box selftest" id="selftest">
+  <h2>Self-test: answer aloud, then tap to check</h2>
+  <details><summary>1. What is the repo rate now, and what were RBI’s last two moves?</summary><div class="a">6.00%. A 25 bps hike to 5.50% on 7 Oct 2026, then a 50 bps hike to 6.00% on 4 Dec 2026.</div></details>
+  <details><summary>2. What is RBI’s policy stance, and what does it mean?</summary><div class="a">“Calibrated tightening”. Rate cuts are off the table for now; the next move can only be a hike or a pause.</div></details>
+  <details><summary>3. How low did the repo rate go in the last easing cycle, and when was the last cut?</summary><div class="a">5.25%, after a 25 bps cut on 5 Dec 2025. That was 125 bps below the 6.50% where the cycle began.</div></details>
+  <details><summary>4. What are CRR and SLR now, and what changed in October 2026?</summary><div class="a">CRR 3% and SLR 18%. Only the daily minimum CRR balance changed, from 90% to 99% of the requirement, from 16 Oct 2026.</div></details>
+  <details><summary>5. What were CPI inflation and food inflation in October 2026?</summary><div class="a">CPI 6.09% (about 6.1%) and food 8.94%. It was the first reading above 6% since October 2024.</div></details>
+  <details><summary>6. What is the new CPI base year, and when did the new series start?</summary><div class="a">2024. The first release came on 12 Feb 2026, for January 2026 (2.75%).</div></details>
+  <details><summary>7. What is RBI’s inflation target, and until when does it apply?</summary><div class="a">4%, with a band of 2–6%. It was renewed on 25 Mar 2026 for 1 Apr 2026 to 31 Mar 2031.</div></details>
+  <details><summary>8. What was GDP growth in Q1 and Q2 of 2026-27, and what is the base year?</summary><div class="a">7.8% and 7.9%. The base year is 2022-23, used since 27 Feb 2026.</div></details>
+  <details><summary>9. What are RBI’s and the IMF’s growth forecasts for 2026-27?</summary><div class="a">RBI 7.5% (4 Dec 2026); IMF 7.0% (October 2026).</div></details>
+  <details><summary>10. How fast are bank credit and deposits growing?</summary><div class="a">Credit 19.3% and deposits 16.4% in the year to 15 Nov 2026, a gap of about 290 bps.</div></details>
+  <details><summary>11. What happened to the Indian crude basket after the West Asia war began?</summary><div class="a">From $69 a barrel in February to $136.68 in March; back above $100 in September–October ($119.9 average in October); $93.3 average in November.</div></details>
+  <details><summary>12. What US tariff do Indian goods face today, and what has the US proposed?</summary><div class="a">About 10% today. The US has proposed up to 25%, or 17% if India signs a trade deal.</div></details>
+  <details><summary>13. Which trade deal is already in force, and which is due to be signed on 16 Dec?</summary><div class="a">The India–UK CETA has been in force since 15 Jul 2026. The India–EU deal is due to be signed on 16 Dec 2026 in Brussels and takes effect only after the European Parliament and both sides approve it.</div></details>
+  <details><summary>14. What are India’s forex reserves at the latest count, and what was the rupee’s record low?</summary><div class="a">$699.4 billion on 27 Nov 2026. The record low was 96.96 a dollar, in May 2026.</div></details>
+  <details><summary>15. What is the fiscal deficit target for 2026-27, and the debt goal?</summary><div class="a">4.3% of GDP. Central government debt is 55.6% of GDP in 2026-27, with a goal of 50 ± 1% by 2030-31.</div></details>
+</div>
+
+<p class="sub">Every item was checked against official sources (RBI, PIB, MoSPI, the Gazette, Sansad, the Federal Reserve, the Council of the EU and the UK government) or major newspapers and news agencies. Where a figure comes from a rating agency or a bank’s estimate (CareEdge, ICRA, Fitch, Bank of Baroda), the card says so. Anything that couldn’t be confirmed was left out. Figures are as of the dates shown.</p>
+
+</div>
+
+<script>
+(function(){
+  var key='ca:'+(document.body.getAttribute('data-page')||location.pathname);
+  var items=[].slice.call(document.querySelectorAll('.item'));
+  var btns=[].slice.call(document.querySelectorAll('[data-filter]'));
+  function apply(f){
+    var shown=0;
+    items.forEach(function(it){
+      var p=+it.getAttribute('data-p'),a=it.getAttribute('data-attn')==='1',h=it.getAttribute('data-her')==='1';
+      var ok=f==='all'||(f==='p3'&&p===3)||(f==='p23'&&p>=2)||(f==='attn'&&a)||(f==='her'&&h);
+      it.classList.toggle('hidden',!ok); if(ok)shown++;
+    });
+    [].forEach.call(document.querySelectorAll('section.theme'),function(s){
+      s.classList.toggle('hidden',s.querySelectorAll('.item:not(.hidden)').length===0);
+    });
+    btns.forEach(function(b){b.classList.toggle('on',b.getAttribute('data-filter')===f);});
+    document.getElementById('shown').textContent='Showing '+shown+' of '+items.length;
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.getAttribute('data-filter'));});});
+  document.getElementById('openAll').addEventListener('click',function(){[].forEach.call(document.querySelectorAll('details'),function(d){d.open=true;});});
+  document.getElementById('closeAll').addEventListener('click',function(){[].forEach.call(document.querySelectorAll('details'),function(d){d.open=false;});});
+  var prev=[];
+  window.addEventListener('beforeprint',function(){prev=[].map.call(document.querySelectorAll('details'),function(d){return d.open;});[].forEach.call(document.querySelectorAll('details'),function(d){d.open=true;});});
+  window.addEventListener('afterprint',function(){[].forEach.call(document.querySelectorAll('details'),function(d,i){d.open=!!prev[i];});});
+  var state={};try{state=JSON.parse(localStorage.getItem(key)||'{}');}catch(e){}
+  var boxes=[].slice.call(document.querySelectorAll('.done input'));
+  function upd(){var n=boxes.filter(function(b){return b.checked;}).length;document.getElementById('progress').textContent='Revised '+n+' of '+boxes.length;}
+  boxes.forEach(function(b){
+    var id=b.closest('.item').id; b.checked=!!state[id];
+    b.addEventListener('change',function(){state[id]=b.checked;try{localStorage.setItem(key,JSON.stringify(state));}catch(e){} upd();});
+  });
+  upd(); apply('all');
+})();
+</script>
+</body>
+</html>
