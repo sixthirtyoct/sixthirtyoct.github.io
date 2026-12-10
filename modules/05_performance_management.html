@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module 05 · Performance Management and Appraisal — IBPS SO HR Interview</title>
+<style>
+:root{
+  --ink:#1d2433;--muted:#5b6475;--line:#d9dee7;--panel:#f6f7fb;--bg:#fff;
+  --p3:#c0262d;--p3soft:#fff4f3;--p3edge:#f3b4b0;
+  --p2:#b45309;--p2soft:#fff8eb;--p2edge:#f3d19a;
+  --p1:#64748b;--p1edge:#d5dbe3;
+  --attn:#6d28d9;--attnsoft:#f6f1ff;--attnedge:#d9c9fb;
+  --why:#1d4ed8;--whysoft:#eef4ff;
+  --aid:#be185d;--aidsoft:#fdf2f8;--aidedge:#f5c2dd;
+  --say:#a16207;--saysoft:#fffbeb;--sayedge:#f1e3a6;
+  --ok:#15803d;--oksoft:#effaf2;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Nirmala UI","Mangal","Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:18px 18px 90px}
+a{color:var(--why)}
+header.page{border-bottom:3px solid var(--ink);padding-bottom:12px;margin-bottom:10px}
+.kicker{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+h1{font-size:30px;line-height:1.2;margin:6px 0 8px}
+.sub{color:var(--muted);font-size:14px}
+.sub b{color:var(--ink)}
+.series{font-size:13px;color:var(--muted);margin-top:10px;line-height:1.9}
+.series .soon{border:1px dashed var(--line);border-radius:6px;padding:1px 7px}
+.box{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:14px 0;background:var(--panel)}
+.box h2{border:0;margin:0 0 6px;padding:0;font-size:17px}
+.box ol,.box ul{margin:4px 0 0 20px;padding:0}
+.box li{margin:3px 0}
+.rules{background:var(--oksoft);border:1px solid #b7e4c7;border-left:6px solid var(--ok);border-radius:12px;padding:12px 16px;margin:14px 0}
+.rules h2{margin:0 0 4px;font-size:17px;color:var(--ok)}
+.rules ol{margin:4px 0 0 20px;padding:0}
+.legend{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:center;font-size:14.5px}
+.badge{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.03em;padding:2px 9px;border-radius:999px;border:1px solid transparent;vertical-align:middle;white-space:nowrap;line-height:1.6}
+.badge.p3{background:var(--p3);color:#fff}
+.badge.p2{background:var(--p2soft);color:var(--p2);border-color:var(--p2edge)}
+.chip{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;border-radius:5px;padding:1px 7px;margin-right:6px;vertical-align:1px;color:#fff}
+.chip.lens{background:var(--why)}
+.chip.aid{background:var(--aid)}
+.chip.trap{background:var(--attn)}
+.chip.say{background:var(--say)}
+.chip.anc{background:#0f766e}
+.qt{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;border-radius:5px;padding:1px 6px;margin-right:6px;vertical-align:1px;border:1px solid}
+.qt.faq{color:#334155;border-color:#94a3b8;background:#f8fafc}
+.qt.pivot{color:#1d4ed8;border-color:#93c5fd;background:#eff6ff}
+.qt.trap{color:var(--attn);border-color:var(--attnedge);background:var(--attnsoft)}
+.qt.att{color:#0f766e;border-color:#99d8cc;background:#ecfbf7}
+h2.sec{font-size:23px;margin:34px 0 6px;padding-top:12px;border-top:2px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+h2.sec .done{font-size:13px;font-weight:600}
+h3{font-size:18px;margin:18px 0 6px}
+p{margin:6px 0}
+ul.n,ol.n{margin:4px 0 8px 20px;padding:0}
+ul.n li,ol.n li{margin:3px 0}
+details.anchor{border:1px solid #99d8cc;border-left:5px solid #0f766e;background:#f3fbf9;border-radius:9px;margin:10px 0;padding:0 12px}
+details.anchor>summary{cursor:pointer;list-style:none;padding:8px 0;font-weight:800}
+details.anchor>summary::-webkit-details-marker{display:none}
+details.anchor>summary::after{content:"▸ tap to reveal";float:right;color:var(--muted);font-weight:500;font-size:12.5px}
+details.anchor[open]>summary::after{content:"▾"}
+details.anchor p{margin:0 0 10px;font-style:italic}
+.def{border-left:4px solid #334155;background:#f8fafc;padding:8px 12px;border-radius:8px;margin:8px 0}
+.def .who{display:block;font-weight:800;font-size:13px;color:var(--muted);margin-bottom:2px}
+.def q{font-style:italic}
+.lens,.aid,.trap{padding:9px 13px;border-radius:9px;margin:10px 0}
+.lens{background:var(--whysoft);border-left:5px solid var(--why)}
+.aid{background:var(--aidsoft);border:1px solid var(--aidedge);border-left:5px solid var(--aid)}
+.trap{background:var(--attnsoft);border-left:5px solid var(--attn)}
+.lens ul,.aid ul,.trap ul{margin:4px 0 0 18px;padding:0}
+.terms{font-size:14px;color:#334155;margin:10px 0 0}
+.terms span{display:inline-block;background:#f1f5f9;border-radius:6px;padding:0 6px;margin:2px 4px 2px 0}
+.goq{font-size:13.5px;margin:8px 0 0}
+.tblwrap{overflow-x:auto;margin:8px 0}
+table.t{border-collapse:collapse;width:100%;font-size:14.5px;min-width:620px}
+table.t th,table.t td{border:1px solid var(--line);padding:6px 9px;vertical-align:top;text-align:left}
+table.t th{background:#f1f5f9;font-weight:800}
+table.t td:first-child{font-weight:700;background:#fbfcfe}
+.flow{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.flow .st{flex:1 1 140px;border:1px solid var(--aidedge);background:#fff;border-radius:9px;padding:8px 10px}
+.flow .st b{display:block;font-size:14.5px}
+.flow .st .s{display:block;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--aid)}
+.flow .st span.x{display:block;font-size:13.5px;color:#334155}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:8px 0}
+.cell{border:1px solid var(--line);border-radius:9px;background:#fff;padding:8px 11px;font-size:14.5px}
+.cell h4{margin:0 0 3px;font-size:14.5px}
+.cell.fixed{border-color:#cbd5e1;background:#f8fafc}
+.cell.ours{border-color:#86efac;background:#f0fdf4}
+.matrix{display:grid;grid-template-columns:auto 1fr 1fr;gap:6px;margin:10px 0;font-size:14px}
+.matrix .ax{font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;justify-content:center;text-align:center}
+.matrix .q{border:1px solid var(--aidedge);background:#fff;border-radius:9px;padding:8px 10px}
+.matrix .q b{display:block}
+.tl{list-style:none;margin:6px 0;padding:0;border-left:3px solid var(--aidedge)}
+.tl li{position:relative;padding:3px 0 6px 16px}
+.tl li::before{content:"";position:absolute;left:-7px;top:10px;width:11px;height:11px;border-radius:50%;background:var(--aid)}
+.tl .y{font-weight:800;margin-right:6px}
+.rapid{columns:2;column-gap:26px;margin:6px 0 0 18px;padding:0;font-size:14.5px}
+.rapid li{margin:3px 0;break-inside:avoid}
+/* toolbar + timer */
+.toolbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.97);backdrop-filter:blur(4px);border-bottom:1px solid var(--line);padding:8px 0;margin:10px 0 4px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.toolbar .lab{font-size:12.5px;color:var(--muted);font-weight:700;margin-right:2px}
+.toolbar button{font:inherit;font-size:13px;padding:5px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.toolbar button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.toolbar .sep{width:1px;height:22px;background:var(--line);margin:0 4px}
+.toolbar .count{margin-left:auto;font-size:13px;color:var(--muted)}
+.timer{font-variant-numeric:tabular-nums;font-weight:800;font-size:15px;min-width:46px;text-align:center;border:1px solid var(--line);border-radius:8px;padding:4px 8px;background:#fff}
+.timer.low{color:#fff;background:var(--p3);border-color:var(--p3)}
+/* question cards */
+h3.qg{font-size:17px;margin:22px 0 6px;color:#334155}
+.item{border:1px solid var(--line);border-left:7px solid var(--p2);border-radius:12px;padding:4px 12px 8px;margin:10px 0;background:#fff;break-inside:avoid}
+.item.p3{border-left-color:var(--p3);background:var(--p3soft);border-color:var(--p3edge)}
+details.qa{margin:4px 0}
+details.qa>summary{cursor:pointer;list-style:none;padding:8px 2px;font-weight:700}
+details.qa>summary::-webkit-details-marker{display:none}
+details.qa>summary .badge{margin-right:6px}
+details.qa>summary .hint{font-weight:500;font-size:12.5px;color:var(--muted);margin-left:6px;white-space:nowrap}
+details.qa[open]>summary .hint{display:none}
+details.qa>summary::after{content:"▸";float:right;color:var(--muted)}
+details.qa[open]>summary::after{content:"▾"}
+.ans{padding:4px 4px 6px;border-top:1px solid var(--line)}
+.ans .whyask{font-size:14px;color:#334155;margin:6px 0}
+.model{background:var(--saysoft);border:1px solid var(--sayedge);border-left:5px solid #ca8a04;border-radius:9px;padding:8px 12px;margin:8px 0}
+.model p{margin:4px 0}
+.drop{font-size:14px;margin:6px 0}
+.drop span{display:inline-block;background:#eef2ff;color:#3730a3;border-radius:6px;padding:0 7px;margin:2px 4px 2px 0;font-weight:600}
+.fu{font-size:14.5px;background:#f8fafc;border:1px dashed #94a3b8;border-radius:8px;padding:7px 11px;margin-top:8px}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:4px}
+.done{display:inline-flex;gap:6px;align-items:center;font-size:13px;color:var(--muted);cursor:pointer;user-select:none}
+.done input{width:17px;height:17px}
+.totop{font-size:12.5px;color:var(--muted);text-decoration:none}
+.recap ol{margin:6px 0 0 22px}
+.recap li{margin:4px 0}
+.src{font-size:13px;color:var(--muted)}
+.src li{margin:3px 0}
+.hidden{display:none!important}
+@media (max-width:700px){
+  body{font-size:15.5px}
+  h1{font-size:24px}
+  .grid2,.grid3{grid-template-columns:1fr}
+  .matrix{grid-template-columns:1fr}
+  .matrix .ax{justify-content:flex-start}
+  .rapid{columns:1}
+  .toolbar .count{width:100%;margin-left:0}
+}
+@media print{
+  .toolbar,.done,.totop{display:none!important}
+  .item{break-inside:avoid}
+  details>summary .hint{display:none}
+  a{color:inherit;text-decoration:none}
+}
+.qt.core{color:#334155;border-color:#94a3b8;background:#f8fafc}
+.qt.case{color:#9a3412;border-color:#fdba74;background:#fff7ed}
+.qt.view{color:#0f766e;border-color:#99d8cc;background:#ecfbf7}
+.qt.ca{color:#be185d;border-color:#f5c2dd;background:#fdf2f8}
+.weak{font-size:14px;background:#fff1f2;border-left:4px solid #e11d48;border-radius:8px;padding:6px 10px;margin:6px 0}
+.fu p{margin:3px 0}
+.item.p1{border-left-color:var(--p1)}
+.badge.p1{background:#fff;color:var(--p1);border-color:var(--p1edge)}
+.must{background:var(--p3soft);border-color:var(--p3edge)}
+.must ol{columns:2;column-gap:24px}
+details.rf{border-bottom:1px dashed var(--line);padding:4px 0}
+details.rf>summary{cursor:pointer;font-weight:600;list-style:none}
+details.rf>summary::-webkit-details-marker{display:none}
+details.rf>summary::before{content:"▸ ";color:var(--muted)}
+details.rf[open]>summary::before{content:"▾ "}
+details.rf p{margin:2px 0 4px 16px;color:#334155}
+.art{border:1px solid #cbd5e1;border-radius:10px;background:#fff;padding:10px 14px;margin:10px 0}
+.art .cap{display:block;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+@media (max-width:700px){.must ol{columns:1}}
+</style>
+</head>
+<body data-page="module-05">
+<div class="wrap">
+
+<header class="page" id="top">
+  <div class="kicker">Module 05 · Core HRM</div>
+  <h1>Performance Management and Appraisal</h1>
+  <div class="sub"><b>Read on</b> Day 3 · <b>Study time</b> about 3 hours: 75 minutes of notes, 90 minutes of speaking practice on the 28 questions, 15 minutes of rapid-fire revision · <b>Last updated</b> 10 December 2026</div>
+  <div class="sub">The performance cycle, who appraises and with which methods, the bell-curve debate, rater errors and feedback, and potential appraisal. Then the bank reality: the KRA-based APAR, the Dev Dutt line of cases, promotion policy, the performance-linked incentive, target pressure and mis-selling, and handling underperformance fairly.</div>
+  <div class="series"><a href="../index.html#modules">← Home</a> · <a href="04_training_and_development.html">← Module 04: Training and Development</a> · <a href="06_compensation_and_bank_pay.html">Module 06: Compensation, Benefits and the Bank Pay Structure →</a></div>
+</header>
+
+<div class="box">
+  <h2>How to study this module</h2>
+  <ol>
+    <li><b>Read the notes once</b> (sections 1–7). Each key idea has a green <b>30-second answer</b>: read it aloud twice, then put it in your own words. Spend the most time on section 5 (the APAR and the law) and section 6 (PLI and mis-selling), because that is where bank panels probe hardest.</li>
+    <li><b>Then the question bank, with the speaking drill.</b> Press <b>Speaking mode</b> (it hides every answer). Read a question aloud, press <b>Start 45s</b>, and answer out loud. Only then tap to see the model answer and the words to drop in. Record yourself on your phone once; watch it on mute to check your body language.</li>
+    <li><b>Climb the follow-up ladder.</b> Every card has two follow-ups: the likely next question, then a tougher pushback, a “what if” or a number. Answer both aloud. Panels decide marks on the second follow-up, not the first answer.</li>
+    <li><b>Scenarios use CARE.</b> <b>C</b>larify the facts → <b>A</b>pply the rule (policy, service regulation, settlement or judgment) → <b>R</b>esolve it fairly with the people involved → <b>E</b>mbed a fix so it doesn’t recur. Don’t recite the letters; just follow the order.</li>
+    <li><b>Order:</b> ★★★ first, then ★★. Tick <b>Practised</b> only when you can answer without looking. Finish with the rapid-fire round (section 8) and the revision box. Redo the ★★★ questions on Day 5.</li>
+  </ol>
+</div>
+
+<div class="rules">
+  <h2>Three rules for this panel</h2>
+  <ol>
+    <li><b>End every theory answer with a bank example.</b> The panel is career PSB bankers; the example is what scores.</li>
+    <li><b>Never run down PSBs or their staff.</b> Suggest improvements with respect: “PSBs are moving towards…”, not “PSBs are backward”.</li>
+    <li><b>If you name a model, be ready to explain it in one line.</b> Say “Ulrich” or “Hawthorne”, and the next question will be about it.</li>
+    <li><b>Fix systems, not people.</b> When a question invites you to blame raters, unions or branch managers, redesign the system instead: weights, checks, calibration, reasons and an appeal outside the rating chain.</li>
+  </ol>
+</div>
+
+<div class="box">
+  <h2>Contents</h2>
+  <ul class="n">
+    <li><a href="#s1">1. The 2-minute map: the performance cycle in a bank</a></li>
+    <li><a href="#s2">2. Who appraises, and how: traditional and modern methods</a></li>
+    <li><a href="#s3">3. The bell-curve debate: forced distribution, inflation and calibration</a></li>
+    <li><a href="#s4">4. Rater errors, feedback and potential appraisal</a></li>
+    <li><a href="#s5">5. Appraisal in public sector banks: the APAR, the law and promotions</a></li>
+    <li><a href="#s6">6. PLI, pay for performance, target pressure and mis-selling</a></li>
+    <li><a href="#s7">7. Managing underperformance in a public sector bank</a></li>
+    <li><a href="#s8">8. Rapid-fire round</a></li>
+    <li><a href="#bank">Question bank: 28 questions (core, PSB pivots, scenarios, traps, your view, current links)</a></li>
+  </ul>
+</div>
+
+<!-- ============ 1. MAP ============ -->
+<h2 class="sec" id="s1">1. The 2-minute map: the performance cycle in a bank <label class="done"><input type="checkbox" class="mastered" data-k="s1"> Mastered</label></h2>
+<p>Learn this map first. An appraisal is one event at the end of the year; performance management is the whole cycle around it. In a public sector bank the cycle runs on the financial year and on the HR software, and every step has an owner. When a panellist asks anything broad about performance, walk through these six steps.</p>
+<div class="flow">
+  <div class="st"><span class="s">1 · Plan it (April)</span><b>Roles, KRAs, targets</b><span class="x">The reporting authority allots roles. KRAs, weights and targets flow from the branch budget. The officer accepts them or appeals.</span></div>
+  <div class="st"><span class="s">2 · Track it (monthly)</span><b>Data and reviews</b><span class="x">System dashboards show achievement against target; branch and regional business reviews.</span></div>
+  <div class="st"><span class="s">3 · Coach it (all year)</span><b>Feedback and growth</b><span class="x">Huddles, one-to-ones, training nominations, a mid-year review.</span></div>
+  <div class="st"><span class="s">4 · Rate it (after 31 March)</span><b>The appraisal</b><span class="x">Self-appraisal, then the reporting, reviewing and accepting authorities.</span></div>
+  <div class="st"><span class="s">5 · Tell it</span><b>Communicate and hear</b><span class="x">Marks and grade shown to the officer, with a right to make a representation.</span></div>
+  <div class="st"><span class="s">6 · Use it</span><b>Decisions</b><span class="x">Promotion marks, PLI, postings, training, an improvement plan, and next year’s KRAs.</span></div>
+</div>
+<div class="aid"><span class="chip aid">Memory aid</span><b>Plan it → Track it → Coach it → Rate it → Tell it → Use it.</b> The appraisal is only “rate it”; performance management is all six. Armstrong’s shorter version of the same cycle is <b>Plan → Act → Monitor → Review</b>.</div>
+<details class="anchor" open><summary><span class="chip anc">30-second answer</span>Performance management vs performance appraisal</summary>
+  <p>“Performance appraisal is the periodic assessment of an employee’s performance against agreed standards, usually once a year. Performance management is the continuous cycle around it: agreeing goals, tracking progress, coaching, reviewing, and then using the result for development, rewards and careers. In a bank, the April KRA sheet, the monthly dashboard and the mid-year conversation matter as much as the year-end marks.”</p>
+</details>
+<div class="def"><span class="who">Michael Armstrong (with Angela Baron)</span><q>A systematic process for improving organisational performance by developing the performance of individuals and teams.</q></div>
+<div class="tblwrap"><table class="t">
+  <tr><th></th><th>Performance appraisal</th><th>Performance management</th></tr>
+  <tr><td>Timing</td><td>Once a year (sometimes with a mid-term review)</td><td>Continuous, through the year</td></tr>
+  <tr><td>Looks</td><td>Backward: what was achieved</td><td>Forward: what to improve and how</td></tr>
+  <tr><td>Owner</td><td>An HR form and a rating chain</td><td>The line manager, with HR as designer and referee</td></tr>
+  <tr><td>Tone</td><td>Judging</td><td>Coaching, then judging fairly</td></tr>
+  <tr><td>In a PSB</td><td>The APAR marks and grade</td><td>Role clarity in April, dashboards, feedback, the APAR, and using it for promotion, PLI and training</td></tr>
+</table></div>
+<div class="lens"><span class="chip lens">Banking angle</span>The <b>Khandelwal Committee</b> on HR issues in public sector banks (set up in October 2009 under A.K. Khandelwal, a former CMD of Bank of Baroda, with T.V. Rao of IIM Ahmedabad among its members) found that the workmen, about two-thirds of PSB staff, were outside any performance management system. It recommended an online, transparent PMS for <b>all</b> staff, with performance plans linking each person’s KRAs to branch and regional goals. The government accepted these recommendations in October 2011 and asked every PSB to frame a board-approved HR plan. Bank of Baroda’s 2018 tender for a new officers’ PMS then built the full cycle into software: role and KRA allocation at the start of the year, a monthly performance dashboard, a mid-term review and the year-end appraisal.</div>
+<div class="trap"><span class="chip trap">Trap</span>“We fill in appraisal forms every April, so we have performance management.” Not if goals weren’t agreed at the start, feedback didn’t happen during the year, and the results aren’t used. Late KRAs are the classic failure: in May 2026 SBI’s officers’ federation complained that some KRAs were assigned five to eight months into the year, while performance was measured from 1 April.</div>
+<div class="terms">Hindi terms: <span>कार्य-निष्पादन प्रबंधन: performance management</span><span>कार्य-निष्पादन मूल्यांकन: performance appraisal</span><span>प्रमुख परिणाम क्षेत्र: key result area</span><span>लक्ष्य: target</span></div>
+<p class="goq">Practise: <a href="#q22">Q22</a> · <a href="#q13">Q13</a> · <a href="#q19">Q19</a></p>
+
+<!-- ============ 2. WHO AND HOW ============ -->
+<h2 class="sec" id="s2">2. Who appraises, and how: traditional and modern methods <label class="done"><input type="checkbox" class="mastered" data-k="s2"> Mastered</label></h2>
+<p>In a PSB, officers are rated by their own superiors in layers, and the HR system adds hard data from core banking. The table shows who does what; the exact names and powers vary by bank.</p>
+<div class="tblwrap"><table class="t">
+  <tr><th>Who</th><th>What they do in a typical PSB appraisal</th><th>What to watch</th></tr>
+  <tr><td>Self (the appraisee)</td><td>Self-appraisal against each KRA: achievements, constraints, comments</td><td>Inflated claims; but it puts the officer’s own voice on record</td></tr>
+  <tr><td>Reporting authority</td><td>Usually the immediate superior (a branch manager for branch officers). Marks the non-system KRAs and the discretionary traits, and writes comments</td><td>Halo, leniency, avoiding conflict. Must have supervised the officer long enough, commonly about three months</td></tr>
+  <tr><td>Reviewing authority</td><td>The reporting authority’s superior (often the regional head). Checks and may moderate the marks</td><td>Changes without recorded reasons (Q17)</td></tr>
+  <tr><td>Accepting authority</td><td>The next level up. Finalises the report; in some banks also hears appeals</td><td>Rubber-stamping</td></tr>
+  <tr><td>Peers, subordinates, customers</td><td>Inputs in 360-degree feedback, mainly for development</td><td>Anonymity is hard in a small branch</td></tr>
+  <tr><td>HR</td><td>Designs the system, trains raters, runs calibration and appeals, guards timelines</td><td>HR referees the system; it doesn’t rate officers it never supervised</td></tr>
+</table></div>
+<details class="anchor" open><summary><span class="chip anc">30-second answer</span>360-degree feedback</summary>
+  <p>“360-degree feedback collects structured ratings of a person’s behaviour from their manager, peers, subordinates and sometimes customers, alongside a self-rating, and shows the gap between how they see themselves and how others see them. It works best as a development tool, with anonymity, a minimum number of raters in each group and a coach to interpret the report. Used directly for pay or promotion, it invites popularity contests and score-settling.”</p>
+</details>
+<div class="matrix">
+  <div></div><div class="ax">Large rater pool<br>(region, zone)</div><div class="ax">Small branch<br>(6–12 staff)</div>
+  <div class="ax">Used for<br>development</div>
+  <div class="q"><b>Best use</b>Anonymous, coached and repeated every year. This is how the Khandelwal Committee proposed it, for Scale IV and above.</div>
+  <div class="q"><b>Works with care</b>Pool the raters across a region and set a minimum of three per group, so no one can be identified.</div>
+  <div class="ax">Used for pay<br>or ratings</div>
+  <div class="q"><b>Only as a small input</b>Calibrated, and only after two development-only cycles have built trust.</div>
+  <div class="q"><b>Avoid</b>Raters can be identified, and feedback turns political.</div>
+</div>
+<div class="lens"><span class="chip lens">Banking angle: 360° in PSBs</span>
+  <ul>
+    <li>The <b>Khandelwal Committee</b> recommended 360-degree feedback as a leadership development, succession and grooming tool for executives in <b>Scale IV and above</b>.</li>
+    <li>The <b>FSIB</b> (formerly the Banks Board Bureau) runs a 360-degree feedback survey as part of its competency assessment of candidates for whole-time director posts. The Bureau’s 2018 compendium also recommended “a carefully designed 360 degree feedback exercise” for every employee.</li>
+    <li>In 2017 <b>SBI</b> announced competency assessment and 360-degree feedback for its top management. PNB’s appraisal tools under its UDAAN HR programme include 360-degree mechanisms, according to its officers’ association (2025).</li>
+  </ul>
+</div>
+
+<h3>Traditional methods, and where each fails in a branch</h3>
+<div class="tblwrap"><table class="t">
+  <tr><th>Method</th><th>How it works</th><th>Where it fails in a branch</th></tr>
+  <tr><td>Ranking</td><td>Rank everyone from best to worst (alternation ranking picks best and worst in turn)</td><td>Shows order, not distance. Can’t compare a 6-person rural branch with a 25-person city branch</td></tr>
+  <tr><td>Paired comparison</td><td>Compare each pair; the number of pairs is n(n−1)/2</td><td>A 12-person branch needs 66 comparisons; still only relative</td></tr>
+  <tr><td>Forced distribution</td><td>Fixed percentages in each grade</td><td>Small teams aren’t bell-shaped, and it hurts teamwork (section 3)</td></tr>
+  <tr><td>Graphic rating scale</td><td>Rate traits such as initiative or integrity on a numbered scale</td><td>Vague anchors invite halo and leniency: the old confidential-report problem</td></tr>
+  <tr><td>Checklist (weighted)</td><td>Tick the statements that describe the employee; HR holds the weights</td><td>Generic statements don’t fit specialist roles and go out of date</td></tr>
+  <tr><td>Critical incident</td><td>Record notable good and bad behaviour through the year (Flanagan, 1954)</td><td>Needs a diary few branch heads keep; can turn into a fault log</td></tr>
+  <tr><td>Essay</td><td>A free-text description of performance</td><td>Depends on the rater’s writing; impossible to compare across branches</td></tr>
+  <tr><td>Field review</td><td>HR or an outside reviewer interviews supervisors and rates</td><td>Too slow for thousands of officers, but useful when a rating is disputed</td></tr>
+  <tr><td>Confidential report</td><td>A secret annual report by superiors (the old ACR)</td><td>Secrecy is no longer lawful for State employers (Dev Dutt, 2008); replaced by the APAR</td></tr>
+</table></div>
+
+<h3>Modern methods: the theory panels quote</h3>
+<div class="tblwrap"><table class="t">
+  <tr><th>Method</th><th>Who and when</th><th>The idea in one line</th><th>In a branch</th></tr>
+  <tr><td>MBO</td><td>Peter Drucker, <i>The Practice of Management</i> (1954)</td><td>Manager and employee agree objectives; the employee works with self-control; progress is reviewed against them</td><td>The root of KRA-based appraisal. A budget cascaded from head office is target allocation, not true MBO</td></tr>
+  <tr><td>BARS</td><td>Smith and Kendall (1963)</td><td>Each point on a rating scale is anchored by a real example of behaviour, drawn from critical incidents</td><td>Makes discretionary trait marks less subjective (Q6)</td></tr>
+  <tr><td>Balanced scorecard</td><td>Kaplan and Norton, <i>Harvard Business Review</i> (1992)</td><td>Four perspectives: financial, customer, internal process, learning and growth</td><td>Pairs volume with quality, so a branch can’t win on deposits while losing on audit (Q4)</td></tr>
+  <tr><td>KRA / KPI</td><td>Management practice, descended from MBO</td><td>A KRA is an area of results; a KPI is the measure; a target is the level and the date</td><td>The core of the officers’ APAR, scored from system data</td></tr>
+  <tr><td>OKR</td><td>Andy Grove at Intel; John Doerr took it to Google in 1999 (<i>Measure What Matters</i>, 2018)</td><td>An ambitious objective with three to five measurable key results. On stretch OKRs, scoring 0.7 counts as success, and Doerr advises keeping OKRs separate from pay</td><td>Good for change projects such as digital adoption, not for the budget (Q3)</td></tr>
+  <tr><td>Continuous check-ins</td><td>Microsoft’s “Connects”, adopted when it ended stack ranking in November 2013</td><td>Short, frequent conversations about priorities and progress replace one big annual review</td><td>Weekly huddles and monthly one-to-ones (Q13)</td></tr>
+</table></div>
+<details class="anchor" open><summary><span class="chip anc">30-second answer</span>Management by objectives</summary>
+  <p>“MBO, from Peter Drucker’s <i>The Practice of Management</i> in 1954, means the manager and employee agree specific objectives at the start, the employee works towards them with self-control, and progress is reviewed regularly against those objectives. Its strengths are clarity and participation; its weakness is that people chase only what is measured. The KRA-based appraisal in banks descends from MBO.”</p>
+</details>
+<details class="anchor" open><summary><span class="chip anc">30-second answer</span>KRA, KPI, target and OKR in one breath</summary>
+  <p>“A KRA is an area where the job must deliver, such as asset quality. A KPI is how it is measured, such as the share of loans slipping into SMA-2. A target is the level and the date. An OKR is a different tool: an ambitious objective with three to five key results, used to drive change, where reaching 70% of a stretch goal counts as success. That is why OKRs shouldn’t decide pay.”</p>
+</details>
+<details class="anchor" open><summary><span class="chip anc">30-second answer</span>The balanced scorecard</summary>
+  <p>“Kaplan and Norton’s balanced scorecard, from 1992, measures performance from four perspectives: financial, customer, internal process, and learning and growth. The point is balance: financial results are lagging indicators, so you also track what drives them. For a branch, that means profit and fee income alongside complaint resolution, audit and KYC quality, and staff training.”</p>
+</details>
+<div class="aid"><span class="chip aid">Memory aid</span>
+  <ul>
+    <li><b>KRA = what, KPI = how much, target = by when.</b></li>
+    <li>Balanced scorecard = <b>Money, Customers, Process, People</b> (financial, customer, internal process, learning and growth).</li>
+    <li>OKR: <b>“O is where we’re going; KRs are how we’ll know we got there.”</b></li>
+  </ul>
+</div>
+<div class="lens"><span class="chip lens">Banking angle</span>In a PSB the annual budget (deposits and CASA, advances by segment, recovery, fee income) is cascaded from head office through zones and regions to branches and officers. The HR system scores the “budgetary” and “measurable” KRAs automatically from core banking data; the reporting authority marks the non-measurable KRAs and a set of discretionary traits. Bank of Baroda’s 2018 PMS specification, for example, had up to three roles per officer, KRAs and weights drawn from a role master, and five discretionary parameters scored on a 1–6 scale.</div>
+<div class="trap"><span class="chip trap">Trap</span>Don’t call a cascaded budget “MBO”. Drucker’s MBO needs objectives agreed jointly and self-control in how they are met. You can add participation inside a PSB: let branches propose targets based on their local potential before the regional budget is finalised.</div>
+<div class="terms">Hindi terms: <span>स्व-मूल्यांकन: self-appraisal</span><span>प्रतिवेदक अधिकारी: reporting authority</span><span>समीक्षक अधिकारी: reviewing authority</span><span>स्वीकर्ता प्राधिकारी: accepting authority</span></div>
+<p class="goq">Practise: <a href="#q01">Q1</a> · <a href="#q03">Q3</a> · <a href="#q04">Q4</a> · <a href="#q06">Q6</a> · <a href="#q12">Q12</a></p>
+
+<!-- ============ 3. BELL CURVE ============ -->
+<h2 class="sec" id="s3">3. The bell-curve debate: forced distribution, inflation and calibration <label class="done"><input type="checkbox" class="mastered" data-k="s3"> Mastered</label></h2>
+<p>Forced distribution fixes in advance what share of people may get each grade. Its best-known form is Jack Welch’s <b>vitality curve</b> at GE: the top 20%, the vital 70% and the bottom 10% (critics call it “rank and yank”).</p>
+<details class="anchor" open><summary><span class="chip anc">30-second answer</span>Forced distribution (the bell curve)</summary>
+  <p>“Forced distribution requires raters to place fixed percentages of employees in each grade, such as GE’s 20-70-10 under Jack Welch. It counters leniency and forces differentiation for rewards. But it assumes performance is bell-shaped in every team, which is rarely true of small teams, and it can damage collaboration. Microsoft ended its stack ranking in November 2013, announcing ‘no more curve’ and ‘no more ratings’, and moved to regular check-ins.”</p>
+</details>
+<div class="grid2">
+  <div class="cell"><h4>For a curve</h4>
+    <ul class="n">
+      <li>Fights leniency and rating inflation</li>
+      <li>Separates performers for PLI and promotion marks</li>
+      <li>Forces the honest conversations raters avoid</li>
+      <li>Works statistically in large cohorts of similar roles</li>
+    </ul>
+  </div>
+  <div class="cell"><h4>Against a curve in a branch team</h4>
+    <ul class="n">
+      <li>A team of 6–12 is not a normal distribution</li>
+      <li>Cash, loans and recovery are team work; ranking colleagues against each other hurts it</li>
+      <li>Branches differ in location, potential and staffing</li>
+      <li>Legal exposure in a PSB: unlike roles compared together, and grades capped regardless of achievement</li>
+      <li>Gaming: people time their results to manage their grade</li>
+    </ul>
+  </div>
+</div>
+<div class="lens"><span class="chip lens">Banking angle: the live PSB debate</span>SBI’s <b>Career Development System (CDS)</b> grades senior officers within cohorts of roles. In a letter of <b>18 May 2026</b>, the All India State Bank Officers’ Federation asked for an overhaul for officers in Scale IV and above. Its complaints:
+  <ul>
+    <li>a forced distribution caps the grades AAA, AA, A, BBB and BB at 20% each;</li>
+    <li>dissimilar roles share a cohort;</li>
+    <li>trait marks (20% of the total) are not shown to officers;</li>
+    <li>CDS grades now feed promotion, PLI and extension of service.</li>
+  </ul>
+  It asked for function-specific cohorts, no forced downgrade where targets are met, disclosure of marks and an independent appeal. The federation also concedes that a bell curve is “not per se illegal”. Quote this as the federation’s view, not as established fact.</div>
+<h3>Rating inflation, and calibration as the middle path</h3>
+<p>A <b>common criticism</b> of PSB appraisals is that most officers end up in the top grades, so the marks stop separating performers. Treat it as a criticism, not a statistic. Inflation has causes: raters avoid conflict, a low grade can hold back a promotion for years, and every representation costs the rater time. Fix the causes rather than force a curve.</p>
+<details class="anchor" open><summary><span class="chip anc">30-second answer</span>Calibration</summary>
+  <p>“Calibration is a structured meeting where managers of comparable roles review their proposed ratings against common standards and evidence before the ratings are final. It keeps human judgement but removes differences in strictness between raters. A guideline distribution can inform the discussion without acting as a hard cap. Bank of Baroda’s 2018 PMS design, for example, included cohort workshops at the year-end appraisal.”</p>
+</details>
+<div class="flow">
+  <div class="st"><span class="s">1 · Anchor</span><b>Data first</b><span class="x">System-generated KRA scores carry most of the weight.</span></div>
+  <div class="st"><span class="s">2 · Explain</span><b>Reasons</b><span class="x">Written reasons for every top and bottom grade.</span></div>
+  <div class="st"><span class="s">3 · Compare</span><b>Cohort meeting</b><span class="x">Similar roles across a region or zone, not one branch.</span></div>
+  <div class="st"><span class="s">4 · Check</span><b>Rater analytics</b><span class="x">Flag raters whose averages sit far above or below the cohort.</span></div>
+  <div class="st"><span class="s">5 · Disclose</span><b>Show and hear</b><span class="x">The officer sees marks and reasons; appeals go outside the rating chain.</span></div>
+</div>
+<div class="aid"><span class="chip aid">Memory aid</span><b>“Curve the cohort, not the branch. Guide, don’t cap.”</b></div>
+<div class="trap"><span class="chip trap">Trap</span>“A bell curve is illegal in a PSB.” Not as such. It becomes vulnerable when it compares unlike roles (treating unequals as equals offends Article 14), overrides absolute achievement, or is applied without disclosure and a fair hearing (the Dev Dutt line of cases, section 5).</div>
+<div class="terms">Hindi terms: <span>सामान्य वितरण: normal distribution</span><span>बाध्य वितरण: forced distribution</span><span>अंशांकन: calibration</span><span>उदार मूल्यांकन: lenient rating</span></div>
+<p class="goq">Practise: <a href="#q24">Q24</a> · <a href="#q08">Q8</a> · <a href="#q05">Q5</a></p>
+
+<!-- ============ 4. RATER ERRORS, FEEDBACK, POTENTIAL ============ -->
+<h2 class="sec" id="s4">4. Rater errors, feedback and potential appraisal <label class="done"><input type="checkbox" class="mastered" data-k="s4"> Mastered</label></h2>
+<p>Every MBA knows the list of rater errors. What panels test is whether you can <b>design them out</b> instead of hoping rater training will fix them.</p>
+<div class="tblwrap"><table class="t">
+  <tr><th>Error</th><th>In a branch it looks like</th><th>Fix it through system design</th></tr>
+  <tr><td>Halo (Thorndike, 1920)</td><td>A deposit star also gets top marks for compliance and team work</td><td>Score each KRA separately from its own data; behavioural anchors for each trait; the reviewer checks gaps between KRA and trait scores</td></tr>
+  <tr><td>Horns</td><td>One audit lapse colours the whole year</td><td>Record the incident once, under the KRA it belongs to</td></tr>
+  <tr><td>Leniency</td><td>“Everyone outstanding” to keep the peace</td><td>Most weight on system data; written reasons for top grades; rater analytics</td></tr>
+  <tr><td>Strictness</td><td>A tough manager’s team always scores lower</td><td>Calibration across the cohort; the reviewer compares rater averages</td></tr>
+  <tr><td>Central tendency</td><td>Everyone “good”, to avoid writing justifications</td><td>Behavioural anchors; an even-numbered scale such as 1–6 has no safe middle</td></tr>
+  <tr><td>Recency</td><td>March’s push outweighs April to December</td><td>Monthly dashboards; quarterly scoring of non-measurable KRAs</td></tr>
+  <tr><td>Primacy</td><td>The first-month impression sticks</td><td>A mid-term review with fresh evidence</td></tr>
+  <tr><td>Similar-to-me</td><td>Higher marks for officers who share the rater’s background or style</td><td>More than one rater; calibration; mixed panels</td></tr>
+  <tr><td>Contrast</td><td>An average officer looks poor next to a star colleague</td><td>Rate against written standards, not against the person at the next desk</td></tr>
+  <tr><td>Stereotyping</td><td>Assumptions about age, gender, union role or a rural posting</td><td>Evidence-based comments, reviewer checks, an appeal outside the chain</td></tr>
+</table></div>
+<div class="lens"><span class="chip lens">Banking angle: design checks already in use</span>Bank of Baroda’s 2018 PMS specification built rater-error controls into the software:
+  <ul>
+    <li>If an officer’s discretionary score differs by 20 percentage points or more from the score on system-measured KRAs, the reporting authority must record a justification before submitting.</li>
+    <li>If the reviewing authority changes discretionary marks by more than 5 points, or moves the officer into a different grade band, the form goes back to the reporting authority. Disagreements go to the accepting authority, who must give reasons.</li>
+    <li>Non-measurable roles are scored every quarter and settled in a “cohort chair” meeting.</li>
+  </ul>
+These rules target leniency, halo and recency directly. The live system may differ from the tender, so describe them as “its design”.</div>
+
+<h3>Feedback that changes behaviour</h3>
+<details class="anchor" open><summary><span class="chip anc">30-second answer</span>Situation–Behaviour–Impact</summary>
+  <p>“The Center for Creative Leadership’s SBI model keeps feedback factual. Describe the <b>situation</b>, the specific <b>behaviour</b> you saw, and its <b>impact</b>; then ask for the other person’s view and agree a next step. For example: ‘In Tuesday’s rush, you sent a senior citizen away without checking her pension query, and she complained to the regional office. What happened, and what would help next time?’”</p>
+</details>
+<p><b>Maier’s three appraisal-interview styles</b> (Norman Maier, <i>The Appraisal Interview</i>, 1958):</p>
+<div class="grid3">
+  <div class="cell"><h4>Tell and sell</h4>The manager gives the rating and persuades the employee to accept it and improve. <i>Fits:</i> a new officer who needs direction. <i>Risk:</i> defensiveness.</div>
+  <div class="cell"><h4>Tell and listen</h4>The manager gives the rating, then listens to the reaction without arguing. <i>Fits:</i> an upset officer who needs to be heard first. <i>Risk:</i> nothing changes without a plan.</div>
+  <div class="cell"><h4>Problem-solving</h4>Both diagnose the problems and agree a plan; the rating is not the focus. <i>Fits:</i> experienced officers. <i>Risk:</i> needs time and skill, but it is the best style for development.</div>
+</div>
+<div class="aid"><span class="chip aid">Memory aid</span>Maier’s styles move from <b>talking at</b> (tell and sell), to <b>talking then hearing</b> (tell and listen), to <b>thinking together</b> (problem-solving). For SBI, picture a camera: what a camera would record (situation, behaviour), then what happened next (impact).</div>
+
+<h3>Potential appraisal and assessment centres</h3>
+<details class="anchor" open><summary><span class="chip anc">30-second answer</span>Potential appraisal vs performance appraisal</summary>
+  <p>“Performance appraisal looks back at how well someone did the current job. Potential appraisal looks forward at whether they can handle a bigger or different role, using evidence the current job may not show, such as simulations, assessment-centre exercises, psychometric tests and stretch assignments. Udai Pareek and T.V. Rao listed both among the HRD mechanisms. A top loan officer is not automatically ready to lead a branch: that is the Peter Principle, covered in Module 1.”</p>
+</details>
+<p>An <b>assessment centre</b> uses several exercises and several trained assessors to rate a small set of competencies. The method spread in industry through AT&amp;T’s Management Progress Study, begun by Douglas Bray in 1956. Typical exercises are an in-basket, a role play, a group discussion, and a case analysis with a presentation. Assessors <b>observe, record, classify and evaluate</b> (ORCE), then agree final ratings together in a “wash-up” meeting. In 2017 SBI planned to assess its top management’s competencies through psychometric tests, in-basket exercises and case studies. The <b>9-box grid</b>, which plots performance against potential, is covered in Module 7.</p>
+<p><b>Improvement plans</b> are set out in section 7, with a template.</p>
+<div class="terms">Hindi terms: <span>पूर्वाग्रह: bias</span><span>प्रतिपुष्टि: feedback</span><span>क्षमता मूल्यांकन: potential appraisal</span><span>मूल्यांकन केंद्र: assessment centre</span></div>
+<p class="goq">Practise: <a href="#q05">Q5</a> · <a href="#q06">Q6</a> · <a href="#q13">Q13</a> · <a href="#q14">Q14</a> · <a href="#q20">Q20</a></p>
+
+<!-- ============ 5. APPRAISAL IN PSBs ============ -->
+<h2 class="sec" id="s5">5. Appraisal in public sector banks: the APAR, the law and promotions <label class="done"><input type="checkbox" class="mastered" data-k="s5"> Mastered</label></h2>
+<p>This is the section bank panels care about most. Know three things: how the officers’ APAR works, why the law requires every entry to be shown to the officer, and how appraisal marks feed promotion.</p>
+
+<h3>How the officers’ APAR works (typical; details vary by bank)</h3>
+<p>In 2012 the Finance Ministry’s Department of Financial Services revised the appraisal formats for PSB officers, and the old confidential report became the <b>Annual Performance Appraisal Report (APAR)</b>, as circulars quoted by officers’ associations at PNB and Indian Overseas Bank record. It is now filled online in each bank’s HR system.</p>
+<div class="flow">
+  <div class="st"><span class="s">1 · Allot</span><b>Roles and KRAs</b><span class="x">Weights and targets in April, from the budget.</span></div>
+  <div class="st"><span class="s">2 · Self</span><b>Self-appraisal</b><span class="x">The officer comments against each KRA.</span></div>
+  <div class="st"><span class="s">3 · Report</span><b>Reporting authority</b><span class="x">Marks non-system KRAs and traits.</span></div>
+  <div class="st"><span class="s">4 · Review</span><b>Reviewing authority</b><span class="x">Checks; may moderate, with reasons.</span></div>
+  <div class="st"><span class="s">5 · Accept</span><b>Accepting authority</b><span class="x">Finalises; in some banks also hears appeals.</span></div>
+  <div class="st"><span class="s">6 · Disclose</span><b>Show and hear</b><span class="x">Marks shown; representation or appeal within a set time.</span></div>
+</div>
+<div class="tblwrap"><table class="t">
+  <tr><th>Type of mark</th><th>Who gives it</th><th>Typical examples</th></tr>
+  <tr><td>Budgetary or measurable KRAs</td><td>The system, from core banking data</td><td>Deposit and CASA growth, advances by segment, recovery, fee income</td></tr>
+  <tr><td>Non-measurable KRAs</td><td>The reporting authority, checked by the reviewer</td><td>Compliance, audit closure, customer service; for back-office and HR roles, most of the KRAs</td></tr>
+  <tr><td>Discretionary or trait marks</td><td>The reporting and reviewing authorities</td><td>Managerial ability, initiative, team work, integrity</td></tr>
+</table></div>
+<div class="lens"><span class="chip lens">Banking angle: what banks have built</span>
+  <ul>
+    <li><b>Bank of Baroda</b> (2018 tender for an officers’ PMS on SAP SuccessFactors): the reporting authority allots up to three roles with KRAs and weights from a role master; the officer accepts or appeals within two working days; a monthly dashboard shows achievement and the officer’s position in a cohort; a mid-term review; scores for each role weighted by days on transfer, with a minimum of about three months in a role.</li>
+    <li><b>PNB</b> (appraisal policy of June 2025, as its officers’ association describes it): quarterly assessments on top of the annual one, cohorts by scale, geography and role, and scoring on compliance, conduct risk, customer service, managerial ability and training completion. The association has objected to the extra workload and to reviewing and accepting authorities cutting managerial marks without reasons.</li>
+    <li><b>SBI</b> (Career Development System): business-linked KRAs and role-based cohorts, now disputed by its officers’ federation (section 3).</li>
+  </ul>
+</div>
+
+<h3>The law: why every entry must be shown to the officer</h3>
+<details class="anchor" open><summary><span class="chip anc">30-second answer</span>Dev Dutt and Sukhdev Singh</summary>
+  <p>“In Dev Dutt v. Union of India in 2008, the Supreme Court held that every entry in an annual report, whether poor, fair, average, good or very good, must be communicated to the employee within a reasonable period, because non-communication is arbitrary and violates Article 14. The employee may make a representation, which must be decided by an authority higher than the one who wrote the entry. The Court applied this to public sector corporations and other instrumentalities of the State. A three-judge bench affirmed it in Sukhdev Singh v. Union of India in 2013.”</p>
+</details>
+<div class="def"><span class="who">Supreme Court, Dev Dutt v. Union of India, 12 May 2008 (Justices H.K. Sema and Markandey Katju)</span><q>The representation must be decided by an authority higher than the one who gave the entry, otherwise the likelihood is that the representation will be summarily rejected without adequate consideration as it would be an appeal from Caesar to Caesar.</q></div>
+<div class="tblwrap"><table class="t">
+  <tr><th>Case</th><th>Date and bench</th><th>What it held</th><th>Use it when</th></tr>
+  <tr><td>Bank of India v. O.P. Swarnakar</td><td>Dec 2002</td><td>SBI and the nationalised banks are “State” under Article 12. They cannot resort to “hire and fire”, and their actions must satisfy Articles 14 and 21</td><td>Explaining why the appraisal cases bind PSBs</td></tr>
+  <tr><td>Dev Dutt v. Union of India</td><td>12 May 2008; two judges</td><td>Every entry must be communicated within a reasonable period; representation to a higher authority; applies to public sector corporations and instrumentalities of the State, though not the military. “Even an outstanding entry should be communicated”, to boost morale</td><td>Any “can we keep it confidential?” question</td></tr>
+  <tr><td>Abhijit Ghosh Dastidar v. Union of India</td><td>2009</td><td>Followed Dev Dutt: an entry that was never communicated should not be used to deny promotion</td><td>An officer passed over on an entry he never saw</td></tr>
+  <tr><td>Sukhdev Singh v. Union of India</td><td>23 Apr 2013; three judges</td><td>Approved Dev Dutt. Communication serves three purposes: it helps the employee improve, lets him represent, and makes the system transparent. It declared K.M. Mishra v. Central Bank of India (2008) and other contrary decisions “not laying down a good law”</td><td>Someone cites an older contrary case</td></tr>
+</table></div>
+<div class="lens"><span class="chip lens">The government’s own model (DoPT, 2009)</span>After Dev Dutt, the Department of Personnel and Training renamed the ACR the <b>APAR</b> (Annual Performance Assessment Report) and ruled that the <b>full report</b>, including the overall grade and the integrity assessment, be shown to the officer, who gets <b>15 days</b> to make a representation (OM of 14 May 2009). A second OM (23 July 2009) introduced numerical grading from 1 to 10, weighted 40% for work output, 30% for personal attributes and 30% for functional competence, and required the reviewing officer to record any difference with the reporting officer, with reasons. PSBs have their own formats, but this is the government’s model of a transparent appraisal.</div>
+<ul class="tl">
+  <li><span class="y">2002</span>O.P. Swarnakar: PSBs are “State” under Article 12.</li>
+  <li><span class="y">2008</span>Dev Dutt: every entry must be communicated.</li>
+  <li><span class="y">2009</span>DoPT renames the ACR the APAR and discloses it in full.</li>
+  <li><span class="y">2009–11</span>The Khandelwal Committee; the government accepts its PMS recommendations (Oct 2011).</li>
+  <li><span class="y">2012</span>DFS revises the APAR formats for PSB officers.</li>
+  <li><span class="y">2013</span>Sukhdev Singh: three judges affirm Dev Dutt.</li>
+  <li><span class="y">2018</span>Bank of Baroda tenders a new officers’ PMS.</li>
+  <li><span class="y">Jun 2025</span>PNB’s new appraisal policy adds quarterly assessments.</li>
+  <li><span class="y">May 2026</span>SBI’s officers’ federation seeks an overhaul of the CDS.</li>
+</ul>
+<div class="aid"><span class="chip aid">Memory aid</span><b>“Dev Dutt decided, Sukhdev sealed”</b>: 2008, then 2013. Three words for the rule: <b>every entry, reasonable time, higher authority.</b></div>
+<div class="trap"><span class="chip trap">Trap</span>
+  <ul>
+    <li>Don’t cite <b>K.M. Mishra v. Central Bank of India (2008)</b> as authority for keeping non-adverse entries confidential: Sukhdev Singh declared it was not good law.</li>
+    <li>Dev Dutt gives an officer the right to see <b>his own</b> entries and marks, not his colleagues’.</li>
+  </ul>
+</div>
+
+<h3>Promotions: seniority-cum-merit and merit-cum-seniority</h3>
+<details class="anchor" open><summary><span class="chip anc">30-second answer</span>The two promotion principles</summary>
+  <p>“In B.V. Sivaiah v. K. Addanki Babu in 1998, a case about officers of regional rural banks, the Supreme Court explained the two principles. Seniority-cum-merit means that, given the minimum merit necessary for efficiency, the senior, even if less meritorious, has priority. Merit-cum-seniority gives merit the main weight, and seniority counts only when merit is roughly equal. Each bank’s promotion policy is approved by its board under its officers’ service regulations, having regard to government guidelines.”</p>
+</details>
+<div class="lens"><span class="chip lens">Banking angle: both principles in one policy</span>PSBs often run the two side by side. PNB’s promotion policy, for example, fills Scale II vacancies through two channels: <b>60% through a merit fast track</b>, open after three years in Scale I, using APAR marks, a written test and an interview; and <b>40% through a normal seniority channel</b>, open after five years, where the written test is only qualifying. APAR marks are averaged over earlier years, so one bad year doesn’t decide a career. Other banks differ in the split and the marks.</div>
+
+<div class="art"><span class="cap">Illustrative · KRA sheet: Branch Manager (Scale III), mid-sized semi-urban branch</span>
+<div class="tblwrap"><table class="t">
+  <tr><th>KRA</th><th>KPIs (how it is measured)</th><th>Weight</th><th>Data source</th></tr>
+  <tr><td>Business growth</td><td>Growth in total deposits and in the CASA share against target; advances growth in retail, agriculture and MSME against target</td><td>30%</td><td>Core banking MIS; budget module</td></tr>
+  <tr><td>Asset quality and recovery</td><td>Fresh slippage to NPA; SMA-1 and SMA-2 accounts regularised; cash recovery in NPA and written-off accounts against target</td><td>25%</td><td>Core banking; early-warning reports</td></tr>
+  <tr><td>Profitability</td><td>Operating profit against budget; fee income, with third-party sales counted only after the customer call-back confirms them; cost-to-income ratio</td><td>15%</td><td>Branch profit and loss; call-back report</td></tr>
+  <tr><td>Compliance and controls</td><td>Internal and concurrent audit rating; audit points closed on time; KYC and re-KYC completion</td><td>15%</td><td>Audit system; KYC reports</td></tr>
+  <tr><td>Customer service</td><td>Complaints resolved within the bank’s timelines; repeat complaints; customers using digital channels</td><td>10%</td><td>Complaint portal; digital-channel data</td></tr>
+  <tr><td>People</td><td>Staff completing mandatory training; leave and rotation in sensitive posts as per policy; monthly one-to-ones held</td><td>5%</td><td>Learning system; HR system</td></tr>
+</table></div>
+<p><b>Gates, applied after scoring:</b> (1) if the audit rating is below “satisfactory”, the overall grade cannot exceed “good”, whatever the business score; (2) an established case of mis-selling or a serious KYC lapse rules out the top grade that year. Weights and KPIs vary by bank and branch category.</p>
+</div>
+
+<div class="art"><span class="cap">Illustrative · KRA sheet: HR Officer (Scale I), regional office</span>
+<div class="tblwrap"><table class="t">
+  <tr><th>KRA</th><th>KPIs (how it is measured)</th><th>Weight</th><th>Data source</th></tr>
+  <tr><td>HR service delivery</td><td>Retirement dues (PF, gratuity, leave encashment) paid on the day of retirement in at least 95% of cases, and never beyond the 30-day legal limit for gratuity; medical and LFC claims settled within 7 working days; service records complete in the HR system</td><td>40%</td><td>HR-system workflow dates; payroll</td></tr>
+  <tr><td>Employee relations and grievances</td><td>90% of staff grievances closed within 15 days; no POSH inquiry running beyond the 90 days the law allows; quarterly meetings with union representatives, minuted</td><td>30%</td><td>Grievance portal; Internal Committee register; minutes</td></tr>
+  <tr><td>Capability and compliance</td><td>95% of staff in the region complete mandatory e-learning (KYC and AML, cyber security, POSH); every officer’s APAR completed on schedule; reservation rosters updated every quarter</td><td>30%</td><td>Learning-system reports; APAR module; roster register</td></tr>
+</table></div>
+<p>The gratuity limit is in the Code on Social Security (formerly the Payment of Gratuity Act); the 90-day limit is in Section 11(4) of the POSH Act, 2013. Targets are illustrative; use the bank’s own service standards.</p>
+</div>
+<div class="terms">Hindi terms: <span>वार्षिक कार्य-निष्पादन मूल्यांकन रिपोर्ट: APAR</span><span>अभ्यावेदन: representation</span><span>वरिष्ठता-सह-योग्यता: seniority-cum-merit</span><span>पदोन्नति नीति: promotion policy</span></div>
+<p class="goq">Practise: <a href="#q02">Q2</a> · <a href="#q09">Q9</a> · <a href="#q10">Q10</a> · <a href="#q11">Q11</a> · <a href="#q15">Q15</a> · <a href="#q17">Q17</a> · <a href="#q19">Q19</a> · <a href="#q21">Q21</a> · <a href="#q25">Q25</a></p>
+
+<!-- ============ 6. PLI, TARGETS, MIS-SELLING ============ -->
+<h2 class="sec" id="s6">6. PLI, pay for performance, target pressure and mis-selling <label class="done"><input type="checkbox" class="mastered" data-k="s6"> Mastered</label></h2>
+<p>Pay scales in PSBs are fixed industry-wide by the bipartite settlement and joint note (Module 6 covers pay in full). That leaves the <b>performance-linked incentive (PLI)</b> as the main pay-for-performance tool, and targets as the main performance pressure.</p>
+<h3>The industry PLI under the settlement</h3>
+<p>The 11th Bipartite Settlement and 8th Joint Note (agreed in July 2020, applicable from 2020-21) introduced a PLI for all employees, based on the bank’s own year-on-year growth in operating profit:</p>
+<div class="tblwrap"><table class="t">
+  <tr><th>Growth in operating profit</th><th>PLI (days of basic pay plus DA)</th></tr>
+  <tr><td>Below 5%</td><td>Nil</td></tr>
+  <tr><td>5% to 10%</td><td>5 days</td></tr>
+  <tr><td>Above 10% to 15%</td><td>10 days, only if the bank made a net profit</td></tr>
+  <tr><td>Above 15%</td><td>15 days, only if the bank made a net profit</td></tr>
+</table></div>
+<p>If operating profit grew by 5% or more but there was no net profit, 5 days are paid. The PLI is <b>collective</b>: everyone in the bank gets the same number of days. From 2023-24, IBA and the unions agreed (June 2024) that each bank may choose five of eight parameters (growth in CASA deposits, non-interest income, total business, profitability, ROA or ROE, government schemes, SMA accounts and NPA reduction), fix a matrix with its unions, and pay anywhere from 5 to 15 days. The source for the 2024 change is a UFBU circular.</p>
+<h3>The DFS scheme for senior officers, and the 2026 pause</h3>
+<div class="lens"><span class="chip lens">Banking angle</span>DFS’s PLI scheme of <b>19 Nov 2024</b> gave officers in <b>Scale IV and above</b> much larger potential payouts, linked to their individual performance. Staff up to Scale III stay capped at about 15 days’ pay, and unions called the gap discriminatory. On <b>7 Sept 2026</b>, after the Finance Minister met a BMS-led delegation, DFS put PLI for <b>Scale IV–VIII for FY 2025-26 in abeyance</b>, to be taken up in the bipartite talks. IBA has agreed to discuss a modified PLI scheme with UFBU (<a href="../current_affairs/master_brief/01_hr_labour_employment.html#a3">current affairs 01</a>). Talks on the 13th Bipartite Settlement started early this time (<a href="../current_affairs/master_brief/01_hr_labour_employment.html#a2">card</a>), so any redesign will be negotiated there.</div>
+<div class="trap"><span class="chip trap">Trap</span>The senior-officer PLI is <b>on hold for 2025-26, not scrapped</b>, and no new formula has been published. Don’t quote payout multiples. And record profits don’t mean automatic PLI: PSBs earned a record ₹1,09,540 crore in April–September 2026 (<a href="../current_affairs/master_brief/02_banking_and_psbs.html#bk4">card</a>), but each bank’s PLI depends on its own parameters.</div>
+<details class="anchor" open><summary><span class="chip anc">30-second answer</span>PLI in public sector banks</summary>
+  <p>“PSBs have two layers of PLI. The industry scheme from the 11th Bipartite Settlement pays every employee up to 15 days’ basic pay and DA, depending on the bank’s performance: first its operating-profit growth, and from 2023-24 a five-parameter matrix that each bank fixes with its unions. Separately, DFS’s scheme of November 2024 linked much larger payouts for Scale IV and above to individual performance, but it has been in abeyance for 2025-26 since 7 September 2026.”</p>
+</details>
+<h3>Design principles for pay for performance in a PSB</h3>
+<div class="tblwrap"><table class="t">
+  <tr><th>Principle</th><th>What it means</th><th>PSB example</th></tr>
+  <tr><td>Line of sight</td><td>People can see how their work moves the measure</td><td>Branch staff can see branch CASA; few can see the bank’s return on assets</td></tr>
+  <tr><td>Controllability</td><td>Measure only what the person can influence</td><td>Neutralise vendor outages, accounts migrated to other branches, staff shortages</td></tr>
+  <tr><td>Fairness</td><td>Comparable reward for comparable contribution, across scales and branches</td><td>The senior–junior PLI gap is what triggered the 2026 pause</td></tr>
+  <tr><td>Balance</td><td>Volume always measured with quality</td><td>Accounts opened with KYC quality; insurance sold with customer call-backs</td></tr>
+  <tr><td>Integrity</td><td>No reward for harm, and a claw-back if harm emerges later</td><td>RBI’s rule that incentive policies must not create incentives for mis-selling</td></tr>
+  <tr><td>Transparency</td><td>Rules known in advance, and a way to challenge them</td><td>A board-approved policy, a disclosed matrix, an appeal outside the rating chain</td></tr>
+</table></div>
+<h3>Target pressure and mis-selling</h3>
+<p>Fee income from insurance and mutual funds is legitimate business. But targets become pressure, and pressure becomes mis-selling. The official response has hardened:</p>
+<ul class="tl">
+  <li><span class="y">Dec 2022</span>DFS wrote to PSB heads about unethical insurance selling, citing complaints such as policies sold to customers above 75 in smaller towns. It noted that the CVC had objected to sales incentives because they pressure field staff and can compromise loan quality.</li>
+  <li><span class="y">Jun 2025</span>DFS reportedly told lenders to review their marketing practices and stop linking insurance sales targets to incentives (Mint, citing people aware of it).</li>
+  <li><span class="y">15 Jun 2026</span>RBI issued the Responsible Business Conduct Second Amendment Directions, in force from <b>1 Jan 2027</b>.</li>
+  <li><span class="y">Nov 2026</span>A branch manager’s death in Karad renewed the debate on target pressure and humiliating reviews; the allegations are under investigation (<a href="../current_affairs/master_brief/01_hr_labour_employment.html#e1">card</a>).</li>
+</ul>
+<div class="lens"><span class="chip lens">RBI’s mis-selling rules, from 1 Jan 2027</span>
+  <ul>
+    <li><b>Mis-selling defined:</b> selling a product that is unsuitable for the customer’s profile even with consent; selling with incomplete or misleading information; selling without explicit consent; or compulsory bundling.</li>
+    <li><b>Para 85U:</b> a bank’s policies and practices must not create incentives for mis-selling, and no employee may receive any incentive from the third-party provider.</li>
+    <li><b>Para 85Y:</b> customer feedback within 30 days of a sale, for example random call-backs by a unit not involved in selling, with a half-yearly report.</li>
+    <li><b>Para 85Z:</b> where mis-selling is established, the bank refunds the entire amount and compensates the customer under its policy.</li>
+  </ul>
+RBI clarified that banks may still pay their own staff incentives, as long as the structure doesn’t lead to aggressive selling. Volume targets cause similar harm elsewhere: account-opening targets can push staff to cut KYC corners (<a href="../current_affairs/master_brief/02_banking_and_psbs.html#bk8">card</a>).</div>
+<p><b>Conduct in the appraisal itself:</b> the Banks Board Bureau’s 2018 compendium recommended that adherence to the bank’s values and conduct carry at least <b>10%</b> weight in the appraisal of whole-time directors and at least <b>5%</b> for the most junior employee.</p>
+<div class="aid"><span class="chip aid">Memory aid</span><b>“Pay for what they control; measure how they got it.”</b> The balanced-scorecard fix for mis-selling in four words: <b>count, confirm, cap, claw back.</b> Count a sale only after the call-back confirms it, cap the weight of third-party income, and claw back credit for mis-sold products.</div>
+<div class="terms">Hindi terms: <span>निष्पादन से जुड़ा प्रोत्साहन: performance-linked incentive</span><span>गलत बिक्री: mis-selling</span><span>लक्ष्य का दबाव: target pressure</span><span>स्पष्ट सहमति: explicit consent</span></div>
+<p class="goq">Practise: <a href="#q16">Q16</a> · <a href="#q23">Q23</a> · <a href="#q27">Q27</a> · <a href="#q28">Q28</a> · <a href="#q10">Q10</a></p>
+
+<!-- ============ 7. UNDERPERFORMANCE ============ -->
+<h2 class="sec" id="s7">7. Managing underperformance in a public sector bank <label class="done"><input type="checkbox" class="mastered" data-k="s7"> Mastered</label></h2>
+<p>Poor performance and misconduct run on <b>different tracks</b>. Performance is managed through feedback, support and appraisal; misconduct through the conduct and discipline regulations (Module 11). Mixing them up is the commonest mistake. And the starting point is legal: PSBs are “State”, and in the Supreme Court’s words in O.P. Swarnakar (2002), they “cannot take recourse to ‘hire &amp; fire’”.</p>
+<div class="flow">
+  <div class="st"><span class="s">1 · Diagnose</span><b>Can’t or won’t?</b><span class="x">Skills, health, posting fit, family situation, system problems.</span></div>
+  <div class="st"><span class="s">2 · Counsel</span><b>A clear conversation</b><span class="x">Private, documented, with specific expectations.</span></div>
+  <div class="st"><span class="s">3 · Improve</span><b>A 60–90 day PIP</b><span class="x">Support, milestones, honest reviews.</span></div>
+  <div class="st"><span class="s">4 · Develop</span><b>Training, mentoring</b><span class="x">Targeted at the actual gap (Module 4).</span></div>
+  <div class="st"><span class="s">5 · Redeploy</span><b>A better-fitting role</b><span class="x">Within the scale, on business need.</span></div>
+  <div class="st"><span class="s">6 · Escalate</span><b>Only if the facts fit</b><span class="x">Misconduct: the disciplinary route. Unfit to continue: a premature-retirement review.</span></div>
+</div>
+<details class="anchor" open><summary><span class="chip anc">30-second answer</span>Performance improvement plan</summary>
+  <p>“A performance improvement plan is a written, time-bound plan, usually 60 to 90 days, that states the specific gap against a standard, the support the bank will give, measurable milestones, review dates and the possible outcomes. Its purpose is improvement, not building a file for exit. It is fair when the standard is the same as for peers, the support is real and the reviews are honest.”</p>
+</details>
+<div class="art"><span class="cap">Illustrative · 90-day PIP: credit officer whose loan files keep failing audit</span>
+  <ul class="n">
+    <li><b>The gap:</b> 7 of the last 10 MSME files drew audit observations (missing stock statements, incomplete pre-sanction inspection reports). The standard for peers is no more than 1 in 10.</li>
+    <li><b>The support:</b> a two-day refresher on credit documentation at the staff training centre; a file checklist; a weekly file review with the branch’s senior credit officer for the first month.</li>
+    <li><b>Milestones:</b> by day 30, no file sanctioned without the checklist; by day 60, at most 2 observations in the next 10 files; by day 90, at most 1 in 10.</li>
+    <li><b>Reviews:</b> a 20-minute meeting every fortnight, minuted and signed by both.</li>
+    <li><b>Outcomes:</b> met, so the plan closes and the record notes it; partly met, so a 60-day extension; not met despite support, so HR considers redeployment to a non-credit role.</li>
+    <li><b>Fairness checks:</b> HR at the regional office approves the plan before it starts; the officer may add his comments; the plan is kept separate from any disciplinary file.</li>
+  </ul>
+</div>
+<div class="lens"><span class="chip lens">Banking angle: premature retirement in the public interest</span>Many nationalised banks’ officers’ service regulations of 1979 contain this power (in Central Bank of India’s, it is a proviso to Regulation 19(1)). The bank may retire an officer in the public interest on or after <b>55 years of age or 30 years of service</b>, whichever is earlier, but only on the written recommendation of a <b>special committee</b> of at least three members. The officer gets <b>three months’ notice</b> or pay in lieu, may represent to the <b>Board within one month</b>, and the Board must decide within three months. The review is meant to identify officers no longer fit to continue because their work, conduct or health has deteriorated. SBI and other banks have their own rules, so check the bank’s regulations before quoting any detail.</div>
+<div class="trap"><span class="chip trap">Trap</span>
+  <ul>
+    <li><b>Premature retirement is not a punishment</b> and carries no stigma. In Baikuntha Nath Das (1992), the Supreme Court said the authority must consider the whole service record, giving more weight to recent years, and that courts will interfere if the order is mala fide, based on no evidence, or perverse. As a matter of fairness, never use it as a short cut around a disciplinary enquiry.</li>
+    <li><b>Two “poor” ratings are not misconduct.</b> A charge sheet is the wrong tool for poor performance unless there is wilful negligence or a breach of the conduct regulations.</li>
+    <li><b>A punitive transfer is unlawful.</b> In Somesh Tiwari v. Union of India (2008), the Supreme Court held that a transfer ordered “in lieu of punishment” is liable to be set aside as wholly illegal.</li>
+  </ul>
+</div>
+<p><b>Dignity and fairness:</b> discuss underperformance privately and with respect, never in a group review or a video call with others watching. Offer confidential counselling through an employee assistance programme (Module 7). The recent allegations of humiliating review meetings show the human cost when this is ignored.</p>
+<div class="terms">Hindi terms: <span>सेवा विनियम: service regulations</span><span>समय-पूर्व सेवानिवृत्ति: premature retirement</span><span>जनहित: public interest</span><span>सुधार योजना: improvement plan</span></div>
+<p class="goq">Practise: <a href="#q07">Q7</a> · <a href="#q18">Q18</a> · <a href="#q26">Q26</a> · <a href="#q28">Q28</a></p>
+
+<!-- ============ 8. RAPID FIRE ============ -->
+<h2 class="sec" id="s8">8. Rapid-fire round <label class="done"><input type="checkbox" class="mastered" data-k="s8"> Mastered</label></h2>
+<p>The textbook basics panels still check, in one line each. Say the answer before you tap.</p>
+<h3 id="rapid">Rapid-fire: 34 one-liners</h3>
+<details class="rf"><summary>Performance management vs performance appraisal?</summary><p>Management is the continuous cycle; appraisal is the periodic rating inside it.</p></details>
+<details class="rf"><summary>Armstrong’s performance management cycle?</summary><p>Plan, act, monitor, review.</p></details>
+<details class="rf"><summary>Who introduced MBO, and where?</summary><p>Peter Drucker, in <i>The Practice of Management</i> (1954).</p></details>
+<details class="rf"><summary>Who developed BARS?</summary><p>Smith and Kendall (1963): scale points anchored by examples of behaviour.</p></details>
+<details class="rf"><summary>The balanced scorecard: who, when, which four perspectives?</summary><p>Kaplan and Norton (1992): financial, customer, internal process, learning and growth.</p></details>
+<details class="rf"><summary>Who created OKRs, and who took them to Google?</summary><p>Andy Grove at Intel; John Doerr, in 1999.</p></details>
+<details class="rf"><summary>A good score on a stretch OKR?</summary><p>About 0.7 on a 0–1 scale; committed OKRs are expected to reach 1.0.</p></details>
+<details class="rf"><summary>Critical incident technique?</summary><p>John Flanagan (1954): recording specific effective and ineffective behaviour.</p></details>
+<details class="rf"><summary>Comparisons needed in the paired-comparison method?</summary><p>n(n−1)/2, so 66 for a team of 12.</p></details>
+<details class="rf"><summary>GE’s vitality curve?</summary><p>20-70-10 under Jack Welch: top, vital middle, bottom.</p></details>
+<details class="rf"><summary>When did Microsoft drop stack ranking?</summary><p>November 2013: “no more curve” and “no more ratings”, replaced by “Connects”.</p></details>
+<details class="rf"><summary>Who named the halo effect?</summary><p>Edward Thorndike (1920).</p></details>
+<details class="rf"><summary>Halo vs horns?</summary><p>Halo: one good trait lifts every rating. Horns: one bad trait drags every rating down.</p></details>
+<details class="rf"><summary>Central tendency error?</summary><p>Rating everyone in the middle to avoid justifying extremes.</p></details>
+<details class="rf"><summary>Recency error?</summary><p>Giving too much weight to the last few weeks before the appraisal.</p></details>
+<details class="rf"><summary>The SBI feedback model?</summary><p>Situation–Behaviour–Impact, from the Center for Creative Leadership.</p></details>
+<details class="rf"><summary>Maier’s three appraisal-interview styles?</summary><p>Tell and sell; tell and listen; problem-solving (1958).</p></details>
+<details class="rf"><summary>Sources in 360-degree feedback?</summary><p>Self, manager, peers, subordinates and, sometimes, customers.</p></details>
+<details class="rf"><summary>Where did industrial assessment centres begin?</summary><p>AT&amp;T’s Management Progress Study, begun by Douglas Bray in 1956.</p></details>
+<details class="rf"><summary>Dev Dutt v. Union of India?</summary><p>12 May 2008: every entry in the annual report must be communicated within a reasonable period.</p></details>
+<details class="rf"><summary>Sukhdev Singh v. Union of India?</summary><p>23 Apr 2013, three judges: affirmed Dev Dutt and declared contrary decisions, such as K.M. Mishra v. Central Bank of India, not good law.</p></details>
+<details class="rf"><summary>“An appeal from Caesar to Caesar”?</summary><p>Dev Dutt’s reason why a representation must go to an authority higher than the one who wrote the entry.</p></details>
+<details class="rf"><summary>What does APAR stand for?</summary><p>Annual Performance Appraisal Report in PSBs; Annual Performance Assessment Report in central government (from 2009).</p></details>
+<details class="rf"><summary>Time for a representation against a central government APAR?</summary><p>15 days (DoPT OM of 14 May 2009).</p></details>
+<details class="rf"><summary>Why does Article 14 bind PSB appraisals?</summary><p>PSBs are “State” under Article 12 (Bank of India v. O.P. Swarnakar, 2002).</p></details>
+<details class="rf"><summary>Seniority-cum-merit?</summary><p>Given the minimum merit required, the senior has priority (B.V. Sivaiah, 1998).</p></details>
+<details class="rf"><summary>Merit-cum-seniority?</summary><p>Merit decides; seniority counts only when merit is roughly equal.</p></details>
+<details class="rf"><summary>Industry PLI slabs under the 11th Bipartite Settlement?</summary><p>Operating-profit growth below 5%: nil; 5–10%: 5 days; above 10–15%: 10 days; above 15%: 15 days of basic pay plus DA.</p></details>
+<details class="rf"><summary>PLI for Scale IV–VIII today?</summary><p>DFS scheme of 19 Nov 2024; in abeyance for FY 2025-26 since 7 Sept 2026.</p></details>
+<details class="rf"><summary>When do RBI’s mis-selling directions take effect?</summary><p>1 Jan 2027 (issued 15 June 2026).</p></details>
+<details class="rf"><summary>RBI’s window for post-sale customer feedback?</summary><p>Within 30 days of the sale, by a unit not involved in selling.</p></details>
+<details class="rf"><summary>Typical premature-retirement threshold for PSB officers?</summary><p>55 years of age or 30 years of service, on a special committee’s recommendation, with three months’ notice.</p></details>
+<details class="rf"><summary>Is compulsory retirement in the public interest a punishment?</summary><p>No; it carries no stigma (Baikuntha Nath Das, 1992).</p></details>
+<details class="rf"><summary>The Khandelwal Committee?</summary><p>HR issues in PSBs (set up 2009): an online PMS for all staff, and 360-degree feedback for Scale IV and above.</p></details>
+
+<!-- ============ QUESTION BANK ============ -->
+<h2 class="sec" id="bank">Question bank: 28 questions</h2>
+<p class="sub">There are six types:
+  <span class="qt core">Core, probed</span> a must-know concept, applied, critiqued or calculated;
+  <span class="qt pivot">PSB pivot</span> a concept run through bank constraints;
+  <span class="qt case">Scenario</span> a situation that needs action, answered with CARE;
+  <span class="qt trap">Trap</span> a misconception, legal point or number where candidates slip;
+  <span class="qt view">Your view</span> a debate where you take a balanced but clear stance;
+  <span class="qt ca">Current link</span> built on recent news or a rule change.
+Every answer is written to be spoken in 45–75 seconds.</p>
+
+<div class="box must" id="must"><h2>If you only have 30 minutes</h2><ol>
+  <li><a href="#q02">Q2. Three KRAs for a Scale I HR officer</a></li>
+  <li><a href="#q15">Q15. A union office-bearer alleges victimisation</a></li>
+  <li><a href="#q16">Q16. Redesigning targets to stop mis-selling</a></li>
+  <li><a href="#q21">Q21. Can APAR grades be kept confidential?</a></li>
+  <li><a href="#q24">Q24. Top ratings everywhere: bring in a bell curve?</a></li>
+  <li><a href="#q25">Q25. Seniority or merit in promotions</a></li>
+  <li><a href="#q27">Q27. PLI on hold: can pay for performance work?</a></li>
+  <li><a href="#q28">Q28. Target pressure and humane reviews</a></li>
+</ol></div>
+
+<div class="toolbar" role="toolbar" aria-label="Question bank tools">
+  <span class="lab">Show:</span>
+  <button data-filter="all" class="on">All</button>
+  <button data-filter="p3">★★★ only</button>
+  <button data-filter="core">Core, probed</button>
+  <button data-filter="pivot">PSB pivots</button>
+  <button data-filter="case">Scenarios</button>
+  <button data-filter="trap">Traps</button>
+  <button data-filter="view">Your view</button>
+  <button data-filter="ca">Current links</button>
+  <span class="sep"></span>
+  <button id="speak">Speaking mode: off</button>
+  <span class="timer" id="timer">0:45</span>
+  <button id="tstart">Start 45s</button>
+  <button id="treset">Reset</button>
+  <span class="sep"></span>
+  <button id="openAll">Open all</button>
+  <button id="closeAll">Close all</button>
+  <span class="count"><span id="shown"></span> · <span id="progress"></span></span>
+</div>
+
+<!-- ---------- CORE, PROBED ---------- -->
+<section class="qsec">
+<h3 class="qg">Core, probed</h3>
+
+<article class="item p3" id="q01" data-p="3" data-t="core"><details class="qa"><summary><span class="badge p3">★★★</span><span class="qt core">Core, probed</span>Q1. 360-degree feedback for branch managers: a great idea or a dangerous one in a hierarchical bank?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> to see whether you can weigh a fashionable tool against hierarchy, small teams and union sensitivities, and then design safeguards.</p>
+  <p class="weak"><b>Most candidates say:</b> “It’s a great idea because it gives a complete picture from all sides.” <b>Why it falls flat:</b> it ignores anonymity in a six-person branch, fear of retaliation, and what happens once feedback touches pay.</p>
+  <div class="model"><span class="chip say">Model answer · about 60 seconds</span><p>“Sir, it is a great idea for development and a dangerous one for pay, so I would start with development only.</p><p>A branch manager’s real impact is on people: staff, customers and peers. A 360 shows the gap between how he sees himself and how others experience him. But in a branch of eight, subordinates can be identified, and in a hierarchy they may fear retaliation.</p><p>So I would design it carefully:</p><ul><li>pool raters across the region, with at least three in each group;</li><li>keep it confidential, with a trained coach to debrief;</li><li>use it for development for two cycles before it touches ratings.</li></ul><p>The Khandelwal Committee recommended it in this spirit: as a development and succession tool for Scale IV and above, and FSIB already uses 360-degree feedback to assess candidates for whole-time director posts. Start with trust, then consider linking it.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>multi-rater feedback</span><span>minimum rater threshold</span><span>development before pay</span><span>Khandelwal Committee</span><span>FSIB competency assessment</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Who should be in a branch manager’s 360?” → “His regional manager, two or three peer branch heads, the officers and clerks of his branch, pooled with other branches to protect anonymity, and a structured customer survey rather than ad hoc complaints.”</p><p><b>Follow-up 2 (tougher):</b> “Staff will just punish a strict manager. How do you stop that?” → “Ask about observable behaviour, not likeability; set aside extreme outliers; read it against his business and audit data; and keep it developmental, so there is no score to settle. The coach looks for patterns, not single comments.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s2">↑ notes</a></div></article>
+
+<article class="item p3" id="q02" data-p="3" data-t="core"><details class="qa"><summary><span class="badge p3">★★★</span><span class="qt core">Core, probed</span>Q2. Write three KRAs, with measurable KPIs, for a Scale I HR officer at a regional office.<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> it is your own job. They want to see whether you think of HR in outcomes and numbers, not activities.</p>
+  <p class="weak"><b>Most candidates say:</b> “Recruitment, training and employee welfare.” <b>Why it falls flat:</b> those are activities, not results. IBPS handles recruitment, and none of the three is measurable as stated.</p>
+  <div class="model"><span class="chip say">Model answer · about 55 seconds</span><p>“Ma’am, I would pick three KRAs that staff actually feel, each with a number and a data source.</p><ul><li><b>First, HR service delivery, 40%:</b> retirement dues paid on the day of retirement in 95% of cases and never beyond the 30-day legal limit for gratuity; medical and LFC claims settled within seven working days. Measured from HR-system timestamps.</li><li><b>Second, employee relations, 30%:</b> 90% of grievances closed within 15 days, and no POSH inquiry beyond the 90 days the law allows.</li><li><b>Third, capability and compliance, 30%:</b> 95% of the region’s staff completing mandatory KYC, cyber-security and POSH e-learning, and every officer’s APAR completed on schedule.</li></ul><p>These are all within my control, and each one builds trust in HR or reduces a regulatory risk. That is how I would want to be judged myself.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>KRA vs KPI</span><span>30-day gratuity limit</span><span>POSH Act, Section 11(4)</span><span>HR-system data</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Why not ‘number of training programmes conducted’?” → “Because it counts activity. Completion rates, and later KYC or audit errors, tell us whether the training worked; the programme count doesn’t.”</p><p><b>Follow-up 2 (tougher):</b> “Your gratuity KPI depends on branches sending papers on time. Is that fair?” → “Partly outside my control, so I’d measure it from the date the complete file reaches the regional office, and add a lead indicator I do control: the share of retirements whose papers I start chasing three months in advance.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s5">↑ notes</a></div></article>
+
+<article class="item p2" id="q03" data-p="2" data-t="core"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt core">Core, probed</span>Q3. MBO, KRAs or OKRs: which would you use for a PSB branch, and why?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> to test whether you know what each tool is for, rather than which one is fashionable.</p>
+  <p class="weak"><b>Most candidates say:</b> “OKRs, because Google uses them.” <b>Why it falls flat:</b> OKRs are stretch goals meant to be kept away from pay, while a branch’s budget, PLI and promotion marks need committed, measurable targets.</p>
+  <div class="model"><span class="chip say">Model answer · about 55 seconds</span><p>“Sir, KRAs with KPIs for the core job, with one or two OKRs on top for change, and MBO as the spirit behind both.</p><p>A branch has committed numbers: deposits, advances, recovery and audit. They come from the budget, feed promotion marks and PLI, and must be met in full. That is clearly KRA territory, scored by the system.</p><p>OKRs suit change projects, such as moving 30% of the branch’s customers to digital banking. John Doerr himself says stretch OKRs succeed at about 70% and should be kept separate from pay. Tie them to ratings, and people set safe goals.</p><p>From Drucker’s MBO, I would keep the participation: let the branch propose targets based on its local potential before the regional budget is fixed. So, commitments in KRAs, ambition in OKRs.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>committed vs aspirational goals</span><span>Drucker (1954)</span><span>Doerr’s 0.7</span><span>potential-based targets</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Give me one OKR for a branch.” → “Objective: make the branch digital-first for routine banking. Key results: 30% of customers active on mobile banking, passbook-printing queries at the counter halved, and every staff member able to demonstrate the app.”</p><p><b>Follow-up 2 (tougher):</b> “If OKRs aren’t linked to pay, why would anyone bother?” → “Because they are visible, reviewed every month and recognised. Doerr argues that culture and peer pressure do the work. And the effort still shows in the discretionary marks for initiative, judged on the whole year rather than by formula.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s2">↑ notes</a></div></article>
+
+<article class="item p2" id="q04" data-p="2" data-t="core"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt core">Core, probed</span>Q4. Give me one metric in each of the four balanced-scorecard perspectives for a branch.<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> a quick test of whether you can turn a famous model into branch numbers on the spot.</p>
+  <p class="weak"><b>Most candidates say:</b> “Financial: profit; customer: satisfaction; process: efficiency; learning: training.” <b>Why it falls flat:</b> these are labels, not metrics. There is no measure, no source and no target.</p>
+  <div class="model"><span class="chip say">Model answer · about 50 seconds</span><p>“Ma’am, Kaplan and Norton’s four perspectives, made concrete for a branch:</p><ul><li><b>Financial:</b> operating profit against budget, and fee income per employee.</li><li><b>Customer:</b> complaints resolved within the bank’s timelines, and growth in CASA customers.</li><li><b>Internal process:</b> the concurrent-audit rating, and turnaround time from a complete loan application to sanction.</li><li><b>Learning and growth:</b> the share of staff who completed mandatory KYC and cyber-security training, and IIBF certifications earned.</li></ul><p>The point of the scorecard is the links. Trained staff make fewer KYC errors, clean processes keep customers, and loyal customers drive profit. If a branch shows profit but its audit rating slips and complaints rise, the scorecard catches it before the NPA list does. That is lagging and leading measures, together.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>Kaplan and Norton (1992)</span><span>leading vs lagging indicators</span><span>cause-and-effect links</span><span>concurrent audit</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Which perspective do branches neglect most?” → “Learning and growth. It pays off slowly, so in a target-heavy year training nominations are the first thing branches postpone.”</p><p><b>Follow-up 2 (tougher):</b> “How would you weight the four for a branch that is strong on business but weak on audit?” → “Shift weight towards internal process for a year, say 30% instead of 15%, and add a gate: no top grade while the audit rating is below satisfactory. Weights should follow the branch’s biggest risk.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s2">↑ notes</a></div></article>
+
+<article class="item p2" id="q05" data-p="2" data-t="core"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt core">Core, probed</span>Q5. Which rater error is most common in branch appraisals, and how would you fix it through system design rather than training?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> everyone can list rater errors. The panel wants design thinking that works across thousands of raters.</p>
+  <p class="weak"><b>Most candidates say:</b> “The halo effect. I would train managers to avoid it.” <b>Why it falls flat:</b> training rarely changes ratings while the incentive to be lenient remains.</p>
+  <div class="model"><span class="chip say">Model answer · about 55 seconds</span><p>“Sir, leniency, with central tendency close behind, because a low mark costs the rater an awkward conversation and possibly a representation, while a high one costs him nothing.</p><p>So I would change the system, not lecture the raters:</p><ul><li>Put most of the weight on system-generated KRA scores, and cap discretionary marks at around a fifth of the total.</li><li>Build in a variance check. Bank of Baroda’s 2018 PMS design required a written justification when the discretionary score differed from the measured score by 20 percentage points or more.</li><li>Require reasons for every top and bottom grade, and calibrate within cohorts of similar roles.</li><li>Publish rater analytics: if one manager’s average sits far above the cohort’s, the reviewing authority asks why.</li></ul><p>When leniency needs written reasons, it stops being the easy option.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>leniency and central tendency</span><span>variance check</span><span>calibration</span><span>rater analytics</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Won’t raters then push everyone to the middle?” → “The variance check works both ways: a middling trait mark against a high measured score also needs reasons. And an even-numbered scale, such as 1 to 6, has no safe middle point.”</p><p><b>Follow-up 2 (tougher):</b> “Reviewers are just as lenient. Who checks them?” → “The data. HR can show each reviewing authority’s grade distribution against the zone’s every year, and zonal calibration meetings put those numbers on the table. Peer comparison is a stronger check than one more circular.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s4">↑ notes</a></div></article>
+
+<article class="item p2" id="q06" data-p="2" data-t="core"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt core">Core, probed</span>Q6. Our appraisal gives a fifth of the marks to traits like initiative and leadership. How would you make those marks less subjective?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> discretionary marks are where most appraisal disputes in banks begin. They want a method, not “be objective”.</p>
+  <p class="weak"><b>Most candidates say:</b> “Train raters to be objective and fair.” <b>Why it falls flat:</b> “objective” means nothing until each score is tied to observable behaviour.</p>
+  <div class="model"><span class="chip say">Model answer · about 50 seconds</span><p>“Ma’am, I would anchor every trait score to observable behaviour, using behaviourally anchored rating scales, which Smith and Kendall developed in 1963.</p><p>Take ‘initiative’ for a branch officer. Instead of a bare 1 to 6, each point gets an example. A 2 might be ‘waits to be told even when a customer’s loan file is stuck’. A 5 might be ‘spots overdue renewals in his portfolio and calls customers before they slip into SMA’. The examples come from critical incidents that experienced branch heads describe.</p><p>Then two safeguards: the rater must cite one real incident for any score at either end, and the reviewing authority sees the trait marks next to the system-measured scores. Fewer adjectives, more evidence.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>BARS (Smith and Kendall, 1963)</span><span>critical incidents</span><span>behavioural anchors</span><span>evidence for extreme scores</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “BARS takes time to build. Is it worth it for thousands of officers?” → “Build it once per role family, not per person: perhaps a dozen scales across branch, credit and back-office roles. It is a one-time project; the disputes it prevents recur every year.”</p><p><b>Follow-up 2 (tougher):</b> “Why not drop trait marks and use only system data?” → “Because numbers miss how results were achieved: team work, integrity, customer handling. Removing judgement rewards targets at any cost, which is how mis-selling starts. Keep judgement, but make it evidence-based.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s2">↑ notes</a></div></article>
+
+<article class="item p2" id="q07" data-p="2" data-t="core"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt core">Core, probed</span>Q7. Design a 90-day improvement plan for an officer whose loan files keep failing audit. What makes it fair rather than a paper trail for exit?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> improvement plans are often a formality before action. The panel wants to see whether you can make one genuinely developmental and defensible.</p>
+  <p class="weak"><b>Most candidates say:</b> “Give him targets for 90 days and take action if he fails.” <b>Why it falls flat:</b> that is a warning letter, not an improvement plan. With no baseline and no support, it helps no one and won’t survive scrutiny.</p>
+  <div class="model"><span class="chip say">Model answer · about 60 seconds</span><p>“Sir, a fair plan names a specific gap, gives real support and is reviewed honestly, so the officer has a genuine chance to succeed.</p><p>First, the baseline: say seven of his last ten MSME files drew audit observations, against a norm of one in ten for his peers. Then the plan:</p><ul><li><b>Support:</b> a two-day credit-documentation refresher, a file checklist, and weekly file reviews with a senior credit officer for the first month.</li><li><b>Milestones:</b> the checklist on every file by day 30; at most two observations in ten files by day 60; one in ten by day 90.</li><li>Fortnightly reviews, signed by both.</li></ul><p>It is fair because HR approves it before it starts, the standard matches his peers’, and it stays separate from any disciplinary file, since a PSB cannot simply hire and fire. The goal is a better officer, not a thicker file.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>baseline and peer standard</span><span>SMART milestones</span><span>support before sanction</span><span>no “hire and fire” (O.P. Swarnakar, 2002)</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “What if he says the observations are about documents the customer never gave?” → “Then part of the gap isn’t his, and the plan must say so. I’d separate what he controls, like an incomplete inspection report, from what needs a process fix, like a stock-statement reminder system for the whole branch.”</p><p><b>Follow-up 2 (tougher):</b> “He fails the plan. Now what?” → “First check whether we gave the support we promised. If we did, consider redeployment to a non-credit role where he can succeed. Only wilful negligence, such as sanctioning without inspection despite instructions, moves it to the disciplinary track under the conduct regulations.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s7">↑ notes</a></div></article>
+
+<article class="item p2" id="q08" data-p="2" data-t="core"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt core">Core, probed</span>Q8. How would you know whether our appraisal system is actually working?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> to test whether you can audit an HR system with data, which bank boards increasingly expect from HR.</p>
+  <p class="weak"><b>Most candidates say:</b> “If employees are satisfied with it.” <b>Why it falls flat:</b> satisfaction is one signal; a system can be popular and still useless.</p>
+  <div class="model"><span class="chip say">Model answer · about 55 seconds</span><p>“Ma’am, I would test it like any other control, with five numbers every year:</p><ul><li><b>Spread:</b> if most officers sit in the top two grades, the marks have stopped separating people.</li><li><b>Agreement:</b> how often discretionary marks diverge sharply from system-measured scores, rater by rater.</li><li><b>Timeliness:</b> the share of KRAs allotted by April, a gap SBI’s officers’ federation flagged this year, and of APARs completed on schedule.</li><li><b>Appeals:</b> how many representations are filed, and how many succeed. A high success rate means first ratings are weak.</li><li><b>Prediction:</b> do officers rated highly in Scale I perform well after promotion? If not, we are measuring the wrong things.</li></ul><p>And a short survey: did officers understand their KRAs and get feedback? An appraisal system is working when its grades predict performance and survive scrutiny.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>rating distribution</span><span>predictive validity</span><span>appeal success rate</span><span>KRA timeliness</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “What would worry you most in that data?” → “A high appeal success rate. It means the first rating is routinely wrong, and every successful appeal is a career that nearly went off track.”</p><p><b>Follow-up 2 (tougher):</b> “The board wants one number. Which?” → “How well appraisal grades predict the next year’s business and audit outcomes, cohort by cohort. If good grades don’t predict good results, nothing else about the system matters.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s3">↑ notes</a></div></article>
+</section>
+
+<!-- ---------- PSB PIVOTS ---------- -->
+<section class="qsec">
+<h3 class="qg">PSB pivots</h3>
+
+<article class="item p3" id="q09" data-p="3" data-t="pivot"><details class="qa"><summary><span class="badge p3">★★★</span><span class="qt pivot">PSB pivot</span>Q9. Should a semi-urban branch in Punjab and a metro branch in Mumbai be appraised on the same KRAs and targets?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> fair targets across very different branches are a daily headache for regional and zonal heads, and they decide whether PLI and promotions feel fair.</p>
+  <p class="weak"><b>Most candidates say:</b> “Yes, the same KRAs for everyone ensures fairness.” <b>Why it falls flat:</b> identical targets in unequal markets reward location, not performance, and push staff in weaker markets towards mis-selling.</p>
+  <div class="model"><span class="chip say">Model answer · about 55 seconds</span><p>“Sir, the same KRAs, but not the same targets or weights.</p><p>Both branches must grow deposits, keep loans clean and serve customers, so the KRA list can be common. But a semi-urban branch in Punjab may have strong agriculture and NRI deposit potential, while a Mumbai branch competes for salary accounts and MSME credit. So I would:</p><ul><li>set targets from each branch’s potential: its catchment, market share and past trend, not a flat percentage increase;</li><li>adjust weights, say more agriculture credit for one and more fee income for the other;</li><li>compare each manager only within a cohort of similar branches; PNB, for example, now groups officers into cohorts by scale, geography and role.</li></ul><p>Most importantly, judge growth against potential, not absolute size. Equal treatment means equal difficulty, not equal numbers.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>potential-based targets</span><span>cohort comparison</span><span>controllability</span><span>growth vs size</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Managers will lobby for low targets. How do you stop that?” → “Use data the manager doesn’t control: district-level deposit and credit figures, the branch’s market share and the trend at peer branches. And reward beating a stretch target more than meeting an easy one.”</p><p><b>Follow-up 2 (tougher):</b> “A rural branch lost two officers mid-year and missed its targets. Should the manager’s grade suffer?” → “Not for what he couldn’t control. Pro-rate the targets for the vacancy months, which the HR system already records, and judge him on productivity per available officer. Otherwise the best managers will refuse difficult postings.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s5">↑ notes</a></div></article>
+
+<article class="item p2" id="q10" data-p="2" data-t="pivot"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt pivot">PSB pivot</span>Q10. The branch met every business target, but its audit rating slipped to ‘unsatisfactory’. What should the branch manager’s appraisal say?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> to test whether you understand that in a bank, how results were achieved matters as much as the results.</p>
+  <p class="weak"><b>Most candidates say:</b> “He met his targets, so he deserves a good rating; audit is a separate matter.” <b>Why it falls flat:</b> weak controls today become frauds and NPAs tomorrow, and an appraisal that ignores them teaches everyone to cut corners.</p>
+  <div class="model"><span class="chip say">Model answer · about 60 seconds</span><p>“Ma’am, it should say ‘good business, unacceptable control’, and the grade should be capped until the control is fixed.</p><p>I would treat compliance as a gate, not just a weighted KRA. If the audit rating falls below satisfactory, the overall grade cannot exceed ‘good’, however strong the business score.</p><p>Then I would ask why. If the lapses came from chasing volume, such as incomplete KYC on new accounts, that is the risk RBI and our vigilance worry about, and it should weigh heavily. If they came from staff shortage or system issues, the reviewing authority should record that, and the plan should fix the cause.</p><p>The Banks Board Bureau recommended that conduct and values carry at least 5% weight even for the most junior employee. A branch that grows without controls is storing up trouble, so the appraisal must say so.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>compliance gate</span><span>how, not just how much</span><span>BBB conduct weightage</span><span>root cause</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Isn’t a gate unfair if the audit was harsh?” → “The gate should use the final rating after the branch’s compliance response, not the first draft. The reviewing authority can record mitigating facts, but can’t ignore the rating.”</p><p><b>Follow-up 2 (tougher):</b> “The regional head says this manager brings in 40% of the region’s CASA. Do you still cap him?” → “Yes, and that is exactly when it matters, because everyone is watching. A cap for one year, a clear fix-it plan and quick restoration once the audit improves send the right message without losing a strong manager.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s5">↑ notes</a></div></article>
+
+<article class="item p2" id="q11" data-p="2" data-t="pivot"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt pivot">PSB pivot</span>Q11. Should clerical staff have a KRA-based appraisal like officers, when their pay and promotions come from the bipartite settlement?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> it tests whether you understand bank industrial relations: award staff are governed by bipartite settlements, so any appraisal that touches them is a union matter.</p>
+  <p class="weak"><b>Most candidates say:</b> “Yes, everyone should be appraised the same way.” <b>Why it falls flat:</b> it ignores that workmen’s service conditions come from the settlement, and that imposing officer-style ratings would be resisted and could become an industrial dispute.</p>
+  <div class="model"><span class="chip say">Model answer · about 55 seconds</span><p>“Sir, yes to a performance system, but a developmental one designed with the unions, not a copy of the officers’ APAR.</p><p>The case is strong. The Khandelwal Committee found that the workmen, about two-thirds of PSB staff, were outside any performance system, and recommended covering all staff. The government accepted its performance-management recommendations in 2011.</p><p>But clerks’ service conditions come from the bipartite settlement, so changes need consultation, and ratings that cut pay or promotion would rightly be resisted. So I would:</p><ul><li>start with team-level goals at the branch, such as service turnaround and digital adoption;</li><li>add individual feedback and recognition, linked to training needs rather than pay;</li><li>agree the design with the unions before piloting it in one region.</li></ul><p>Clerks are the bank’s face; they deserve feedback too.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>bipartite settlement</span><span>Khandelwal Committee</span><span>team-based goals</span><span>consultation before change</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Wouldn’t the unions simply refuse?” → “They might refuse ratings tied to pay, but not feedback, recognition and training. Start where interests overlap: unions also want fair postings and training opportunities, and feedback data helps argue for them.”</p><p><b>Follow-up 2 (tougher):</b> “Isn’t any appraisal of workmen a change in service conditions?” → “If it affects pay, promotion or other service conditions, yes. It would need the notice-of-change procedure in the Industrial Relations Code, the old Section 9A of the Industrial Disputes Act, plus bipartite consultation. A purely developmental scheme is far less contentious, which is another reason to start there.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s5">↑ notes</a></div></article>
+
+<article class="item p2" id="q12" data-p="2" data-t="pivot"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt pivot">PSB pivot</span>Q12. Bank of Baroda is hiring more than 100 AI engineers. How would you appraise them in a system built for deposit and loan targets?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> PSBs now hire specialists from the market, and the appraisal decides whether they stay. It tests whether you can adapt a branch-centred system (<a href="../current_affairs/master_brief/02_banking_and_psbs.html#bk12">card</a>).</p>
+  <p class="weak"><b>Most candidates say:</b> “Give them KRAs like everyone else.” <b>Why it falls flat:</b> they have no budget numbers, so branch-style KRAs make their ratings arbitrary and push them towards private employers.</p>
+  <div class="model"><span class="chip say">Model answer · about 60 seconds</span><p>“Ma’am, I would appraise them on delivery, quality and adoption, using a project scorecard inside the same APAR framework.</p><p>Bank of Baroda advertised more than 100 posts for AI engineers in Scale II on 8 December. Their work is projects, not deposits. So:</p><ul><li><b>Delivery:</b> models or tools shipped against quarterly milestones, using OKR-style key results.</li><li><b>Quality and risk:</b> model accuracy, data-privacy and security reviews passed, and audit findings.</li><li><b>Adoption:</b> how many branches or staff use the tool, and the hours or errors it saves.</li></ul><p>Their reporting authority should be the technology head, with structured input from the business users, much like a regional manager’s appraisal drawing on vertical heads in Bank of Baroda’s 2018 PMS design. Score them quarterly and calibrate in their own cohort, not against branch officers. Specialists stay where they are judged by people who understand their work.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>project scorecard</span><span>non-measurable roles</span><span>business-user input</span><span>specialist cohort</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Should their pay differ from other Scale II officers?” → “That is a compensation decision for the board, and Module 6 covers pay. What the appraisal can do is recognise good work quickly, give them visible projects and a clear growth path, and give the board honest data if it considers market-linked pay.”</p><p><b>Follow-up 2 (tougher):</b> “A project fails because the business never adopted it. Is that the engineer’s fault?” → “Only partly. That is why adoption should be a shared KPI, in the engineer’s scorecard and the business sponsor’s. If only one side carries the risk, the other has no reason to make it work.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s5">↑ notes</a></div></article>
+
+<article class="item p2" id="q13" data-p="2" data-t="pivot"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt pivot">PSB pivot</span>Q13. How would a branch manager with twelve staff and a queue of customers actually give continuous feedback?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> continuous feedback sounds good in a seminar. They want to know whether you understand branch reality.</p>
+  <p class="weak"><b>Most candidates say:</b> “Hold regular one-to-one meetings with every staff member.” <b>Why it falls flat:</b> without a time budget and a format, “regular” becomes “never” in a branch with a queue at ten in the morning.</p>
+  <div class="model"><span class="chip say">Model answer · about 55 seconds</span><p>“Sir, by building feedback into the branch’s routine in small, fixed slots, instead of adding meetings.</p><ul><li><b>Daily:</b> a ten-minute huddle before the doors open, with yesterday’s numbers, one service issue and one thank-you.</li><li><b>Monthly:</b> a fifteen-minute one-to-one with each person, using the system dashboard. Twelve staff is about three hours a month, spread over afternoons.</li><li><b>On the spot:</b> thirty-second feedback using Situation–Behaviour–Impact, praise in public and correction in private.</li><li><b>Quarterly:</b> a short check-in recorded in the HR system, so the year-end appraisal holds no surprises.</li></ul><p>Microsoft followed this logic when it scrapped stack ranking in 2013: frequent ‘Connects’ instead of one annual review. And Bank of Baroda’s 2018 PMS design provided for a monthly dashboard for every officer. Feedback becomes a habit when it has a time slot.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>daily huddle</span><span>SBI feedback model</span><span>Microsoft’s Connects</span><span>no surprises at year-end</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “What if the manager himself gets no feedback from the region?” → “Then the same rhythm must run upwards: a monthly call between the regional head and each branch manager, on the same dashboard. Feedback habits cascade only when leaders model them.”</p><p><b>Follow-up 2 (tougher):</b> “Huddles turn into target-shouting sessions. How do you prevent that?” → “Fix the agenda: numbers, one service issue, one thank-you, ten minutes. Never name individuals for shortfalls in front of others; that belongs in a private conversation. The recent allegations about humiliating reviews show why (<a href="../current_affairs/master_brief/01_hr_labour_employment.html#e1">card</a>).”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s4">↑ notes</a></div></article>
+
+<article class="item p2" id="q14" data-p="2" data-t="pivot"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt pivot">PSB pivot</span>Q14. Design a half-day assessment to judge whether an officer is ready to head a branch.<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> promotion to branch head is the riskiest people decision in a bank. They want to see whether you can assess potential, not just reward past performance.</p>
+  <p class="weak"><b>Most candidates say:</b> “An interview by senior officers.” <b>Why it falls flat:</b> one interview tests how well someone talks about the job, not how they do it, and adds little the APAR doesn’t already show.</p>
+  <div class="model"><span class="chip say">Model answer · about 60 seconds</span><p>“Ma’am, I would run a mini assessment centre: four short exercises, observed by three trained assessors, on four branch-head competencies.</p><ul><li><b>An in-basket, 60 minutes:</b> a branch inbox with an audit observation, a customer complaint, a leave clash on a short-staffed day, and a renewal file nearing SMA. It tests judgement.</li><li><b>A role play, 20 minutes:</b> an experienced clerk refusing a new duty roster. It tests people handling.</li><li><b>A case with a five-minute presentation:</b> a branch with falling CASA and rising overdue loans. It tests business sense.</li><li>A group discussion on staffing, testing collaboration.</li></ul><p>Assessors observe, record, classify and evaluate, then agree ratings in a wash-up meeting. The method dates from AT&amp;T’s 1956 Management Progress Study, and SBI planned in-basket exercises and case studies for assessing its top management in 2017. Every candidate gets a development report, whether or not they are selected.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>assessment centre</span><span>in-basket exercise</span><span>ORCE</span><span>potential vs performance</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Isn’t this expensive for a public sector bank?” → “Less than one wrong branch-head posting, which can cost a branch its audit rating, its staff morale and fresh NPAs. Run it centrally at the staff college for a batch in one day, with trained senior managers as assessors.”</p><p><b>Follow-up 2 (tougher):</b> “An officer with outstanding APARs does badly here. Do you block his promotion?” → “Promotion follows the bank’s policy, so I wouldn’t override it on one day’s evidence. But the result should shape his preparation: an acting charge with a mentor, and targeted training. Past performance and future potential answer different questions; both belong in the decision.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s4">↑ notes</a></div></article>
+</section>
+
+<!-- ---------- SCENARIOS ---------- -->
+<section class="qsec">
+<h3 class="qg">Scenarios</h3>
+
+<article class="item p3" id="q15" data-p="3" data-t="case"><details class="qa"><summary><span class="badge p3">★★★</span><span class="qt case">Scenario</span>Q15. A branch manager rated an officer below average. The officer is an active union office-bearer and alleges victimisation. What do you do?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> it tests neutrality under pressure. You must protect the appraisal system and the officer’s rights at the same time, without taking sides.</p>
+  <p class="weak"><b>Most candidates say:</b> “I will check whether the rating is correct and talk to both of them.” <b>Why it falls flat:</b> there is no process, no rule and no fix. The panel wants to hear how you would make the outcome credible to both the management and the union.</p>
+  <div class="model"><span class="chip say">Model answer · about 70 seconds</span><p>“Sir, I would treat it as a test of the system’s fairness: neither defend the rating nor overturn it until the facts are clear.</p><p>First, the facts. Compare his system-measured KRA scores with the branch manager’s discretionary marks, check whether he got feedback during the year, and note when his union role began. A low trait mark against strong data is a red flag.</p><p>Then the rules. Under Dev Dutt, the entry must be communicated and his representation decided by an authority higher than the one who wrote it. If the branch manager is the subject of the allegation, he should play no part in deciding it.</p><p>Resolve it on evidence. If the marks hold up, explain them in writing; if they don’t, the reviewing authority corrects them with reasons. Union status should neither lower nor raise a rating.</p><p>Then prevent a repeat: written reasons for any below-benchmark grade, and a variance check across the region, so the next case is decided by data, not suspicion.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>Dev Dutt (2008)</span><span>“appeal from Caesar to Caesar”</span><span>variance check</span><span>neutrality</span><span>reasons on record</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “The union threatens agitation unless the rating is changed by Friday. Do you change it?” → “No. I would meet the union representatives, explain the review process and its timeline, and promise a reasoned decision by a fixed date. Changing a rating under pressure would destroy the system’s credibility for everyone, union members included.”</p><p><b>Follow-up 2 (tougher):</b> “The facts show the rating was fair. He still calls it victimisation. What next?” → “He can appeal to the next authority, and I would make sure he knows the route. I would also offer a clear improvement plan with support, so the conversation moves from last year’s grade to next year’s.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s5">↑ notes</a></div></article>
+
+<article class="item p3" id="q16" data-p="3" data-t="case"><details class="qa"><summary><span class="badge p3">★★★</span><span class="qt case">Scenario</span>Q16. Targets for insurance and mutual-fund sales are pushing branch staff to mis-sell. How would you redesign the performance system so it doesn’t reward that?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> mis-selling is a live regulatory and reputational risk, and HR designs the incentives that cause it.</p>
+  <p class="weak"><b>Most candidates say:</b> “Train staff in ethics and remove the targets.” <b>Why it falls flat:</b> training won’t beat a target, and dropping fee income altogether ignores a legitimate business line. The fix lies in how sales are counted and rewarded.</p>
+  <div class="model"><span class="chip say">Model answer · about 70 seconds</span><p>“Ma’am, I would keep fee income as a business line but change what counts as a sale, so mis-selling stops paying.</p><p>First, the facts: complaint and cancellation data by branch and product will show where pressure is worst.</p><p>The rule is clear. RBI’s Responsible Business Conduct directions, in force from 1 January 2027, say a bank’s policies must not create incentives for mis-selling, ban incentives to staff from third-party providers, require customer feedback within 30 days of a sale, and require a full refund where mis-selling is established.</p><p>So the redesign is ‘count, confirm, cap, claw back’:</p><ul><li>count a sale only after an independent call-back confirms the customer understood it;</li><li>cap third-party income at a modest weight in any KRA sheet, with targets at branch level, not per person;</li><li>claw back the credit for any sale later found mis-sold;</li><li>add conduct measures, such as complaints and cancellations, to every sales role.</li></ul><p>Then track complaints quarterly. Staff sell what we measure, so measure the right thing.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>RBI Responsible Business Conduct directions</span><span>30-day customer call-back</span><span>claw-back</span><span>conduct KPIs</span><span>balanced scorecard</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Won’t fee income fall?” → “Perhaps in the short run. But mis-sold policies lapse, established mis-selling means refunds, and complaints cost more than the commission. Properly sold, persistent business is worth more over three years.”</p><p><b>Follow-up 2 (tougher):</b> “The regional office still sets per-branch insurance targets. What can a Scale I HR officer actually do?” → “Bring evidence: branch-wise complaints, cancellations and call-back failures next to the targets, plus RBI’s rule from January and DFS’s reported advice of June 2025 to de-link insurance targets from incentives. Then propose a pilot in one region with confirmed-sale counting. HR wins this argument with data and the regulator’s rule, not opinions.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s6">↑ notes</a></div></article>
+
+<article class="item p2" id="q17" data-p="2" data-t="case"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt case">Scenario</span>Q17. A high performer’s rating was lowered by the reviewing authority with no explanation. She comes to you upset. What do you say, and what do you do?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> it tests whether you can handle an upset employee and a senior officer’s decision at the same time, using the rules rather than sympathy alone.</p>
+  <p class="weak"><b>Most candidates say:</b> “I would console her and ask the reviewing authority to restore the rating.” <b>Why it falls flat:</b> HR cannot overturn a rating on sympathy, and promising to would undermine the reviewing authority. She needs a process and a timeline.</p>
+  <div class="model"><span class="chip say">Model answer · about 70 seconds</span><p>“Sir, I would listen first, then give her the process, not a promise.</p><p>I would tell her: ‘You have a right to know why, and a right to represent.’ Under Dev Dutt and Sukhdev Singh, every entry must be communicated, and her representation must go to an authority higher than the one who made the entry. I would help her write it on facts: KRA scores and her reporting officer’s marks.</p><p>Then I would check the record. A reviewing authority may moderate marks, but good practice, like the government’s 2009 APAR format, requires the reviewer to record where and why he differs from the reporting officer. If reasons are missing, I would request, through my seniors, that they be recorded. If the downgrade can’t be supported, the appellate authority should correct it.</p><p>For the future, I would propose making written reasons mandatory for any change that moves an officer into a lower grade. A high performer will accept a fair process, even if not the outcome.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>Dev Dutt and Sukhdev Singh</span><span>reviewer’s reasons on record</span><span>appellate authority</span><span>tell and listen first</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “The reviewing authority is a DGM. Aren’t you overstepping?” → “I’m not judging his assessment; I’m making sure the process is complete. Recorded reasons protect him too, because an unexplained downgrade is exactly what fails when it is challenged.”</p><p><b>Follow-up 2 (tougher):</b> “She says she will go to court. How do you respond?” → “Calmly: it is her right. I would point out that the internal representation is faster, and courts generally expect internal remedies to be tried first. Then I would make sure our file shows a reasoned, timely decision.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s5">↑ notes</a></div></article>
+
+<article class="item p2" id="q18" data-p="2" data-t="case"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt case">Scenario</span>Q18. An officer has been rated poor for two years and the branch manager wants him out. What are HR’s options in a public sector bank?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> to see whether you know both the limits (no hire and fire) and the genuine tools, and can keep performance and misconduct separate.</p>
+  <p class="weak"><b>Most candidates say:</b> “Issue a show-cause notice and start disciplinary action.” <b>Why it falls flat:</b> poor performance is not misconduct by itself, and a charge sheet with no misconduct in it will not stand.</p>
+  <div class="model"><span class="chip say">Model answer · about 70 seconds</span><p>“Ma’am, ‘out’ is rarely the right first answer in a PSB, but doing nothing isn’t either.</p><p>First, diagnose. Two poor years may mean a skills gap, a poor fit with the posting, a health or family problem, or a rater issue. I would read both APARs, talk to the officer privately and check whether anyone gave him feedback.</p><p>Then, support with consequences: a 90-day improvement plan with training and a mentor, reviewed honestly. If the fit is the problem, redeploy him to a role that suits him.</p><p>Two limits apply. The Supreme Court said in O.P. Swarnakar that PSBs cannot resort to hire and fire, and poor performance alone is not misconduct, so a charge sheet needs something more, such as wilful negligence. If he is past 55 or has 30 years’ service, most nationalised banks’ service regulations allow a premature-retirement review by a special committee, but only on the whole record.</p><p>And next time, the mid-year review should flag this in month six, not year two.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>performance vs misconduct</span><span>O.P. Swarnakar (2002)</span><span>Regulation 19(1) review</span><span>Baikuntha Nath Das (1992)</span><span>redeployment</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “The branch manager says the improvement plan is a waste of time. How do you respond?” → “It protects him too. If the officer improves, the branch gains a working officer; if not, the bank has a fair, documented record for whatever comes next. Without it, every later step is open to challenge.”</p><p><b>Follow-up 2 (tougher):</b> “Isn’t premature retirement just a polite way of firing him?” → “No. In Baikuntha Nath Das the Supreme Court held that it is not a punishment and carries no stigma, but it must rest on the whole record and a committee’s judgement, not one manager’s wish. It is for officers no longer fit to continue, not a short cut around an improvement plan or an enquiry.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s7">↑ notes</a></div></article>
+
+<article class="item p2" id="q19" data-p="2" data-t="case"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt case">Scenario</span>Q19. KRAs for your region’s officers were uploaded in October, but the appraisal year runs from April. Officers say it is unfair. What do you do?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> it is a real, recurring PSB problem, and it tests whether you can fix a process failure fairly without blaming the officers for it.</p>
+  <p class="weak"><b>Most candidates say:</b> “Explain that targets are part of the job and must be met.” <b>Why it falls flat:</b> it ignores basic fairness, and in a State employer an arbitrary process invites representations and litigation.</p>
+  <div class="model"><span class="chip say">Model answer · about 70 seconds</span><p>“Sir, the officers have a point, so I would fix this year fairly and make sure it can’t happen next year.</p><p>First, the facts: which roles got KRAs late, by how many months, and whether the branch budgets were late.</p><p>The principle is simple: you can’t judge someone against a target he didn’t know about. SBI’s officers’ federation made this complaint in May 2026, when KRAs reached some officers five to eight months into the year.</p><p>So for this year, I would propose:</p><ul><li>judging April to September on the previous year’s KRAs, or on the system data alone, without discretionary penalties;</li><li>pro-rating targets for the months after the KRAs were communicated;</li><li>telling every affected officer in writing how he will be assessed.</li></ul><p>For next year, a deadline: roles and KRAs allotted by the first week of April, with the HR system flagging any officer without KRAs to the regional head. Late goals are a system failure, so the system should pay for them, not the officer.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>no retrospective targets</span><span>pro-rating</span><span>role clarity in April</span><span>system flags</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Head office finalised the budget itself only in September. Now what?” → “Then April KRAs should be provisional, based on last year’s trend, and confirmed later with only prospective changes. Officers can work to a provisional target; they can’t work to a blank screen.”</p><p><b>Follow-up 2 (tougher):</b> “Pro-rating will lift everyone’s scores and inflate ratings. Isn’t that worse?” → “Not if calibration still happens within cohorts. Pro-rating fixes the denominator; calibration keeps the distribution honest. Unfair targets threaten the system’s credibility far more than a slightly higher average.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s5">↑ notes</a></div></article>
+
+<article class="item p2" id="q20" data-p="2" data-t="case"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt case">Scenario</span>Q20. A 52-year-old officer expected ‘outstanding’ and got ‘good’. He is hurt, and says the young branch manager doesn’t understand his work. How do you handle the conversation?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> it tests emotional intelligence and feedback skill with an experienced employee, a common situation now that younger officers head many branches.</p>
+  <p class="weak"><b>Most candidates say:</b> “I would explain that the rating is based on targets and he should accept it.” <b>Why it falls flat:</b> it dismisses his feelings and his expertise, and a senior officer who feels disrespected can stay disengaged for years.</p>
+  <div class="model"><span class="chip say">Model answer · about 65 seconds</span><p>“Ma’am, I would hear him out first, then move the conversation from the grade to the evidence and to next year.</p><p>I would start with Maier’s tell-and-listen approach: let him say what he feels without arguing, and acknowledge his long experience. Often the hurt is about respect more than marks.</p><p>Then the facts, together: his KRA scores against targets, and the discretionary marks with the reasons recorded. If he believes something was missed, such as recovery work that didn’t show in the system, he has the right to make a representation, and I would help him put it on facts.</p><p>Then I would shift to problem-solving: what would make next year ‘outstanding’, and what support he needs. I would also suggest the branch manager hold a proper one-to-one with him, using Situation–Behaviour–Impact, because age gaps make feedback awkward on both sides. Experienced officers can accept a ‘good’ rating; what they can’t accept is being ignored.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>Maier: tell and listen, then problem-solving</span><span>SBI feedback model</span><span>right of representation</span><span>respect for experience</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “He asks you to get the branch manager to change the grade. What do you say?” → “That I can’t, and nobody outside the process should. But if the record is incomplete, the representation route exists for exactly that, and I will make sure a higher authority hears it.”</p><p><b>Follow-up 2 (tougher):</b> “He says he will stop taking on extra work. How do you respond?” → “I’d acknowledge the frustration but be honest: next year’s grade depends on this year’s work. The extra work he does, like recovery, should be visible in his KRAs, so I’d ask the branch manager to add it. Then his effort finally shows.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s4">↑ notes</a></div></article>
+</section>
+
+<!-- ---------- TRAPS ---------- -->
+<section class="qsec">
+<h3 class="qg">Traps</h3>
+
+<article class="item p3" id="q21" data-p="3" data-t="trap"><details class="qa"><summary><span class="badge p3">★★★</span><span class="qt trap">Trap</span>Q21. Can a bank keep an officer’s appraisal grades confidential and not show them to him?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why it catches people:</b> many still think of the appraisal as the old “confidential report”, and older bank practice kept non-adverse entries secret.</p>
+  <p class="weak"><b>Most candidates say:</b> “Yes, appraisals are confidential; only adverse remarks have to be communicated.” <b>Why it falls flat:</b> that was the old rule. Since 2008 the Supreme Court has required every entry to be communicated.</p>
+  <div class="model"><span class="chip say">Model answer · about 60 seconds</span><p>“No, Sir. A public sector bank must communicate every entry to the officer, not just adverse ones.</p><p>In Dev Dutt v. Union of India in 2008, the Supreme Court held that every entry in an annual report, whether poor, fair, average, good or very good, must be communicated within a reasonable period, because non-communication is arbitrary under Article 14. The officer can then represent, and an authority higher than the one who made the entry must decide. The Court applied this to public sector corporations and instrumentalities of the State, and PSBs are ‘State’ under Article 12.</p><p>In 2013, a three-judge bench in Sukhdev Singh affirmed it and declared K.M. Mishra v. Central Bank of India, a bank case that had taken the contrary view, not good law. So ‘confidential’ now means protected from others, not hidden from the officer himself.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>Dev Dutt (2008)</span><span>Sukhdev Singh (2013)</span><span>Articles 12 and 14</span><span>K.M. Mishra disapproved</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Even an ‘outstanding’ entry must be shown?” → “Yes. Dev Dutt said even an outstanding entry should be communicated, because it boosts morale and makes the employee work harder. The rule covers every grade.”</p><p><b>Follow-up 2 (tougher):</b> “Then can an officer demand to see his colleagues’ marks, for comparison?” → “No. The right is to his own entries and the reasons for them. Other officers’ marks are their personal information; cohort-level statistics, such as the grade distribution, can be shared without naming anyone.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s5">↑ notes</a></div></article>
+
+<article class="item p2" id="q22" data-p="2" data-t="trap"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt trap">Trap</span>Q22. Our bank does an appraisal every April. Does that mean we have performance management?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why it catches people:</b> the two terms sound alike, so candidates say yes. The panel wants to hear that appraisal is one step in a cycle.</p>
+  <p class="weak"><b>Most candidates say:</b> “Yes, the annual appraisal is our performance management system.” <b>Why it falls flat:</b> an annual rating with no goals agreed in advance, no feedback during the year and no use of the results is record-keeping, not management.</p>
+  <div class="model"><span class="chip say">Model answer · about 60 seconds</span><p>“Not necessarily, Ma’am. An appraisal is one event; performance management is the whole cycle around it.</p><p>I would test it with four simple questions. Were KRAs and targets agreed at the start of the year? Did the officer get feedback during the year, at least a mid-year review? Is the rating based on evidence and shown to him? And is it used: for training, promotion, PLI and an improvement plan where needed?</p><p>If the answer to the first two is no, we have only an annual report card. Armstrong describes the cycle as plan, act, monitor and review. The Khandelwal Committee recommended performance plans linking each officer’s KRAs to branch goals, and Bank of Baroda’s 2018 design added a monthly dashboard and a mid-term review. The April form is the end of the cycle, not the whole of it.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>appraisal vs performance management</span><span>Armstrong’s cycle</span><span>Khandelwal Committee</span><span>mid-term review</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Which step do PSBs find hardest?” → “Coaching during the year. Targets and year-end ratings are built into the system; the monthly conversation depends on each branch manager, and that is where training and a simple format help most.”</p><p><b>Follow-up 2 (tougher):</b> “If the year-end rating is fair, why does the rest matter?” → “Because without early feedback, the officer can’t fix anything before he is rated. Dev Dutt gave this as one reason for communicating entries: so the officer knows how he is assessed and can improve.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s1">↑ notes</a></div></article>
+
+<article class="item p2" id="q23" data-p="2" data-t="trap"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt trap">Trap</span>Q23. Our PLI rewards the best performers, doesn’t it?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why it catches people:</b> “performance-linked” sounds individual, so candidates assume the best officers get more. For most staff, PLI is collective.</p>
+  <p class="weak"><b>Most candidates say:</b> “Yes, PLI gives higher incentives to officers with better appraisal ratings.” <b>Why it falls flat:</b> the industry PLI pays everyone in a bank the same number of days, based on the bank’s performance. Only the DFS scheme for Scale IV and above had an individual link, and it is on hold for 2025-26.</p>
+  <div class="model"><span class="chip say">Model answer · about 55 seconds</span><p>“Not for most staff, Sir. The industry PLI rewards the bank’s performance, not the individual’s.</p><p>Under the 11th Bipartite Settlement, every employee got the same number of days’ basic pay plus DA, depending on the bank’s growth in operating profit: nothing below 5%, then 5, 10 or 15 days, with the top two slabs only if the bank made a net profit. From 2023-24, banks pick five of eight parameters with their unions, still paying 5 to 15 days to everyone.</p><p>The individual link came only with DFS’s scheme of November 2024 for Scale IV and above, and that has been in abeyance for 2025-26 since 7 September. So for a clerk or a Scale I officer, the reward for personal performance is the appraisal, promotion and recognition, not PLI.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>collective vs individual incentive</span><span>11th Bipartite Settlement</span><span>operating-profit slabs</span><span>DFS scheme in abeyance</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Is a collective PLI a good idea?” → “For a bank, largely yes. Branch results depend on team work across cash, credit and recovery, and a collective pool avoids the internal competition individual bonuses create. Its weakness is line of sight: a clerk can’t see how his work moves the bank’s operating profit.”</p><p><b>Follow-up 2 (tougher):</b> “So should individual PLI be extended to Scales I to III?” → “Only a small individual element, and only once appraisal ratings are trusted and calibrated. Linking money to ratings that many officers doubt would multiply disputes. Fix the measurement first, then pay on it.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s6">↑ notes</a></div></article>
+</section>
+
+<!-- ---------- YOUR VIEW ---------- -->
+<section class="qsec">
+<h3 class="qg">Your view</h3>
+
+<article class="item p3" id="q24" data-p="3" data-t="view"><details class="qa"><summary><span class="badge p3">★★★</span><span class="qt view">Your view</span>Q24. A common criticism is that most PSB officers get top ratings. Is our appraisal system meaningless? Would you bring in a bell curve?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> it is a provocation. They want a balanced view that neither defends inflation nor imports a curve blindly.</p>
+  <p class="weak"><b>Most candidates say:</b> “Yes, we should bring in a bell curve like GE to separate performers.” <b>Why it falls flat:</b> it ignores team work in branches, small teams, the fairness standard a State employer must meet, and the companies, such as Microsoft, that dropped forced ranking.</p>
+  <div class="model"><span class="chip say">Model answer · about 55 seconds</span><p>“Ma’am, not meaningless, but if most officers sit at the top, the grades have stopped separating people. I wouldn’t impose a rigid bell curve, though.</p><p>In a branch of eight, performance isn’t bell-shaped, and forced ranking pits colleagues against each other in work that is shared, like cash, credit and recovery. Microsoft dropped its stack ranking in 2013 to encourage teamwork. And SBI’s recent experience shows the friction: in May 2026 its officers’ federation objected to 20% grade caps applied across dissimilar roles.</p><p>So I’d take the middle path:</p><ul><li>put most of the weight on system-measured KRAs;</li><li>require written reasons for top and bottom grades;</li><li>calibrate within cohorts of similar roles across a region, with a guideline distribution, not a cap.</li></ul><p>In short, differentiate on evidence, not on a quota.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>forced distribution (GE’s 20-70-10)</span><span>Microsoft, 2013</span><span>calibration</span><span>guideline, not cap</span><span>rating inflation</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Without a curve, won’t managers keep giving everyone ‘outstanding’?” → “Only if nothing checks them. Rater analytics, written reasons and calibration meetings make inflation visible, and a reviewing authority whose region rates almost everyone ‘outstanding’ will have to explain it.”</p><p><b>Follow-up 2 (tougher):</b> “Isn’t a forced curve illegal in a PSB anyway?” → “Not as such; even SBI’s officers’ federation concedes it isn’t illegal in itself. It becomes vulnerable when it lumps unlike roles together, overrides absolute achievement, or is applied without disclosure and a hearing, which are the Dev Dutt principles.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s3">↑ notes</a></div></article>
+
+<article class="item p3" id="q25" data-p="3" data-t="view"><details class="qa"><summary><span class="badge p3">★★★</span><span class="qt view">Your view</span>Q25. Seniority or merit: how would you design a promotion policy that’s fair to both the long-serving officer and the high performer?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> promotions are the most contested HR decision in a PSB, and every panellist has lived through promotion rounds.</p>
+  <p class="weak"><b>Most candidates say:</b> “Merit should be the only criterion; seniority promotes mediocrity.” <b>Why it falls flat:</b> it dismisses the experience and loyalty PSBs rely on, and ignores that the law recognises both principles.</p>
+  <div class="model"><span class="chip say">Model answer · about 60 seconds</span><p>“Sir, I would use both, in separate channels, because they reward different things.</p><p>The law recognises both. In B.V. Sivaiah, a 1998 case about regional rural bank officers, the Supreme Court explained that seniority-cum-merit means the senior gets priority once he meets the minimum merit, while merit-cum-seniority lets merit decide.</p><p>Many PSBs already combine them. PNB’s policy, for example, fills 60% of Scale II vacancies through a merit fast track open after three years, with a written test, interview and APAR marks, and 40% through a seniority channel open after five years.</p><p>My design would keep that structure, average APAR marks over several years so one bad year doesn’t decide a career, and set a genuine minimum standard in the seniority channel, not a formality. The long-serving officer gets a fair route; the high performer gets a fast one.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>B.V. Sivaiah (1998)</span><span>seniority-cum-merit vs merit-cum-seniority</span><span>fast-track channel</span><span>multi-year APAR average</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Why not 100% merit?” → “Because in a PSB seniority also carries institutional knowledge and loyalty, and a purely merit system built on doubted ratings would be seen as favouritism. A protected seniority route keeps trust while the fast track rewards high performers.”</p><p><b>Follow-up 2 (tougher):</b> “The interview carries heavy marks. Isn’t that where bias creeps in?” → “It can. Structured interviews with fixed questions and scoring guides, mixed panels, and marks recorded by each panellist reduce it. Large gaps between panellists should be reviewed before results are final.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s5">↑ notes</a></div></article>
+
+<article class="item p2" id="q26" data-p="2" data-t="view"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt view">Your view</span>Q26. Should poor performers be transferred to remote branches?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> it is a common temptation in banks. They want to see whether you know that a punitive transfer is both unfair and unlawful, and what to do instead.</p>
+  <p class="weak"><b>Most candidates say:</b> “Yes, it will motivate them to improve”, or simply “No, it’s unfair.” <b>Why it falls flat:</b> the first is legally unsafe; the second offers no alternative. The panel wants the reason and the better tool.</p>
+  <div class="model"><span class="chip say">Model answer · about 55 seconds</span><p>“No, Ma’am. Transfers should follow business need and the transfer policy, not be used as punishment.</p><p>Three reasons. Legally, the Supreme Court held in Somesh Tiwari in 2008 that a transfer ordered in lieu of punishment is liable to be set aside as wholly illegal. Practically, it sends the weakest officer to the branch that most needs a strong one, and rural customers deserve good service too. And culturally, it tells everyone that rural postings are a penalty, which makes them harder to staff.</p><p>The right tools are the performance ones: honest feedback, an improvement plan with support, training, redeployment to a better-fitting role, and the disciplinary route if there is misconduct. Rural postings should be valued, with incentives and career credit such as promotion marks, not used as exile.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>Somesh Tiwari (2008)</span><span>malice in law</span><span>transfer policy</span><span>rural posting incentives</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “What if the officer genuinely suits a smaller branch better?” → “Then it can be a legitimate redeployment: decided on business need and fit, recorded as such, and discussed with him. The test is the reason on file, which must be development or need, never punishment.”</p><p><b>Follow-up 2 (tougher):</b> “Banks rotate officers to rural branches anyway. How is that different?” → “Rotation under a published policy applies to everyone by tenure and need, so it is an incident of service. A punitive transfer singles one person out for a reason that has nothing to do with the posting, which is what the Court called malice in law.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s7">↑ notes</a></div></article>
+</section>
+
+<!-- ---------- CURRENT LINKS ---------- -->
+<section class="qsec">
+<h3 class="qg">Current links</h3>
+
+<article class="item p3" id="q27" data-p="3" data-t="ca"><details class="qa"><summary><span class="badge p3">★★★</span><span class="qt ca">Current link</span>Q27. PLI for senior officers has been put on hold. Can performance-linked pay work in a public sector bank at all?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> it is the hottest pay-for-performance issue in PSBs, and most panel members are Scale IV or above, so it affects them directly (<a href="../current_affairs/master_brief/01_hr_labour_employment.html#a3">card</a>).</p>
+  <p class="weak"><b>Most candidates say:</b> “No, PSBs can’t have performance pay because of the unions”, or they quote payout figures. <b>Why it falls flat:</b> it runs down unions, ignores that PSBs already pay a collective PLI, and unconfirmed payout figures are risky to quote.</p>
+  <div class="model"><span class="chip say">Model answer · about 60 seconds</span><p>“Yes, Sir, it can work, but only if staff see it as fair, and that is the real lesson of the pause.</p><p>The facts: DFS’s scheme of 19 November 2024 linked much larger payouts for Scale IV and above to individual performance, while staff up to Scale III stay capped at about 15 days’ pay. Unions called the gap discriminatory, and on 7 September 2026 DFS put the scheme in abeyance for 2025-26, to be taken up in the bipartite talks. It is on hold, not scrapped.</p><p>For it to work, four conditions:</p><ul><li>one bank-wide pool, so juniors share in success;</li><li>an individual element based on a calibrated, balanced scorecard, with limits;</li><li>no reward for volume alone, so nobody is pushed to mis-sell;</li><li>rules negotiated, published and open to appeal.</li></ul><p>Performance pay works in a PSB when it is negotiated rather than imposed.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>DFS scheme of 19 Nov 2024</span><span>in abeyance, not scrapped</span><span>bank-wide pool</span><span>balanced scorecard</span><span>negotiated, not imposed</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Should PLI reward individual or bank performance?” → “Both. A bank-wide pool keeps everyone pulling together; an individual component rewards real contribution. The dispute is about the size of the gap between senior and junior incentives, so I’d narrow it and cap the individual element.”</p><p><b>Follow-up 2 (tougher):</b> “Senior officers compare themselves with private banks. Isn’t a big individual PLI the only way to keep them?” → “It helps, but it isn’t the only lever: the scope of the role, recognition and fair promotion matter too. A scheme that splits the workforce costs more in morale than it gains in retention. Narrower gaps, negotiated in the bipartite talks, will last longer.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s6">↑ notes</a></div></article>
+
+<article class="item p3" id="q28" data-p="3" data-t="ca"><details class="qa"><summary><span class="badge p3">★★★</span><span class="qt ca">Current link</span>Q28. After recent allegations of humiliating review meetings and target pressure in banks, what would you change in how branches are reviewed?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> a branch manager’s death in Karad in November 2026 made review culture a live issue, and HR owns the norms and the grievance channels (<a href="../current_affairs/master_brief/01_hr_labour_employment.html#e1">card</a>; NOBO’s charter: <a href="../current_affairs/daily/2026-12-01_to_08_catch_up.html#r4">card</a>).</p>
+  <p class="weak"><b>Most candidates say:</b> “Targets should be removed and staff treated kindly.” <b>Why it falls flat:</b> banks will always have targets. The panel wants concrete rules for how reviews are run, and care in speaking about a case that is under investigation.</p>
+  <div class="model"><span class="chip say">Model answer · about 60 seconds</span><p>“Ma’am, I would keep the targets but change the conduct of reviews, because humiliation is not a performance tool.</p><p>The Karad case is under investigation, so I won’t comment on it, but the debate it renewed is real. I would set four rules:</p><ul><li>Review numbers in groups, people in private. No naming or shaming individuals on group calls.</li><li>Fix the format: data first, then causes, then help needed. No routine calls after hours; NOBO’s charter asks for a right to disconnect.</li><li>Make targets data-based and realistic, set from each branch’s potential, and pro-rated for vacancies.</li><li>Give staff a grievance channel outside their reporting line, and confidential counselling through an employee assistance programme.</li></ul><p>I would add respectful conduct to the KRAs of every regional and branch head, with feedback from their teams. Pressure can drive performance; humiliation drives fear and mis-selling.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>respectful review norms</span><span>grievance channel outside the line</span><span>employee assistance programme</span><span>right to disconnect</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Regional heads say pressure is the only way to meet the budget. What do you tell them?” → “Pressure on numbers, yes; pressure on people’s dignity, no. A data-based target, a clear format and help with blockages get better results than a public dressing-down, and they don’t produce mis-selling or complaints.”</p><p><b>Follow-up 2 (tougher):</b> “How would you know your rules are followed on review calls?” → “Ask the people on the calls: a short anonymous pulse survey after each review cycle, grievance data by region, and some calls attended by HR as observers. Where the same region keeps appearing, the regional head’s own conduct KRA takes the hit.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s6">↑ notes</a></div></article>
+</section>
+
+<!-- ============ RECAP ============ -->
+<div class="box recap" id="recap">
+  <h2>Revision box: Module 5 in 10 lines</h2>
+  <ol>
+    <li><b>The cycle:</b> Plan it → Track it → Coach it → Rate it → Tell it → Use it. The appraisal is one step; Armstrong’s cycle is plan, act, monitor, review.</li>
+    <li><b>Who rates in a PSB:</b> self, then the reporting, reviewing and accepting authorities. Use 360° for development first (Khandelwal: Scale IV and above; FSIB uses it to assess whole-time director candidates).</li>
+    <li><b>Methods:</b> MBO (Drucker, 1954), BARS (Smith and Kendall, 1963), balanced scorecard (Kaplan and Norton, 1992). KRA = what, KPI = how much, target = by when. OKRs are stretch goals (0.7 is success), kept separate from pay.</li>
+    <li><b>Bell curve:</b> GE’s 20-70-10; Microsoft ended stack ranking in November 2013; SBI’s officers’ federation objected to 20% grade caps in May 2026. Middle path: “curve the cohort, not the branch; guide, don’t cap.”</li>
+    <li><b>Rater errors are designed out, not lectured away:</b> system data first, capped discretionary marks, a variance check (Bank of Baroda’s 2018 design: 20 points), reasons for extreme grades, calibration, rater analytics, BARS.</li>
+    <li><b>Feedback:</b> Situation–Behaviour–Impact (CCL); Maier’s tell and sell, tell and listen, problem-solving. Potential appraisal looks forward; assessment centres trace to AT&amp;T’s 1956 study.</li>
+    <li><b>The law:</b> Dev Dutt (2008): every entry communicated, representation to a higher authority (“Caesar to Caesar”). Sukhdev Singh (2013, three judges) affirmed it; K.M. Mishra v. Central Bank of India is not good law. PSBs are “State” (O.P. Swarnakar, 2002).</li>
+    <li><b>Promotions:</b> seniority-cum-merit means minimum merit, then seniority; merit-cum-seniority means merit decides (B.V. Sivaiah, 1998). PNB, for example, fills Scale II posts 60% by merit fast track and 40% by seniority.</li>
+    <li><b>PLI and mis-selling:</b> the industry PLI pays 5, 10 or 15 days on operating-profit growth (five of eight parameters from 2023-24). DFS’s Scale IV+ scheme (19 Nov 2024) has been in abeyance for 2025-26 since 7 Sept 2026. RBI’s rules from 1 Jan 2027: no incentives for mis-selling, customer feedback within 30 days, full refunds.</li>
+    <li><b>Underperformance:</b> performance is not misconduct. Diagnose, counsel, PIP, train, redeploy. Premature retirement under Regulation 19(1) (55 years or 30 years’ service, special committee, three months’ notice) is not a punishment (Baikuntha Nath Das, 1992). A punitive transfer is illegal (Somesh Tiwari, 2008).</li>
+  </ol>
+</div>
+
+<div class="box" id="sources">
+  <h2>Sources and further reading</h2>
+  <ul class="src">
+    <li><b>Standard texts:</b> Michael Armstrong, <i>Armstrong’s Handbook of Performance Management</i>; Armstrong and Baron, <i>Performance Management</i>; Peter Drucker, <i>The Practice of Management</i> (1954); P.C. Smith and L.M. Kendall (1963), <i>Journal of Applied Psychology</i>; R.S. Kaplan and D.P. Norton, “The Balanced Scorecard: Measures that Drive Performance”, <i>Harvard Business Review</i> (1992); John Doerr, <i>Measure What Matters</i> (2018); N.R.F. Maier, <i>The Appraisal Interview</i> (1958); J.C. Flanagan (1954), “The Critical Incident Technique”, <i>Psychological Bulletin</i>; E.L. Thorndike (1920), “A constant error in psychological ratings”; Udai Pareek and T.V. Rao, <i>Designing and Managing Human Resource Systems</i>; K. Aswathappa, <i>Human Resource Management</i>; Center for Creative Leadership on the SBI model.</li>
+    <li><b>Judgments:</b> Dev Dutt v. Union of India, 12 May 2008 (<a href="https://indiankanoon.org/doc/801705/">Indian Kanoon</a> · <a href="https://api.sci.gov.in/jonew/judis/31513.pdf">Supreme Court</a>) · Sukhdev Singh v. Union of India, 23 Apr 2013 (<a href="https://indiankanoon.org/doc/9665019/">Indian Kanoon</a> · <a href="https://indian-supreme-court-judgments.s3.ap-south-1.amazonaws.com/data/pdf/year=2013/english/2013_5_1004_1012_EN.pdf">Supreme Court Reports</a>), which also relies on Abhijit Ghosh Dastidar (2009) · Bank of India v. O.P. Swarnakar, Dec 2002 (<a href="https://research.lawsathi.in/supreme-court/2002/bank-india-swaranakar-etc/">LawSathi</a>, a legal research site) · B.V. Sivaiah v. K. Addanki Babu, 17 Jul 1998 (<a href="https://indiankanoon.org/doc/1449281/">Indian Kanoon</a>) · Baikuntha Nath Das v. Chief District Medical Officer, 19 Feb 1992 (<a href="http://indiankanoon.org/doc/1885635/">Indian Kanoon</a>) · Somesh Tiwari v. Union of India, 16 Dec 2008 (<a href="https://indiankanoon.org/doc/1990244/">Indian Kanoon</a>).</li>
+    <li><b>APAR rules (central government):</b> DoPT OM of 14 May 2009 (<a href="https://dpar.py.gov.in/Archives/APAR/14.05.2009.pdf">copy on the Puducherry government site</a>) · DoPT OM of 23 Jul 2009 on numerical grading (<a href="https://dtf.in/wp-content/files/O.M._dated_23.7.2009_-_Preparation_and_maintenance_of_APARs.pdf">copy on a private site</a>).</li>
+    <li><b>PSB appraisal practice:</b> <a href="https://www.bankofbaroda.in/writereaddata/Portal/Tender/714_1/4_Addendum_2_-_Annexure_11.pdf">Bank of Baroda, RFP for a performance management solution, 28 Feb 2018 (Addendum 2, 17 Mar 2018)</a> · <a href="https://hellobanker.in/aipnboa-raises-anomalies-in-appraisal-system-of-officers-in-pnb/">HelloBanker, 16 Jul 2025</a> (PNB officers’ association letter; the 2012 DFS APAR formats and the June 2025 policy) · <a href="https://www.ioboa.org.in/docts/duties_rights.pdf">IOB Officers’ Association, duties and rights</a> (union document, undated; APAR renamed from 2012) · <a href="https://aisbof.org/rece/CIRCULAR%20NO-57-2026.pdf">AISBOF Circular 57/2026, 18 May 2026</a> (union letter on SBI’s CDS).</li>
+    <li><b>Khandelwal Committee:</b> <a href="https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=83667">PIB, 11 May 2012</a> · <a href="https://www.business-standard.com/article/economy-policy/psbs-to-go-for-succession-planning-variable-pay-111102600069_1.html">Business Standard, Oct 2011</a> · <a href="http://banknewskumar.blogspot.com/2011/11/govt-accepts-khandelwal-committee.html">DFS letter of 21 Oct 2011, reproduced on a bank-staff blog</a> (weaker source) · <a href="https://www.suchetadalal.com/article/hr-issues-have-become-the-new-risk-factor-in-the-banking-industry/2339.html">Moneylife interview with A.K. Khandelwal, 9 Jul 2010</a>.</li>
+    <li><b>360° feedback and conduct weightage:</b> <a href="https://fsib.org.in/wp-content/uploads/2024/10/Annual-Report-2023-24-English.pdf">FSIB Annual Report 2023-24</a> · <a href="https://fsib.org.in/wp-content/uploads/2021/01/Compendium-of-recommendations-March-2018.pdf">Banks Board Bureau, compendium of recommendations, Mar 2018</a> · <a href="https://www.business-standard.com/article/companies/peer-review-to-keep-sbi-bosses-on-toes-117112000055_1.html">Business Standard, 20 Nov 2017</a> (SBI’s plan for top management).</li>
+    <li><b>Promotion policy:</b> <a href="https://aipnbsf.org/file/service_matters_1734334682promotion-policy-for-officers.pdf">PNB HRMD Circular 536/2021, 1 Jan 2021</a> (reproduced on a staff federation site) · <a href="https://bankersclub.in/pnb-promotion-policy/">BankersClub, 6 Oct 2026</a> (trade site; summary of the 2025-26 policy).</li>
+    <li><b>PLI:</b> <a href="https://canarabank.com/UploadedFiles/Pdf/SALARY-REVISION-FOR-OFFICER-EMPLOYEES-(8th-JOINT-NOTE).pdf">Canara Bank circular 957/2020 on the 8th Joint Note, 23 Dec 2020</a> · <a href="https://www.staffnews.in/2020/07/bipartite-settlement-and-workmen-unions-and-officers-association-on-wage-revision.html">IBA–unions minutes of 22 Jul 2020, StaffNews, 28 Jul 2020</a> · <a href="https://aisbof.org/rece/CIRCULAR%20NO-32-2024.pdf">UFBU circular of 17 Jun 2024 on the modified PLI, reproduced by AISBOF, 18 Jun 2024</a> (union circular).</li>
+    <li><b>Mis-selling:</b> <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13485&amp;Mode=0">RBI, Responsible Business Conduct Second Amendment Directions, 15 Jun 2026</a> · <a href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62938">RBI press release, 15 Jun 2026</a> · <a href="https://rbidocs.rbi.org.in/rdocs/content/pdfs/PR45915062026_A1.pdf">RBI statement on feedback received, 15 Jun 2026</a> (staff incentives clarification) · <a href="https://www.business-standard.com/industry/banking/rbi-tightens-norms-on-compulsory-bundling-of-third-party-products-126061501221_1.html">Business Standard, 15 Jun 2026</a> · <a href="https://bfsi.economictimes.indiatimes.com/news/banking/finmin-asks-banks-not-to-use-unethical-practices-to-sell-insurance-policies/96451274">ET BFSI (PTI), 23 Dec 2022</a> (DFS letter and the CVC’s objection) · <a href="https://www.livemint.com/industry/finance-ministry-insurance-sales-mis-selling-home-loans-lockers-rbi-nbfcs-irdai-bima-bharosa-portal-11748855139277.html">Mint, 3 Jun 2025</a> (DFS on insurance incentives, citing unnamed sources).</li>
+    <li><b>Premature retirement:</b> <a href="https://www.financialservices.gov.in/beta/sites/default/files/2022-10/Central%20Bank%20Of%20India%20%28Officers_%29%20Service%20Regulations%2C%201979.pdf">Central Bank of India (Officers’) Service Regulations, 1979, on the DFS website</a> · <a href="https://upload.indiacode.nic.in/showfile?actid=AC_CEN_2_11_00023_197005_1517807321575&amp;filename=syndicate_bank_%28officers%27%29_service_regulations%2C_1979.pdf&amp;type=regulation">Syndicate Bank (Officers’) Service Regulations, 1979, India Code</a>.</li>
+    <li><b>Forced ranking and OKRs:</b> <a href="https://www.theverge.com/2013/11/12/5094864/microsoft-kills-stack-ranking-internal-structure">The Verge, 12 Nov 2013</a> · <a href="https://www.seattletimes.com/business/microsoft-ditches-system-that-ranks-employees-against-each-other/">Seattle Times, 12 Nov 2013</a> · <a href="https://money.cnn.com/2013/11/13/technology/enterprise/microsoft-stack-ranking/index.html">CNN Money, 13 Nov 2013</a> (the 20-70-10 curve) · <a href="https://www.betterworks.com/magazine/john-doerr-and-doug-dennerline-discussion-highlights">Betterworks Q&amp;A with John Doerr, 5 Jun 2020</a> · <a href="https://www.whatmatters.com/articles/laszlo-bock-divorce-compensation-from-okrs">What Matters, 7 Feb 2020</a> (OKRs and pay at Google).</li>
+    <li><b>Current affairs used here:</b> PLI for senior officers on hold (<a href="../current_affairs/master_brief/01_hr_labour_employment.html#a3">master brief 01</a>); the 13th Bipartite Settlement talks (<a href="../current_affairs/master_brief/01_hr_labour_employment.html#a2">master brief 01</a>); work stress in banks (<a href="../current_affairs/master_brief/01_hr_labour_employment.html#e1">master brief 01</a>); PSBs’ record profits (<a href="../current_affairs/master_brief/02_banking_and_psbs.html#bk4">master brief 02</a>); frauds and staff accountability (<a href="../current_affairs/master_brief/02_banking_and_psbs.html#bk8">master brief 02</a>); Bank of Baroda in 2026 (<a href="../current_affairs/master_brief/02_banking_and_psbs.html#bk12">master brief 02</a>); the NOBW and NOBO charters (<a href="../current_affairs/daily/2026-12-01_to_08_catch_up.html#r4">catch-up</a>).</li>
+  </ul>
+</div>
+
+</div>
+
+<script>
+(function(){
+  var key='mod:05';
+  var items=[].slice.call(document.querySelectorAll('.item'));
+  var btns=[].slice.call(document.querySelectorAll('[data-filter]'));
+  function apply(f){
+    var shown=0;
+    items.forEach(function(it){
+      var p=+it.getAttribute('data-p'), t=it.getAttribute('data-t');
+      var ok=f==='all'||(f==='p3'&&p===3)||f===t;
+      it.classList.toggle('hidden',!ok); if(ok)shown++;
+    });
+    [].forEach.call(document.querySelectorAll('section.qsec'),function(s){
+      s.classList.toggle('hidden',s.querySelectorAll('.item:not(.hidden)').length===0);
+    });
+    btns.forEach(function(b){b.classList.toggle('on',b.getAttribute('data-filter')===f);});
+    document.getElementById('shown').textContent='Showing '+shown+' of '+items.length;
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.getAttribute('data-filter'));});});
+
+  var speak=false, sbtn=document.getElementById('speak');
+  sbtn.addEventListener('click',function(){
+    speak=!speak; sbtn.classList.toggle('on',speak);
+    sbtn.textContent='Speaking mode: '+(speak?'on':'off');
+    [].forEach.call(document.querySelectorAll('details.qa, details.rf'),function(d){d.open=false;});
+    [].forEach.call(document.querySelectorAll('details.anchor'),function(d){d.open=!speak;});
+  });
+
+  var tleft=45, iv=null, tel=document.getElementById('timer');
+  function render(){var m=Math.floor(tleft/60), s=tleft%60; tel.textContent=(tleft<=0?'Time!':m+':'+(s<10?'0':'')+s); tel.classList.toggle('low',tleft<=10);}
+  document.getElementById('tstart').addEventListener('click',function(){
+    clearInterval(iv); tleft=45; render();
+    iv=setInterval(function(){tleft--; render(); if(tleft<=0){clearInterval(iv);}},1000);
+  });
+  document.getElementById('treset').addEventListener('click',function(){clearInterval(iv); tleft=45; render();});
+
+  document.getElementById('openAll').addEventListener('click',function(){[].forEach.call(document.querySelectorAll('details.qa'),function(d){d.open=true;});});
+  document.getElementById('closeAll').addEventListener('click',function(){[].forEach.call(document.querySelectorAll('details.qa'),function(d){d.open=false;});});
+
+  var prev=[];
+  window.addEventListener('beforeprint',function(){prev=[].map.call(document.querySelectorAll('details'),function(d){return d.open;});[].forEach.call(document.querySelectorAll('details'),function(d){d.open=true;});});
+  window.addEventListener('afterprint',function(){[].forEach.call(document.querySelectorAll('details'),function(d,i){d.open=!!prev[i];});});
+
+  var state={};try{state=JSON.parse(localStorage.getItem(key)||'{}');}catch(e){}
+  function save(){try{localStorage.setItem(key,JSON.stringify(state));}catch(e){}}
+  var qboxes=[].slice.call(document.querySelectorAll('.item .done input'));
+  var mboxes=[].slice.call(document.querySelectorAll('input.mastered'));
+  function upd(){
+    var q=qboxes.filter(function(b){return b.checked;}).length, m=mboxes.filter(function(b){return b.checked;}).length;
+    document.getElementById('progress').textContent='Practised '+q+' of '+qboxes.length+' · Sections mastered '+m+' of '+mboxes.length;
+  }
+  qboxes.forEach(function(b){var id=b.closest('.item').id; b.checked=!!state[id]; b.addEventListener('change',function(){state[id]=b.checked; save(); upd();});});
+  mboxes.forEach(function(b){var id='m-'+b.getAttribute('data-k'); b.checked=!!state[id]; b.addEventListener('change',function(){state[id]=b.checked; save(); upd();});});
+  upd(); apply('all');
+})();
+</script>
+</body>
+</html>

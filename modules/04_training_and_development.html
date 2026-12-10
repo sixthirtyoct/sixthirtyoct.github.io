@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module 04 · Training and Development — IBPS SO HR Interview</title>
+<style>
+:root{
+  --ink:#1d2433;--muted:#5b6475;--line:#d9dee7;--panel:#f6f7fb;--bg:#fff;
+  --p3:#c0262d;--p3soft:#fff4f3;--p3edge:#f3b4b0;
+  --p2:#b45309;--p2soft:#fff8eb;--p2edge:#f3d19a;
+  --p1:#64748b;--p1edge:#d5dbe3;
+  --attn:#6d28d9;--attnsoft:#f6f1ff;--attnedge:#d9c9fb;
+  --why:#1d4ed8;--whysoft:#eef4ff;
+  --aid:#be185d;--aidsoft:#fdf2f8;--aidedge:#f5c2dd;
+  --say:#a16207;--saysoft:#fffbeb;--sayedge:#f1e3a6;
+  --ok:#15803d;--oksoft:#effaf2;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Nirmala UI","Mangal","Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:18px 18px 90px}
+a{color:var(--why)}
+header.page{border-bottom:3px solid var(--ink);padding-bottom:12px;margin-bottom:10px}
+.kicker{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+h1{font-size:30px;line-height:1.2;margin:6px 0 8px}
+.sub{color:var(--muted);font-size:14px}
+.sub b{color:var(--ink)}
+.series{font-size:13px;color:var(--muted);margin-top:10px;line-height:1.9}
+.series .soon{border:1px dashed var(--line);border-radius:6px;padding:1px 7px}
+.box{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:14px 0;background:var(--panel)}
+.box h2{border:0;margin:0 0 6px;padding:0;font-size:17px}
+.box ol,.box ul{margin:4px 0 0 20px;padding:0}
+.box li{margin:3px 0}
+.rules{background:var(--oksoft);border:1px solid #b7e4c7;border-left:6px solid var(--ok);border-radius:12px;padding:12px 16px;margin:14px 0}
+.rules h2{margin:0 0 4px;font-size:17px;color:var(--ok)}
+.rules ol{margin:4px 0 0 20px;padding:0}
+.legend{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:center;font-size:14.5px}
+.badge{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.03em;padding:2px 9px;border-radius:999px;border:1px solid transparent;vertical-align:middle;white-space:nowrap;line-height:1.6}
+.badge.p3{background:var(--p3);color:#fff}
+.badge.p2{background:var(--p2soft);color:var(--p2);border-color:var(--p2edge)}
+.chip{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;border-radius:5px;padding:1px 7px;margin-right:6px;vertical-align:1px;color:#fff}
+.chip.lens{background:var(--why)}
+.chip.aid{background:var(--aid)}
+.chip.trap{background:var(--attn)}
+.chip.say{background:var(--say)}
+.chip.anc{background:#0f766e}
+.qt{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;border-radius:5px;padding:1px 6px;margin-right:6px;vertical-align:1px;border:1px solid}
+.qt.faq{color:#334155;border-color:#94a3b8;background:#f8fafc}
+.qt.pivot{color:#1d4ed8;border-color:#93c5fd;background:#eff6ff}
+.qt.trap{color:var(--attn);border-color:var(--attnedge);background:var(--attnsoft)}
+.qt.att{color:#0f766e;border-color:#99d8cc;background:#ecfbf7}
+h2.sec{font-size:23px;margin:34px 0 6px;padding-top:12px;border-top:2px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+h2.sec .done{font-size:13px;font-weight:600}
+h3{font-size:18px;margin:18px 0 6px}
+p{margin:6px 0}
+ul.n,ol.n{margin:4px 0 8px 20px;padding:0}
+ul.n li,ol.n li{margin:3px 0}
+details.anchor{border:1px solid #99d8cc;border-left:5px solid #0f766e;background:#f3fbf9;border-radius:9px;margin:10px 0;padding:0 12px}
+details.anchor>summary{cursor:pointer;list-style:none;padding:8px 0;font-weight:800}
+details.anchor>summary::-webkit-details-marker{display:none}
+details.anchor>summary::after{content:"▸ tap to reveal";float:right;color:var(--muted);font-weight:500;font-size:12.5px}
+details.anchor[open]>summary::after{content:"▾"}
+details.anchor p{margin:0 0 10px;font-style:italic}
+.def{border-left:4px solid #334155;background:#f8fafc;padding:8px 12px;border-radius:8px;margin:8px 0}
+.def .who{display:block;font-weight:800;font-size:13px;color:var(--muted);margin-bottom:2px}
+.def q{font-style:italic}
+.lens,.aid,.trap{padding:9px 13px;border-radius:9px;margin:10px 0}
+.lens{background:var(--whysoft);border-left:5px solid var(--why)}
+.aid{background:var(--aidsoft);border:1px solid var(--aidedge);border-left:5px solid var(--aid)}
+.trap{background:var(--attnsoft);border-left:5px solid var(--attn)}
+.lens ul,.aid ul,.trap ul{margin:4px 0 0 18px;padding:0}
+.terms{font-size:14px;color:#334155;margin:10px 0 0}
+.terms span{display:inline-block;background:#f1f5f9;border-radius:6px;padding:0 6px;margin:2px 4px 2px 0}
+.goq{font-size:13.5px;margin:8px 0 0}
+.tblwrap{overflow-x:auto;margin:8px 0}
+table.t{border-collapse:collapse;width:100%;font-size:14.5px;min-width:620px}
+table.t th,table.t td{border:1px solid var(--line);padding:6px 9px;vertical-align:top;text-align:left}
+table.t th{background:#f1f5f9;font-weight:800}
+table.t td:first-child{font-weight:700;background:#fbfcfe}
+.flow{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.flow .st{flex:1 1 140px;border:1px solid var(--aidedge);background:#fff;border-radius:9px;padding:8px 10px}
+.flow .st b{display:block;font-size:14.5px}
+.flow .st .s{display:block;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--aid)}
+.flow .st span.x{display:block;font-size:13.5px;color:#334155}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:8px 0}
+.cell{border:1px solid var(--line);border-radius:9px;background:#fff;padding:8px 11px;font-size:14.5px}
+.cell h4{margin:0 0 3px;font-size:14.5px}
+.cell.fixed{border-color:#cbd5e1;background:#f8fafc}
+.cell.ours{border-color:#86efac;background:#f0fdf4}
+.matrix{display:grid;grid-template-columns:auto 1fr 1fr;gap:6px;margin:10px 0;font-size:14px}
+.matrix .ax{font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;justify-content:center;text-align:center}
+.matrix .q{border:1px solid var(--aidedge);background:#fff;border-radius:9px;padding:8px 10px}
+.matrix .q b{display:block}
+.tl{list-style:none;margin:6px 0;padding:0;border-left:3px solid var(--aidedge)}
+.tl li{position:relative;padding:3px 0 6px 16px}
+.tl li::before{content:"";position:absolute;left:-7px;top:10px;width:11px;height:11px;border-radius:50%;background:var(--aid)}
+.tl .y{font-weight:800;margin-right:6px}
+.rapid{columns:2;column-gap:26px;margin:6px 0 0 18px;padding:0;font-size:14.5px}
+.rapid li{margin:3px 0;break-inside:avoid}
+/* toolbar + timer */
+.toolbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.97);backdrop-filter:blur(4px);border-bottom:1px solid var(--line);padding:8px 0;margin:10px 0 4px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.toolbar .lab{font-size:12.5px;color:var(--muted);font-weight:700;margin-right:2px}
+.toolbar button{font:inherit;font-size:13px;padding:5px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.toolbar button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.toolbar .sep{width:1px;height:22px;background:var(--line);margin:0 4px}
+.toolbar .count{margin-left:auto;font-size:13px;color:var(--muted)}
+.timer{font-variant-numeric:tabular-nums;font-weight:800;font-size:15px;min-width:46px;text-align:center;border:1px solid var(--line);border-radius:8px;padding:4px 8px;background:#fff}
+.timer.low{color:#fff;background:var(--p3);border-color:var(--p3)}
+/* question cards */
+h3.qg{font-size:17px;margin:22px 0 6px;color:#334155}
+.item{border:1px solid var(--line);border-left:7px solid var(--p2);border-radius:12px;padding:4px 12px 8px;margin:10px 0;background:#fff;break-inside:avoid}
+.item.p3{border-left-color:var(--p3);background:var(--p3soft);border-color:var(--p3edge)}
+details.qa{margin:4px 0}
+details.qa>summary{cursor:pointer;list-style:none;padding:8px 2px;font-weight:700}
+details.qa>summary::-webkit-details-marker{display:none}
+details.qa>summary .badge{margin-right:6px}
+details.qa>summary .hint{font-weight:500;font-size:12.5px;color:var(--muted);margin-left:6px;white-space:nowrap}
+details.qa[open]>summary .hint{display:none}
+details.qa>summary::after{content:"▸";float:right;color:var(--muted)}
+details.qa[open]>summary::after{content:"▾"}
+.ans{padding:4px 4px 6px;border-top:1px solid var(--line)}
+.ans .whyask{font-size:14px;color:#334155;margin:6px 0}
+.model{background:var(--saysoft);border:1px solid var(--sayedge);border-left:5px solid #ca8a04;border-radius:9px;padding:8px 12px;margin:8px 0}
+.model p{margin:4px 0}
+.drop{font-size:14px;margin:6px 0}
+.drop span{display:inline-block;background:#eef2ff;color:#3730a3;border-radius:6px;padding:0 7px;margin:2px 4px 2px 0;font-weight:600}
+.fu{font-size:14.5px;background:#f8fafc;border:1px dashed #94a3b8;border-radius:8px;padding:7px 11px;margin-top:8px}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:4px}
+.done{display:inline-flex;gap:6px;align-items:center;font-size:13px;color:var(--muted);cursor:pointer;user-select:none}
+.done input{width:17px;height:17px}
+.totop{font-size:12.5px;color:var(--muted);text-decoration:none}
+.recap ol{margin:6px 0 0 22px}
+.recap li{margin:4px 0}
+.src{font-size:13px;color:var(--muted)}
+.src li{margin:3px 0}
+.hidden{display:none!important}
+@media (max-width:700px){
+  body{font-size:15.5px}
+  h1{font-size:24px}
+  .grid2,.grid3{grid-template-columns:1fr}
+  .matrix{grid-template-columns:1fr}
+  .matrix .ax{justify-content:flex-start}
+  .rapid{columns:1}
+  .toolbar .count{width:100%;margin-left:0}
+}
+@media print{
+  .toolbar,.done,.totop{display:none!important}
+  .item{break-inside:avoid}
+  details>summary .hint{display:none}
+  a{color:inherit;text-decoration:none}
+}
+.qt.core{color:#334155;border-color:#94a3b8;background:#f8fafc}
+.qt.case{color:#9a3412;border-color:#fdba74;background:#fff7ed}
+.qt.view{color:#0f766e;border-color:#99d8cc;background:#ecfbf7}
+.qt.ca{color:#be185d;border-color:#f5c2dd;background:#fdf2f8}
+.weak{font-size:14px;background:#fff1f2;border-left:4px solid #e11d48;border-radius:8px;padding:6px 10px;margin:6px 0}
+.fu p{margin:3px 0}
+.item.p1{border-left-color:var(--p1)}
+.badge.p1{background:#fff;color:var(--p1);border-color:var(--p1edge)}
+.must{background:var(--p3soft);border-color:var(--p3edge)}
+.must ol{columns:2;column-gap:24px}
+details.rf{border-bottom:1px dashed var(--line);padding:4px 0}
+details.rf>summary{cursor:pointer;font-weight:600;list-style:none}
+details.rf>summary::-webkit-details-marker{display:none}
+details.rf>summary::before{content:"▸ ";color:var(--muted)}
+details.rf[open]>summary::before{content:"▾ "}
+details.rf p{margin:2px 0 4px 16px;color:#334155}
+.art{border:1px solid #cbd5e1;border-radius:10px;background:#fff;padding:10px 14px;margin:10px 0}
+.art .cap{display:block;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+@media (max-width:700px){.must ol{columns:1}}
+</style>
+</head>
+<body data-page="module-04">
+<div class="wrap">
+
+<header class="page" id="top">
+  <div class="kicker">Module 04 · Core HRM</div>
+  <h1>Training and Development</h1>
+  <div class="sub"><b>Read on</b> Day 3 · <b>Study time</b> about 3 hours: 80 minutes of notes, 85 minutes of speaking practice on the 28 questions, 15 minutes of rapid-fire revision · <b>Last updated</b> 10 December 2026</div>
+  <div class="sub">How a bank finds its real training needs, how adults actually learn, which method suits which bank need, how to prove training worked, and when to coach, mentor or counsel. The banking lens covers the bank’s own training system, NIBM, IIBF, CAFRAL and BIRD, the certifications and trainings that RBI and the law require, and how to train staff without emptying branches.</div>
+  <div class="series"><a href="../index.html#modules">← Home</a> · <a href="03_recruitment_selection_onboarding.html">← Module 03: Recruitment, Selection and Onboarding</a> · <a href="05_performance_management.html">Module 05: Performance Management and Appraisal →</a></div>
+</header>
+
+<div class="box">
+  <h2>How to study this module</h2>
+  <ol>
+    <li><b>Read the notes once</b> (sections 1–8). Each concept has a green <b>30-second answer</b>: read it aloud twice, then say it in your own words.</li>
+    <li><b>Then the question bank, with the speaking drill.</b> Press <b>Speaking mode</b> (it hides every answer, including the rapid-fire answers). Read a question aloud, press <b>Start 45s</b>, and answer out loud. Only then tap to see the model answer, the words to drop in, and the follow-ups. Record yourself once on your phone and watch it on mute to check your body language.</li>
+    <li><b>Climb the follow-up ladder.</b> Every card has two follow-ups: the likely next question, then a tougher one (a pushback, a “what if” or a number). GM/DGM panels almost always ask the second kind. Answer both aloud before you tick <b>Practised</b>.</li>
+    <li><b>Scenarios use CARE.</b> <b>C</b>larify the facts → <b>A</b>pply the rule (policy, law, settlement, RBI direction) → <b>R</b>esolve it fairly with the people involved → <b>E</b>mbed a fix so it doesn’t recur. Follow the order; don’t announce the letters.</li>
+    <li><b>Order:</b> the 8 questions in “If you only have 30 minutes” first, then the other ★★★, then ★★. Finish with the rapid-fire round (section 8) and the revision box. Redo the ★★★ questions on Day 5.</li>
+  </ol>
+</div>
+
+<div class="rules">
+  <h2>Three rules for this panel, plus one for this module</h2>
+  <ol>
+    <li><b>End every theory answer with a bank example.</b> The panel is career PSB bankers; the example is what scores.</li>
+    <li><b>Never run down PSBs or their staff.</b> Suggest improvements with respect: “PSBs are moving towards…”, not “PSBs are backward”.</li>
+    <li><b>If you name a model, be ready to explain it in one line.</b> Say “Ulrich” or “Hawthorne”, and the next question will be about it.</li>
+    <li><b>Training is never the whole answer.</b> Whenever you propose a programme, say what else must change with it: the manager’s support, the incentive, the system or the control. Panels distrust “we will train them” on its own.</li>
+  </ol>
+</div>
+
+<div class="box">
+  <h2>Contents</h2>
+  <ul class="n">
+    <li><a href="#s1">1. The 2-minute map: from a training need to a business result</a></li>
+    <li><a href="#s2">2. Training needs analysis: finding the real gap</a></li>
+    <li><a href="#s3">3. How adults learn: andragogy, Kolb, 70-20-10 and the forgetting curve</a></li>
+    <li><a href="#s4">4. Methods: on the job, off the job and e-learning</a></li>
+    <li><a href="#s5">5. Evaluation: Kirkpatrick, Phillips ROI and transfer of training</a></li>
+    <li><a href="#s6">6. Coaching, mentoring and counselling</a></li>
+    <li><a href="#s7">7. The bank training system and mandatory learning</a></li>
+    <li><a href="#s8">8. Mix-ups panels love, and the rapid-fire round</a></li>
+    <li><a href="#bank">Question bank: 28 questions (core, PSB pivots, scenarios, traps, your view, current links)</a></li>
+  </ul>
+</div>
+
+<!-- ============ 1. MAP ============ -->
+<h2 class="sec" id="s1">1. The 2-minute map: from a training need to a business result <label class="done"><input type="checkbox" class="mastered" data-k="s1"> Mastered</label></h2>
+<p>Every training question at this interview, from “How would you train five thousand people?” to “Did the KYC course work?”, fits one five-step chain. Walk the panel through it and your answer sounds structured and practical.</p>
+<div class="flow">
+  <div class="st"><span class="s">1 · Need</span><b>Training needs analysis</b><span class="x">Read the evidence: audit and RBI inspection findings, complaints, fraud reports, branch numbers, new rules and products. Ask first whether it is a skill gap at all.</span></div>
+  <div class="st"><span class="s">2 · Design</span><b>Objectives and method</b><span class="x">Measurable objectives, the right method (classroom, e-learning, on the job), faculty, nominations, and dates that avoid month-end.</span></div>
+  <div class="st"><span class="s">3 · Deliver</span><b>Run it</b><span class="x">Apex college, zonal academy, e-learning platform or the branch itself, with staff released without leaving counters empty.</span></div>
+  <div class="st"><span class="s">4 · Transfer</span><b>Make it stick at work</b><span class="x">The branch manager briefs before and reviews after; action plans, job aids, follow-up quizzes, coaching on the job.</span></div>
+  <div class="st"><span class="s">5 · Evaluate</span><b>Prove it worked</b><span class="x">Kirkpatrick’s four levels, Phillips ROI for big programmes. The results feed next year’s needs analysis.</span></div>
+</div>
+<p><b>ADDIE sits underneath.</b> The classic instructional-design model maps onto the chain: <b>A</b>nalysis = Need; <b>D</b>esign and <b>D</b>evelopment = Design (first the blueprint, then the actual material); <b>I</b>mplementation = Deliver; <b>E</b>valuation = Evaluate. ADDIE grew out of instructional-design work for the US armed forces in the 1970s. It has no separate transfer step, and that gap is exactly where most bank training is lost, so add it on purpose.</p>
+<details class="anchor" open><summary><span class="chip anc">30-second answer</span>Training vs development</summary>
+  <p>“Training builds the knowledge and skills for the job a person does now. It is short-term, specific and organisation-led, like a one-day workshop on the new debit-hold rules. Development prepares people for future roles. It is long-term, broad and largely self-driven, like JAIIB and CAIIB, a mentor, or a rotation through credit and operations before a branch posting. A bank needs both: training keeps today’s branch compliant, and development fills tomorrow’s branch-manager chairs.”</p>
+</details>
+<details class="anchor" open><summary><span class="chip anc">30-second answer</span>ADDIE</summary>
+  <p>“ADDIE is a five-stage model for building training: Analysis of the need, Design of objectives and method, Development of the material, Implementation, and Evaluation. Its strength is discipline: no course is built before the need is proved, and every course is evaluated. Its weakness is that it can be slow and linear, so good teams pilot a small version first and improve it before the full roll-out.”</p>
+</details>
+
+<h3>The bank learning ecosystem</h3>
+<div class="grid2">
+  <div class="cell ours"><h4>Inside the bank</h4>
+    <ul class="n">
+      <li><b>Apex college:</b> sets the curriculum; runs leadership and specialist programmes. Bank of Baroda: <i>Baroda Apex Academy, Gandhinagar</i>. Bank of Maharashtra: <i>Staff Training College, Pune</i>.</li>
+      <li><b>Zonal or regional academies:</b> foundation, refresher and pre-promotion programmes close to the branches. Bank of Baroda runs regional Baroda Academies (Jaipur and Vadodara, among others). Bank of Maharashtra has a Staff Training College at Bhopal, an IT Training Institute in Pune and a training centre at Dahanukar, Pune.</li>
+      <li><b>E-learning:</b> a learning management system (LMS) for compliance modules, quizzes and completion records. Bank of Maharashtra runs its LMS inside its HRMS.</li>
+      <li><b>The branch:</b> on-the-job training, coaching by the branch manager, rotation and acting charges.</li>
+    </ul>
+  </div>
+  <div class="cell fixed"><h4>Outside the bank</h4>
+    <ul class="n">
+      <li><b>NIBM</b>, Pune: set up by RBI in consultation with the Government of India, 1969. Research and senior management programmes.</li>
+      <li><b>IIBF</b>, Mumbai: 1928, as the Indian Institute of Bankers. JAIIB, CAIIB and RBI-recognised certifications.</li>
+      <li><b>CAFRAL</b>, Mumbai: RBI, 2011. Research and leadership learning for senior bankers and regulators.</li>
+      <li><b>BIRD</b>, Lucknow: NABARD, 1983. Rural and agricultural banking.</li>
+      <li><b>CAB</b>, Pune: RBI, 1969. Agricultural, rural and co-operative banking; also HR and IT programmes.</li>
+      <li><b>IDRBT</b>, Hyderabad: RBI, 1996. Banking technology and cyber security.</li>
+    </ul>
+  </div>
+</div>
+<div class="aid"><span class="chip aid">Memory aid</span><b>NIBM thinks, IIBF certifies, CAFRAL leads, BIRD goes rural, CAB co-operates, IDRBT codes.</b> The years in order: 1928 IIBF · 1969 NIBM and CAB (twins) · 1983 BIRD · 1996 IDRBT · 2011 CAFRAL. For the chain, remember the <b>five Ds</b>: Diagnose, Design, Deliver, Deploy on the job, Determine the impact.</div>
+<div class="lens"><span class="chip lens">Banking angle</span>An SO-HR officer usually sits in a regional or zonal office, so day-to-day T&amp;D work means collecting training needs from branches, nominating staff to the academies and outside institutes, tracking mandatory e-learning, arranging relievers, and following up after programmes. Bank of Maharashtra’s Staff Training College, for example, tenders for empanelled training partners: its tender for the 2026-27 promotion round covers five-day pre-promotion training for about 1,600 officers from the SC, ST, OBC, PwBD, ex-servicemen and EWS categories. (Induction training for new recruits is covered in <a href="03_recruitment_selection_onboarding.html">Module 3</a>.)</div>
+<div class="terms">Hindi terms: <span>प्रशिक्षण: training</span><span>विकास: development</span><span>प्रशिक्षण महाविद्यालय: training college</span><span>अधिगम: learning</span></div>
+<p class="goq">Practise: <a href="#q03">Q3</a> · <a href="#q09">Q9</a> · <a href="#q14">Q14</a></p>
+
+<!-- ============ 2. TNA ============ -->
+<h2 class="sec" id="s2">2. Training needs analysis: finding the real gap <label class="done"><input type="checkbox" class="mastered" data-k="s2"> Mastered</label></h2>
+<p>Most failed training was the wrong answer to a real complaint. A needs analysis asks three questions before any course is booked: where the organisation is falling short, what the job now demands, and who exactly lacks what.</p>
+<details class="anchor" open><summary><span class="chip anc">30-second answer</span>Training needs analysis</summary>
+  <p>“A training needs analysis finds the gap between the performance we need and the performance we have, and checks whether training can close it. McGehee and Thayer (1961) look at three levels: the organisation (where are we falling short of strategy or rules?), the task (what does the job now require?) and the person (who lacks which skill?). In a bank I would start from hard evidence that already exists: audit and inspection findings, complaints, fraud reports and branch numbers.”</p>
+</details>
+<div class="tblwrap"><table class="t">
+  <tr><th>Level</th><th>The question</th><th>Evidence a bank already has</th></tr>
+  <tr><td>Organisation</td><td>Where is the bank or region falling short?</td><td>RBI inspection and internal audit findings, fraud and staff-accountability reports, regional numbers (CASA, slippage, recovery, turnaround time), complaint trends, new regulations and products</td></tr>
+  <tr><td>Task</td><td>What does the job require now?</td><td>Job descriptions and KRAs (<a href="02_hr_planning_job_analysis_competency.html">Module 2</a>), process manuals, new circulars, what experienced job-holders actually do</td></tr>
+  <tr><td>Person</td><td>Who lacks what?</td><td>Audit observations on the individual’s work, test scores, certification status in the HRMS, manager and self-assessment, competency gaps (Module 2)</td></tr>
+</table></div>
+<p><b>Methods:</b> analysis of audit, complaint and fraud data; interviews and focus groups with branch heads and experienced staff; questionnaires; observation and mystery shopping; work-sample tests; critical incidents; assessment centres for leadership roles.</p>
+<div class="def"><span class="who">Robert Mager and Peter Pipe, <i>Analyzing Performance Problems</i> (1970)</span><q>Could they do it if their lives depended on it?</q> If yes, it is not a skill problem, and training will not fix it.</div>
+<div class="grid2">
+  <div class="cell"><h4>Skill problem: they can’t</h4>They don’t know the rule, the red flag or the screen. <b>Fix:</b> training, practice, a job aid, coaching.</div>
+  <div class="cell"><h4>Will or system problem: they won’t, or the system stops them</h4>They know how but don’t, or can’t because of the system. <b>Fix:</b> remove obstacles (server downtime, staff shortage), change consequences and incentives (targets that reward account numbers but ignore KYC quality), give feedback, clarify expectations.</div>
+</div>
+<div class="trap"><span class="chip trap">Trap</span>Nominating whoever the branch can spare is not a needs analysis. Neither is a survey asking staff which courses they would like: that measures wants, not needs.</div>
+<div class="art"><span class="cap">Illustrative · Training needs analysis for a region, 2027-28</span>
+<div class="tblwrap"><table class="t">
+  <tr><th>Trigger and evidence</th><th>Level</th><th>Who, how many</th><th>Skill, or will/system?</th><th>Intervention</th><th>Priority · owner</th><th>How we’ll know (level 3/4)</th></tr>
+  <tr><td>Mule accounts: KYC lapses up in concurrent audit; accounts from 6 branches flagged on the cyber-crime portal</td><td>Organisation and person</td><td>Account-opening staff and branch heads, 42 branches (about 210)</td><td>Both: red flags missed (skill); account-opening targets (system)</td><td>Two-hour scenario workshop, e-module with quiz, mystery audits; review account-opening incentives with the business side</td><td>High · regional HR with compliance</td><td>KYC lapses per 100 accounts audited; flagged accounts from trained branches</td></tr>
+  <tr><td>Expected-credit-loss provisioning from 1 Apr 2027 (<a href="../current_affairs/master_brief/02_banking_and_psbs.html#bk10">current affairs</a>)</td><td>Task</td><td>Credit officers and branch heads (about 120)</td><td>Skill</td><td>One-day workshop at the zonal academy; e-learning on loan staging</td><td>High · regional credit with HR</td><td>Staging errors found by credit audit</td></tr>
+  <tr><td>Complaints on nominations, pensions and lockers in 30 branches; up to four nominees allowed since 1 Nov 2025</td><td>Task</td><td>Customer service associates and clerks</td><td>Skill (process)</td><td>Ten-minute micro-modules and a one-page job aid</td><td>Medium · regional HR</td><td>Complaints per 1,000 accounts in these categories</td></tr>
+  <tr><td>Phishing drill: one in five staff clicked the test link</td><td>Organisation</td><td>All staff</td><td>Skill and will</td><td>Quarterly drills; cyber e-module (mandatory for new recruits)</td><td>High · IT security with HR</td><td>Click rate in the next drills</td></tr>
+  <tr><td>18 officers newly promoted to branch head; weak first audit ratings in last year’s batch</td><td>Person</td><td>18 officers</td><td>Skill</td><td>Pre-posting programme, in-basket and role plays, 90-day mentor</td><td>High · regional HR</td><td>First audit rating of their branches</td></tr>
+  <tr><td>New Income-tax forms (Form 130 for Form 16, Form 124 for Form 12BB) and Labour Code rules (<a href="../current_affairs/master_brief/04_government_schemes_policy.html#gs2">current affairs</a>)</td><td>Task</td><td>Regional HR and payroll team (8)</td><td>Skill</td><td>Half-day session with the payroll vendor</td><td>Medium · regional HR</td><td>Payroll errors and staff queries</td></tr>
+</table></div></div>
+<div class="lens"><span class="chip lens">Banking angle</span>A bank’s best needs data is already on its desk: every inspection report and every staff-accountability case names a control that failed. Read them as training needs, but ask Mager and Pipe’s question first. The CVC’s Advisory Board for Banking and Financial Frauds has observed that a lack of proper training in credit appraisal and credit monitoring is one of the reasons frauds occur. That part is a training need; collusion is not.</div>
+<div class="aid"><span class="chip aid">Memory aid</span><b>McGehee and Thayer = O-T-P: “Our Tellers Perform”</b> (Organisation, Task, Person). <b>Mager and Pipe = “Can’t or won’t?”</b></div>
+<div class="terms">Hindi terms: <span>प्रशिक्षण आवश्यकता विश्लेषण: training needs analysis</span><span>कौशल अंतर: skill gap</span><span>निरीक्षण: inspection</span><span>लेखा परीक्षा: audit</span></div>
+<p class="goq">Practise: <a href="#q04">Q4</a> · <a href="#q15">Q15</a> · <a href="#q18">Q18</a> · <a href="#q21">Q21</a></p>
+
+<!-- ============ 3. HOW ADULTS LEARN ============ -->
+<h2 class="sec" id="s3">3. How adults learn: andragogy, Kolb, 70-20-10 and the forgetting curve <label class="done"><input type="checkbox" class="mastered" data-k="s3"> Mastered</label></h2>
+<p>Bank staff are adults with jobs, targets and long memories of what worked before. Design for that, or the training bounces off.</p>
+<details class="anchor" open><summary><span class="chip anc">30-second answer</span>Andragogy</summary>
+  <p>“Andragogy is the art and science of helping adults learn, popularised by Malcolm Knowles (1970). Adults need to know why they are learning something; they see themselves as self-directed; they bring experience, which is the richest resource in the room; they are ready to learn when their work demands it; they want problems, not subjects; and they are driven more by internal motives than by marks. So a good bank programme starts with a real case from a branch, not with a circular.”</p>
+</details>
+<div class="tblwrap"><table class="t">
+  <tr><th>Knowles’ assumption</th><th>What it means in a bank classroom</th></tr>
+  <tr><td>1. Need to know</td><td>Open with why: the audit finding, the fraud, the customer complaint</td></tr>
+  <tr><td>2. Self-concept</td><td>Adults direct themselves: offer electives and pace; never treat officers like schoolchildren</td></tr>
+  <tr><td>3. Experience</td><td>Use the head cashier’s twenty-five years; peer discussion of real cases</td></tr>
+  <tr><td>4. Readiness</td><td>Time training to a new role or rule: pre-promotion, pre-posting, before a regulation starts</td></tr>
+  <tr><td>5. Orientation</td><td>Problem-centred: teach through a loan proposal or an angry customer, not chapter by chapter</td></tr>
+  <tr><td>6. Motivation</td><td>Internal: competence, recognition and career, not just attendance marks</td></tr>
+</table></div>
+<div class="aid"><span class="chip aid">Memory aid</span><b>N-S-E-R-O-M: “Nine Senior Executives Rarely Obey Memos.”</b> Adults don’t learn because a memo says so.</div>
+
+<details class="anchor" open><summary><span class="chip anc">30-second answer</span>Kolb’s experiential learning cycle</summary>
+  <p>“Kolb (1984) says we learn through a cycle: a concrete experience, reflecting on it, forming a concept, and trying it out again. People prefer different points on the cycle, which gives four styles: diverging, assimilating, converging and accommodating. The design lesson is to take every learner round the whole cycle: a live loan case, a debrief, then the policy and the ratios, then a fresh case to try.”</p>
+</details>
+<div class="flow">
+  <div class="st"><span class="s">1 · Feel</span><b>Concrete experience</b><span class="x">Do it: a real but masked loan file</span></div>
+  <div class="st"><span class="s">2 · Watch</span><b>Reflective observation</b><span class="x">Review: what happened and why</span></div>
+  <div class="st"><span class="s">3 · Think</span><b>Abstract conceptualisation</b><span class="x">Conclude: the policy, the ratios, the rule</span></div>
+  <div class="st"><span class="s">4 · Do</span><b>Active experimentation</b><span class="x">Plan and try: a fresh case, then back to 1</span></div>
+</div>
+<div class="matrix">
+  <div></div><div class="ax">Watching<br>(reflection)</div><div class="ax">Doing<br>(experimenting)</div>
+  <div class="ax">Feeling<br>(experience)</div>
+  <div class="q"><b>Diverging</b>Sees many angles; good at brainstorming and people issues.</div>
+  <div class="q"><b>Accommodating</b>Hands-on; learns by trial and gut feel.</div>
+  <div class="ax">Thinking<br>(concepts)</div>
+  <div class="q"><b>Assimilating</b>Likes models, logic and the full picture.</div>
+  <div class="q"><b>Converging</b>Applies ideas to practical problems; wants the one right answer.</div>
+</div>
+<p><b>Honey and Mumford (1982)</b> renamed the styles for managers: activist, reflector, theorist and pragmatist, matching the four stages of Kolb’s cycle.</p>
+<div class="trap"><span class="chip trap">Trap</span>Matching teaching to each person’s “learning style” has little evidence behind it (Pashler and colleagues, 2008). Use styles to make sure a course covers the whole cycle, not to sort people into boxes.</div>
+
+<h3>The 70-20-10 model, and its weak evidence</h3>
+<div class="def"><span class="who">Michael Lombardo and Robert Eichinger (1996), from Center for Creative Leadership research in the 1980s</span>About <b>70%</b> of a manager’s development comes from challenging experience on the job, <b>20%</b> from other people (bosses, mentors, peers) and <b>10%</b> from formal training.</div>
+<p>Treat it as a reminder, not a budget rule. It rests on executives recalling the events that shaped them, not on measured learning, and the numbers are rounded. Its useful lesson is design: wrap every formal course (the 10) with a structured assignment back at the branch (the 70) and a mentor or manager conversation (the 20).</p>
+
+<h3>The forgetting curve and spaced practice</h3>
+<div class="def"><span class="who">Hermann Ebbinghaus (1885)</span>Without review, much of what we learn fades within days. Memory decays fastest just after learning.</div>
+<p>Two cheap fixes: <b>spaced practice</b> (short revisits after a day, a week, a month) and <b>retrieval practice</b> (quizzes that make people recall, not reread). A three-day classroom course followed by nothing is the most expensive way to forget.</p>
+<div class="lens"><span class="chip lens">Banking angle</span>Bank of Baroda’s e-learning scheme for 2024-25 required officers in Scales I–V to pass at least 20 weekly quizzes in the year (pass mark 60%), alongside ten essential and five elective courses for employees up to Scale V. Weekly quizzes are retrieval practice at scale, and the same idea fights the forgetting curve after any classroom programme.</div>
+
+<h3>Reverse mentoring</h3>
+<p>Reverse mentoring pairs a junior with a senior so that the junior teaches, usually digital tools, social media or customer trends. Jack Welch made it famous at GE in 1999. In a bank it works best both ways: young officers coach seniors on digital channels and AI tools, while seniors mentor them on credit judgement and handling people. Frame it as an exchange, never as a correction.</p>
+<div class="terms">Hindi terms: <span>वयस्क अधिगम: adult learning</span><span>अनुभवजन्य अधिगम: experiential learning</span><span>विस्मरण वक्र: forgetting curve</span><span>पुनरावृत्ति: revision</span></div>
+<p class="goq">Practise: <a href="#q05">Q5</a> · <a href="#q06">Q6</a> · <a href="#q07">Q7</a> · <a href="#q12">Q12</a> · <a href="#q20">Q20</a> · <a href="#q23">Q23</a></p>
+
+<!-- ============ 4. METHODS ============ -->
+<h2 class="sec" id="s4">4. Methods: on the job, off the job and e-learning <label class="done"><input type="checkbox" class="mastered" data-k="s4"> Mastered</label></h2>
+<details class="anchor" open><summary><span class="chip anc">30-second answer</span>On-the-job vs off-the-job training</summary>
+  <p>“On-the-job training happens while doing the real work, under supervision: job instruction, coaching, rotation, understudy and apprenticeship. It is cheap and relevant, but mistakes touch real customers. Off-the-job training happens away from live work: lectures, cases, role plays, simulations and vestibule training. It is safe and consistent, but transfer back to the job is harder. Banks use both, plus e-learning for scale.”</p>
+</details>
+<div class="grid2">
+  <div class="cell"><h4>On the job</h4>
+    <ul class="n">
+      <li><b>Job instruction training (JIT):</b> from the US Training Within Industry programme of the Second World War. Four steps: prepare the learner, present the task, try out performance, follow up.</li>
+      <li><b>Coaching</b> by the branch manager or a senior officer.</li>
+      <li><b>Job rotation:</b> cash, deposits, credit, forex. Builds breadth, and is also a vigilance control.</li>
+      <li><b>Understudy:</b> the officer earmarked as successor works alongside the incumbent.</li>
+      <li><b>Apprenticeship:</b> structured learning while earning (apprentices are covered in Module 3).</li>
+      <li><b>Committee assignments:</b> a seat on a credit or grievance committee teaches judgement.</li>
+      <li><b>Acting charge:</b> officiating as branch head during leave, the bank’s best leadership test.</li>
+    </ul>
+  </div>
+  <div class="cell"><h4>Off the job</h4>
+    <ul class="n">
+      <li><b>Lecture:</b> efficient for rules and updates; weakest for skills.</li>
+      <li><b>Case study:</b> real or masked bank cases; builds analysis and judgement.</li>
+      <li><b>Role play:</b> an angry customer, a union meeting, a disciplinary interview.</li>
+      <li><b>In-basket:</b> a timed pile of files, letters and requests to prioritise; tests a new branch head’s decisions.</li>
+      <li><b>Simulation and business games:</b> a branch profit-and-loss game, a fraud-detection exercise.</li>
+      <li><b>Vestibule training:</b> real equipment in a separate area, such as a model branch on a CBS training server.</li>
+      <li><b>Sensitivity training (T-groups):</b> unstructured group sessions for self-awareness; Kurt Lewin, 1946–47. Rare now, and risky without a skilled facilitator.</li>
+      <li><b>Behaviour modelling:</b> watch a model handle the situation, practise, get feedback (Bandura’s social learning theory, 1977).</li>
+    </ul>
+  </div>
+</div>
+<p><b>E-learning:</b> an <b>LMS</b> assigns, tracks and reports completion, which is the audit trail regulators ask for; <b>microlearning</b> (5–10 minute modules on one point); <b>mobile learning</b>; <b>virtual classrooms</b> (live sessions without travel); <b>gamification</b> (quizzes, badges, leaderboards); branching scenarios. <b>Blended learning</b> combines e-learning for knowledge, the classroom for practice and the branch for application.</p>
+<div class="tblwrap"><table class="t">
+  <tr><th>Bank need</th><th>Best method</th><th>Why</th></tr>
+  <tr><td>New clerks on account opening and cash</td><td>Vestibule (model branch), then job instruction at the counter</td><td>Practice without touching live accounts, cash or customer data</td></tr>
+  <tr><td>KYC/AML refresher for 3,000 staff</td><td>Scenario e-learning, short branch huddles, spaced quizzes</td><td>Scale, an audit trail, and retrieval practice</td></tr>
+  <tr><td>Credit appraisal for new credit officers</td><td>Cases on real (masked) proposals, then credit-committee shadowing</td><td>Judgement grows from cases and live exposure</td></tr>
+  <tr><td>Newly promoted branch heads</td><td>In-basket, role plays, a mentor for 90 days</td><td>Decisions and people skills, not facts</td></tr>
+  <tr><td>Handling angry customers or fraud victims</td><td>Role play and behaviour modelling</td><td>Skills improve only with practice and feedback</td></tr>
+  <tr><td>A new regulation (debit holds, nominations)</td><td>Microlearning, a job aid and an FAQ</td><td>Fast, consistent, easy to look up</td></tr>
+  <tr><td>AI and digital tools</td><td>Hands-on labs and reverse mentoring</td><td>Confidence comes from doing</td></tr>
+</table></div>
+<div class="lens"><span class="chip lens">Banking angle: releasing branch staff</span>Branches are short of people, so release, not seats, is the real constraint. The practical answers:
+  <ul>
+    <li><b>E-learning</b> for knowledge, so classroom days are kept for practice.</li>
+    <li><b>Cluster or half-day sessions</b> at the regional office for nearby branches; virtual classrooms in the quieter afternoon hours.</li>
+    <li><b>Train-the-trainer:</b> certified internal faculty run sessions locally. IIBF’s Certified Bank Trainer course, developed with NIBM, exists for this.</li>
+    <li><b>Relievers:</b> a small pool at the regional office.</li>
+    <li><b>A release calendar:</b> keep month-end, quarter-end and pension days free, and never take more than one person from a small branch at a time.</li>
+  </ul>
+</div>
+<div class="aid"><span class="chip aid">Memory aid</span><b>On the job = learn while earning; off the job = learn while safe; e-learning = learn at scale.</b> Job instruction training = <b>Tell, Show, Do, Check</b>.</div>
+<div class="trap"><span class="chip trap">Trap</span>Vestibule training is not the same as simulation. Vestibule uses the real equipment and systems in a separate area; a simulation recreates the situation, often virtually or as a game.</div>
+<div class="terms">Hindi terms: <span>कार्यस्थल पर प्रशिक्षण: on-the-job training</span><span>कार्य आवर्तन: job rotation</span><span>भूमिका निर्वाह: role play</span><span>ई-अधिगम: e-learning</span></div>
+<p class="goq">Practise: <a href="#q08">Q8</a> · <a href="#q09">Q9</a> · <a href="#q17">Q17</a> · <a href="#q25">Q25</a></p>
+
+<!-- ============ 5. EVALUATION ============ -->
+<h2 class="sec" id="s5">5. Evaluation: Kirkpatrick, Phillips ROI and transfer of training <label class="done"><input type="checkbox" class="mastered" data-k="s5"> Mastered</label></h2>
+<details class="anchor" open><summary><span class="chip anc">30-second answer</span>Kirkpatrick’s four levels</summary>
+  <p>“Kirkpatrick (1959) evaluates training at four levels: reaction (did they find it useful?), learning (did they learn it?), behaviour (do they use it on the job?) and results (did the business improve?). Most banks measure level 1 well and level 4 rarely. The modern advice, from James and Wendy Kirkpatrick’s New World model (2016), is to plan backwards: agree the level-4 result first, then design the training to deliver it.”</p>
+</details>
+<div class="tblwrap"><table class="t">
+  <tr><th>Level</th><th>Question</th><th>Bank measure</th><th>When</th></tr>
+  <tr><td>1 · Reaction</td><td>Did they find it useful?</td><td>Feedback form that asks about relevance and intention to use, not the lunch</td><td>End of programme</td></tr>
+  <tr><td>2 · Learning</td><td>Did they learn it?</td><td>Pre- and post-test, case analysis, certification pass rate</td><td>End of programme</td></tr>
+  <tr><td>3 · Behaviour</td><td>Do they use it at work?</td><td>Audit sample of their files, mystery shopping, manager checklist</td><td>60–90 days later</td></tr>
+  <tr><td>4 · Results</td><td>Did the branch improve?</td><td>Audit lapses, complaints, slippage, fraud losses, turnaround time</td><td>6–12 months later</td></tr>
+</table></div>
+<details class="anchor" open><summary><span class="chip anc">30-second answer</span>Phillips ROI</summary>
+  <p>“Jack Phillips added a fifth level, return on investment. ROI in per cent equals net programme benefits divided by programme costs, times 100, where net benefits are the money value of the benefits minus the fully loaded costs. Two disciplines make it credible: isolate the effect of training from other causes, for example with a control group, and count every cost, including participants’ salaries for the days away.”</p>
+</details>
+<div class="def"><span class="who">The formulas (Phillips)</span><b>ROI (%) = (programme benefits − programme costs) ÷ programme costs × 100</b><br><b>Benefit–cost ratio (BCR) = programme benefits ÷ programme costs</b></div>
+<div class="art"><span class="cap">Illustrative · Phillips ROI, worked example</span>
+  <p>A two-day programme on early-warning signals in loan accounts for 200 credit officers.</p>
+  <ul class="n">
+    <li><b>Fully loaded costs:</b> design ₹4 lakh + delivery, travel and stay ₹16 lakh + participants’ salaries for two days ₹16 lakh + relievers ₹4 lakh = <b>₹40 lakh</b>.</li>
+    <li><b>Benefits:</b> a year later, trained branches show lower slippage than a matched group of untrained branches. After isolating the training effect and discounting the estimate for confidence, the money value is put at <b>₹1 crore</b>.</li>
+    <li><b>Net benefit</b> = ₹1 crore − ₹40 lakh = ₹60 lakh. <b>ROI</b> = 60 ÷ 40 × 100 = <b>150%</b>. <b>BCR</b> = 100 ÷ 40 = <b>2.5 : 1</b>.</li>
+  </ul>
+</div>
+<p><b>Isolating the effect (Phillips):</b> a control group (stagger the roll-out so that untrained branches are the comparison), trend-line analysis, and participant or manager estimates adjusted for confidence. Report intangibles, such as morale or customer goodwill, separately instead of forcing a rupee value on them.</p>
+<p><b>One line each:</b></p>
+<ul class="n">
+  <li><b>CIRO</b> (Warr, Bird and Rackham, 1970): <b>C</b>ontext, <b>I</b>nput, <b>R</b>eaction, <b>O</b>utcome. Evaluates the need and the design, not just the result.</li>
+  <li><b>CIPP</b> (Daniel Stufflebeam, 1971): <b>C</b>ontext, <b>I</b>nput, <b>P</b>rocess, <b>P</b>roduct. A model for evaluating whole programmes, from need to impact.</li>
+  <li><b>Success case method</b> (Robert Brinkerhoff, 2003): study the few trainees who used the training best and worst, to find out what helped or blocked them.</li>
+</ul>
+
+<h3>Transfer of training</h3>
+<details class="anchor" open><summary><span class="chip anc">30-second answer</span>Transfer of training</summary>
+  <p>“Transfer is whether learning is used on the job and kept up over time. Baldwin and Ford (1988) say it depends on three inputs: the trainee (ability and motivation), the training design (realistic practice and relevance) and the work environment (the manager’s support and the chance to use it). In banks the work environment is usually the weakest link: if the branch manager says ‘forget what they taught you’, the course is wasted.”</p>
+</details>
+<div class="grid3">
+  <div class="cell"><h4>Trainee characteristics</h4>Ability, motivation, confidence. <i>Bank lever:</i> nominate on need; brief the trainee on why.</div>
+  <div class="cell"><h4>Training design</h4>Realistic practice, relevant cases, spaced follow-up. <i>Bank lever:</i> cases from our own audit findings.</div>
+  <div class="cell"><h4>Work environment</h4>The manager’s support and a chance to apply it soon. <i>Bank lever:</i> a 30-day action plan reviewed by the branch manager.</div>
+</div>
+<p class="goq">The three inputs lead to learning and retention, and then to the two conditions of transfer: <b>generalisation</b> (used in real situations) and <b>maintenance</b> (still used months later). <b>Broad and Newstrom (1992)</b> add that the manager, the trainer and the trainee each have jobs before, during and after training, and that the manager’s role before the course is the most powerful lever.</p>
+<div class="art"><span class="cap">Illustrative · Four-level evaluation plan for a KYC/AML and mule-account programme</span>
+<div class="tblwrap"><table class="t">
+  <tr><th>Level</th><th>What we measure</th><th>Tool and source</th><th>When</th><th>Target</th></tr>
+  <tr><td>1 · Reaction</td><td>Relevance to daily work; confidence to refuse a suspicious account opening</td><td>Five-question form (not a “smile sheet”)</td><td>End of session</td><td>80% rate it “directly useful”</td></tr>
+  <tr><td>2 · Learning</td><td>Red flags, due-diligence steps, the debit-hold timeline</td><td>Scenario test before and after</td><td>Start and end</td><td>Average gain of 25 points; pass mark 70%</td></tr>
+  <tr><td>3 · Behaviour</td><td>Correct KYC on new accounts; escalation of suspicious cases</td><td>Audit sample of 20 accounts per trainee; escalation logs; mystery customer</td><td>90 days</td><td>KYC lapses per 100 accounts halved</td></tr>
+  <tr><td>4 · Results</td><td>Mule accounts traced back to trained branches; KYC findings in audit and inspection; complaints about wrongful holds</td><td>Cyber-crime portal flags (1930 helpline system), concurrent audit, inspection report, complaint data</td><td>6 and 12 months</td><td>Trained branches improve more than branches not yet trained</td></tr>
+</table></div>
+<p><b>Isolation:</b> roll out zone by zone; compare trained and not-yet-trained branches over the same months, and note other changes such as new software checks or RBI drives.</p></div>
+<div class="lens"><span class="chip lens">Banking angle</span>Make transfer routine: the branch manager adds one line to each nomination saying why; the trainee leaves with a 30-day action plan; the manager reviews it after a month; the academy sends quiz reminders at 1, 4 and 12 weeks. This costs almost nothing and is where most of the value of a course is won or lost.</div>
+<div class="aid"><span class="chip aid">Memory aid</span><b>Kirkpatrick in four questions: Liked it? Learnt it? Using it? Paid off? Phillips adds: Worth it?</b> <b>CIRO</b> ends in O for Outcome, <b>CIPP</b> ends in P for Product; both start with Context and Input. Baldwin and Ford = <b>Who, How, Where</b> (trainee, design, workplace).</div>
+<div class="trap"><span class="chip trap">Trap</span>ROI uses <b>net</b> benefits; BCR uses <b>gross</b> benefits. An ROI of 150% means a BCR of 2.5 : 1, not 1.5 : 1. And a high level-1 score does not predict levels 3 and 4.</div>
+<div class="terms">Hindi terms: <span>मूल्यांकन: evaluation</span><span>निवेश पर प्रतिफल: return on investment</span><span>प्रशिक्षण अंतरण: transfer of training</span><span>नियंत्रण समूह: control group</span></div>
+<p class="goq">Practise: <a href="#q01">Q1</a> · <a href="#q16">Q16</a> · <a href="#q21">Q21</a> · <a href="#q22">Q22</a></p>
+
+<!-- ============ 6. COACHING, MENTORING, COUNSELLING ============ -->
+<h2 class="sec" id="s6">6. Coaching, mentoring and counselling <label class="done"><input type="checkbox" class="mastered" data-k="s6"> Mastered</label></h2>
+<details class="anchor" open><summary><span class="chip anc">30-second answer</span>Coaching vs mentoring vs counselling</summary>
+  <p>“Coaching improves performance in the current job through questions, practice and feedback, usually by the manager, over weeks. Mentoring develops a person’s career over months or years, through a senior who is usually outside the reporting line. Counselling helps someone with a personal or emotional problem that is affecting work, in confidence, through a trained person. Skill today, career tomorrow, the person right now.”</p>
+</details>
+<div class="tblwrap"><table class="t">
+  <tr><th></th><th>Coaching</th><th>Mentoring</th><th>Counselling</th></tr>
+  <tr><td>Purpose</td><td>Better performance in the current role</td><td>Career growth, judgement, networks</td><td>Personal or emotional wellbeing</td></tr>
+  <tr><td>Focus</td><td>Specific skills and tasks</td><td>The whole career</td><td>The person and the problem</td></tr>
+  <tr><td>Time frame</td><td>Weeks</td><td>Months to years</td><td>As needed, until the person copes</td></tr>
+  <tr><td>Who</td><td>Usually the line manager or a trained coach</td><td>A senior, usually outside the reporting line</td><td>A trained counsellor, often through an employee assistance programme</td></tr>
+  <tr><td>Style</td><td>Asks questions, sets goals, gives feedback</td><td>Shares experience, advises, opens doors</td><td>Listens, supports, refers</td></tr>
+  <tr><td>Agenda set by</td><td>Coach and coachee, tied to job goals</td><td>Mostly the mentee</td><td>The employee</td></tr>
+  <tr><td>Confidentiality</td><td>Shared with the manager as agreed</td><td>Private by convention</td><td>Strict, within legal limits</td></tr>
+  <tr><td>In a bank</td><td>A new loan officer’s documentation errors</td><td>A Scale I officer aiming for credit or a branch</td><td>An officer struggling after a bereavement or with stress</td></tr>
+</table></div>
+<div class="def"><span class="who">John Whitmore, <i>Coaching for Performance</i> (1992); the GROW model was developed with Graham Alexander and Alan Fine</span>A coaching conversation moves through <b>Goal, Reality, Options, Will</b>. The coach asks; the coachee finds the answer.</div>
+<div class="flow">
+  <div class="st"><span class="s">G · Goal</span><b>“What do you want by month-end?”</b><span class="x">No credit files returned by the sanctioning office.</span></div>
+  <div class="st"><span class="s">R · Reality</span><b>“What is happening now?”</b><span class="x">4 of 10 files came back: stamp duty and guarantor KYC missing.</span></div>
+  <div class="st"><span class="s">O · Options</span><b>“What could you try?”</b><span class="x">A checklist, an hour with the credit officer next door, a maker-checker pairing.</span></div>
+  <div class="st"><span class="s">W · Will</span><b>“What will you do, and by when?”</b><span class="x">Use the checklist from Monday; review in two weeks.</span></div>
+</div>
+<p><b>When to use which:</b></p>
+<ul class="n">
+  <li>A skill gap in the current job → <b>coach</b> (and train, if the gap is knowledge).</li>
+  <li>Ambition, career choices, a first leadership role → <b>mentor</b>.</li>
+  <li>A personal crisis, stress, addiction or bereavement → <b>counsel</b>: listen, refer to a professional, and use leave and flexibility within the rules.</li>
+  <li>Wilful misconduct → none of these: that is discipline under the service regulations.</li>
+</ul>
+<p><b>Link to employee assistance programmes:</b> counselling at scale is delivered through an EAP, usually confidential phone or in-person counselling by an outside provider; its design is covered in <a href="07_talent_engagement_retention_analytics.html">Module 7</a>. The current debate on work stress in banks (<a href="../current_affairs/master_brief/01_hr_labour_employment.html#e1">current affairs</a>) makes this a likely panel topic.</p>
+<div class="trap"><span class="chip trap">Trap</span>In Indian HRD texts (Pareek and Rao), “performance counselling” means the supportive discussion between boss and employee after an appraisal (<a href="05_performance_management.html">Module 5</a>). It is not personal counselling. Say which one you mean.</div>
+<div class="lens"><span class="chip lens">Banking angle</span>Two bank-specific cautions. A branch manager can coach, but should not try to be a counsellor: refer and support instead. And mentoring works best across branches or departments, so the mentee can speak freely to someone who does not write her appraisal.</div>
+<div class="aid"><span class="chip aid">Memory aid</span><b>Coach = skill today; mentor = career tomorrow; counsellor = the person right now.</b> GROW: <b>G</b>oal, <b>R</b>eality, <b>O</b>ptions, <b>W</b>ill.</div>
+<div class="terms">Hindi terms: <span>परामर्श: counselling</span><span>मार्गदर्शक: mentor</span><span>कोचिंग (अनुशिक्षण): coaching</span><span>कर्मचारी सहायता कार्यक्रम: employee assistance programme</span></div>
+<p class="goq">Practise: <a href="#q02">Q2</a> · <a href="#q20">Q20</a></p>
+
+<!-- ============ 7. BANK TRAINING SYSTEM AND MANDATORY LEARNING ============ -->
+<h2 class="sec" id="s7">7. The bank training system and mandatory learning <label class="done"><input type="checkbox" class="mastered" data-k="s7"> Mastered</label></h2>
+<p>This is the biggest banking angle in the module. Panels expect you to know the outside institutions, what JAIIB and CAIIB earn an officer, and which trainings a bank must run because RBI, a law or the CVC says so.</p>
+<div class="tblwrap"><table class="t">
+  <tr><th>Institution</th><th>Set up by, and when</th><th>Where</th><th>Why it matters to a bank HR officer</th></tr>
+  <tr><td>IIBF (Indian Institute of Banking &amp; Finance)</td><td>1928, as the Indian Institute of Bankers; renamed in 2003. A professional body of banks and their staff</td><td>Mumbai</td><td>JAIIB and CAIIB; the IBA-recognised certifications (treasury, risk, credit); the Certified Bank Trainer course with NIBM</td></tr>
+  <tr><td>NIBM (National Institute of Bank Management)</td><td>RBI, in consultation with the Government of India, 1969. The RBI Governor chairs its governing board</td><td>Pune</td><td>Senior management programmes, research and consultancy</td></tr>
+  <tr><td>CAB (College of Agricultural Banking)</td><td>RBI, 1969, as the Cooperative Bankers’ Training College; renamed in 1974</td><td>Pune</td><td>Rural, agricultural and co-operative banking; also HR and IT programmes</td></tr>
+  <tr><td>BIRD (Bankers Institute of Rural Development)</td><td>NABARD, 1983</td><td>Lucknow</td><td>Agriculture and rural development banking</td></tr>
+  <tr><td>IDRBT (Institute for Development and Research in Banking Technology)</td><td>RBI, 1996</td><td>Hyderabad</td><td>Banking technology and cyber security</td></tr>
+  <tr><td>CAFRAL (Centre for Advanced Financial Research and Learning)</td><td>RBI, 2011. The RBI Governor chairs its governing council</td><td>Mumbai</td><td>Research, and leadership programmes for senior bankers and regulators</td></tr>
+</table></div>
+<ul class="tl">
+  <li><span class="y">1928</span>Indian Institute of Bankers founded (IIBF since 2003).</li>
+  <li><span class="y">1969</span>NIBM and the Cooperative Bankers’ Training College (CAB from 1974), both by RBI.</li>
+  <li><span class="y">1983</span>BIRD, Lucknow, by NABARD.</li>
+  <li><span class="y">1996</span>IDRBT, Hyderabad, by RBI.</li>
+  <li><span class="y">2011</span>CAFRAL, by RBI.</li>
+  <li><span class="y">2016</span>RBI’s capacity-building circular (11 Aug) makes certification mandatory in key areas.</li>
+</ul>
+
+<h3>JAIIB and CAIIB: what an officer actually gets</h3>
+<details class="anchor" open><summary><span class="chip anc">30-second answer</span>JAIIB and CAIIB incentives</summary>
+  <p>“JAIIB and CAIIB are IIBF’s flagship qualifications for bank staff. Under the 9th Joint Note for officers, signed on 8 March 2024 with effect from 1 November 2022, an officer gets one increment for JAIIB and two increments for CAIIB; before that it was one each. An officer who qualifies at the top of the scale gets professional qualification pay instead. The increment stays in the pay for the rest of the career, which is why the bank should expect the learning to show in the work.”</p>
+</details>
+
+<h3>RBI’s certification before posting</h3>
+<details class="anchor" open><summary><span class="chip anc">30-second answer</span>Mandatory certification</summary>
+  <p>“RBI requires banks to make a certificate course mandatory before staff are posted in five areas: treasury operations, risk management, accounting (financial results and audit), credit management, and selling third-party and wealth products. Banks choose from courses recognised by IBA, under a board-approved policy. It began with RBI’s capacity-building circular of 11 August 2016, after the G. Gopalakrishna committee, and is now paragraph 59 of RBI’s Commercial Banks – Miscellaneous Directions, 2025.”</p>
+</details>
+<p>IIBF courses on the recognised list include <b>Certified Treasury Dealer</b>, <b>Risk in Financial Services</b> and <b>Certified Credit Officer</b>, and RBI made the IIBF–FEDAI foreign exchange course mandatory for forex staff in 2017. The same chapter of RBI’s Miscellaneous Directions asks for need-based training for directors and security-and-risk awareness for senior management (paragraph 58), and its next chapter sets <b>mandatory leave</b> for sensitive posts: at least 10 working days in one spell each year, without prior notice (paragraph 62).</p>
+
+<h3>Trainings a law, the regulator or the CVC requires</h3>
+<div class="tblwrap"><table class="t">
+  <tr><th>Training</th><th>Required by</th><th>What it says</th><th>HR’s job</th></tr>
+  <tr><td>KYC/AML/CFT</td><td>RBI (Commercial Banks – Know Your Customer) Directions, 2025, paragraph 79</td><td>An on-going employee training programme, with a different focus for frontline staff, compliance staff and staff dealing with new customers; front-desk staff specially trained; trained audit staff; a Know Your Employee screening policy</td><td>Role-wise modules, completion records, quick updates when the rules change (the mule-account amendment of 27 Nov 2026)</td></tr>
+  <tr><td>Cyber security</td><td>RBI (Commercial Banks – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026, paragraphs 199–204</td><td>Awareness programmes mandatory for all new recruits; annual training for lower and middle management; targeted training for key IT and security roles; periodic checks of awareness; annual training for the board and senior management</td><td>Induction module, an annual cycle, phishing drills, tracking</td></tr>
+  <tr><td>POSH</td><td>POSH Act, 2013, Section 19(c), and Rule 13 of the 2013 Rules; Supreme Court, <i>Aureliano Fernandes v. State of Goa</i> (12 May 2023)</td><td>Workshops and awareness programmes for employees at regular intervals; orientation, capacity-building and skill-building programmes for Internal Committee members</td><td>Annual awareness for all staff; IC training; display IC details</td></tr>
+  <tr><td>Certification before posting</td><td>RBI Miscellaneous Directions, 2025, paragraphs 59–60</td><td>A recognised certificate before posting to treasury, risk, accounting, credit, or third-party and wealth product sales</td><td>A certified-pool register; certification planned ahead of rotation</td></tr>
+  <tr><td>Directors and senior management</td><td>RBI Miscellaneous Directions, 2025, paragraph 58</td><td>Need-based programmes for directors; awareness of security, risk and controls for senior management</td><td>A board training calendar, with the company secretary</td></tr>
+  <tr><td>Preventive vigilance</td><td>CVC guidance: the preventive vigilance campaign (17 Aug–16 Nov 2026) and Vigilance Awareness Week (26 Oct–1 Nov 2026, “Probity for Prosperity”)</td><td>Capacity building, including preventive-vigilance modules in induction and mid-career training; for banks, fraud case studies from the CVC’s Advisory Board for Banking and Financial Frauds</td><td>Build vigilance modules into programmes; report numbers trained to the CVO</td></tr>
+  <tr><td>Data protection</td><td>DPDP Act and Rules: core duties from 13 May 2027 (<a href="../current_affairs/master_brief/04_government_schemes_policy.html#gs10">current affairs</a>)</td><td>Not a named training duty, but security safeguards and breach reporting are impossible without trained staff</td><td>Role-wise DPDP training before May 2027</td></tr>
+</table></div>
+<div class="trap"><span class="chip trap">Trap</span>
+  <ul>
+    <li>RBI’s 2016 KYC Master Direction and its 2016 Cyber Security Framework have both been replaced: KYC by the 2025 Directions (28 Nov 2025, when RBI consolidated its rules into Master Directions and repealed 9,445 circulars), and cyber by the 2026 Directions (31 Jul 2026). Quote the current ones.</li>
+    <li>Certification comes <b>before</b> posting. The 2016 circular gave existing staff a transition window; since 1 Apr 2018 the certificate has had to come first.</li>
+    <li>Officers get <b>two</b> increments for CAIIB since the 9th Joint Note, not one.</li>
+  </ul>
+</div>
+<div class="lens"><span class="chip lens">Banking angle: frauds and mule accounts</span>This is the urgent training need of 2026-27. According to RBI’s affidavit to the Supreme Court (filed 28 Nov 2026, as reported), cases of staff colluding to open mule accounts rose from 16 in 2024-25 to 127 in 2025-26 and 655 in April–September 2026; banks sacked 56 of those staff and suspended 35, and separately dismissed 1,286 staff over three years for KYC negligence (<a href="../current_affairs/master_brief/02_banking_and_psbs.html#bk8">current affairs</a>, <a href="../current_affairs/daily/2026-12-09.html#d9c">9 Dec</a>). RBI’s KYC amendment of 27 Nov 2026 defines money mule and “highly suspicious” accounts and lets banks place debit holds from 1 Jul 2027 (<a href="../current_affairs/master_brief/02_banking_and_psbs.html#bk7">current affairs</a>). Training answers the negligence; only controls, incentives and consequences answer the collusion.</div>
+<div class="lens"><span class="chip lens">Banking angle: AI reskilling and capacity building</span>The government’s High Level Committee on Banking for Viksit Bharat (set up 30 Oct 2026) must propose “a strategy for talent acquisition and capacity building to ensure a future-ready workforce” and an AI roadmap (<a href="../current_affairs/master_brief/01_hr_labour_employment.html#d1">current affairs</a>). HDFC Bank says it has trained 50,631 staff in AI (<a href="../current_affairs/master_brief/01_hr_labour_employment.html#d3">current affairs</a>). On 9 Dec 2026 the Chief Economic Adviser warned that AI may hit entry-level jobs first: “If the on-the-job training doesn’t happen, people cannot parachute themselves into mid-level jobs.” The same day, RBI’s Q-SAFE report on quantum-safe finance found that 83% of responding institutions named a shortage of skilled staff as a main obstacle, and it includes a training curriculum for banks (<a href="../current_affairs/daily/2026-12-09.html#d9b">9 Dec</a>). For a PSB, the HR answer is reskilling before redeployment, plus redesigned induction.</div>
+<div class="lens"><span class="chip lens">Banking angle: cyber hygiene</span>Bank of Baroda said on 27 Jul 2026 that one employee’s email account had been compromised and some data accessed; it said its core banking systems were not accessed (<a href="../current_affairs/master_brief/02_banking_and_psbs.html#bk12">current affairs</a>). The HR lesson is that every employee is a line of defence. If you mention it, say only what the bank has said.</div>
+<div class="aid"><span class="chip aid">Memory aid</span><b>The mandatory seven: KYC, cyber, POSH, certification, directors, vigilance, data.</b> Four come from a binding rule (KYC, cyber, POSH, certification); the board’s comes from RBI; vigilance from CVC guidance; data protection from May 2027.</div>
+<div class="terms">Hindi terms: <span>प्रमाणन: certification</span><span>अनिवार्य प्रशिक्षण: mandatory training</span><span>सतर्कता: vigilance</span><span>साइबर स्वच्छता: cyber hygiene</span></div>
+<p class="goq">Practise: <a href="#q10">Q10</a> · <a href="#q11">Q11</a> · <a href="#q13">Q13</a> · <a href="#q14">Q14</a> · <a href="#q15">Q15</a> · <a href="#q19">Q19</a> · <a href="#q24">Q24</a> · <a href="#q26">Q26</a> · <a href="#q27">Q27</a> · <a href="#q28">Q28</a></p>
+
+<!-- ============ 8. MIX-UPS AND RAPID FIRE ============ -->
+<h2 class="sec" id="s8">8. Mix-ups panels love, and the rapid-fire round <label class="done"><input type="checkbox" class="mastered" data-k="s8"> Mastered</label></h2>
+<div class="tblwrap"><table class="t">
+  <tr><th>Often confused</th><th>The difference in one line</th></tr>
+  <tr><td>Training vs development vs education</td><td>Present job vs future growth; Leonard Nadler adds education, which prepares a person for a specific future job</td></tr>
+  <tr><td>Coaching vs mentoring</td><td>Performance in this job, often by the boss vs career, by a senior outside the reporting line</td></tr>
+  <tr><td>Counselling vs performance counselling</td><td>Personal help from a trained counsellor vs the boss’s post-appraisal discussion (Module 5)</td></tr>
+  <tr><td>Andragogy vs pedagogy</td><td>Adults: self-directed, experience-based, problem-centred vs children: teacher-directed, subject-centred</td></tr>
+  <tr><td>Vestibule vs simulation</td><td>Real equipment in a separate room vs a recreated or virtual situation</td></tr>
+  <tr><td>Job rotation vs job enlargement</td><td>Moving between jobs vs adding tasks to the same job</td></tr>
+  <tr><td>Kirkpatrick vs Phillips</td><td>Four levels vs a fifth level, ROI, with isolation and full costing</td></tr>
+  <tr><td>ROI vs BCR</td><td>Net benefit ÷ cost × 100 vs gross benefit ÷ cost</td></tr>
+  <tr><td>CIRO vs CIPP</td><td>Ends in Outcome (Warr, Bird and Rackham) vs ends in Product (Stufflebeam)</td></tr>
+  <tr><td>Kolb vs Honey and Mumford</td><td>Diverging, assimilating, converging, accommodating vs activist, reflector, theorist, pragmatist</td></tr>
+  <tr><td>JAIIB vs CAIIB</td><td>The first IIBF qualification (one increment for officers) vs the advanced one (two increments)</td></tr>
+</table></div>
+<div class="lens"><span class="chip lens">Banking angle</span>The safest way to use any model at the interview is to finish with a bank number or rule: “…and in a bank I would measure level 4 as KYC lapses per 100 accounts audited.” Theory plus a bank measure is what separates a banker’s answer from a textbook one.</div>
+<div class="aid"><span class="chip aid">Memory aid</span><b>The evaluation family in one line:</b> Kirkpatrick counts levels, Phillips counts rupees, CIRO and CIPP start from context, Brinkerhoff collects stories.</div>
+<div class="terms">Hindi terms: <span>प्रशिक्षक का प्रशिक्षण: train-the-trainer</span><span>पुनर्कौशल: reskilling</span><span>कौशल उन्नयन: upskilling</span></div>
+
+<h3 id="rapid">Rapid-fire: one-liners to say in five seconds each</h3>
+<details class="rf"><summary>Training vs development?</summary><p>Training: skills for the present job, short-term, organisation-led. Development: growth for future roles, long-term, largely self-driven.</p></details>
+<details class="rf"><summary>Nadler’s training, education and development?</summary><p>Training for the present job, education for a specific future job, development for growth not tied to a job (Leonard Nadler).</p></details>
+<details class="rf"><summary>What does ADDIE stand for?</summary><p>Analysis, Design, Development, Implementation, Evaluation.</p></details>
+<details class="rf"><summary>The three levels of training needs analysis, and who gave them?</summary><p>Organisation, task (operations) and person: McGehee and Thayer (1961).</p></details>
+<details class="rf"><summary>Mager and Pipe’s test question?</summary><p>“Could they do it if their lives depended on it?” If yes, it is not a skill problem (1970).</p></details>
+<details class="rf"><summary>Who popularised andragogy?</summary><p>Malcolm Knowles (1970): the art and science of helping adults learn.</p></details>
+<details class="rf"><summary>Knowles’ six assumptions?</summary><p>Need to know, self-concept, experience, readiness, problem-centred orientation, internal motivation.</p></details>
+<details class="rf"><summary>Kolb’s cycle?</summary><p>Concrete experience → reflective observation → abstract conceptualisation → active experimentation (1984).</p></details>
+<details class="rf"><summary>Kolb’s four learning styles?</summary><p>Diverging, assimilating, converging, accommodating.</p></details>
+<details class="rf"><summary>Honey and Mumford’s four styles?</summary><p>Activist, reflector, theorist, pragmatist (1982).</p></details>
+<details class="rf"><summary>The 70-20-10 model?</summary><p>70% from experience, 20% from other people, 10% from formal training; Lombardo and Eichinger (1996). A rule of thumb with a weak evidence base.</p></details>
+<details class="rf"><summary>The forgetting curve?</summary><p>Hermann Ebbinghaus (1885): learning fades fast without review. The cure is spaced and retrieval practice.</p></details>
+<details class="rf"><summary>Gagné’s nine events of instruction?</summary><p>Gain attention, state objectives, recall prior learning, present content, guide learning, elicit performance, give feedback, assess, enhance retention and transfer (1965).</p></details>
+<details class="rf"><summary>Bloom’s taxonomy?</summary><p>Six levels of learning objectives, from knowledge to evaluation (1956); revised in 2001 as remember, understand, apply, analyse, evaluate, create.</p></details>
+<details class="rf"><summary>Job instruction training’s four steps?</summary><p>Prepare the learner, present the task, try out performance, follow up (US Training Within Industry, Second World War).</p></details>
+<details class="rf"><summary>Vestibule training?</summary><p>Training on real equipment in a separate area away from live work, such as a model branch on a CBS training server.</p></details>
+<details class="rf"><summary>T-groups?</summary><p>Sensitivity training in unstructured small groups; Kurt Lewin, 1946–47.</p></details>
+<details class="rf"><summary>What theory underlies behaviour modelling?</summary><p>Bandura’s social learning theory (1977): watch a model, practise, get feedback.</p></details>
+<details class="rf"><summary>Kirkpatrick’s four levels?</summary><p>Reaction, learning, behaviour, results (1959).</p></details>
+<details class="rf"><summary>Phillips’ ROI formula?</summary><p>ROI (%) = net programme benefits ÷ programme costs × 100. Phillips calls ROI level 5.</p></details>
+<details class="rf"><summary>Benefit–cost ratio?</summary><p>Programme benefits ÷ programme costs. An ROI of 150% equals a BCR of 2.5 : 1.</p></details>
+<details class="rf"><summary>CIRO?</summary><p>Context, Input, Reaction, Outcome: Warr, Bird and Rackham (1970).</p></details>
+<details class="rf"><summary>CIPP?</summary><p>Context, Input, Process, Product: Daniel Stufflebeam (1971).</p></details>
+<details class="rf"><summary>The success case method?</summary><p>Robert Brinkerhoff (2003): study the most and least successful trainees to learn what made training work.</p></details>
+<details class="rf"><summary>Baldwin and Ford (1988)?</summary><p>Transfer depends on trainee characteristics, training design and the work environment.</p></details>
+<details class="rf"><summary>Broad and Newstrom (1992)?</summary><p>Manager, trainer and trainee each act before, during and after training; the manager’s role before training matters most.</p></details>
+<details class="rf"><summary>GROW?</summary><p>Goal, Reality, Options, Will; John Whitmore, <i>Coaching for Performance</i> (1992).</p></details>
+<details class="rf"><summary>Who made reverse mentoring famous?</summary><p>Jack Welch at GE (1999), who paired senior executives with younger staff to learn about the internet.</p></details>
+<details class="rf"><summary>IIBF’s founding year and old name?</summary><p>1928, as the Indian Institute of Bankers; renamed IIBF in 2003.</p></details>
+<details class="rf"><summary>JAIIB and CAIIB increments for officers?</summary><p>One increment for JAIIB and two for CAIIB (9th Joint Note, 8 Mar 2024, effective 1 Nov 2022).</p></details>
+<details class="rf"><summary>RBI’s certification-before-posting areas?</summary><p>Treasury, risk management, accounting, credit management, and third-party and wealth product sales (Miscellaneous Directions, 2025, paragraph 59).</p></details>
+<details class="rf"><summary>Who set up NIBM, and when?</summary><p>RBI, in consultation with the Government of India, in 1969; it is in Pune.</p></details>
+<details class="rf"><summary>BIRD and CAB?</summary><p>BIRD, Lucknow: NABARD, 1983. CAB, Pune: RBI, 1969 (as the Cooperative Bankers’ Training College; renamed in 1974).</p></details>
+<details class="rf"><summary>IDRBT and CAFRAL?</summary><p>IDRBT, Hyderabad: RBI, 1996, banking technology. CAFRAL: RBI, 2011, research and senior leadership learning.</p></details>
+<p class="goq">Practise: <a href="#q22">Q22</a> · <a href="#q23">Q23</a></p>
+
+<!-- ============ QUESTION BANK ============ -->
+<h2 class="sec" id="bank">Question bank: 28 questions</h2>
+<p class="sub">Six types:
+  <span class="qt core">Core, probed</span> must-know concepts asked the way a panel probes them;
+  <span class="qt pivot">PSB pivot</span> concepts run through public sector bank constraints;
+  <span class="qt case">Scenario</span> situations that need action (use CARE);
+  <span class="qt trap">Trap</span> misconceptions, rules and numbers where candidates slip;
+  <span class="qt view">Your view</span> debatable questions that need a balanced but clear stance;
+  <span class="qt ca">Current link</span> questions built on recent news or rule changes.
+Every answer is written to be spoken in 50–70 seconds.</p>
+
+<div class="box must" id="must"><h2>If you only have 30 minutes</h2><ol>
+  <li><a href="#q15">Q15. Mule-account frauds: a training response, and why training alone won’t fix it</a></li>
+  <li><a href="#q01">Q1. Kirkpatrick level 4 for a KYC training</a></li>
+  <li><a href="#q02">Q2. Coaching, mentoring or counselling: who gets what?</a></li>
+  <li><a href="#q09">Q9. Training five thousand people without emptying branches</a></li>
+  <li><a href="#q10">Q10. Trainings a law or regulator requires, and this year’s priority</a></li>
+  <li><a href="#q21">Q21. 4.8 out of 5 in feedback, but complaints haven’t fallen</a></li>
+  <li><a href="#q24">Q24. JAIIB and CAIIB: required for promotion?</a></li>
+  <li><a href="#q27">Q27. Reskilling a thousand clerks for AI</a></li>
+</ol></div>
+
+<div class="toolbar" role="toolbar" aria-label="Question bank tools">
+  <span class="lab">Show:</span>
+  <button data-filter="all" class="on">All</button>
+  <button data-filter="p3">★★★ only</button>
+  <button data-filter="core">Core, probed</button>
+  <button data-filter="pivot">PSB pivots</button>
+  <button data-filter="case">Scenarios</button>
+  <button data-filter="trap">Traps</button>
+  <button data-filter="view">Your view</button>
+  <button data-filter="ca">Current links</button>
+  <span class="sep"></span>
+  <button id="speak">Speaking mode: off</button>
+  <span class="timer" id="timer">0:45</span>
+  <button id="tstart">Start 45s</button>
+  <button id="treset">Reset</button>
+  <span class="sep"></span>
+  <button id="openAll">Open all</button>
+  <button id="closeAll">Close all</button>
+  <span class="count"><span id="shown"></span> · <span id="progress"></span></span>
+</div>
+
+<!-- ---------- CORE, PROBED ---------- -->
+<section class="qsec">
+<h3 class="qg">Core, probed</h3>
+
+<article class="item p3" id="q01" data-p="3" data-t="core"><details class="qa"><summary><span class="badge p3">★★★</span><span class="qt core">Core, probed</span>Q1. Kirkpatrick level 4 for a KYC training: what exactly would you measure, and how would you know the change came from the training?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> anyone can recite the four levels; the panel wants a bank metric, a baseline, and a way of separating the training from everything else going on.</p>
+  <p class="weak"><b>Most candidates say:</b> “Level 4 is results, so I would check whether KYC compliance improved.” <b>Why it falls flat:</b> no metric, no baseline, and no way to separate the training from a new software check or an RBI drive.</p>
+  <div class="model"><span class="chip say">Model answer · about 60 seconds</span><p>“Sir, at level 4 I would measure outcomes the bank already records, and I would compare trained branches with untrained ones.</p><ul><li>First, KYC lapses per hundred accounts in concurrent audit and inspection.</li><li>Second, accounts opened by trained staff that are later flagged as mule accounts through the cyber-crime portal.</li><li>Third, customer complaints about wrongful freezes, because over-caution also costs.</li></ul><p>To isolate the effect, I would roll the programme out zone by zone. The zones still waiting become a control group, measured over the same months, so a new software check or an RBI drive affects both groups equally. That is what Phillips calls isolating the effect of training. I would fix a baseline before training and read the numbers at six and twelve months.</p><p>So level 4 is not ‘did compliance improve?’ It is ‘did trained branches improve more than untrained ones?’”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>staggered roll-out as a control group</span><span>baseline</span><span>KYC lapses per 100 accounts</span><span>Phillips: isolating the effect</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “What would you measure at level 3?” → “Behaviour on the job: an audit sample of each trainee’s new accounts at 90 days, how often they escalate a suspicious case, and a mystery-customer visit. If level 3 doesn’t move, level 4 won’t either.”</p><p><b>Follow-up 2 (tougher):</b> “Lapses fell 20% in trained zones and 15% in untrained ones. How much of that was the training?” → “Only the difference, about five percentage points, and only if the zones were comparable to begin with. The other 15% came from something else, such as stricter software checks.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s5">↑ notes</a></div></article>
+
+<article class="item p3" id="q02" data-p="3" data-t="core"><details class="qa"><summary><span class="badge p3">★★★</span><span class="qt core">Core, probed</span>Q2. Coaching, mentoring or counselling? One officer is technically weak, one is ambitious, and one’s performance dropped after a family crisis. Who gets what?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> it tests whether you match the intervention to the problem, and whether you know where a manager’s role stops.</p>
+  <p class="weak"><b>Most candidates say:</b> “I will motivate all three and send them for training.” <b>Why it falls flat:</b> one generic fix for three different problems, and no sense of the confidentiality the third officer needs.</p>
+  <div class="model"><span class="chip say">Model answer · about 60 seconds</span><p>“Ma’am, the weak officer gets coaching, the ambitious one a mentor, and the third officer counselling, with time and support.</p><ul><li>The technically weak officer needs coaching from the branch manager or a senior colleague: short, specific and tied to his job. I would use GROW: a goal like zero returned credit files, his current reality, options such as a checklist and a maker-checker pairing, and a firm next step.</li><li>The ambitious officer needs a mentor outside her reporting line, perhaps a senior branch head, to guide career choices, credit exposure and certifications over a year or more.</li><li>The third officer needs empathy first. Her manager should talk privately, refer her to a counsellor or the employee assistance programme, and allow leave or lighter duties within the rules.</li></ul><p>Putting her on a performance plan in the middle of a crisis would be the wrong tool at the wrong time.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>GROW (Whitmore)</span><span>mentor outside the reporting line</span><span>employee assistance programme</span><span>skill today, career tomorrow, the person now</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “What if the weak officer doesn’t improve after coaching?” → “Then I ask Mager and Pipe’s question: can’t or won’t? If it is still a skill gap, formal training and a structured plan; if it is will, a clear performance conversation under the bank’s appraisal process.”</p><p><b>Follow-up 2 (tougher):</b> “The third officer’s branch is short-staffed and her manager says he can’t carry her. What now?” → “Short-term relief from the regional pool or a nearby branch, a lighter desk for a few weeks, and a review date. Supporting her for a month costs far less than losing a trained officer.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s6">↑ notes</a></div></article>
+
+<article class="item p3" id="q03" data-p="3" data-t="core"><details class="qa"><summary><span class="badge p3">★★★</span><span class="qt core">Core, probed</span>Q3. RBI’s new debit-hold rules for suspected mule accounts start on 1 July 2027. Walk me through how you would build the training, step by step.<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> it tests ADDIE as a working method, applied to a real rule with a deadline (<a href="../current_affairs/master_brief/02_banking_and_psbs.html#bk7">current affairs</a>), rather than as five words to recite.</p>
+  <p class="weak"><b>Most candidates say:</b> “I will conduct workshops on the new circular in all branches.” <b>Why it falls flat:</b> no audience analysis, nothing for the hard part (talking to a frightened or angry customer), and no evaluation.</p>
+  <div class="model"><span class="chip say">Model answer · about 60 seconds</span><p>“Sir, I would use ADDIE and work back from the deadline, so staff are ready by June 2027.</p><ul><li><b>Analysis, by January:</b> who touches a hold? Account-opening staff, branch heads, contact-centre agents and nodal officers. What is new: the customer’s seven days to explain, the bank’s seven days to decide, the 30-day police window, and a difficult conversation.</li><li><b>Design and development, by March:</b> a short e-module on the timeline, a one-page job aid, scripted role plays for a frightened or angry customer, and real masked cases.</li><li><b>Implementation, April to June:</b> pilot in one zone, fix it, then cascade through trained internal faculty, never pulling more than one person from a branch at a time.</li><li><b>Evaluation:</b> a scenario test at the end, then an audit of hold decisions and complaints after go-live.</li></ul><p>Analysis takes the longest, but it saves the most.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>ADDIE</span><span>audience analysis</span><span>pilot, then cascade</span><span>job aid</span><span>debit hold: 7 + 7 + 30 days</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Why not just circulate the RBI direction and an FAQ?” → “Because the hard part isn’t the timeline; it is the conversation with a scared customer and the judgement on what is ‘highly suspicious’. Reading doesn’t build that; practice does.”</p><p><b>Follow-up 2 (tougher):</b> “The business side wants to start the holds early, as RBI allows. Is the training ready for that?” → “Only if the pilot zone shows staff can apply the timeline and handle the conversation. Starting early with untrained staff would create wrongful holds and complaints, which is exactly the risk RBI’s procedure is designed to avoid.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s1">↑ notes</a></div></article>
+
+<article class="item p2" id="q04" data-p="2" data-t="core"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt core">Core, probed</span>Q4. How would you do a training needs analysis for officers newly promoted to branch manager? Who would you ask, and what data would you use?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> to see whether you can run McGehee and Thayer’s three levels with real bank data instead of guessing a course list.</p>
+  <p class="weak"><b>Most candidates say:</b> “I would circulate a questionnaire asking what training they want.” <b>Why it falls flat:</b> it measures wants, not needs, and ignores the evidence the bank already holds.</p>
+  <div class="model"><span class="chip say">Model answer · about 55 seconds</span><p>“Ma’am, I would work at three levels, as McGehee and Thayer suggest, starting from evidence rather than a wish list.</p><ul><li><b>Organisation:</b> what is going wrong in branches with new heads? Their first audit ratings, inspection findings, slippage in small loans, staff grievances and complaints.</li><li><b>Task:</b> what does the job now demand? The branch manager’s KRAs and delegated powers: sanctioning within limits, compliance, people management, security and business development.</li><li><b>Person:</b> what does each new manager lack? Their past postings matter. Someone from treasury may be weak in credit; someone from credit may never have handled staff.</li></ul><p>I would ask experienced branch heads, regional managers, the inspection department and the new managers themselves. The output would be modular: core leadership for all, credit or operations modules by gap, and a mentor for the first 90 days.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>McGehee and Thayer (1961)</span><span>organisation, task, person</span><span>first audit rating</span><span>delegated powers</span><span>90-day mentor</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Wouldn’t an assessment centre be better than all this data?” → “For choosing branch managers, yes, and it doubles as a person-level needs analysis. But it can’t tell me which branch problems are systemic; audit and inspection data can.”</p><p><b>Follow-up 2 (tougher):</b> “Half the gaps you find are about attitude, not skill. Can training fix that?” → “Not by itself. In Mager and Pipe’s terms, if they could do it but don’t, the fix is clearer expectations, feedback and consequences: a job for the regional head and the appraisal, not a classroom.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s2">↑ notes</a></div></article>
+
+<article class="item p2" id="q05" data-p="2" data-t="core"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt core">Core, probed</span>Q5. How is training a fifty-year-old head cashier different from training a twenty-three-year-old new officer?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> to check whether you can apply adult-learning principles without stereotyping either person.</p>
+  <p class="weak"><b>Most candidates say:</b> “Older staff resist change, so they need more patience; youngsters learn faster.” <b>Why it falls flat:</b> it stereotypes by age, and a panel of senior bankers will notice.</p>
+  <div class="model"><span class="chip say">Model answer · about 55 seconds</span><p>“Sir, both are adults, so Knowles’ principles apply to both. The difference is in what each brings and what each fears.</p><ul><li>The head cashier brings twenty-five years of experience, which is the best resource in the room. I would start with why the change matters, let him practise privately before doing it in front of juniors, use hands-on sessions on the actual system, and invite him to teach the cash procedures he knows best. The usual worry is losing face, not the learning itself.</li><li>The new officer brings digital ease but little context. She needs the why behind KYC and credit rules, real cases, a mentor, and safe practice before she faces customers. The risk is confidence running ahead of judgement.</li></ul><p>So I would design around experience and confidence, not around age.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>andragogy (Knowles)</span><span>experience as a resource</span><span>practice in private</span><span>reverse mentoring</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “What if he simply refuses to use the new cash-recycler machine?” → “First find out why. At the cash counter mistakes are costly and visible, so fear of error is common. A practice machine at the regional office, a buddy for the first week and a clear procedure for errors usually settle it.”</p><p><b>Follow-up 2 (tougher):</b> “Isn’t it cheaper to post young officers to cash and leave seniors where they are?” → “It looks cheaper for a year. But it wastes the senior’s experience, blocks rotation, which is also a vigilance control, and tells experienced staff the bank has given up on them.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s3">↑ notes</a></div></article>
+
+<article class="item p2" id="q06" data-p="2" data-t="core"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt core">Core, probed</span>Q6. Our credit officers sit through a week of lectures on appraisal and then fumble their first real proposal. Use Kolb to tell me what’s wrong.<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> to see whether you can use Kolb’s cycle as a design tool, not just recite its four stages.</p>
+  <p class="weak"><b>Most candidates say:</b> “Some officers are visual learners, so we should add more slides.” <b>Why it falls flat:</b> it reduces Kolb to learning-style labels and leaves the design problem untouched.</p>
+  <div class="model"><span class="chip say">Model answer · about 55 seconds</span><p>“Ma’am, the lectures cover only one stage of Kolb’s cycle, abstract concepts. The officers never get the experience, the reflection or the practice.</p><p>I would redesign the week around the full cycle:</p><ul><li><b>Concrete experience:</b> on day one, hand them a real but masked proposal, with balance sheets, bank statements and a site report, and ask for a recommendation.</li><li><b>Reflective observation:</b> compare their notes with what a senior credit officer actually decided, and why.</li><li><b>Abstract conceptualisation:</b> only now teach ratios, cash-flow assessment and the bank’s loan policy, tied to the mistakes they just made.</li><li><b>Active experimentation:</b> a fresh proposal, defended before a mock credit committee.</li></ul><p>Then the cycle continues at the branch, with a senior reviewing their first five proposals. Lectures tell people about credit; the cycle teaches them to do it.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>Kolb’s experiential learning cycle (1984)</span><span>masked live proposals</span><span>mock credit committee</span><span>CVC: weak credit training is a fraud root cause</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Isn’t a week of cases slower than a week of lectures?” → “It covers less content, yes. But the content sits in the loan policy and can be looked up; judgement can’t. I would move the reference material to e-learning before the course.”</p><p><b>Follow-up 2 (tougher):</b> “How would you know the redesign worked?” → “Levels 3 and 4: the share of their proposals returned by the sanctioning authority, and early slippage in loans they appraised, compared with officers trained the old way. The CVC’s fraud advisory board has noted that weak training in credit appraisal and monitoring is one cause of frauds, so this matters beyond efficiency.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s3">↑ notes</a></div></article>
+
+<article class="item p2" id="q07" data-p="2" data-t="core"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt core">Core, probed</span>Q7. We ran a three-day KYC course in April. By October, audit says staff have forgotten most of it. How would you redesign it?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> it tests whether you know why one-off training fades and what actually makes learning stick.</p>
+  <p class="weak"><b>Most candidates say:</b> “Repeat the three-day course every six months.” <b>Why it falls flat:</b> it doubles the cost and the time away from branches, and it fades in exactly the same way.</p>
+  <div class="model"><span class="chip say">Model answer · about 55 seconds</span><p>“Sir, that is the forgetting curve Ebbinghaus described in 1885: without review, much of what we learn fades within days. The fix is not a longer course but spaced practice after it.</p><ul><li>Shorten the classroom to one day of cases and practice, and move the reference material to e-learning.</li><li>Add spaced retrieval: five-minute quizzes on the phone at one week, one month and three months, built on red flags from real cases.</li><li>Give a one-page job aid at the counter for the rules people use rarely.</li><li>Ask branch managers to run a ten-minute KYC huddle each month around one audit finding.</li></ul><p>Quizzes also tell me which branches are weak before the auditors do. And I would judge success by the next audit, not by the end-of-course test.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>Ebbinghaus forgetting curve (1885)</span><span>spaced retrieval</span><span>microlearning</span><span>job aid</span><span>level 3 in the next audit</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Won’t staff just guess the quiz answers?” → “Use a large question bank, random order and case-based questions, and look at results by branch. A branch where everyone scores 100% in two minutes is itself a finding.”</p><p><b>Follow-up 2 (tougher):</b> “The KYC rules changed again in November. How do you keep the training current?” → “Treat the job aid and quiz bank as living documents owned by compliance. When RBI amends the KYC Directions, as it did on 27 Nov 2026 for mule accounts, a two-minute update module goes out within a fortnight.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s3">↑ notes</a></div></article>
+
+<article class="item p2" id="q08" data-p="2" data-t="core"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt core">Core, probed</span>Q8. Where would vestibule training make sense in a bank, and why not just train people on the job?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> it tests whether you understand the trade-off between realism and risk, using a classic method in a modern bank.</p>
+  <p class="weak"><b>Most candidates say:</b> “Vestibule training is training in a separate room with the same equipment.” <b>Why it falls flat:</b> that is the definition; the question asks where and why.</p>
+  <div class="model"><span class="chip say">Model answer · about 55 seconds</span><p>“Ma’am, vestibule training makes sense wherever a beginner’s mistake would touch real money or real customer data. In a bank that means a model branch running on a CBS training server, where new clerks open accounts, post cash, handle clearing and practise KYC on dummy data. It also suits new systems, such as a loan-origination platform, and equipment like note-sorting machines and cash recyclers.</p><p>Pure on-the-job training is cheaper, but at a live counter an error means a wrong debit, an angry customer or exposed personal data, which matters more once the data protection duties start in May 2027. Supervisors in a rush hour also teach badly.</p><p>The limits are cost and the gap between the practice room and the real counter, so I would follow it with a week of supervised job instruction at the branch.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>vestibule training</span><span>model branch on a CBS training server</span><span>job instruction training</span><span>DPDP duties from May 2027</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “What are the four steps of job instruction training?” → “Prepare the learner, present the task, let them try it under watch, and follow up. Tell, show, do, check.”</p><p><b>Follow-up 2 (tougher):</b> “A model branch costs money and space. Can e-learning replace it?” → “Partly. A browser-based simulation of the CBS screens can replace the room for most transactions, but cash handling and machines still need real equipment. I would keep one small model branch per zone.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s4">↑ notes</a></div></article>
+</section>
+
+<!-- ---------- PSB PIVOTS ---------- -->
+<section class="qsec">
+<h3 class="qg">PSB pivots</h3>
+
+<article class="item p3" id="q09" data-p="3" data-t="pivot"><details class="qa"><summary><span class="badge p3">★★★</span><span class="qt pivot">PSB pivot</span>Q9. Branches say they can’t spare staff for training. How would you train five thousand people this year without emptying branches?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> releasing staff is the real constraint in PSB training; the panel wants a plan with numbers, not a list of methods.</p>
+  <p class="weak"><b>Most candidates say:</b> “I will use e-learning.” <b>Why it falls flat:</b> e-learning alone doesn’t build credit judgement or customer handling, and it ignores the release problem for whatever classroom time remains.</p>
+  <div class="model"><span class="chip say">Model answer · about 60 seconds</span><p>“Sir, the bottleneck is release, not seats, so I would cut classroom days and plan release like a duty roster.</p><ul><li><b>First, triage:</b> what must be classroom, such as practice and judgement, and what can be e-learning, such as rules and updates. Most knowledge content moves online as micro-modules with quizzes.</li><li><b>Second, the arithmetic:</b> one classroom day each for 5,000 people, in batches of 30, is about 170 batch-days. Across 12 regional centres, that is roughly one batch a month per centre.</li><li><b>Third, release rules:</b> never more than one person from a small branch at a time, nothing at month-end, quarter-end or on pension days, and half-day cluster sessions for nearby branches.</li><li><b>Fourth, capacity:</b> certified internal trainers in each region, and a small pool of relievers at the regional office.</li></ul><p>The plan is blended, scheduled and measurable, and branches see their release dates months ahead.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>blended learning</span><span>release calendar</span><span>train-the-trainer (IIBF Certified Bank Trainer)</span><span>reliever pool</span><span>microlearning</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Why not hold training on Saturdays when branches are closed?” → “The second and fourth Saturdays are holidays, and using them routinely raises fairness and compensation issues with staff and unions. Occasional voluntary sessions, yes; a standing plan, no.”</p><p><b>Follow-up 2 (tougher):</b> “E-learning completion is 95% but quiz scores are poor. What do you do?” → “That tells me people are clicking through. Shorter modules, scenario questions, a pass mark with retakes, and a look at which branches finish everything in minutes; branch managers then discuss the results in their monthly review.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s4">↑ notes</a></div></article>
+
+<article class="item p2" id="q10" data-p="2" data-t="pivot"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt pivot">PSB pivot</span>Q10. Which trainings must a bank run because a law or a regulator requires them? Which would you prioritise this year, and why?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> compliance training is the floor of every bank’s training plan; they want the source of each duty and priorities with reasons (<a href="../current_affairs/daily/2026-12-09.html#d9c">current affairs</a>).</p>
+  <p class="weak"><b>Most candidates say:</b> “KYC, POSH and fire safety, as per RBI guidelines.” <b>Why it falls flat:</b> vague sources, no priorities, and nothing current.</p>
+  <div class="model"><span class="chip say">Model answer · about 60 seconds</span><p>“Ma’am, four come straight from a rule.</p><ul><li><b>KYC and AML:</b> paragraph 79 of RBI’s 2025 KYC Directions requires on-going training, with a different focus for frontline, compliance and new-customer staff.</li><li><b>Cyber security:</b> RBI’s 2026 cyber directions make awareness mandatory for new recruits, with annual training for lower and middle management and for the board.</li><li><b>POSH:</b> Section 19 of the Act requires regular awareness workshops for employees and orientation for Internal Committee members.</li><li><b>Certification:</b> an IBA-recognised certificate before posting to treasury, risk, accounting or credit.</li></ul><p>CVC’s preventive vigilance modules, and data protection before May 2027, come close behind.</p><p>This year I would put KYC first. According to RBI’s affidavit, as reported, staff collusion in opening mule accounts went from 127 cases in all of 2025-26 to 655 in just April to September 2026. Cyber comes next, because one careless click can expose the whole bank.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>KYC Directions 2025, para 79</span><span>RBI cyber directions 2026</span><span>POSH Act, Section 19(c) and Rule 13</span><span>certification before posting (para 59)</span><span>CVC preventive vigilance</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Is POSH training only for women employees?” → “No. Section 19 requires sensitising all employees, and Rule 13 adds orientation and capacity-building for Internal Committee members. The Supreme Court repeated this in <i>Aureliano Fernandes</i> in 2023.”</p><p><b>Follow-up 2 (tougher):</b> “Mandatory courses already take ten hours a year per employee and staff call it a burden. Your answer?” → “Cut duplication, not compliance: one integrated annual module for KYC, cyber, vigilance and data protection, built on cases, with extra depth only for high-risk roles.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s7">↑ notes</a></div></article>
+
+<article class="item p3" id="q11" data-p="3" data-t="pivot"><details class="qa"><summary><span class="badge p3">★★★</span><span class="qt pivot">PSB pivot</span>Q11. RBI says staff must be certified before they are posted to treasury, risk, credit or accounting. What does that do to our transfer and rotation plans?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> few candidates know the rule, and fewer see that it turns certification into a workforce-planning problem.</p>
+  <p class="weak"><b>Most candidates say:</b> “We will ask officers to get certified after they are posted.” <b>Why it falls flat:</b> the rule says before posting; certifying afterwards breaches it.</p>
+  <div class="model"><span class="chip say">Model answer · about 55 seconds</span><p>“Sir, it means certification must be planned a year ahead of rotation, not after it. Paragraph 59 of RBI’s Miscellaneous Directions requires banks to make a certificate mandatory before posting in treasury, risk management, accounting, credit and third-party product sales.</p><p>So, in HR, I would:</p><ul><li>keep a register of certified officers by area, linked to the transfer database;</li><li>identify officers due to rotate into these areas next year and nominate them now for IBA-recognised IIBF courses, such as Certified Credit Officer, with study support;</li><li>keep a bench of certified people, so a sudden vacancy doesn’t force an uncertified posting;</li><li>make certification an eligibility condition in the transfer order itself.</li></ul><p>Done well, it raises quality: every credit or treasury desk is staffed by someone who has proved the basics.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>Miscellaneous Directions 2025, para 59</span><span>IBA-recognised courses</span><span>certified-pool register</span><span>origin: RBI circular of 11 Aug 2016</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Where did this rule come from?” → “RBI’s capacity-building circular of 11 August 2016, based on the G. Gopalakrishna committee. From 1 April 2018 certification had to come before posting; the 2025 consolidated directions kept it and added staff who sell third-party and wealth products.”</p><p><b>Follow-up 2 (tougher):</b> “An officer with an MBA in finance says he shouldn’t need a certificate for credit. Is he right?” → “Possibly. The directions allow relevant graduate, diploma or certificate courses from reputed universities to count. The bank’s board-approved policy decides which ones, so I would check it rather than refuse outright.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s7">↑ notes</a></div></article>
+
+<article class="item p2" id="q12" data-p="2" data-t="pivot"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt pivot">PSB pivot</span>Q12. The 70-20-10 model says only 10% of learning is formal. Why does a bank still spend crores on staff colleges?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> it tests whether you treat a popular model critically and can defend formal training in a regulated business.</p>
+  <p class="weak"><b>Most candidates say:</b> “Because formal training is also important.” <b>Why it falls flat:</b> it neither questions the model nor explains what formal training does that experience can’t.</p>
+  <div class="model"><span class="chip say">Model answer · about 55 seconds</span><p>“Ma’am, first, 70-20-10 is a rule of thumb, not a measured law. It comes from executives recalling what shaped them, popularised by Lombardo and Eichinger in 1996, so the numbers shouldn’t set a budget.</p><p>Second, in banking the 10 is what makes the 70 safe. Experience on a credit desk is valuable only if the officer knows the policy, the law and the red flags; trial and error with public money is costly. Regulation demands it too: RBI requires certification before posting in credit, treasury and risk.</p><p>Third, staff colleges do more than teach: they build a common culture and networks across zones, and they let the bank observe and assess people.</p><p>The model’s real lesson is design: wrap every course with a branch assignment and a mentor, so the 10 drives the 70 and the 20.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>70-20-10 (Lombardo and Eichinger, 1996)</span><span>weak evidence base</span><span>certification before posting</span><span>blended design</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “So would you cut the staff college budget?” → “I would shift it: fewer lecture days, more case work and simulations, and money moved into mentoring and post-course assignments. Same spend, more transfer.”</p><p><b>Follow-up 2 (tougher):</b> “Private banks run lean training teams and still perform. Why can’t we?” → “Their model leans more on lateral hiring of ready talent. PSBs grow most of their own leaders over thirty-year careers, so in-house development is how we build the next generation of branch heads.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s3">↑ notes</a></div></article>
+
+<article class="item p2" id="q13" data-p="2" data-t="pivot"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt pivot">PSB pivot</span>Q13. Faculty at our staff colleges are officers posted there for a few years. Is that a strength or a weakness, and how would you make faculty postings attractive?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> training quality depends on faculty, and in PSBs a faculty posting is often seen as a sideline; they want a practical HR fix.</p>
+  <p class="weak"><b>Most candidates say:</b> “We should hire professional trainers from outside.” <b>Why it falls flat:</b> outsiders lack bank credibility and policy knowledge, and the answer ignores what practitioner faculty do well.</p>
+  <div class="model"><span class="chip say">Model answer · about 50 seconds</span><p>“Sir, it is a strength with one weakness. Practitioners bring credibility and real cases that no outside trainer can match. The weakness is that they are bankers first and trainers second, and some see the posting as a sideline.</p><p>I would fix both sides:</p><ul><li><b>Select carefully:</b> choose faculty for subject depth and communication, through a short teaching demonstration.</li><li><b>Train them as trainers:</b> IIBF’s Certified Bank Trainer course, developed with NIBM, builds exactly these skills.</li><li><b>Make it a career asset:</b> give weight to faculty tenure in promotion and a choice of next posting.</li><li><b>Keep them current:</b> short field visits to branches and inspection teams, and fresh cases every year.</li></ul><p>Good faculty cost little extra and lift every programme they touch.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>practitioner faculty</span><span>IIBF Certified Bank Trainer (with NIBM)</span><span>train-the-trainer</span><span>career value of faculty postings</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Would you bring in guest faculty?” → “Yes, for specialised topics: NIBM, IDRBT for cyber security, BIRD for rural credit, and senior officers from inspection and recovery for live cases. The mix gives both credibility and depth.”</p><p><b>Follow-up 2 (tougher):</b> “Officers refuse faculty postings because they fear losing the business numbers that count for promotion. How do you answer that?” → “Then the promotion policy must recognise training tenure explicitly, with faculty KRAs on programme results such as level-2 and level-3 scores. If the system penalises the role, no amount of persuasion will fix it.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s7">↑ notes</a></div></article>
+
+<article class="item p2" id="q14" data-p="2" data-t="pivot"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt pivot">PSB pivot</span>Q14. Should a bank build training in-house at its own colleges, or buy it from outside partners and institutes?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> PSBs now empanel training partners for large programmes; the panel wants a make-or-buy decision with criteria.</p>
+  <p class="weak"><b>Most candidates say:</b> “Outsourcing is more professional and cheaper.” <b>Why it falls flat:</b> it ignores bank-specific content, quality control and confidentiality.</p>
+  <div class="model"><span class="chip say">Model answer · about 55 seconds</span><p>“Ma’am, I would decide topic by topic, using three questions: is it specific to our bank, is it confidential, and do we have the expertise?</p><ul><li><b>Build in-house:</b> our loan policy, systems, credit culture, KYC procedures, and disciplinary and vigilance matters. Only our own people can teach these credibly.</li><li><b>Buy:</b> generic skills such as communication and leadership, scarce technical topics such as AI and data analytics, and peak volumes. Bank of Maharashtra, for example, empanels training partners; its tender for the 2026-27 promotion round covers five-day pre-promotion training for about 1,600 officers.</li><li><b>Partner:</b> NIBM, CAFRAL, IIBF and IDRBT for senior and specialist programmes.</li></ul><p>Whatever we buy, we keep control: our needs analysis, our objectives, our faculty observing sessions, and level-2 and level-3 evaluation written into the contract. Outsource delivery, never ownership.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>make-or-buy</span><span>empanelled training partners</span><span>NIBM, CAFRAL, IIBF, IDRBT</span><span>evaluation written into the contract</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “How would you judge a training partner?” → “Not by feedback scores alone: level-2 test gains, faculty quality checked by our observers, relevance to our policy, and cost per participant-day compared with our own academies.”</p><p><b>Follow-up 2 (tougher):</b> “Isn’t there a confidentiality risk in giving partners our cases?” → “Yes, so cases are masked, contracts carry confidentiality and data protection clauses, and live customer data never leaves the bank. From May 2027 the DPDP duties make that non-negotiable.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s7">↑ notes</a></div></article>
+</section>
+
+<!-- ---------- SCENARIOS ---------- -->
+<section class="qsec">
+<h3 class="qg">Scenarios</h3>
+
+<article class="item p3" id="q15" data-p="3" data-t="case"><details class="qa"><summary><span class="badge p3">★★★</span><span class="qt case">Scenario</span>Q15. Mule-account frauds are rising, and reports suggest staff collusion in some cases. Design a training response, and tell me why training alone won’t fix it.<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> the most topical HR-and-fraud question of the year (<a href="../current_affairs/daily/2026-12-09.html#d9c">current affairs</a>); they want a real design, and the honesty to say where training stops.</p>
+  <p class="weak"><b>Most candidates say:</b> “I will conduct KYC training for all staff.” <b>Why it falls flat:</b> one generic course, no data, and no answer to collusion, which is a choice rather than a skill gap.</p>
+  <div class="model"><span class="chip say">Model answer · about 70 seconds</span><p>“Sir, I would split the problem first, because negligence and collusion need different cures.</p><p>I would start with the data: which branches, products and channels the flagged accounts came from, and whether staff missed the red flags or ignored them. According to RBI’s affidavit, as reported, collusion cases rose from 16 in 2024-25 to 655 in just April to September 2026.</p><p>The rule is clear: RBI’s KYC Directions require on-going, role-wise training, and the 27 November amendment now defines mule and ‘highly suspicious’ accounts.</p><p>For negligence, training works: scenario workshops for account-opening staff and branch heads on red flags, such as one mobile number across many accounts or sudden large credits; refreshers for business correspondents; and a plain message that collusion means dismissal and prosecution.</p><p>But training fixes ‘can’t’, not ‘won’t’. For collusion I would change the system: stop rewarding account numbers alone, add data alerts and maker-checker on account opening, enforce mandatory leave, protect whistle-blowers, and act fast and visibly on proven cases.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>can’t or won’t (Mager and Pipe)</span><span>KYC Directions 2025, para 79</span><span>money mule and ‘highly suspicious’ accounts</span><span>mandatory leave: 10 working days, unannounced</span><span>staff accountability policy</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “How would you know the training worked?” → “Level 3: an audit sample of each trainee’s new accounts. Level 4: flagged mule accounts traced back to trained branches, compared with branches not yet trained.”</p><p><b>Follow-up 2 (tougher):</b> “A new officer opened three accounts later found to be mules. She says she followed the checklist and was never trained. Do you charge-sheet her?” → “Not before checking the facts. If there was no collusion and the bank never trained her, part of the failure is ours: counselling, training and closer supervision, with proportionate action under the staff accountability policy. If there was collusion, full disciplinary action and a police complaint.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s7">↑ notes</a></div></article>
+
+<article class="item p2" id="q16" data-p="2" data-t="case"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt case">Scenario</span>Q16. After a three-day credit appraisal course, an officer’s branch manager tells him, “Forget what they taught you, do it my way.” What’s the real problem, and what would you do?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> it tests whether you recognise a transfer-of-training failure and can fix it without humiliating the manager.</p>
+  <p class="weak"><b>Most candidates say:</b> “I will complain to the regional manager about the branch manager.” <b>Why it falls flat:</b> it makes an enemy of the line, and the manager may even be right on some points.</p>
+  <div class="model"><span class="chip say">Model answer · about 60 seconds</span><p>“Ma’am, the real problem is the work environment, which Baldwin and Ford identify as one of the three drivers of transfer. Without the manager’s support, the course is wasted.</p><p>First I would check the facts. Is the course out of line with the bank’s current loan policy, or is the manager’s way an outdated shortcut? Sometimes the course is behind the field, and then the fix is ours.</p><p>If the course is right, the loan policy settles it, not personal preference. I would meet the manager informally, show him what the course taught and why, and ask for his practical tips, so he becomes part of it instead of opposing it.</p><p>Then I would fix the system: branch managers brief officers before a course and review a 30-day action plan after it, as Broad and Newstrom recommend. A manager who co-owns the learning stops undoing it.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>transfer of training (Baldwin and Ford, 1988)</span><span>work environment</span><span>manager before and after (Broad and Newstrom)</span><span>30-day action plan</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “And if the manager still refuses after your talk?” → “Then it is a policy-compliance issue, not a training one. I would put the facts to the regional head, with the loan-policy clauses: credit decisions outside policy are an audit and vigilance risk, not a matter of style.”</p><p><b>Follow-up 2 (tougher):</b> “What if the manager’s shortcut is actually faster, and nobody has had a bad loan from it?” → “Then he may have found a better practice. I would take it to the credit department; if it fits the policy, the course should teach it. Transfer can run both ways.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s5">↑ notes</a></div></article>
+
+<article class="item p2" id="q17" data-p="2" data-t="case"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt case">Scenario</span>Q17. An officer nominated for a two-week residential programme calls it a punishment and refuses to go. What do you do?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> it tests whether you look for the reason behind resistance before reaching for the rule book.</p>
+  <p class="weak"><b>Most candidates say:</b> “Training is part of duty, so I will issue a memo.” <b>Why it falls flat:</b> it may be technically sound, but it ignores genuine hardship and the message the nomination itself sent.</p>
+  <div class="model"><span class="chip say">Model answer · about 65 seconds</span><p>“Sir, I would first find out why she sees it as a punishment, because that word tells me something about how nominations are made.</p><p>There are usually three reasons: a personal constraint, such as a small child or an ailing parent; a belief that only ‘spare’ staff get sent; or doubt that the programme has anything to do with her job.</p><p>An official nomination is a lawful instruction, and refusing it without reason can become a disciplinary matter, but that is my last resort. If the constraint is genuine, I would offer a later batch, a nearer centre, or the e-learning part first. If it is perception, I would explain why she was chosen and what the programme leads to.</p><p>Then I would fix the system: nominations based on a needs analysis, explained in writing, and aimed at people the bank is investing in, so that a nomination reads as a signal of trust.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>find the reason behind resistance</span><span>needs-based nominations</span><span>reasonable accommodation</span><span>training as a signal of trust</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “She has a two-year-old and no one to leave him with. Do you excuse her?” → “I would move her to a non-residential or shorter format, or a centre in her own city, rather than excuse her permanently. The goal is the learning, not the venue.”</p><p><b>Follow-up 2 (tougher):</b> “Other officers will now say they also have family reasons. Where do you draw the line?” → “A written, consistent policy: the grounds for deferral, the evidence needed, a limit on deferrals, and the same rule for everyone. Consistency is what stops a concession becoming a precedent.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s4">↑ notes</a></div></article>
+
+<article class="item p3" id="q18" data-p="3" data-t="case"><details class="qa"><summary><span class="badge p3">★★★</span><span class="qt case">Scenario</span>Q18. A branch manager keeps nominating the same two “spare” staff for every programme, and never the people who need training. What would you do?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> nomination quality is the hidden weakness of bank training; they want to see you fix it with data and tact.</p>
+  <p class="weak"><b>Most candidates say:</b> “I will instruct branch managers to nominate properly.” <b>Why it falls flat:</b> an instruction doesn’t change a manager who is protecting his counters.</p>
+  <div class="model"><span class="chip say">Model answer · about 55 seconds</span><p>“Ma’am, first I would understand his constraint. He is probably short-staffed and protecting his counters, not being careless.</p><p>Then I would bring data: the region’s needs analysis and his branch’s audit findings show who needs which programme. If the KYC lapses sit with two officers on the account-opening desk, they are the nominees, not the two who are easiest to spare.</p><p>To make release possible, I would offer him a reliever for those days, or a half-day cluster session with the e-learning part first.</p><p>Then I would fix the system in the HRMS: nominations drawn from the needs analysis, a flag when someone is nominated repeatedly while colleagues with gaps get nothing, and a one-line reason from the manager for each nominee.</p><p>Fair nominations are part of fair treatment, and staff notice who gets developed.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>needs-based nomination</span><span>reliever</span><span>HRMS nomination flags</span><span>organisational justice</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “The two ‘spare’ staff enjoy the trips and will complain if you stop them. Now what?” → “They still get training matched to their own gaps, just not every programme. A fair rule applied openly is easier to defend than a habit.”</p><p><b>Follow-up 2 (tougher):</b> “The manager says, ‘If you take my two KYC officers, who opens accounts? You?’ How do you answer?” → “We will send a reliever for those two days. The next audit will look at those same KYC lapses, so this training protects him as much as the bank.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s2">↑ notes</a></div></article>
+
+<article class="item p3" id="q19" data-p="3" data-t="case"><details class="qa"><summary><span class="badge p3">★★★</span><span class="qt case">Scenario</span>Q19. You are told to cut the region’s training budget by 30% this year. What do you cut, and what do you protect?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> a judgement test: can you prioritise by risk and evidence instead of cutting everything equally?</p>
+  <p class="weak"><b>Most candidates say:</b> “I will cut every programme by 30%.” <b>Why it falls flat:</b> an across-the-board cut protects nothing, and it hurts the mandatory and high-risk training most.</p>
+  <div class="model"><span class="chip say">Model answer · about 60 seconds</span><p>“Sir, I would cut by evidence and risk, not equally, after checking what the 30% applies to.</p><p>I would protect three things: training that a law or RBI requires, such as KYC, cyber awareness, POSH and certification before posting; training for high-risk roles like credit and account opening, where one mistake can cost more than the whole budget; and programmes for newly promoted branch heads.</p><p>I would cut or convert the rest: residential programmes become virtual or regional, lectures move to e-learning, outside programmes with no evidence of learning or behaviour change are paused, and internal faculty replace some paid partners. Last year’s cost per participant-day and impact scores decide what survives.</p><p>Done this way, a 30% cut in money need not mean a 30% cut in learning, and I would show the regional head exactly which risks we are still covering.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>risk-based prioritisation</span><span>mandatory floor: KYC, cyber, POSH, certification</span><span>cost per participant-day</span><span>level-2 and level-3 evidence</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Which single programme would you never cut?” → “KYC and account-opening training this year. With staff collusion in mule accounts rising, a weak KYC desk is the bank’s biggest people risk.”</p><p><b>Follow-up 2 (tougher):</b> “Next year they want another 20% cut. At what point do you push back?” → “When the cut reaches the mandatory floor. I would put it in writing: these programmes are required by RBI and the POSH Act, and cutting them is a compliance risk the bank must consciously accept, not something HR can absorb quietly.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s7">↑ notes</a></div></article>
+
+<article class="item p2" id="q20" data-p="2" data-t="case"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt case">Scenario</span>Q20. In a reverse-mentoring pilot, a senior branch head says it is humiliating to be “taught” digital tools by a twenty-five-year-old. How do you rescue the programme?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> it tests tact, adult-learning sense and respect for hierarchy, all at once.</p>
+  <p class="weak"><b>Most candidates say:</b> “I will explain that learning has no age.” <b>Why it falls flat:</b> a slogan that does nothing about the loss of face he feels.</p>
+  <div class="model"><span class="chip say">Model answer · about 55 seconds</span><p>“Ma’am, I would treat his concern as legitimate, because adults learn badly when they feel exposed. In Knowles’ terms, his self-concept is at stake.</p><p>First I would meet him privately and listen. Then I would reframe the pairing as an exchange: the young officer shows him digital channels and AI tools, and he mentors her on credit judgement and handling people. That is the right design anyway.</p><p>I would also change the mechanics: one-to-one sessions in his cabin, not in front of staff, and an agenda he sets, such as reading the branch’s digital numbers on the dashboard.</p><p>Finally, I would ask a respected senior who has done it well to speak to the next batch. Reverse mentoring works when both people gain something and neither loses dignity.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>reverse mentoring (GE, 1999)</span><span>andragogy: self-concept</span><span>two-way mentoring</span><span>loss of face</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Why bother with reverse mentoring at all?” → “Because senior managers approve digital plans and supervise staff who use these tools daily. A branch head who has used the tools himself sets better targets and makes better decisions.”</p><p><b>Follow-up 2 (tougher):</b> “The young mentor now feels she can’t correct him. How do you protect her?” → “Brief her on framing feedback as questions, give her a programme coordinator to turn to, and make it clear the senior signed up for an exchange. If the pairing doesn’t work, re-pair without blame.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s3">↑ notes</a></div></article>
+</section>
+
+<!-- ---------- TRAPS ---------- -->
+<section class="qsec">
+<h3 class="qg">Traps</h3>
+
+<article class="item p2" id="q21" data-p="2" data-t="trap"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt trap">Trap</span>Q21. Every programme gets 4.8 out of 5 in feedback, but branch complaints haven’t fallen. What’s wrong?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why it catches people:</b> candidates assume good feedback means good training, but feedback measures only Kirkpatrick’s level 1.</p>
+  <p class="weak"><b>Most candidates say:</b> “High feedback shows the training works, so the complaints must be due to something else.” <b>Why it falls flat:</b> satisfaction barely predicts learning or behaviour, and the training may be aimed at the wrong problem.</p>
+  <div class="model"><span class="chip say">Model answer · about 55 seconds</span><p>“Sir, the 4.8 tells us people liked the programmes, not that anything changed at the counter. That is Kirkpatrick’s level 1, and research such as the 1997 meta-analysis by Alliger and colleagues finds that liking a course says little about whether people learn or apply it.</p><p>I would check three things.</p><ul><li>Was the need right? If complaints are about server downtime or staff shortages, that is a system problem, and no course will fix it.</li><li>Did they learn? A pre- and post-test would show it.</li><li>Did they apply it? Mystery visits and complaint categories by branch, before and after training, would show that.</li></ul><p>I would also redesign the form to ask about relevance and intention to use, not the venue and the lunch. High feedback with no change is a warning sign, not a success.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>Kirkpatrick level 1 vs levels 3 and 4</span><span>smile sheets</span><span>Mager and Pipe: a system problem</span><span>utility reactions (Alliger and colleagues, 1997)</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “So should we stop collecting feedback?” → “No. Level 1 is cheap and catches poor faculty or irrelevant content. Just don’t report it as impact.”</p><p><b>Follow-up 2 (tougher):</b> “Complaints fell 10% after training, but a new mobile app launched the same month. Can you claim the 10%?” → “Not all of it. I would compare trained and untrained branches, which both got the app; only the gap between them belongs to the training.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s5">↑ notes</a></div></article>
+
+<article class="item p2" id="q22" data-p="2" data-t="trap"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt trap">Trap</span>Q22. A training programme reports an ROI of 300%. Should we celebrate?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why it catches people:</b> a big number sounds like proof; the panel checks whether you know how ROI is built and where it gets inflated.</p>
+  <p class="weak"><b>Most candidates say:</b> “Yes, it means we earned three times what we spent.” <b>Why it falls flat:</b> ROI uses net benefits, so 300% means benefits of four times the cost, and the figure may not survive scrutiny.</p>
+  <div class="model"><span class="chip say">Model answer · about 55 seconds</span><p>“Ma’am, not until I have seen how it was calculated. First, the arithmetic: Phillips’ ROI is net benefits divided by costs, times 100. So 300% means benefits of four times the cost, a benefit–cost ratio of 4 to 1.</p><p>Then four checks:</p><ul><li><b>Costs:</b> are they fully loaded? Participants’ salaries for the days away, relievers, travel, design and the platform are often left out.</li><li><b>Isolation:</b> was the effect separated from other causes, through a control group or trend analysis, or was every improvement credited to training?</li><li><b>Conversion:</b> are the rupee values conservative, and limited to first-year benefits for a short course?</li><li><b>Source:</b> do the figures come from trainees’ own estimates, unadjusted for confidence?</li></ul><p>If it survives all four, we celebrate and copy the programme. If not, it is a marketing number, not an ROI.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>ROI = net benefits ÷ costs × 100</span><span>BCR 4 : 1</span><span>fully loaded costs</span><span>isolating the effect</span><span>conservative conversion</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Calculate it: costs ₹25 lakh, monetised benefits ₹75 lakh.” → “Net benefit ₹50 lakh; ROI = 50 ÷ 25 × 100 = 200%; BCR = 75 ÷ 25 = 3 : 1.”</p><p><b>Follow-up 2 (tougher):</b> “Should every programme have an ROI study?” → “No, it is expensive. Phillips recommends taking only a small share of programmes to ROI: the large, costly, strategic or high-profile ones. A KYC refresher needs level-3 evidence; a bank-wide credit academy may deserve level 5.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s5">↑ notes</a></div></article>
+
+<article class="item p2" id="q23" data-p="2" data-t="trap"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt trap">Trap</span>Q23. A trainer says he has matched the course to each officer’s learning style: visual, auditory or kinaesthetic. Is that good practice?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why it catches people:</b> learning styles sound scientific and fill training brochures, but matching teaching to them is not supported by evidence.</p>
+  <p class="weak"><b>Most candidates say:</b> “Yes, everyone learns differently, so matching styles improves learning.” <b>Why it falls flat:</b> the claim that teaching in a person’s preferred style improves results has not held up in controlled studies.</p>
+  <div class="model"><span class="chip say">Model answer · about 50 seconds</span><p>“Sir, it sounds good, but the evidence doesn’t support it. A 2008 review by Pashler and colleagues found almost no proof that teaching people in their preferred style improves learning. People do have preferences, but the best method depends on the content, not the learner’s label. You learn cash handling by doing it, and a policy change by reading and discussing it.</p><p>What does work is a mix of methods for everyone, real practice with feedback, spaced quizzes, and Kolb’s full cycle of experience, reflection, concept and application.</p><p>So I would thank the trainer, and ask him to spend that effort on taking every officer round the full cycle instead. Kolb’s styles help design a balanced course; they shouldn’t sort people into boxes.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>the “meshing” claim</span><span>Pashler and colleagues (2008)</span><span>Kolb’s full cycle</span><span>content decides the method</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Then why do Kolb and Honey and Mumford still appear in every HR textbook?” → “Because the cycle is a sound design idea, and knowing your own preference helps you stretch beyond it. Only the claim that matching boosts results is weak.”</p><p><b>Follow-up 2 (tougher):</b> “The trainer says his officers love it. Isn’t that enough?” → “That is level 1 again. If we want to keep it, let’s test it: one batch matched, one mixed, and compare their level-2 and level-3 results.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s3">↑ notes</a></div></article>
+</section>
+
+<!-- ---------- YOUR VIEW ---------- -->
+<section class="qsec">
+<h3 class="qg">Your view</h3>
+
+<article class="item p3" id="q24" data-p="3" data-t="view"><details class="qa"><summary><span class="badge p3">★★★</span><span class="qt view">Your view</span>Q24. Should JAIIB and CAIIB be required for promotion, or are they just exams for increments?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> a live debate inside banks; they want a clear stance that respects staff and shows you know what the qualifications earn today.</p>
+  <p class="weak"><b>Most candidates say:</b> “Yes, they should be compulsory because knowledge is important.” <b>Why it falls flat:</b> no facts on current incentives, no downside, no design.</p>
+  <div class="model"><span class="chip say">Model answer · about 55 seconds</span><p>“Ma’am, I would make JAIIB a requirement for promotion beyond Scale I, and keep CAIIB as a strong advantage rather than a bar.</p><p>Today the incentive is pay. Under the 9th Joint Note of March 2024, an officer gets one increment for JAIIB and, from November 2022, two for CAIIB. That rewards passing, but doesn’t ensure the bank uses the knowledge.</p><p>For linking them to promotion: a common base in law, credit and risk for everyone who will sanction loans or lead a branch. Against: exams can reward memory over judgement, and staff in remote branches have less time to study.</p><p>So: JAIIB as an eligibility condition, with a fair window and study support; CAIIB counted in promotion marks; and for specialist posts, the role-specific certifications RBI already requires. Qualifications should open doors, not just add increments.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>9th Joint Note (8 Mar 2024)</span><span>one increment for JAIIB, two for CAIIB</span><span>professional qualification pay</span><span>RBI certification before posting</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “What does an officer get if she passes CAIIB at the top of her scale?” → “Professional qualification pay, or an earlier stagnation increment depending on her stage, under the same joint note, so the incentive isn’t lost.”</p><p><b>Follow-up 2 (tougher):</b> “Unions will say this blocks promotion for experienced staff who never had time to study. Your response?” → “A transition window, credit for long experience in the interview, and bank-funded preparation. The aim is a better-prepared cadre, not fewer promotions, and any change to promotion policy would be discussed with the officers’ associations first.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s7">↑ notes</a></div></article>
+
+<article class="item p2" id="q25" data-p="2" data-t="view"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt view">Your view</span>Q25. E-learning modules get completed by clicking “next”. Is e-learning in banks a box-ticking exercise? How would you make it real?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> everyone in a PSB has clicked through a mandatory module; they want honesty plus a practical redesign.</p>
+  <p class="weak"><b>Most candidates say:</b> “E-learning is the future, so it is very effective.” <b>Why it falls flat:</b> it ignores the obvious problem the panel has just described.</p>
+  <div class="model"><span class="chip say">Model answer · about 60 seconds</span><p>“Sir, it often is, but the fault is in the design, not the medium. E-learning gives a bank what no classroom can: reach to every branch, one consistent message, and a completion record that auditors and RBI can check. RBI’s KYC Directions, for instance, require on-going training, and the LMS proves it.</p><p>To make it real, I would:</p><ul><li>replace slides with short scenarios: a customer, a document, a decision and its consequence;</li><li>test from a random question bank with a pass mark, and repeat key questions weeks later;</li><li>keep modules under ten minutes, on the phone;</li><li>link each module to a task at the branch that the manager checks.</li></ul><p>Bank of Baroda’s 2024-25 scheme, for example, required officers to pass at least twenty weekly quizzes as well as essential courses. And I would judge e-learning by audit findings, not completion rates.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>LMS audit trail</span><span>scenario-based e-learning</span><span>retrieval practice</span><span>KYC Directions, para 79</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “How would you catch people clicking through?” → “Time on module and score patterns by branch. If a whole branch finishes a 20-minute module in three minutes with full marks, the branch manager hears about it.”</p><p><b>Follow-up 2 (tougher):</b> “Some senior staff aren’t comfortable on phones. Doesn’t mobile learning exclude them?” → “Offer the same module on the branch desktop and a short assisted session. The format can vary as long as the learning and the record are the same.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s4">↑ notes</a></div></article>
+
+<article class="item p2" id="q26" data-p="2" data-t="view"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt view">Your view</span>Q26. Business correspondents and outsourced staff face our customers too. Should the bank spend its training budget on them?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> branchless banking runs through agents; the panel wants to see whether you think about the customer and the bank’s risk, not just the payroll (<a href="../current_affairs/master_brief/04_government_schemes_policy.html#gs4">current affairs</a>).</p>
+  <p class="weak"><b>Most candidates say:</b> “No, they are not our employees, so their companies should train them.” <b>Why it falls flat:</b> to the customer the agent is the bank, and the KYC, fraud and conduct risks land on the bank.</p>
+  <div class="model"><span class="chip say">Model answer · about 60 seconds</span><p>“Ma’am, yes, for anything that touches customer risk, and in a lighter form than for our own staff.</p><p>To a villager, the business correspondent is the bank. Right now banks are running re-KYC camps in 2.70 lakh panchayats and urban local bodies until 31 December, and business correspondents are the bank’s face in many of those villages. Bank of Maharashtra’s BC network, for example, grew from 3,000 to 10,000 in two years. Any KYC shortcut or mis-selling there becomes our fraud, our complaint and our reputation.</p><p>So I would train them in three things: KYC and fraud red flags, fair conduct and grievance routes, and how to warn customers about digital fraud. The format would be short, mobile and in the local language, delivered through the BC company but with our content and our tests.</p><p>Their employer handles general skills; we own the risk-critical ones.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>business correspondents</span><span>saturation campaign (to 31 Dec 2026)</span><span>outsourcing doesn’t outsource risk</span><span>local-language micro-modules</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Who pays for it?” → “Shared: the bank funds the risk-critical content and testing, and the BC company funds the time. Completing the training can be written into the BC agreement.”</p><p><b>Follow-up 2 (tougher):</b> “A BC agent is caught helping open mule accounts. Was that a training failure?” → “Partly, perhaps, but mostly a control and incentive failure: commission paid per account opened, and no checks on who brings customers in. I would review both, and the agreement should allow immediate termination for fraud.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s7">↑ notes</a></div></article>
+</section>
+
+<!-- ---------- CURRENT LINKS ---------- -->
+<section class="qsec">
+<h3 class="qg">Current links</h3>
+
+<article class="item p3" id="q27" data-p="3" data-t="ca"><details class="qa"><summary><span class="badge p3">★★★</span><span class="qt ca">Current link</span>Q27. AI is changing banking work. You have a budget to reskill a thousand clerks. What would you teach them, and how?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> reskilling is now on the government’s banking agenda (<a href="../current_affairs/master_brief/01_hr_labour_employment.html#d1">banking committee</a>, <a href="../current_affairs/master_brief/01_hr_labour_employment.html#d3">AI and jobs</a>); they want a concrete plan that is humane, realistic and union-aware.</p>
+  <p class="weak"><b>Most candidates say:</b> “I would teach them AI and computer skills.” <b>Why it falls flat:</b> no destination roles, no needs analysis, and no thought for how the clerks will feel about it.</p>
+  <div class="model"><span class="chip say">Model answer · about 60 seconds</span><p>“Sir, I would start from the destination, not the technology: which roles will these clerks move into as AI takes over data entry and routine queries?</p><p>The likely ones are customer advice and product sales, digital onboarding and video KYC support, credit processing, and fraud monitoring. So the curriculum has three layers:</p><ul><li>AI literacy for all: what the tools do, where they go wrong, and data privacy.</li><li>Role skills by track, including the certification RBI requires for anyone selling third-party products.</li><li>Customer and judgement skills, which AI does not replace.</li></ul><p>The method: a short assessment to place people, hands-on labs on our own systems, then supervised work in the new role. I would involve the unions early, with a clear message that this is redeployment, not retrenchment.</p><p>HDFC Bank says it has trained over 50,000 staff in AI; public sector banks need that scale too.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>reskilling before redeployment</span><span>destination roles</span><span>certification for third-party product sales (para 59)</span><span>union consultation</span><span>“a future-ready workforce”</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “The Chief Economic Adviser says the AI transition could be painful. Do you agree?” → “Yes, especially for entry-level jobs. On 9 December he said that if on-the-job training doesn’t happen, people cannot ‘parachute’ into mid-level jobs (<a href="../current_affairs/daily/2026-12-09.html#d9b">current affairs</a>). For banks that means redesigning induction too, with rotations, mentors and simulations replacing the routine tasks freshers used to learn on.”</p><p><b>Follow-up 2 (tougher):</b> “What if two hundred of the thousand can’t or won’t move to the new roles?” → “Find out which it is. For ‘can’t’, a longer track or a role that uses their strengths, such as customer service in rural branches. For ‘won’t’, honest counselling about where the work is going. In a PSB the answer is redeployment over time, with no one discarded.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s7">↑ notes</a></div></article>
+
+<article class="item p2" id="q28" data-p="2" data-t="ca"><details class="qa"><summary><span class="badge p2">★★</span><span class="qt ca">Current link</span>Q28. The data protection law’s main duties start in May 2027. What training would HR and branch staff need before then?<span class="hint">Speak first, then tap</span></summary><div class="ans">
+  <p class="whyask"><b>Why they ask:</b> the core duties start in five months and touch every employee who handles personal data; they want role-wise thinking with the facts right (<a href="../current_affairs/master_brief/04_government_schemes_policy.html#gs10">current affairs</a>).</p>
+  <p class="weak"><b>Most candidates say:</b> “Everyone should be trained on the DPDP Act.” <b>Why it falls flat:</b> one course for all, and nothing on what each role must actually do differently.</p>
+  <div class="model"><span class="chip say">Model answer · about 60 seconds</span><p>“Ma’am, I would train by role, because the law asks different things of different people from 13 May 2027.</p><ul><li><b>HR staff</b> hold Aadhaar, PAN, medical and family data. They need to know that employment purposes are a legitimate use without fresh consent, but other uses need a lawful basis. They must collect only what is needed, restrict access, answer staff requests to see or correct data within 90 days, and build safeguards into payroll and background-check contracts.</li><li><b>Branch staff</b> need consent and notice practice, no customer data on personal phones or chat groups, care with children’s data, and phishing awareness.</li><li><b>Everyone</b> needs to recognise a breach and report it at once, because the bank must tell the Data Protection Board without delay and file a detailed report within 72 hours.</li></ul><p>Penalties reach ₹250 crore for weak security safeguards, so trained staff are our cheapest control.”</p></div>
+  <p class="drop"><b>Drop naturally:</b> <span>DPDP core duties from 13 May 2027</span><span>legitimate use for employment (Section 7(i))</span><span>72-hour breach report</span><span>90-day reply to data requests</span><span>₹250 crore penalty</span></p>
+  <div class="fu"><p><b>Follow-up 1:</b> “Is the law fully in force now?” → “No. The Data Protection Board was set up on paper in November 2025, consent managers could register from 13 November 2026, and the core duties start on 13 May 2027. As of early December the Board was still not functioning.”</p><p><b>Follow-up 2 (tougher):</b> “An HR assistant emails a staff list with Aadhaar numbers to the wrong vendor. What happens after May 2027?” → “It is a personal data breach: contain it, inform the affected staff and the Board without delay, file the detailed report within 72 hours, and fix the process. That is exactly the drill I would rehearse before May.”</p></div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#s7">↑ notes</a></div></article>
+</section>
+
+<!-- ============ RECAP ============ -->
+<div class="box recap" id="recap">
+  <h2>Revision box: Module 4 in 10 lines</h2>
+  <ol>
+    <li><b>The chain:</b> Need → Design → Deliver → Transfer → Evaluate, with ADDIE underneath. ADDIE has no transfer step, so add it on purpose.</li>
+    <li><b>Needs analysis:</b> McGehee and Thayer’s organisation, task, person (“Our Tellers Perform”). Start from audit, inspection, complaints, fraud reports and new rules, then ask Mager and Pipe’s “can’t or won’t?”.</li>
+    <li><b>Adults</b> learn by Knowles’ six assumptions (“Nine Senior Executives Rarely Obey Memos”). Kolb’s cycle (experience → reflection → concept → experiment) is a design tool; matching “learning styles” lacks evidence.</li>
+    <li><b>70-20-10</b> (Lombardo and Eichinger, 1996) is a rule of thumb; in banks the 10 makes the 70 safe. Beat Ebbinghaus’s forgetting curve with spaced quizzes and job aids.</li>
+    <li><b>Methods:</b> job instruction (prepare, present, try out, follow up), cases, role play, in-basket, simulation, vestibule, e-learning. Release staff with a calendar, cluster sessions, internal trainers and relievers.</li>
+    <li><b>Kirkpatrick:</b> reaction, learning, behaviour, results; plan from level 4 backwards. <b>Phillips:</b> ROI = net benefits ÷ costs × 100 (150% ROI = BCR 2.5 : 1); isolate the effect and fully load the costs.</li>
+    <li><b>CIRO</b> = Context, Input, Reaction, Outcome (Warr, Bird, Rackham, 1970); <b>CIPP</b> = Context, Input, Process, Product (Stufflebeam). <b>Transfer:</b> Baldwin and Ford’s trainee, design, work environment; the manager before the course matters most.</li>
+    <li><b>Coach</b> = skill today (GROW: Goal, Reality, Options, Will); <b>mentor</b> = career tomorrow; <b>counsellor</b> = the person right now, through an EAP (Module 7).</li>
+    <li><b>Institutions:</b> IIBF 1928 · NIBM and CAB 1969 (RBI) · BIRD 1983 (NABARD) · IDRBT 1996 · CAFRAL 2011. Officers get one increment for JAIIB and two for CAIIB (9th Joint Note, 8 Mar 2024).</li>
+    <li><b>Mandatory:</b> KYC training (KYC Directions 2025, para 79); cyber awareness (RBI 2026 directions); POSH (Section 19(c), Rule 13); certification before posting (Miscellaneous Directions 2025, para 59); CVC preventive vigilance; DPDP duties from 13 May 2027.</li>
+  </ol>
+</div>
+
+<div class="box" id="sources">
+  <h2>Sources and further reading</h2>
+  <ul class="src">
+    <li><b>Standard texts:</b> Raymond A. Noe, <i>Employee Training and Development</i>; Irwin L. Goldstein and J. Kevin Ford, <i>Training in Organizations</i>; P. Nick Blanchard and James W. Thacker, <i>Effective Training</i>; Malcolm Knowles, <i>The Modern Practice of Adult Education</i> (1970) and <i>The Adult Learner</i>; David A. Kolb, <i>Experiential Learning</i> (1984); Donald L. Kirkpatrick and James D. Kirkpatrick, <i>Evaluating Training Programs: The Four Levels</i>; Jack J. Phillips, <i>Return on Investment in Training and Performance Improvement Programs</i>; John Whitmore, <i>Coaching for Performance</i> (1992); Udai Pareek and T.V. Rao, <i>Designing and Managing Human Resource Systems</i>; K. Aswathappa, <i>Human Resource Management</i>.</li>
+    <li><b>Research cited:</b> McGehee and Thayer (1961), <i>Training in Business and Industry</i>; Mager and Pipe (1970), <i>Analyzing Performance Problems</i>; Warr, Bird and Rackham (1970), <i>Evaluation of Management Training</i>; Stufflebeam and colleagues (1971), <i>Educational Evaluation and Decision Making</i>; Baldwin and Ford (1988), <i>Personnel Psychology</i>; Broad and Newstrom (1992), <i>Transfer of Training</i>; Lombardo and Eichinger (1996), <i>The Career Architect Development Planner</i>; Alliger and colleagues (1997), <i>Personnel Psychology</i>; Brinkerhoff (2003), <i>The Success Case Method</i>; Pashler, McDaniel, Rohrer and Bjork (2008), <i>Psychological Science in the Public Interest</i>.</li>
+    <li><b>Institutions:</b> NIBM: <a href="https://www.nibmindia.org/about-the-institute-vision/">NIBM, About the Institute</a> · <a href="https://rbi.org.in/ScriptS/chro_1968.aspx">RBI chronology of events</a> (24 Sept 1969). IIBF: <a href="https://www.iibf.org.in/pages/about-us">IIBF, About us</a> · <a href="https://timesofindia.indiatimes.com/business/india-business/iib-to-change-name-to-indian-institute-of-banking-finance/articleshow/142578.cms">Times of India (PTI), 22 Aug 2003</a> (renaming). CAFRAL: <a href="https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=56705">RBI press release, 7 Nov 2023</a> · <a href="https://www.cafral.org.in/about-us">CAFRAL, About us</a>. BIRD: <a href="https://www.nabard.org/training-establishment.aspx">NABARD, Training establishments</a>. CAB: <a href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=27587">RBI press release, 15 Nov 2012</a> · <a href="https://cictab.org/wp-content/uploads/2023/05/2.-Exposure-Visit-Programme-in-SHG-JLG-and-Farmers-Collectives-For-CEOs-and-Senior-Executives.pdf">CICTAB course report, Nov 2022</a> (founding name in 1969; renamed in 1974). IDRBT: <a href="https://www.idrbt.ac.in/milestones/">IDRBT, Milestones</a> · <a href="https://www.rbi.org.in/scripts/PublicationsView.aspx?Id=20315">RBI, Booklet on Payment Systems, 25 Jan 2021</a>.</li>
+    <li><b>JAIIB and CAIIB increments:</b> <a href="https://bank.sbi/documents/17826/21606/050924-e-CIRCULAR+9TH+JOINT+NOTE+SALARY+REVISION+OF+OFFICERS.pdf/44a8586d-f728-aa1a-e472-d7dac62ab401?t=1725517531955">SBI e-circular on the 9th Joint Note, 18 Jun 2024</a> · <a href="https://aiboc.org/wp-content/uploads/2024/03/06_2024_aiboc_9th_joint_note__.pdf">AIBOC circular, 8 Mar 2024</a> (an officers’ association).</li>
+    <li><b>Certification before posting:</b> <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=10548&amp;Mode=0">RBI, Capacity Building in Banks and AIFIs, 11 Aug 2016</a> · <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13136&amp;Mode=0">RBI (Commercial Banks – Miscellaneous) Directions, 2025, 28 Nov 2025, updated 19 Oct 2026</a> (paragraphs 58–62) · <a href="https://www.iibf.org.in/pages/certification-areas-identified-by-rbi-details">IIBF, courses meeting RBI’s certification areas</a>.</li>
+    <li><b>KYC training:</b> <a href="https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13141">RBI (Commercial Banks – Know Your Customer) Directions, 2025, 28 Nov 2025, updated 27 Nov 2026</a> (paragraph 79; money mule and “highly suspicious” account definitions) · <a href="https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=61705">RBI press release on the consolidated Master Directions, 28 Nov 2025</a>.</li>
+    <li><b>Cyber security training:</b> <a href="https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13643">RBI (Commercial Banks – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026, 31 Jul 2026, updated 1 Oct 2026</a> (paragraphs 198–204; paragraph 230 on the repeal of the 2016 framework).</li>
+    <li><b>POSH:</b> <a href="https://nationalarchives.nic.in/sites/default/files/2025-07/3%20POSH%20Act%202013.pdf">POSH Act, 2013 (text)</a> · <a href="https://www.wcd.gov.in/documents/uploaded/1719914401_2NUqe91gql.pdf">POSH Rules, 2013, Gazette notification of 9 Dec 2013</a> (Rule 13) · <a href="https://indiankanoon.org/doc/38950634">Aureliano Fernandes v. State of Goa, Supreme Court, 12 May 2023</a>.</li>
+    <li><b>CVC:</b> <a href="https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2328846&amp;lang=1&amp;reg=1">PIB, 27 Oct 2026</a> (Vigilance Awareness Week 2026 and the campaign) · <a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9726_20260828_12593301.pdf">CVC campaign activities, Annexure A, Aug 2026</a> (capacity building; the fraud advisory board’s observation on credit training).</li>
+    <li><b>Bank of Baroda and Bank of Maharashtra training:</b> <a href="https://www.goldenpeacockaward.com/national-winners/golden-peacock-national-training-award-past-winners.html">Golden Peacock National Training Award winners</a> (Baroda Apex Academy, Gandhinagar, 2020) · <a href="https://bankofbaroda.bank.in/locate-us/branches/rajasthan/jaipur/malviya-marg/rtcjai">Bank of Baroda, Baroda Academy Jaipur</a> · <a href="https://www.bobwokar.com/wp-content/uploads/2024/11/E-LEARNING-FY-2024-2025.pdf">Bank of Baroda e-learning circular, 24 May 2024</a> (a copy posted on a staff union website) · <a href="https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/162da7db-75cf-43e3-8eed-55c9a184e015.pdf">Bank of Maharashtra RFP 71/2024-25</a> (training facilities; LMS in HRMS) · <a href="https://fulfilment.gem.gov.in/contract/slafds?fileDownloadPath=SLA_UPLOAD_PATH%2F2026%2FSep%2FGEM_2026_B_8013058%2FCLM0010%2FRFPATC38_8537b045-d7af-4387-85541788876835633_Jasveen.singh.pdf">Bank of Maharashtra pre-promotion training RFP, Sept 2026 (GeM)</a>.</li>
+    <li><b>Train-the-trainer:</b> <a href="https://iibf.esdsconnect.com/uploads/exam_instruction/34783_exam.pdf">IIBF, Certified Bank Trainer course: rules and syllabus</a> (developed with NIBM).</li>
+    <li><b>Current affairs used here:</b> the banking committee’s capacity-building brief (<a href="../current_affairs/master_brief/01_hr_labour_employment.html#d1">master brief 01, d1</a>); AI and jobs (<a href="../current_affairs/master_brief/01_hr_labour_employment.html#d3">01, d3</a>); work stress (<a href="../current_affairs/master_brief/01_hr_labour_employment.html#e1">01, e1</a>); mule accounts and RBI’s debit-hold rules (<a href="../current_affairs/master_brief/02_banking_and_psbs.html#bk7">02, bk7</a>); frauds and the bank-staff problem (<a href="../current_affairs/master_brief/02_banking_and_psbs.html#bk8">02, bk8</a>); new rules for banks (<a href="../current_affairs/master_brief/02_banking_and_psbs.html#bk10">02, bk10</a>); Bank of Baroda in 2026 (<a href="../current_affairs/master_brief/02_banking_and_psbs.html#bk12">02, bk12</a>); the new Income-tax Act and payroll forms (<a href="../current_affairs/master_brief/04_government_schemes_policy.html#gs2">04, gs2</a>); the Jan Dhan re-KYC drive (<a href="../current_affairs/master_brief/04_government_schemes_policy.html#gs4">04, gs4</a>); the DPDP timeline (<a href="../current_affairs/master_brief/04_government_schemes_policy.html#gs10">04, gs10</a>); the CEA on AI and RBI’s Q-SAFE report (<a href="../current_affairs/daily/2026-12-09.html#d9b">9 Dec, d9b</a>); Anti-Corruption Day and staff collusion in mule accounts (<a href="../current_affairs/daily/2026-12-09.html#d9c">9 Dec, d9c</a>).</li>
+  </ul>
+</div>
+
+</div>
+
+<script>
+(function(){
+  var key='mod:04';
+  var items=[].slice.call(document.querySelectorAll('.item'));
+  var btns=[].slice.call(document.querySelectorAll('[data-filter]'));
+  function apply(f){
+    var shown=0;
+    items.forEach(function(it){
+      var p=+it.getAttribute('data-p'), t=it.getAttribute('data-t');
+      var ok=f==='all'||(f==='p3'&&p===3)||f===t;
+      it.classList.toggle('hidden',!ok); if(ok)shown++;
+    });
+    [].forEach.call(document.querySelectorAll('section.qsec'),function(s){
+      s.classList.toggle('hidden',s.querySelectorAll('.item:not(.hidden)').length===0);
+    });
+    btns.forEach(function(b){b.classList.toggle('on',b.getAttribute('data-filter')===f);});
+    document.getElementById('shown').textContent='Showing '+shown+' of '+items.length;
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.getAttribute('data-filter'));});});
+
+  var speak=false, sbtn=document.getElementById('speak');
+  sbtn.addEventListener('click',function(){
+    speak=!speak; sbtn.classList.toggle('on',speak);
+    sbtn.textContent='Speaking mode: '+(speak?'on':'off');
+    [].forEach.call(document.querySelectorAll('details.qa, details.rf'),function(d){d.open=false;});
+    [].forEach.call(document.querySelectorAll('details.anchor'),function(d){d.open=!speak;});
+  });
+
+  var tleft=45, iv=null, tel=document.getElementById('timer');
+  function render(){var m=Math.floor(tleft/60), s=tleft%60; tel.textContent=(tleft<=0?'Time!':m+':'+(s<10?'0':'')+s); tel.classList.toggle('low',tleft<=10);}
+  document.getElementById('tstart').addEventListener('click',function(){
+    clearInterval(iv); tleft=45; render();
+    iv=setInterval(function(){tleft--; render(); if(tleft<=0){clearInterval(iv);}},1000);
+  });
+  document.getElementById('treset').addEventListener('click',function(){clearInterval(iv); tleft=45; render();});
+
+  document.getElementById('openAll').addEventListener('click',function(){[].forEach.call(document.querySelectorAll('details.qa'),function(d){d.open=true;});});
+  document.getElementById('closeAll').addEventListener('click',function(){[].forEach.call(document.querySelectorAll('details.qa'),function(d){d.open=false;});});
+
+  var prev=[];
+  window.addEventListener('beforeprint',function(){prev=[].map.call(document.querySelectorAll('details'),function(d){return d.open;});[].forEach.call(document.querySelectorAll('details'),function(d){d.open=true;});});
+  window.addEventListener('afterprint',function(){[].forEach.call(document.querySelectorAll('details'),function(d,i){d.open=!!prev[i];});});
+
+  var state={};try{state=JSON.parse(localStorage.getItem(key)||'{}');}catch(e){}
+  function save(){try{localStorage.setItem(key,JSON.stringify(state));}catch(e){}}
+  var qboxes=[].slice.call(document.querySelectorAll('.item .done input'));
+  var mboxes=[].slice.call(document.querySelectorAll('input.mastered'));
+  function upd(){
+    var q=qboxes.filter(function(b){return b.checked;}).length, m=mboxes.filter(function(b){return b.checked;}).length;
+    document.getElementById('progress').textContent='Practised '+q+' of '+qboxes.length+' · Sections mastered '+m+' of '+mboxes.length;
+  }
+  qboxes.forEach(function(b){var id=b.closest('.item').id; b.checked=!!state[id]; b.addEventListener('change',function(){state[id]=b.checked; save(); upd();});});
+  mboxes.forEach(function(b){var id='m-'+b.getAttribute('data-k'); b.checked=!!state[id]; b.addEventListener('change',function(){state[id]=b.checked; save(); upd();});});
+  upd(); apply('all');
+})();
+</script>
+</body>
+</html>
