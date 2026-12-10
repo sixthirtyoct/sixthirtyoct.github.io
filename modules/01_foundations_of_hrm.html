@@ -1,0 +1,1396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module 01 · Foundations of HRM and Strategic HR — IBPS SO HR Interview</title>
+<style>
+:root{
+  --ink:#1d2433;--muted:#5b6475;--line:#d9dee7;--panel:#f6f7fb;--bg:#fff;
+  --p3:#c0262d;--p3soft:#fff4f3;--p3edge:#f3b4b0;
+  --p2:#b45309;--p2soft:#fff8eb;--p2edge:#f3d19a;
+  --p1:#64748b;--p1soft:#f8fafc;--p1edge:#d5dbe3;
+  --attn:#6d28d9;--attnsoft:#f6f1ff;--attnedge:#d9c9fb;
+  --her:#0f766e;--hersoft:#ecfbf7;--heredge:#a6e1d4;
+  --why:#1d4ed8;--whysoft:#eef4ff;
+  --view:#15803d;--viewsoft:#effaf2;
+  --aid:#be185d;--aidsoft:#fdf2f8;--aidedge:#f5c2dd;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Nirmala UI","Mangal","Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:18px 18px 90px}
+a{color:var(--why)}
+header.page{border-bottom:3px solid var(--ink);padding-bottom:12px;margin-bottom:10px}
+.kicker{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+h1{font-size:30px;line-height:1.2;margin:6px 0 8px}
+.sub{color:var(--muted);font-size:14px}
+.sub b{color:var(--ink)}
+.series{font-size:13px;color:var(--muted);margin-top:10px;line-height:1.9}
+.series .soon{border:1px dashed var(--line);border-radius:6px;padding:1px 7px}
+.box{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:14px 0;background:var(--panel)}
+.box h2{border:0;margin:0 0 6px;padding:0;font-size:17px}
+.box ol,.box ul{margin:4px 0 0 20px;padding:0}
+.box li{margin:3px 0}
+.toc{columns:2;column-gap:28px;margin:6px 0 0 18px;padding:0}
+.toc li{margin:2px 0;break-inside:avoid}
+.legend{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:center;font-size:14.5px}
+.badge{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.03em;padding:2px 9px;border-radius:999px;border:1px solid transparent;vertical-align:middle;white-space:nowrap;line-height:1.6}
+.badge.p3{background:var(--p3);color:#fff}
+.badge.p2{background:var(--p2soft);color:var(--p2);border-color:var(--p2edge)}
+.badge.p1{background:#f1f5f9;color:var(--p1);border-color:var(--p1edge)}
+.chip{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;border-radius:5px;padding:1px 7px;margin-right:6px;vertical-align:1px}
+.chip.lens{background:var(--why);color:#fff}
+.chip.aid{background:var(--aid);color:#fff}
+.chip.trap{background:var(--attn);color:#fff}
+.chip.say{background:#a16207;color:#fff}
+h2.sec{font-size:23px;margin:34px 0 6px;padding-top:12px;border-top:2px solid var(--line)}
+h3{font-size:18.5px;margin:20px 0 6px}
+h4{font-size:15.5px;margin:14px 0 4px}
+p{margin:6px 0}
+ul.n,ol.n{margin:4px 0 8px 20px;padding:0}
+ul.n li,ol.n li{margin:3px 0}
+.def{border-left:4px solid #334155;background:#f8fafc;padding:8px 12px;border-radius:8px;margin:8px 0}
+.def .who{display:block;font-weight:800;font-size:13px;color:var(--muted);margin-bottom:2px}
+.def q{font-style:italic}
+.lens,.aid,.trap,.say{padding:9px 13px;border-radius:9px;margin:10px 0}
+.lens{background:var(--whysoft);border-left:5px solid var(--why)}
+.aid{background:var(--aidsoft);border:1px solid var(--aidedge);border-left:5px solid var(--aid)}
+.trap{background:var(--attnsoft);border-left:5px solid var(--attn)}
+.say{background:#fffdf3;border:1px solid #f1e3a6;border-left:5px solid #ca8a04}
+.say em{font-style:italic}
+.lens ul,.aid ul,.trap ul,.say ul{margin:4px 0 0 18px;padding:0}
+.terms{font-size:14px;color:#334155;margin:10px 0 0}
+.terms span{display:inline-block;background:#f1f5f9;border-radius:6px;padding:0 6px;margin:2px 4px 2px 0}
+.goq{font-size:13.5px;margin:8px 0 0}
+.tblwrap{overflow-x:auto;margin:8px 0}
+table.t{border-collapse:collapse;width:100%;font-size:14.5px;min-width:560px}
+table.t th,table.t td{border:1px solid var(--line);padding:6px 9px;vertical-align:top;text-align:left}
+table.t th{background:#f1f5f9;font-weight:800}
+table.t td:first-child{font-weight:700;background:#fbfcfe}
+.flow{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.flow .st{flex:1 1 140px;border:1px solid var(--aidedge);background:#fff;border-radius:9px;padding:8px 10px;position:relative}
+.flow .st b{display:block;font-size:14.5px}
+.flow .st .s{display:block;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--aid)}
+.flow .st span.x{display:block;font-size:13.5px;color:#334155}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:8px 0}
+.cell{border:1px solid var(--line);border-radius:9px;background:#fff;padding:8px 11px;font-size:14.5px}
+.cell h5{margin:0 0 3px;font-size:14.5px}
+.matrix{display:grid;grid-template-columns:auto 1fr 1fr;gap:6px;margin:10px 0;font-size:14px}
+.matrix .ax{font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;justify-content:center;text-align:center}
+.matrix .q{border:1px solid var(--aidedge);background:#fff;border-radius:9px;padding:8px 10px}
+.matrix .q b{display:block}
+.tl{list-style:none;margin:6px 0;padding:0;border-left:3px solid var(--aidedge)}
+.tl li{position:relative;padding:3px 0 6px 16px}
+.tl li::before{content:"";position:absolute;left:-7px;top:10px;width:11px;height:11px;border-radius:50%;background:var(--aid)}
+.tl .y{font-weight:800;margin-right:6px}
+.toolbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.97);backdrop-filter:blur(4px);border-bottom:1px solid var(--line);padding:8px 0;margin:10px 0 4px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.toolbar .lab{font-size:12.5px;color:var(--muted);font-weight:700;margin-right:2px}
+.toolbar button{font:inherit;font-size:13px;padding:5px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.toolbar button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.toolbar .sep{width:1px;height:22px;background:var(--line);margin:0 4px}
+.toolbar .count{margin-left:auto;font-size:13px;color:var(--muted)}
+h3.qg{font-size:17px;margin:22px 0 6px;color:#334155}
+.item{border:1px solid var(--line);border-left:7px solid var(--p1edge);border-radius:12px;padding:4px 12px 8px;margin:10px 0;background:#fff;break-inside:avoid}
+.item.p3{border-left-color:var(--p3);background:var(--p3soft);border-color:var(--p3edge)}
+.item.p2{border-left-color:var(--p2)}
+details.qa{margin:4px 0}
+details.qa>summary{cursor:pointer;list-style:none;padding:8px 2px;font-weight:700}
+details.qa>summary::-webkit-details-marker{display:none}
+details.qa>summary .badge{margin-right:6px}
+details.qa>summary .hint{font-weight:500;font-size:12.5px;color:var(--muted);margin-left:6px;white-space:nowrap}
+details.qa[open]>summary .hint{display:none}
+details.qa>summary::after{content:"▸";float:right;color:var(--muted)}
+details.qa[open]>summary::after{content:"▾"}
+.ans{padding:4px 4px 6px;border-top:1px solid var(--line)}
+.ans .lbl{font-weight:800;margin:6px 0 2px}
+.ans ul{margin:2px 0 6px 20px;padding:0}
+.fu{font-size:14.5px;background:#f8fafc;border:1px dashed var(--line);border-radius:8px;padding:6px 10px;margin-top:8px}
+.fu ul{margin:2px 0 0 18px}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:4px}
+.done{display:inline-flex;gap:6px;align-items:center;font-size:13px;color:var(--muted);cursor:pointer;user-select:none}
+.done input{width:17px;height:17px}
+.totop{font-size:12.5px;color:var(--muted);text-decoration:none}
+.recap ol{margin:6px 0 0 22px}
+.recap li{margin:4px 0}
+.src{font-size:13px;color:var(--muted)}
+.src li{margin:3px 0}
+.hidden{display:none!important}
+@media (max-width:700px){
+  body{font-size:15.5px}
+  h1{font-size:24px}
+  .toc{columns:1}
+  .grid2,.grid3{grid-template-columns:1fr}
+  .matrix{grid-template-columns:1fr}
+  .matrix .ax{justify-content:flex-start}
+  .toolbar .count{width:100%;margin-left:0}
+}
+@media print{
+  .toolbar,.done,.totop{display:none!important}
+  .item{break-inside:avoid}
+  details.qa>summary .hint{display:none}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body data-page="module-01">
+<div class="wrap">
+
+<header class="page" id="top">
+  <div class="kicker">Module 01 · Core HRM</div>
+  <h1>Foundations of HRM and Strategic HR</h1>
+  <div class="sub"><b>Read on</b> Day 1 · <b>Study time</b> about 3 hours (90 minutes of notes, 60 minutes on the question bank, 30 minutes answering aloud) · <b>Last updated</b> 10 December 2026</div>
+  <div class="sub">This is the base the other modules build on: what HRM is, what it does, where it came from, how it links to strategy, and the management thinkers panels like to quote.</div>
+  <div class="series">
+    <a href="../index.html#modules">← Home</a> ·
+    <span class="soon">Module 00: Start Here (coming)</span> ·
+    <span class="soon">Module 02: HR Planning, Job Analysis and Competency Mapping (coming)</span>
+  </div>
+</header>
+
+<div class="box">
+  <h2>How to study this module</h2>
+  <ol>
+    <li><b>Read sections A–H once.</b> For each idea, aim to hold three things: the idea in your own words, the author's name, and one banking example. Don't learn definitions word for word; give the gist and name the author.</li>
+    <li><b>Say each pink memory aid aloud</b> (about 10 minutes in all).</li>
+    <li><b>Question bank:</b> tap <b>★★★</b> in the bar, answer each question aloud <em>before</em> opening it, then tick <b>Practised</b>. Then do the ★★ questions.</li>
+    <li><b>Finish with the revision box</b> at the end. Re-test the ★★★ questions on Day 5.</li>
+  </ol>
+</div>
+
+<div class="box">
+  <h2>What panels ask most from this module</h2>
+  <ol>
+    <li><a href="#q01">What is HRM?</a> and <a href="#q02">What are its functions?</a></li>
+    <li><a href="#q03">Personnel management vs HRM</a> and <a href="#q04">HRM vs HRD</a></li>
+    <li><a href="#q08">What does an HR officer do in a public sector bank?</a></li>
+    <li><a href="#q16">What is strategic HRM?</a> and <a href="#q19">How can HR be a strategic partner in a bank?</a></li>
+    <li><a href="#q22">Dave Ulrich’s HR roles</a></li>
+    <li><a href="#q36">The Hawthorne studies and the Hawthorne effect</a></li>
+    <li><a href="#q41">“Employees are our most important asset.” Do you agree?</a></li>
+  </ol>
+</div>
+
+<div class="box">
+  <h2>Contents</h2>
+  <ul class="toc">
+    <li><a href="#a">A. What HRM is</a></li>
+    <li><a href="#b">B. Functions, and line vs staff</a></li>
+    <li><a href="#c">C. How HRM evolved, worldwide and in India</a></li>
+    <li><a href="#d">D. Personnel management vs HRM vs HRD</a></li>
+    <li><a href="#e">E. Strategic HRM and the HR models</a></li>
+    <li><a href="#f">F. HR roles, structure, policies and audit</a></li>
+    <li><a href="#g">G. HR ethics, CSR and corporate governance</a></li>
+    <li><a href="#h">H. Management thinkers panels quote</a></li>
+    <li><a href="#bank">Question bank (41 questions)</a></li>
+    <li><a href="#recap">Revision box</a></li>
+  </ul>
+</div>
+
+<div class="box">
+  <h2>What the boxes mean</h2>
+  <div class="legend">
+    <span><span class="chip lens">Banking angle</span></span><span>How the idea works inside a public sector bank. This is what lifts an answer above the textbook.</span>
+    <span><span class="chip aid">Memory aid</span></span><span>A picture, story or mnemonic for the hard-to-remember parts. Say it aloud.</span>
+    <span><span class="chip trap">Trap</span></span><span>A common mistake or confusion that panels catch.</span>
+    <span><span class="chip say">Say it like this</span></span><span>A short spoken answer you can adapt.</span>
+    <span class="badge p3">★★★ MOST LIKELY</span><span>Questions with the highest chance of being asked. Know them cold.</span>
+    <span class="badge p2">★★ IMPORTANT</span><span>Likely to come up.</span>
+    <span class="badge p1">★ GOOD TO KNOW</span><span>Background, or follow-ups.</span>
+  </div>
+</div>
+
+<!-- =================== A =================== -->
+<h2 class="sec" id="a">A. What HRM is</h2>
+
+<h3>Definitions panels quote</h3>
+<div class="def"><span class="who">Edwin B. Flippo: the classic definition</span><q>Personnel management is the planning, organising, directing and controlling of the procurement, development, compensation, integration, maintenance and separation of human resources to the end that individual, organisational and societal objectives are accomplished.</q></div>
+<div class="def"><span class="who">Michael Armstrong</span><q>A strategic and coherent approach to the management of an organisation’s most valued assets: the people working there who individually and collectively contribute to the achievement of its objectives.</q></div>
+<div class="def"><span class="who">Dale Yoder</span><q>That phase of management which deals with the effective control and use of manpower, as distinguished from other sources of power.</q></div>
+<div class="def"><span class="who">DeCenzo and Robbins</span><q>HRM is concerned with the people dimension in management.</q></div>
+<div class="say"><span class="chip say">Say it like this</span>“HRM means getting the right people, developing them, paying them fairly, keeping them motivated and safe, and parting ways properly, so that the bank, the employee and society all gain.”</div>
+<div class="trap"><span class="chip trap">Trap</span>Flippo wrote his definition for <b>personnel management</b>, but it is still the standard definition quoted for HRM. If asked, say so; it shows you know the history. Flippo’s single sentence already contains the 4 managerial and 6 operative functions (section B).</div>
+
+<h3>Nature: eight features</h3>
+<ul class="n">
+  <li><b>Pervasive:</b> it exists in every department and at every level, from a rural branch to head office.</li>
+  <li><b>People-centred:</b> it deals with individuals, groups and unions.</li>
+  <li><b>Continuous:</b> it is never a one-time activity.</li>
+  <li><b>Development-oriented:</b> it looks ahead, and builds capability for future roles.</li>
+  <li><b>Integrating:</b> it aligns what employees want with what the organisation needs.</li>
+  <li><b>Interdisciplinary:</b> it draws on psychology, sociology, economics and law.</li>
+  <li><b>Both science and art:</b> it has principles and research behind it, but applying them takes judgement.</li>
+  <li><b>A staff function with a line responsibility:</b> HR advises, while every manager manages people (section B).</li>
+</ul>
+
+<h3>Objectives: Werther and Davis’s four</h3>
+<div class="grid2">
+  <div class="cell"><h5>1. Societal</h5>Be ethical and socially responsible: fair hiring, legal compliance, a safe workplace.</div>
+  <div class="cell"><h5>2. Organisational</h5>Help the organisation reach its goals: business, service, productivity.</div>
+  <div class="cell"><h5>3. Functional</h5>Keep HR’s own contribution in proportion to what the organisation needs: not too costly, not too thin.</div>
+  <div class="cell"><h5>4. Personal</h5>Help employees reach their own goals (growth, fair pay, work–life balance), so they stay and perform.</div>
+</div>
+<div class="aid"><span class="chip aid">Memory aid</span><b>S-O-F-P, from the outside in:</b> <b>S</b>ociety → <b>O</b>rganisation → <b>F</b>unction (HR itself) → <b>P</b>erson. Picture four circles, one inside the other, with the employee at the centre.</div>
+<div class="lens"><span class="chip lens">Banking angle</span>
+  <ul>
+    <li><b>Societal:</b> staffing rural branches for financial inclusion, following reservation rosters, a functioning POSH committee.</li>
+    <li><b>Organisational:</b> growth in deposits and credit, recovering bad loans, digital adoption, customer service.</li>
+    <li><b>Functional:</b> staff costs are the biggest single part of a public sector bank’s operating costs, so HR spending must earn its keep.</li>
+    <li><b>Personal:</b> fair transfers (including near home where possible), timely promotions, support for JAIIB/CAIIB.</li>
+  </ul>
+</div>
+
+<h3>Scope: the three aspects (as NIPM describes them)</h3>
+<div class="grid3">
+  <div class="cell"><h5>Personnel (labour) aspect</h5>Workforce planning, recruitment, selection, placement, transfer, promotion, training, lay-off and retrenchment, pay, incentives, productivity.</div>
+  <div class="cell"><h5>Welfare aspect</h5>Working conditions and amenities: canteens, crèches, rest rooms, housing, transport, medical help, health and safety, recreation.</div>
+  <div class="cell"><h5>Industrial relations aspect</h5>Relations between unions and management, joint consultation, collective bargaining, grievance and disciplinary procedures, settling disputes.</div>
+</div>
+<div class="aid"><span class="chip aid">Memory aid</span><b>P-W-I: People, Wellbeing, Industrial peace.</b> In a bank: People = IBPS hiring and postings; Wellbeing = staff loans, medical insurance, holiday homes; Industrial peace = bipartite settlements and union talks.</div>
+<div class="terms">Hindi terms: <span>मानव संसाधन प्रबंधन: HRM</span><span>कार्मिक प्रबंधन: personnel management</span><span>उद्देश्य: objectives</span><span>कल्याण: welfare</span><span>औद्योगिक संबंध: industrial relations</span></div>
+<p class="goq">Practise: <a href="#q01">Q1</a> · <a href="#q05">Q5</a> · <a href="#q06">Q6</a> · <a href="#q09">Q9</a> · <a href="#q10">Q10</a></p>
+
+<!-- =================== B =================== -->
+<h2 class="sec" id="b">B. Functions, and line vs staff</h2>
+
+<h3>Managerial functions (applied to people)</h3>
+<ul class="n">
+  <li><b>Planning:</b> how many people with which skills we will need, and the training calendar.</li>
+  <li><b>Organising:</b> the structure of HR work: who does what, at head office, zone and region.</li>
+  <li><b>Directing:</b> motivating, leading and communicating.</li>
+  <li><b>Controlling:</b> comparing results against plans through HR reports, audits and HR data.</li>
+</ul>
+
+<h3>Operative functions: Flippo’s six, as one employee’s journey</h3>
+<div class="flow">
+  <div class="st"><span class="s">1 · Joining</span><b>Procurement</b><span class="x">Workforce planning, job analysis, recruitment, selection, placement, induction. <i>Bank: indent to IBPS, induction at the staff college.</i></span></div>
+  <div class="st"><span class="s">2 · Growing</span><b>Development</b><span class="x">Training, management development, career planning. <i>Bank: JAIIB/CAIIB, e-learning, staff colleges.</i></span></div>
+  <div class="st"><span class="s">3 · Earning</span><b>Compensation</b><span class="x">Job evaluation, pay, incentives, benefits. <i>Bank: bipartite pay scales, DA, PLI.</i></span></div>
+  <div class="st"><span class="s">4 · Belonging</span><b>Integration</b><span class="x">Motivation, communication, grievances, discipline, collective bargaining. <i>Bank: grievance redressal, union meetings.</i></span></div>
+  <div class="st"><span class="s">5 · Staying safe</span><b>Maintenance</b><span class="x">Health, safety, welfare, social security. <i>Bank: medical cover, staff loans, branch security.</i></span></div>
+  <div class="st"><span class="s">6 · Leaving</span><b>Separation</b><span class="x">Retirement, resignation, VRS, discharge, dismissal, exit interview. <i>Bank: retirement at 60, pension or NPS, gratuity.</i></span></div>
+</div>
+<div class="aid"><span class="chip aid">Memory aid</span>Follow one officer from her first day to her retirement: <b>Join → Grow → Earn → Belong → Stay → Leave</b> = <b>P</b>rocurement, <b>D</b>evelopment, <b>C</b>ompensation, <b>I</b>ntegration, <b>M</b>aintenance, <b>S</b>eparation. Some writers add a seventh, <b>advisory</b>: advising top management and line managers.</div>
+
+<h3>Line vs staff: “every manager is an HR manager”</h3>
+<p><b>Line</b> roles carry direct authority for the organisation’s core work: branch managers and regional heads. <b>Staff</b> roles advise and support: HR, legal, inspection. HR designs policies, advises and monitors, but line managers carry them out every day. They assign work, approve leave, write appraisals and keep discipline.</p>
+<ul class="n">
+  <li><b>Typical friction:</b> line managers see HR as slow and rule-bound; HR sees line managers as ignoring policy.</li>
+  <li><b>The fix:</b> involve line managers when policies are drafted, train branch managers in people skills, and have HR act as a business partner rather than a gatekeeper.</li>
+</ul>
+<div class="lens"><span class="chip lens">Banking angle</span>For branch staff, the <b>branch manager is the first HR manager</b>: duties, leave, appraisal and day-to-day discipline. Regional or zonal HR handles postings, disciplinary proceedings, grievances and pay issues. An SO-HR officer is usually posted at a regional office, zonal office or head office.</div>
+<div class="terms">Hindi terms: <span>भर्ती: recruitment</span><span>प्रशिक्षण: training</span><span>पारिश्रमिक: compensation</span><span>पृथक्करण: separation</span><span>सलाहकारी: advisory</span></div>
+<p class="goq">Practise: <a href="#q02">Q2</a> · <a href="#q07">Q7</a> · <a href="#q08">Q8</a></p>
+
+<!-- =================== C =================== -->
+<h2 class="sec" id="c">C. How HRM evolved, worldwide and in India</h2>
+
+<div class="grid2">
+  <div>
+    <h4>Worldwide</h4>
+    <ul class="tl">
+      <li><span class="y">Late 1700s–1800s</span>The Industrial Revolution and the factory system. Labour is treated as a commodity.</li>
+      <li><span class="y">Early 1800s</span>Robert Owen improves conditions and housing at his New Lanark mills: the “father of personnel management”.</li>
+      <li><span class="y">1911</span>F.W. Taylor’s <i>The Principles of Scientific Management</i>: efficiency, standard methods, incentive pay.</li>
+      <li><span class="y">1913</span>Hugo Münsterberg brings psychology into selection: the “father of industrial psychology”.</li>
+      <li><span class="y">1924–32</span>The Hawthorne studies (Elton Mayo): social needs and informal groups matter. The human relations movement begins.</li>
+      <li><span class="y">1920s–60s</span>Personnel management: welfare, records, industrial relations, compliance with labour law.</li>
+      <li><span class="y">1984</span>The HRM models (Harvard and Michigan): people as assets linked to strategy.</li>
+      <li><span class="y">1990s</span>Strategic HRM: the resource-based view (Barney, 1991) and Ulrich’s <i>Human Resource Champions</i> (1997).</li>
+      <li><span class="y">2000s–now</span>Talent management, HR analytics, digital HR, employee experience, AI.</li>
+    </ul>
+  </div>
+  <div>
+    <h4>In India</h4>
+    <ul class="tl">
+      <li><span class="y">1929–31</span>The Royal Commission on Labour (Whitley Commission) recommends <b>labour officers</b>, to stop corrupt recruitment through jobbers and to hear grievances.</li>
+      <li><span class="y">1938</span>The Bombay Industrial Disputes Act provides for government labour officers.</li>
+      <li><span class="y">1948</span>The Factories Act (Section 49) makes <b>welfare officers</b> compulsory in factories with 500+ workers.</li>
+      <li><span class="y">1970</span>The Indian Society for Training &amp; Development (ISTD) is founded.</li>
+      <li><span class="y">1975</span><b>L&amp;T sets up India’s first separate HRD department</b>, after a study by <b>Udai Pareek and T.V. Rao</b> of IIM Ahmedabad.</li>
+      <li><span class="y">1980</span><b>NIPM</b> is formed by merging the Indian Institute of Personnel Management (Kolkata) and the National Institute of Labour Management (Mumbai).</li>
+      <li><span class="y">1985</span>The National HRD Network (NHRDN) is founded.</li>
+      <li><span class="y">1991</span>Liberalisation: competition, restructuring and VRS. HR moves towards performance and business partnership.</li>
+      <li><span class="y">2000s</span>The IT and ITES boom: talent wars, attrition, global HR practices.</li>
+      <li><span class="y">2020s</span>Hybrid and gig work, HR analytics and AI. The <b>four Labour Codes</b> come into force on <b>21 Nov 2025</b>.</li>
+    </ul>
+  </div>
+</div>
+<p><b>How employers have seen workers, in order:</b> a commodity → a factor of production → someone to look after (paternalistic, welfare) → a human being with social needs (human relations) → a resource → human capital worth investing in.</p>
+<div class="aid"><span class="chip aid">Memory aid</span><b>“We Proudly Help Humans Succeed”</b> = <b>W</b>elfare → <b>P</b>ersonnel → <b>H</b>RM → <b>H</b>RD → <b>S</b>trategic HR. For India, remember five dates: <b>1931</b> labour officers · <b>1948</b> welfare officers · <b>1975</b> first HRD department (L&amp;T) · <b>1991</b> liberalisation · <b>2025</b> Labour Codes.</div>
+<div class="trap"><span class="chip trap">Trap</span>The 500-worker threshold for welfare officers comes from the old Factories Act. Under the <b>OSH Code, 2020</b> (Section 24), welfare officers are required in factories, mines and plantations with <b>250 or more workers</b>, through rules. Say “it was 500 under the Factories Act; under the OSH Code it is 250”.</div>
+<div class="lens"><span class="chip lens">Banking angle</span>Bank HR has followed the same path:
+  <ul>
+    <li><b>Then:</b> personnel administration (pay, leave, seniority lists, union matters).</li>
+    <li><b>Next:</b> HRM and HRD (staff colleges, KRA-based appraisal).</li>
+    <li><b>After the 2019–20 mergers:</b> integrating staff and HR policies, and digitising onto HR software.</li>
+    <li><b>Now:</b> talent and succession planning, digital and AI skills, and staff wellbeing.</li>
+  </ul>
+</div>
+
+<h4>Who’s who: quick card</h4>
+<div class="tblwrap"><table class="t">
+  <tr><th>Title</th><th>Person</th></tr>
+  <tr><td>Father of personnel management</td><td>Robert Owen</td></tr>
+  <tr><td>Father of scientific management</td><td>F.W. Taylor</td></tr>
+  <tr><td>Father of modern management theory (general management)</td><td>Henri Fayol</td></tr>
+  <tr><td>Father of the human relations movement</td><td>Elton Mayo</td></tr>
+  <tr><td>Father of modern management; gave us MBO</td><td>Peter Drucker</td></tr>
+  <tr><td>Mother of modern management</td><td>Mary Parker Follett</td></tr>
+  <tr><td>Father of industrial psychology</td><td>Hugo Münsterberg</td></tr>
+  <tr><td>Father of HRD in India</td><td>Udai Pareek (with T.V. Rao, designed L&amp;T’s HRD system)</td></tr>
+  <tr><td>Coined the term “HRD”</td><td>Leonard Nadler (1969–70)</td></tr>
+</table></div>
+<div class="terms">Hindi terms: <span>विकास: evolution / development</span><span>श्रम अधिकारी: labour officer</span><span>कल्याण अधिकारी: welfare officer</span><span>उदारीकरण: liberalisation</span></div>
+<p class="goq">Practise: <a href="#q11">Q11</a> · <a href="#q12">Q12</a> · <a href="#q13">Q13</a> · <a href="#q14">Q14</a> · <a href="#q15">Q15</a></p>
+
+<!-- =================== D =================== -->
+<h2 class="sec" id="d">D. Personnel management vs HRM vs HRD</h2>
+<div class="tblwrap"><table class="t">
+  <tr><th></th><th>Personnel management (PM)</th><th>HRM</th><th>HRD</th></tr>
+  <tr><td>Core idea</td><td>Administer people: records, rules, compliance, welfare</td><td>Manage people as assets, aligned with business strategy</td><td>Develop people: build capabilities and potential</td></tr>
+  <tr><td>View of people</td><td>A cost to control</td><td>An asset to use well</td><td>Potential to grow</td></tr>
+  <tr><td>Nature</td><td>Reactive, routine</td><td>Proactive, strategic</td><td>Developmental, continuous</td></tr>
+  <tr><td>Who owns it</td><td>The personnel department</td><td>Line managers and HR together</td><td>HR, managers and the employee</td></tr>
+  <tr><td>Employee relations</td><td>Collective: unions and bargaining (pluralist)</td><td>Individual commitment (unitarist), alongside IR</td><td>Learning culture, coaching, trust</td></tr>
+  <tr><td>Rewards</td><td>Fixed pay set by job evaluation or settlement</td><td>Performance-linked pay, total rewards</td><td>Growth, learning, career progress</td></tr>
+  <tr><td>Time horizon</td><td>Short term</td><td>Long term</td><td>Long term</td></tr>
+  <tr><td>In a bank</td><td>Service records, pay fixation, leave, seniority lists</td><td>Workforce planning, KRA-based appraisal, PLI</td><td>Staff colleges, JAIIB/CAIIB, mentoring, e-learning</td></tr>
+</table></div>
+<div class="aid"><span class="chip aid">Memory aid</span><b>PM administers, HRM manages, HRD develops.</b> And <b>HRD sits inside HRM</b>: it is a subsystem, not a rival.</div>
+
+<h3>HRD in more depth</h3>
+<div class="def"><span class="who">T.V. Rao (condensed)</span><q>HRD is a continuous, planned process by which employees are helped to acquire or sharpen the capabilities needed for their present and future roles, to develop their general capabilities and discover their inner potential, and to build an organisational culture of teamwork and collaboration.</q></div>
+<p><b>Leonard Nadler</b> coined the term “HRD” (1969–70): organised learning activities to improve performance and personal growth.</p>
+<p><b>HRD mechanisms (Pareek and Rao):</b> performance appraisal; potential appraisal and development; feedback and performance coaching; career planning; training; organisation development; rewards; employee welfare and quality of work life; HR information systems.</p>
+<div class="aid"><span class="chip aid">Memory aid</span><b>OCTAPACE: the HRD climate (Udai Pareek).</b> A healthy learning culture has <b>O</b>penness, <b>C</b>onfrontation (facing problems, not people), <b>T</b>rust, <b>A</b>uthenticity, <b>P</b>roaction, <b>A</b>utonomy, <b>C</b>ollaboration and <b>E</b>xperimentation. Read it as “OCTA-PACE”: <i>eight</i> (octa) values that set the <i>pace</i> of learning.</div>
+<div class="trap"><span class="chip trap">Trap</span>Don’t call personnel management “outdated”. In public sector banks, administration and compliance (service rules, settlements, pay fixation, the reservation roster) are still essential. HRM builds on that base; it doesn’t replace it.</div>
+<div class="terms">Hindi terms: <span>मानव संसाधन विकास: HRD</span><span>क्षमता निर्माण: capacity building</span><span>सीखने की संस्कृति: learning culture</span></div>
+<p class="goq">Practise: <a href="#q03">Q3</a> · <a href="#q04">Q4</a></p>
+
+<!-- =================== E =================== -->
+<h2 class="sec" id="e">E. Strategic HRM and the HR models</h2>
+
+<div class="def"><span class="who">Wright and McMahan (1992)</span><q>The pattern of planned human resource deployments and activities intended to enable an organisation to achieve its goals.</q></div>
+<div class="grid2">
+  <div class="cell"><h5>Traditional HRM</h5>Reactive · run by the HR department · focused on activities (how many trained) · short term · people as a cost</div>
+  <div class="cell"><h5>Strategic HRM</h5>Proactive · shared with line managers · focused on outcomes (did performance improve?) · long term · people as an investment</div>
+</div>
+<p><b>Two kinds of fit:</b> <b>vertical fit</b> means HR practices support the business strategy. <b>Horizontal fit</b> means HR practices support each other: hiring, training, appraisal and pay all pull in the same direction.</p>
+
+<h3>Three schools of thought</h3>
+<div class="grid3">
+  <div class="cell"><h5>Best practice (universalist)</h5>Some practices work everywhere. <b>Jeffrey Pfeffer’s seven (1998):</b> employment security; selective hiring; self-managed teams and decentralisation; high pay linked to performance; extensive training; fewer status differences; sharing information.</div>
+  <div class="cell"><h5>Best fit (contingency)</h5>HR must match the business strategy. <b>Schuler and Jackson (1987)</b>, using Porter’s strategies:
+    <ul>
+      <li><b>Cost leadership:</b> efficiency and tight cost control.</li>
+      <li><b>Innovation:</b> creativity, risk-taking and broad skills.</li>
+      <li><b>Quality:</b> commitment, training and involvement.</li>
+    </ul>
+  </div>
+  <div class="cell"><h5>Resource-based view (Barney, 1991)</h5>Lasting advantage comes from resources that are <b>V</b>aluable, <b>R</b>are and hard to <b>I</b>mitate, in a firm <b>O</b>rganised to use them (VRIO). Skilled, committed people and culture are the hardest things to copy.</div>
+</div>
+<p><b>Bundles</b> (the configurational view): HR practices work best as a consistent bundle rather than one at a time (MacDuffie, 1995).</p>
+<p><b>High-performance work systems and the AMO model:</b> performance = <b>A</b>bility × <b>M</b>otivation × <b>O</b>pportunity (Appelbaum and colleagues, 2000). Hire and train for ability, reward and recognise for motivation, involve and empower for opportunity.</p>
+<div class="aid"><span class="chip aid">Memory aid</span>Think of clothes:
+  <ul>
+    <li><b>Best practice = a uniform:</b> one size fits all.</li>
+    <li><b>Best fit = a tailored suit:</b> cut to the strategy.</li>
+    <li><b>RBV = the crown jewels:</b> what no one else has.</li>
+  </ul>
+</div>
+
+<h3>Hard vs soft HRM, and the models behind them</h3>
+<div class="grid2">
+  <div class="cell"><h5>Harvard model (Beer and others, 1984): soft</h5>Stakeholder interests and situational factors shape <b>four HR policy choices</b>: employee influence, HR flow, reward systems and work systems. These produce <b>four HR outcomes, the 4 Cs</b>: commitment, competence, congruence and cost-effectiveness. The long-term results are individual wellbeing, organisational effectiveness and societal wellbeing.</div>
+  <div class="cell"><h5>Michigan model (Fombrun, Tichy and Devanna, 1984): hard</h5>The <b>HR cycle</b>: selection → performance → appraisal → rewards → development, matched to the organisation’s strategy and structure. People are a resource to be used efficiently, like any other.</div>
+</div>
+<p><b>Guest model (1987):</b> HR practices → commitment, quality and flexibility → better performance. <b>Hard vs soft</b> (as John Storey framed it): hard = a calculative, resource view; soft = commitment, development and trust.</p>
+<div class="aid"><span class="chip aid">Memory aid</span><b>H</b>arvard = <b>H</b>eart (soft, the 4 Cs). <b>M</b>ichigan = <b>M</b>achine (hard, “matching” model). The <b>4 Cs</b>: Commitment, Competence, Congruence, Cost-effectiveness.</div>
+<div class="lens"><span class="chip lens">Banking angle</span>
+  <ul>
+    <li><b>Strategy to HR, a worked example:</b> if the bank’s strategy is to grow low-cost deposits and digital banking, HR would:
+      <ul>
+        <li>plan for more relationship managers and digital specialists;</li>
+        <li>set KRAs on deposits and digital adoption;</li>
+        <li>train staff in products and cyber hygiene;</li>
+        <li>align the PLI with these goals;</li>
+        <li>post more staff to branches with high growth potential.</li>
+      </ul>
+      That is vertical fit.</li>
+    <li><b>The resource-based view in a public sector bank:</b> a deep rural branch network, and staff who speak the local language and are trusted locally, are very hard for a competitor to copy.</li>
+    <li><b>Pfeffer’s employment security</b> is a real strength in public sector banks, for loyalty and commitment. But it needs a matching performance culture, or it turns into complacency.</li>
+  </ul>
+</div>
+<div class="terms">Hindi terms: <span>रणनीतिक मानव संसाधन प्रबंधन: strategic HRM</span><span>प्रतिस्पर्धात्मक लाभ: competitive advantage</span><span>प्रतिबद्धता: commitment</span><span>दक्षता: competence</span></div>
+<p class="goq">Practise: <a href="#q16">Q16</a> · <a href="#q17">Q17</a> · <a href="#q18">Q18</a> · <a href="#q19">Q19</a> · <a href="#q20">Q20</a> · <a href="#q21">Q21</a></p>
+
+<!-- =================== F =================== -->
+<h2 class="sec" id="f">F. HR roles, structure, policies and audit</h2>
+
+<h3>Dave Ulrich’s four HR roles (<i>Human Resource Champions</i>, 1997)</h3>
+<div class="matrix">
+  <div></div><div class="ax">Processes</div><div class="ax">People</div>
+  <div class="ax">Strategic<br>(future)</div>
+  <div class="q"><b>Strategic partner</b>Aligns HR with business strategy. Delivers: strategy carried out.</div>
+  <div class="q"><b>Change agent</b>Leads transformation and change. Delivers: a renewed organisation.</div>
+  <div class="ax">Operational<br>(day to day)</div>
+  <div class="q"><b>Administrative expert</b>Runs efficient HR processes. Delivers: efficient infrastructure.</div>
+  <div class="q"><b>Employee champion</b>Listens to and supports employees. Delivers: commitment and capability.</div>
+</div>
+<p><b>Ulrich’s 2005 update</b> (with Brockbank): employee advocate, human capital developer, functional expert, strategic partner and HR leader.</p>
+<div class="lens"><span class="chip lens">Banking angle</span>
+  <ul>
+    <li><b>Strategic partner:</b> a staffing plan for new branches and for the digital push.</li>
+    <li><b>Change agent:</b> integrating staff after a merger, and driving digital adoption.</li>
+    <li><b>Administrative expert:</b> HR software, quick pay fixation and pension processing.</li>
+    <li><b>Employee champion:</b> handling grievances quickly, wellbeing, safe postings and travel for women staff.</li>
+  </ul>
+</div>
+
+<h3>How HR is organised: the three-pillar model (Ulrich)</h3>
+<div class="grid3">
+  <div class="cell"><h5>HR business partners</h5>Work alongside business heads, translating business needs into people plans. <i>In a bank: zonal and regional HR teams supporting branch networks.</i></div>
+  <div class="cell"><h5>Centres of expertise</h5>Specialists in recruitment, learning, IR, pay and HR analytics. <i>In a bank: head-office HR departments and staff colleges.</i></div>
+  <div class="cell"><h5>Shared services</h5>High-volume transactions done centrally. <i>In a bank: the HR software system, payroll, pension and NPS processing, the HR helpdesk.</i></div>
+</div>
+
+<h3>HR policies</h3>
+<p>A <b>policy</b> is a standing guide to decisions. Flippo called it a man-made rule of a predetermined course of action that guides work towards the organisation’s objectives.</p>
+<ul class="n">
+  <li><b>What makes a good HR policy:</b>
+    <ul>
+      <li>written, clear and communicated;</li>
+      <li>consistent with law and with the wage settlements;</li>
+      <li>fair and non-discriminatory;</li>
+      <li>stable but flexible;</li>
+      <li>reviewed periodically;</li>
+      <li>aligned with the bank’s mission.</li>
+    </ul>
+  </li>
+  <li><b>Examples in a bank:</b>
+    <ul>
+      <li>transfers and rotation, promotions, leave rules, staff loans;</li>
+      <li>prevention of sexual harassment (POSH), the whistle-blower (vigil) mechanism, staff accountability;</li>
+      <li>training, recruitment and reservation;</li>
+      <li>social media use;</li>
+      <li>the equal opportunity policy for persons with disabilities, which the disability rights law requires;</li>
+      <li>CSR.</li>
+    </ul>
+  </li>
+</ul>
+<div class="tblwrap"><table class="t">
+  <tr><th></th><th>What it is</th><th>Example</th></tr>
+  <tr><td>Policy</td><td>A broad guide; leaves room for judgement</td><td>“Transfers will balance business needs with employees’ genuine personal difficulties.”</td></tr>
+  <tr><td>Procedure</td><td>The steps, in order</td><td>“Apply on the HR portal by 31 March; the committee decides and orders issue by May.”</td></tr>
+  <tr><td>Rule</td><td>A specific must or must-not; no discretion</td><td>“No staff member may accept gifts from customers beyond the limit in the conduct rules.”</td></tr>
+</table></div>
+<div class="aid"><span class="chip aid">Memory aid</span><b>Policy = why and what. Procedure = how. Rule = must or must not.</b></div>
+
+<h3>HR audit</h3>
+<p>An <b>HR audit</b> is a systematic review of HR policies, practices, systems and records. It checks whether they are effective and compliant, and finds the gaps.</p>
+<ul class="n">
+  <li><b>Types:</b> compliance audit (law, rules, settlements); best-practice or benchmarking audit; strategic audit (alignment with business); function-specific audit (for example, training or recruitment).</li>
+  <li><b>Process:</b> plan the scope → collect data (records, HR software, interviews, surveys) → compare with standards → report → action plan and follow-up.</li>
+</ul>
+<div class="lens"><span class="chip lens">Banking angle</span>An HR audit in a bank would check:
+  <ul>
+    <li>staff in place against workload norms;</li>
+    <li>rotation in sensitive posts;</li>
+    <li>the reservation rosters;</li>
+    <li>that POSH committees exist and file their annual reports;</li>
+    <li>training coverage and mandatory certifications;</li>
+    <li>pending disciplinary cases and how long they take;</li>
+    <li>whether contractors pay outsourced staff the minimum wage, PF and ESI under the Labour Codes;</li>
+    <li>how quickly grievances are resolved;</li>
+    <li>attrition trends.</li>
+  </ul>
+</div>
+
+<h3>Two one-liners</h3>
+<ul class="n">
+  <li><b>HR accounting:</b> putting a money value on human resources in the accounts. The <b>Lev and Schwartz model (1971)</b> values staff at the present value of their future earnings. <b>BHEL</b> (from 1973) and <b>Infosys</b> used it.</li>
+  <li><b>International HRM:</b> managing people across countries. <b>Perlmutter’s</b> staffing approaches:
+    <ul>
+      <li><b>ethnocentric:</b> managers from the home country;</li>
+      <li><b>polycentric:</b> local managers;</li>
+      <li><b>regiocentric:</b> managers from the region;</li>
+      <li><b>geocentric:</b> the best person, whatever their nationality.</li>
+    </ul>
+    Bank of Baroda, with its large overseas network, posts officers abroad.</li>
+</ul>
+<div class="terms">Hindi terms: <span>नीति: policy</span><span>प्रक्रिया: procedure</span><span>नियम: rule</span><span>मानव संसाधन लेखा परीक्षा: HR audit</span></div>
+<p class="goq">Practise: <a href="#q22">Q22</a> · <a href="#q23">Q23</a> · <a href="#q24">Q24</a> · <a href="#q25">Q25</a> · <a href="#q26">Q26</a> · <a href="#q27">Q27</a> · <a href="#q28">Q28</a></p>
+
+<!-- =================== G =================== -->
+<h2 class="sec" id="g">G. HR ethics, CSR and corporate governance</h2>
+
+<h3>HR ethics</h3>
+<ul class="n">
+  <li><b>Principles:</b>
+    <ul>
+      <li>fairness and non-discrimination (merit, reservation rules, equal pay);</li>
+      <li>confidentiality (appraisal reports, health records, POSH cases);</li>
+      <li>transparency (clear criteria for transfers and promotions);</li>
+      <li>integrity (no favours, no gifts);</li>
+      <li>privacy of employee data;</li>
+      <li>natural justice in discipline.</li>
+    </ul>
+  </li>
+  <li><b>Employee data:</b> the Digital Personal Data Protection Act, 2023 applies to the data HR holds. Its main duties start on <b>13 May 2027</b> (<a href="../current_affairs/master_brief/04_government_schemes_policy.html#gs10">current affairs 04</a>).</li>
+  <li><b>Dilemmas a bank HR officer may face:</b>
+    <ul>
+      <li>pressure to change a transfer for an employee with influence;</li>
+      <li>a senior asking to see someone else’s appraisal;</li>
+      <li>a POSH complainant asking HR to “handle it informally”;</li>
+      <li>a top performer who breaks rules.</li>
+    </ul>
+    <b>The way through:</b> law and policy first, the same rule for everyone, everything in writing, and escalation when needed.</li>
+</ul>
+
+<h3>Corporate social responsibility (CSR)</h3>
+<ul class="n">
+  <li><b>Companies Act, 2013, Section 135:</b> it applies to a company with net worth ≥ <b>₹500 crore</b>, or turnover ≥ <b>₹1,000 crore</b>, or net profit ≥ <b>₹5 crore</b> in the preceding financial year. Such a company must:
+    <ul>
+      <li>spend at least <b>2% of its average net profit of the three preceding years</b>;</li>
+      <li>have a board CSR committee (not needed if the obligation is ₹50 lakh or less);</li>
+      <li>spend on activities in <b>Schedule VII</b> (education, health, gender equality, environment, rural development and so on);</li>
+      <li>transfer any unspent money to a Schedule VII fund within 6 months, or, for ongoing projects, to an “Unspent CSR Account” within 30 days.</li>
+    </ul>
+  </li>
+  <li><b>Public sector banks are not covered by Section 135.</b> Nationalised banks were constituted under the Banking Companies (Acquisition and Transfer of Undertakings) Acts of 1970 and 1980, and SBI under the SBI Act, 1955. None of them is a company under the Companies Act.
+    <ul>
+      <li>They follow RBI’s rule allowing donations of up to <b>1% of the previous year’s published profit</b> (RBI directive of 28 Nov 2025).</li>
+      <li>They have board-approved CSR policies that use Schedule VII as a guide.</li>
+      <li>Private banks registered as companies are covered by Section 135.</li>
+    </ul>
+  </li>
+  <li><b>BRSR:</b> SEBI requires the top 1,000 listed companies to publish a Business Responsibility and Sustainability Report. Listed public sector banks publish one too. Its “S” (social) part is largely HR: wellbeing, diversity, training, grievances and safety.</li>
+</ul>
+<div class="aid"><span class="chip aid">Memory aid</span><b>CSR = “500 – 1,000 – 5 → 2%.”</b> Net worth ₹500 crore, or turnover ₹1,000 crore, or profit ₹5 crore triggers spending of 2% of the three-year average profit. <b>Public sector banks: “1%, not 2%”</b>, under RBI’s donation rule.</div>
+<div class="trap"><span class="chip trap">Trap</span>Many candidates say “PSBs must spend 2% on CSR”. They don’t. Section 135 doesn’t apply to them. Say this, and you will stand out.</div>
+
+<h3>Corporate governance</h3>
+<div class="def"><span class="who">Cadbury Committee (UK, 1992)</span><q>The system by which companies are directed and controlled.</q></div>
+<ul class="n">
+  <li><b>Principles:</b> accountability, transparency, fairness, responsibility and independence.</li>
+  <li><b>India:</b> the Kumar Mangalam Birla Committee (1999) led to Clause 49 of the listing agreement. Then came the Narayana Murthy Committee (2003), the SEBI Listing Regulations (LODR, 2015) and the Uday Kotak Committee (2017).</li>
+  <li><b>Banks:</b> the <b>P.J. Nayak Committee (2014)</b> on bank boards led to the <b>Bank Boards Bureau (2016)</b>. That has since become the <b>Financial Services Institutions Bureau (FSIB, 2022)</b>, which recommends the heads of public sector banks and financial institutions.</li>
+  <li><b>HR’s part in governance:</b>
+    <ul>
+      <li>the board’s Nomination and Remuneration Committee;</li>
+      <li>succession planning for top posts;</li>
+      <li>the code of conduct;</li>
+      <li>whistle-blower mechanisms (including the CVC’s PIDPI scheme for public servants);</li>
+      <li>staff accountability;</li>
+      <li>fair and transparent appointments.</li>
+    </ul>
+  </li>
+</ul>
+<div class="terms">Hindi terms: <span>नैतिकता: ethics</span><span>कॉर्पोरेट सामाजिक उत्तरदायित्व: CSR</span><span>कॉर्पोरेट अभिशासन: corporate governance</span><span>पारदर्शिता: transparency</span><span>जवाबदेही: accountability</span></div>
+<p class="goq">Practise: <a href="#q29">Q29</a> · <a href="#q30">Q30</a> · <a href="#q31">Q31</a> · <a href="#q32">Q32</a></p>
+
+<!-- =================== H =================== -->
+<h2 class="sec" id="h">H. Management thinkers panels quote</h2>
+
+<h3>F.W. Taylor: scientific management (1911)</h3>
+<ul class="n">
+  <li><b>Four principles:</b>
+    <ul>
+      <li>science, not rule of thumb;</li>
+      <li>harmony, not discord;</li>
+      <li>cooperation, not individualism;</li>
+      <li>developing each person to their greatest efficiency and prosperity.</li>
+    </ul>
+  </li>
+  <li><b>Techniques:</b>
+    <ul>
+      <li>time study, motion study (the Gilbreths), fatigue study, method study;</li>
+      <li>standardised tools and work;</li>
+      <li>the <b>differential piece rate</b>: a higher rate for workers who meet the standard;</li>
+      <li><b>functional foremanship</b>: eight specialist foremen instead of one.</li>
+    </ul>
+  </li>
+</ul>
+<div class="grid2">
+  <div class="cell"><h5>Planning department (4)</h5>Route clerk · instruction card clerk · time and cost clerk · disciplinarian</div>
+  <div class="cell"><h5>Shop floor (4)</h5>Gang boss · speed boss · repair boss · inspector</div>
+</div>
+<p><b>Criticism:</b> it treats workers like machines, ignores their social needs, and drew opposition from unions.</p>
+<div class="lens"><span class="chip lens">Banking angle</span>Taylor lives on in banks: standard operating procedures, turnaround-time norms for loans, centralised processing centres, branch workflow studies, and staffing norms based on workload. The lesson from Mayo (below) is to add the human side.</div>
+
+<h3>Henri Fayol: the 14 principles (1916)</h3>
+<p><b>Five functions of management:</b> planning, organising, commanding, coordinating and controlling.</p>
+<div class="grid2">
+  <div class="cell"><h5>7 principles about structure</h5>Division of work · authority and responsibility · unity of command · unity of direction · centralisation · scalar chain · order</div>
+  <div class="cell"><h5>7 principles about people</h5>Discipline · subordination of individual interest to the general interest · remuneration · equity · stability of tenure · initiative · esprit de corps</div>
+</div>
+<div class="aid"><span class="chip aid">Memory aid</span><b>14 = 7 about structure + 7 about people</b>, as above. For the textbook order, use this sentence: <b>“Dear Aunt Daisy, Uncle Umesh Sent Rotis; Chachi Sent Onions, Even Some Imli Extra.”</b> That gives Division · Authority · Discipline · Unity of command · Unity of direction · Subordination · Remuneration · Centralisation · Scalar chain · Order · Equity · Stability · Initiative · Esprit de corps.</div>
+<div class="lens"><span class="chip lens">Banking angle</span>
+  <ul>
+    <li><b>Unity of command:</b> branch staff report to one branch manager.</li>
+    <li><b>Scalar chain:</b> branch → region → zone → head office. Fayol’s <b>“gang plank”</b> is two branch managers coordinating directly, with their seniors’ knowledge.</li>
+    <li><b>Equity:</b> the same rules for everyone.</li>
+    <li><b>Esprit de corps:</b> team spirit at a busy branch.</li>
+  </ul>
+</div>
+<div class="trap"><span class="chip trap">Trap</span>Fayol valued <b>stability of tenure</b>, but banks deliberately rotate staff, especially in sensitive posts, to reduce the risk of fraud and collusion. That is a conscious trade-off between continuity and control. Saying this shows maturity.</div>
+
+<h3>Max Weber: bureaucracy</h3>
+<p><b>Features of Weber’s “ideal type”:</b> a clear hierarchy; division of labour; written rules and procedures; impersonality; selection and promotion on qualifications; careers as a service; and written records.</p>
+<ul class="n">
+  <li><b>In public sector banks:</b> service regulations and settlements, the hierarchy of officer scales, and files and records.</li>
+  <li><b>The good:</b> fairness, predictability, accountability, protection from favouritism.</li>
+  <li><b>The bad:</b> red tape, slow decisions, rigidity, and putting rules before the customer.</li>
+  <li><b>A balanced view:</b> keep the rules that protect fairness and vigilance, but delegate clearly and set turnaround times so staff can serve customers quickly.</li>
+</ul>
+
+<h3>Elton Mayo: the Hawthorne studies (1924–32)</h3>
+<p>The studies were carried out at Western Electric’s Hawthorne Works near Chicago.</p>
+<ul class="tl">
+  <li><span class="y">1. Illumination experiments (1924–27)</span>Output rose even when the lighting was dimmed. Something other than physical conditions was at work.</li>
+  <li><span class="y">2. Relay assembly test room (1927–32)</span>A small group of women workers. Rest breaks and hours were changed, yet output kept rising. Attention and team spirit mattered.</li>
+  <li><span class="y">3. Mass interviewing (1928–30)</span>More than 20,000 workers were interviewed. Being listened to improved morale.</li>
+  <li><span class="y">4. Bank wiring observation room (1931–32)</span>An informal group set its own output norms and kept production down to them.</li>
+</ul>
+<p><b>Findings:</b> social and psychological factors drive productivity; informal groups set norms; recognition and communication matter. Mayo became the father of the <b>human relations movement</b>.</p>
+<p><b>The Hawthorne effect:</b> people change their behaviour when they know they are being watched.</p>
+<div class="trap"><span class="chip trap">Trap</span>The <b>“bank wiring room”</b> had nothing to do with banks. Workers were wiring “banks” of telephone switchboard terminals. Panels sometimes test this.</div>
+<div class="lens"><span class="chip lens">Banking angle</span>
+  <ul>
+    <li><b>The Hawthorne effect:</b> service improves when branch inspections or mystery shopping are announced. Design measurements that capture normal behaviour.</li>
+    <li><b>The human relations lesson:</b> recognition, team spirit and informal leaders (often a senior clerk) shape a branch’s performance as much as targets do.</li>
+  </ul>
+</div>
+
+<h3>Drucker, Follett, and POSDCORB</h3>
+<ul class="n">
+  <li><b>Peter Drucker:</b>
+    <ul>
+      <li><b>Management by Objectives</b>, in <i>The Practice of Management</i> (1954): set objectives jointly, review them, reward results. This is the root of KRA-based appraisal in banks.</li>
+      <li>He also coined the term <b>“knowledge worker”</b> (1959).</li>
+    </ul>
+  </li>
+  <li><b>Mary Parker Follett:</b>
+    <ul>
+      <li>she called management “the art of getting things done through people”;</li>
+      <li>she argued for <b>constructive conflict</b>, settled by integration (both sides win) rather than domination or compromise.</li>
+    </ul>
+  </li>
+  <li><b>Gulick and Urwick (1937): POSDCORB</b>. Planning, Organising, Staffing, Directing, Coordinating, Reporting, Budgeting.</li>
+</ul>
+
+<h3>Henry Mintzberg: ten managerial roles (1973)</h3>
+<div class="grid3">
+  <div class="cell"><h5>Interpersonal (3)</h5>
+    <ul>
+      <li><b>Figurehead:</b> opens a new branch.</li>
+      <li><b>Leader:</b> motivates the branch staff.</li>
+      <li><b>Liaison:</b> with local officials and customers.</li>
+    </ul>
+  </div>
+  <div class="cell"><h5>Informational (3)</h5>
+    <ul>
+      <li><b>Monitor:</b> tracks business reports.</li>
+      <li><b>Disseminator:</b> shares circulars with staff.</li>
+      <li><b>Spokesperson:</b> represents the branch to the regional office.</li>
+    </ul>
+  </div>
+  <div class="cell"><h5>Decisional (4)</h5>
+    <ul>
+      <li><b>Entrepreneur:</b> launches a deposit drive.</li>
+      <li><b>Disturbance handler:</b> deals with an angry customer or a staff conflict.</li>
+      <li><b>Resource allocator:</b> assigns desks and duties.</li>
+      <li><b>Negotiator:</b> with borrowers and unions.</li>
+    </ul>
+  </div>
+</div>
+<div class="aid"><span class="chip aid">Memory aid</span><b>3 – 3 – 4: people, information, decisions.</b> The four decision roles: <b>E</b>ntrepreneur, <b>D</b>isturbance handler, <b>R</b>esource allocator, <b>N</b>egotiator = “<b>E</b>very <b>D</b>ay <b>R</b>esolve <b>N</b>egotiations”.</div>
+
+<h3>Robert Katz: three managerial skills (1955)</h3>
+<div class="grid3">
+  <div class="cell"><h5>Technical</h5>Knowing the job: rules, systems, procedures. Matters most at junior levels.</div>
+  <div class="cell"><h5>Human</h5>Working with and through people: empathy, communication. Matters at every level.</div>
+  <div class="cell"><h5>Conceptual</h5>Seeing the whole picture and how the parts connect. Matters most at the top.</div>
+</div>
+<div class="lens"><span class="chip lens">Banking angle</span><b>For a new Scale-I HR officer:</b>
+  <ul>
+    <li><b>Technical skill</b> means service rules, the HR software and labour law.</li>
+    <li><b>Human skill</b> is the most important on day one, because most of her work involves people under stress: transfers, grievances, discipline.</li>
+    <li><b>Conceptual skill</b>, linking HR to the bank’s business, grows with seniority.</li>
+  </ul>
+</div>
+
+<h3>Two famous “laws”</h3>
+<ul class="n">
+  <li><b>The Peter Principle</b> (Laurence J. Peter and Raymond Hull, 1969): <i>“In a hierarchy, every employee tends to rise to his level of incompetence.”</i> People are promoted for doing their <i>current</i> job well, not for being able to do the <i>next</i> one.
+    <ul>
+      <li><b>HR fixes:</b> assess potential (for example, through assessment centres), train people before promoting them, offer dual career ladders, use acting or trial assignments, and allow lateral moves.</li>
+    </ul>
+  </li>
+  <li><b>Parkinson’s Law</b> (C. Northcote Parkinson, 1955): <i>“Work expands so as to fill the time available for its completion.”</i>
+    <ul>
+      <li><b>HR fixes:</b> clear deadlines and turnaround times, and staffing decided on workload data.</li>
+    </ul>
+  </li>
+</ul>
+<div class="terms">Hindi terms: <span>वैज्ञानिक प्रबंधन: scientific management</span><span>नौकरशाही: bureaucracy</span><span>मानवीय संबंध: human relations</span><span>प्रबंधकीय भूमिकाएं: managerial roles</span><span>कौशल: skills</span></div>
+<p class="goq">Practise: <a href="#q33">Q33</a>–<a href="#q40">Q40</a></p>
+
+<!-- =================== QUESTION BANK =================== -->
+<h2 class="sec" id="bank">Question bank: 41 questions</h2>
+<p class="sub">Answer aloud first, then open the answer. Tick <b>Practised</b> when you can give the answer without looking. The ★★★ questions have a “Say it like this” version and likely follow-ups.</p>
+
+<div class="toolbar" role="toolbar" aria-label="Question filters">
+  <span class="lab">Show:</span>
+  <button data-filter="all" class="on">All</button>
+  <button data-filter="p3">★★★ Most likely</button>
+  <button data-filter="p23">★★★ + ★★</button>
+  <span class="sep"></span>
+  <button id="openAll">Open all answers</button>
+  <button id="closeAll">Close all</button>
+  <span class="count"><span id="shown"></span> · <span id="progress"></span></span>
+</div>
+
+<!-- ---------- A ---------- -->
+<section class="qsec">
+<h3 class="qg">A. What HRM is</h3>
+
+<article class="item p3" id="q01" data-p="3"><details class="qa"><summary><span class="badge p3">★★★</span>Q1. What is HRM? Define it.<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <p class="lbl">Key points</p>
+  <ul>
+    <li>HRM is the management of people at work: getting, developing, rewarding, keeping and, when needed, separating employees, so that the organisation’s, the employees’ and society’s goals are met.</li>
+    <li><b>Flippo:</b> the planning, organising, directing and controlling of procurement, development, compensation, integration, maintenance and separation, to achieve individual, organisational and societal objectives.</li>
+    <li><b>Armstrong:</b> a strategic and coherent approach to managing the organisation’s most valued assets, its people.</li>
+    <li>In a bank, the customer experiences the bank through its staff, so HRM directly drives service, compliance and business.</li>
+  </ul>
+  <p class="say"><span class="chip say">Say it like this</span>“HRM is the management of people at work: attracting, developing, rewarding and retaining them so that both the organisation and its employees meet their goals. Flippo defined it through six operative functions: procurement, development, compensation, integration, maintenance and separation. In a bank, where customers meet the bank through its staff, HRM is really about service quality and trust.”</p>
+  <div class="fu"><b>Likely follow-ups</b>
+    <ul>
+      <li><i>Which definition do you prefer?</i> Armstrong’s, because it treats people as assets and links HR to strategy.</li>
+      <li><i>Is HRM a staff or a line function?</i> See Q7.</li>
+    </ul>
+  </div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#a">↑ notes</a></div></article>
+
+<article class="item p2" id="q05" data-p="2"><details class="qa"><summary><span class="badge p2">★★</span>Q5. What are the objectives of HRM?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li>Werther and Davis give four:
+      <ul>
+        <li><b>Societal:</b> be ethical and lawful.</li>
+        <li><b>Organisational:</b> help meet business goals.</li>
+        <li><b>Functional:</b> keep HR’s own contribution in proportion to what is needed.</li>
+        <li><b>Personal:</b> help employees meet their own goals.</li>
+      </ul>
+    </li>
+    <li><b>In a bank:</b> rural staffing and reservation rosters (societal); deposits, recovery and service (organisational); controlling staff costs (functional); fair transfers and career growth (personal).</li>
+    <li><b>Memory aid:</b> S-O-F-P, from the outside in.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#a">↑ notes</a></div></article>
+
+<article class="item p2" id="q06" data-p="2"><details class="qa"><summary><span class="badge p2">★★</span>Q6. What is the scope of HRM?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li>As NIPM describes it, the scope has three aspects:
+      <ul>
+        <li><b>Personnel:</b> planning, recruitment, selection, placement, transfer, promotion, training, pay, incentives, lay-off.</li>
+        <li><b>Welfare:</b> working conditions and amenities such as canteens, crèches, medical help, housing, safety and recreation.</li>
+        <li><b>Industrial relations:</b> union relations, collective bargaining, grievances, discipline, settling disputes.</li>
+      </ul>
+    </li>
+    <li><b>Today the scope is wider:</b> strategy, talent, analytics, wellbeing, and diversity, equity and inclusion.</li>
+    <li><b>Memory aid:</b> P-W-I, for People, Wellbeing, Industrial peace.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#a">↑ notes</a></div></article>
+
+<article class="item p1" id="q09" data-p="1"><details class="qa"><summary><span class="badge p1">★</span>Q9. Is HRM a science or an art?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li><b>Both.</b> It is a science because it rests on principles and evidence (motivation research, psychometric tests, HR analytics).</li>
+    <li>It is an art because applying those principles to a particular person, union or situation takes judgement, empathy and timing.</li>
+    <li><b>Example:</b> the rules say what penalty fits a misconduct; how and when you talk to the employee is the art.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#a">↑ notes</a></div></article>
+
+<article class="item p1" id="q10" data-p="1"><details class="qa"><summary><span class="badge p1">★</span>Q10. What are the main features (nature) of HRM?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li><b>Eight features:</b> pervasive; people-centred; continuous; development-oriented; integrating; interdisciplinary; both science and art; a staff function with a line responsibility.</li>
+    <li>Give one example for any two, such as “pervasive: a branch manager does HR work every day, not just the HR department”.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#a">↑ notes</a></div></article>
+</section>
+
+<!-- ---------- B ---------- -->
+<section class="qsec">
+<h3 class="qg">B. Functions, and line vs staff</h3>
+
+<article class="item p3" id="q02" data-p="3"><details class="qa"><summary><span class="badge p3">★★★</span>Q2. What are the functions of HRM?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <p class="lbl">Key points</p>
+  <ul>
+    <li><b>Managerial:</b> planning, organising, directing and controlling, applied to people.</li>
+    <li><b>Operative (Flippo’s six):</b>
+      <ul>
+        <li><b>procurement:</b> planning, job analysis, recruitment, selection, induction;</li>
+        <li><b>development:</b> training, career planning;</li>
+        <li><b>compensation:</b> job evaluation, pay, incentives, benefits;</li>
+        <li><b>integration:</b> motivation, communication, grievances, discipline, collective bargaining;</li>
+        <li><b>maintenance:</b> health, safety, welfare, social security;</li>
+        <li><b>separation:</b> retirement, resignation, VRS, retrenchment, exit.</li>
+      </ul>
+    </li>
+    <li><b>Advisory:</b> some writers add this, advising top management and line managers.</li>
+  </ul>
+  <p class="say"><span class="chip say">Say it like this</span>“HR has managerial functions (planning, organising, directing and controlling) and operative ones. The operative ones follow an employee’s journey. Procurement is when we hire through IBPS; development is staff colleges and certifications; compensation is the bipartite settlement and PLI; integration is grievance handling and union relations; maintenance is welfare and safety; and separation is retirement, VRS or exit.”</p>
+  <div class="fu"><b>Likely follow-ups</b>
+    <ul>
+      <li><i>Which function matters most in a public sector bank today?</i> Development, because of bulk retirements and digital change. A close second is integration, because industrial relations are active.</li>
+      <li><i>What is integration?</i> Reconciling what the employee wants with what the organisation needs: motivation, communication, grievance handling, discipline and union relations.</li>
+    </ul>
+  </div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#b">↑ notes</a></div></article>
+
+<article class="item p2" id="q07" data-p="2"><details class="qa"><summary><span class="badge p2">★★</span>Q7. “HR is a staff function, but every manager is an HR manager.” Explain.<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li><b>Line managers</b> run the core business with direct authority. <b>HR</b> is a staff function: it designs policies, advises, supports and monitors.</li>
+    <li>But the people work happens in the line every day: assigning duties, approving leave, appraising, coaching, keeping discipline.</li>
+    <li><b>In a branch:</b> the branch manager is the first HR manager. Regional HR handles postings, discipline, grievances and pay.</li>
+    <li><b>To make it work:</b> involve line managers in policy design, train them in people skills, and keep HR a partner rather than a gatekeeper.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#b">↑ notes</a></div></article>
+
+<article class="item p3" id="q08" data-p="3"><details class="qa"><summary><span class="badge p3">★★★</span>Q8. What does an HR officer do in a public sector bank? What will your role be?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <p class="lbl">Key points</p>
+  <ul>
+    <li>She is usually posted at a <b>regional office, zonal office or head office</b>.</li>
+    <li><b>Core work:</b>
+      <ul>
+        <li>workforce planning, and recruitment through IBPS (sending vacancy indents);</li>
+        <li>onboarding and induction;</li>
+        <li>transfers and postings;</li>
+        <li>the promotion process;</li>
+        <li>performance management (KRAs, APAR);</li>
+        <li>payroll and staff benefits on the HR software;</li>
+        <li>nominations for training.</li>
+      </ul>
+    </li>
+    <li><b>People and law:</b>
+      <ul>
+        <li>union relations and implementing the bipartite settlement;</li>
+        <li>grievance handling;</li>
+        <li>disciplinary cases, with vigilance;</li>
+        <li>compliance: reservation rosters, support to the POSH committee, labour law for contract staff;</li>
+        <li>RTI replies and court cases on service matters.</li>
+      </ul>
+    </li>
+    <li><b>Increasingly:</b> HR data and analytics, wellbeing and engagement, succession planning.</li>
+  </ul>
+  <p class="say"><span class="chip say">Say it like this</span>“As an HR officer, I would typically work at a regional, zonal or head office. The work covers the full employee cycle: planning and recruitment through IBPS, postings and transfers, promotions and appraisals, payroll and benefits, and training nominations. It also covers union relations, grievances, disciplinary cases and compliance, from reservation rosters to POSH. In one line: the right people, in the right place, with the right skills, treated fairly and lawfully.”</p>
+  <div class="fu"><b>Likely follow-ups</b>
+    <ul>
+      <li><i>What will you do in your first 90 days?</i> Learn the bank’s key policies (transfers, promotions, leave, the conduct and discipline regulations); learn the HR software; meet branch heads; shadow a disciplinary case and an IR meeting; then suggest one improvement, such as faster grievance resolution.</li>
+      <li><i>What if you are posted to a branch first?</i> Welcome it. Seeing branch pressures first-hand makes for better HR decisions later.</li>
+    </ul>
+  </div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#b">↑ notes</a></div></article>
+</section>
+
+<!-- ---------- C ---------- -->
+<section class="qsec">
+<h3 class="qg">C. Evolution</h3>
+
+<article class="item p2" id="q11" data-p="2"><details class="qa"><summary><span class="badge p2">★★</span>Q11. Trace the evolution of HRM.<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li><b>Commodity era</b> (Industrial Revolution) → <b>welfare</b> (Robert Owen) → <b>scientific management</b> (Taylor, 1911).</li>
+    <li>Then <b>human relations</b> (Hawthorne, 1924–32) → <b>personnel management</b> (welfare, records, IR, compliance).</li>
+    <li>Then <b>HRM</b> (the Harvard and Michigan models, 1984) → <b>strategic HRM</b> (resource-based view, 1991; Ulrich, 1997).</li>
+    <li>Today: talent management, analytics, digital HR, employee experience.</li>
+    <li><b>The thread:</b> people were first seen as a cost, then as a resource, and now as capital to invest in.</li>
+    <li><b>Memory aid:</b> “We Proudly Help Humans Succeed”.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#c">↑ notes</a></div></article>
+
+<article class="item p2" id="q12" data-p="2"><details class="qa"><summary><span class="badge p2">★★</span>Q12. How did HRM evolve in India?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li><b>1929–31:</b> the Royal Commission on Labour recommends labour officers.</li>
+    <li><b>1938:</b> the Bombay Industrial Disputes Act provides for labour officers.</li>
+    <li><b>1948:</b> the Factories Act requires welfare officers at 500+ workers (now 250+ in factories, mines and plantations under the OSH Code).</li>
+    <li><b>1975:</b> L&amp;T sets up India’s first HRD department (Pareek and Rao).</li>
+    <li><b>1980:</b> NIPM is formed. <b>1985:</b> NHRDN is founded.</li>
+    <li><b>1991:</b> liberalisation brings a performance culture, restructuring and VRS, and HR becomes a business partner.</li>
+    <li><b>Since then:</b> the IT talent wars, digital HR and AI, and the Labour Codes from 21 Nov 2025.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#c">↑ notes</a></div></article>
+
+<article class="item p2" id="q13" data-p="2"><details class="qa"><summary><span class="badge p2">★★</span>Q13. Who is the father of HRD in India, and which company had the first HRD department?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li><b>Udai Pareek</b> is called the father of HRD in India.</li>
+    <li>With <b>T.V. Rao</b> (both then at IIM Ahmedabad), he studied L&amp;T’s appraisal system. In <b>1975</b>, <b>Larsen &amp; Toubro</b> set up India’s first separate HRD department based on their report.</li>
+    <li>Pareek also gave us <b>OCTAPACE</b>, the eight values of a healthy HRD climate.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#c">↑ notes</a></div></article>
+
+<article class="item p2" id="q14" data-p="2"><details class="qa"><summary><span class="badge p2">★★</span>Q14. Rapid-fire “who is called the father of…?”<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li><b>Personnel management:</b> Robert Owen.</li>
+    <li><b>Scientific management:</b> F.W. Taylor.</li>
+    <li><b>Modern management theory:</b> Henri Fayol.</li>
+    <li><b>The human relations movement:</b> Elton Mayo.</li>
+    <li><b>Modern management, and MBO:</b> Peter Drucker.</li>
+    <li><b>Industrial psychology:</b> Hugo Münsterberg.</li>
+    <li><b>HRD in India:</b> Udai Pareek.</li>
+    <li><b>“Mother of modern management”:</b> Mary Parker Follett.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#c">↑ notes</a></div></article>
+
+<article class="item p2" id="q15" data-p="2"><details class="qa"><summary><span class="badge p2">★★</span>Q15. How did liberalisation in 1991 change HR in India?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li><b>Competition</b> from private and foreign firms put pressure on productivity and cost.</li>
+    <li>HR shifted from administration and welfare to <b>performance, skills and retention</b>.</li>
+    <li><b>Restructuring:</b> downsizing and voluntary retirement schemes, including the industry-wide bank VRS of 2000–01.</li>
+    <li><b>New practices:</b> performance-linked pay, talent management, global HR practices; HR became a business partner.</li>
+    <li><b>In banks:</b> new private banks raised the bar on service and technology, pushing public sector banks to modernise HR (appraisal, training, computerisation, later core banking).</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#c">↑ notes</a></div></article>
+</section>
+
+<!-- ---------- D ---------- -->
+<section class="qsec">
+<h3 class="qg">D. Personnel management vs HRM vs HRD</h3>
+
+<article class="item p3" id="q03" data-p="3"><details class="qa"><summary><span class="badge p3">★★★</span>Q3. What is the difference between personnel management and HRM?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <p class="lbl">Key points</p>
+  <ul>
+    <li><b>View of people:</b> a cost to control (PM) vs an asset to develop (HRM).</li>
+    <li><b>Nature:</b> reactive, administrative and rule-bound (PM) vs proactive, strategic and integrated with the business (HRM).</li>
+    <li><b>Ownership:</b> the personnel department (PM) vs line managers and HR together (HRM).</li>
+    <li><b>Relations:</b> collective and pluralist, through unions and bargaining (PM) vs individual commitment (HRM), though IR still matters.</li>
+    <li><b>Rewards:</b> fixed pay set by job evaluation or settlement (PM) vs performance-linked pay and total rewards (HRM). <b>Time horizon:</b> short (PM) vs long (HRM).</li>
+  </ul>
+  <p class="say"><span class="chip say">Say it like this</span>“Personnel management is administrative. It keeps records, applies rules and handles welfare and unions, and it treats people as a cost. HRM treats people as an asset, links people practices to business strategy, and makes line managers partners in managing people. Public sector banks still need strong personnel administration because of service rules and settlements, but the direction is HRM: KRA-based appraisals, PLI and talent planning.”</p>
+  <div class="fu"><b>Likely follow-ups</b>
+    <ul>
+      <li><i>So is personnel management obsolete?</i> No. Administration and compliance are the base. HRM builds on them.</li>
+      <li><i>Where is your bank on this spectrum?</i> In transition: rule-based in administration, increasingly strategic in workforce planning, appraisal and training.</li>
+    </ul>
+  </div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#d">↑ notes</a></div></article>
+
+<article class="item p3" id="q04" data-p="3"><details class="qa"><summary><span class="badge p3">★★★</span>Q4. What is the difference between HRM and HRD?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <p class="lbl">Key points</p>
+  <ul>
+    <li><b>HRD is a subsystem of HRM.</b> HRM covers the whole employment relationship: hiring, pay, welfare, discipline, unions, compliance. HRD focuses on <b>growth</b>: training, career development, coaching, organisation development and a learning culture.</li>
+    <li><b>Where the term comes from:</b> Leonard Nadler coined “HRD”. T.V. Rao defined it as a continuous, planned process that helps employees build the capabilities they need for present and future roles, discover their potential, and build a culture of teamwork.</li>
+    <li><b>HRD mechanisms (Pareek and Rao):</b> appraisal, potential appraisal, feedback and coaching, career planning, training, organisation development, rewards, quality of work life, HR information systems.</li>
+    <li><b>In a bank:</b> staff colleges, e-learning, JAIIB/CAIIB and other certifications, mentoring of new officers.</li>
+  </ul>
+  <p class="say"><span class="chip say">Say it like this</span>“HRD is part of HRM. HRM manages the whole employment relationship, from hiring and pay to welfare, discipline and unions. HRD focuses on helping people grow, through training, career planning, coaching and a learning culture. In a bank, HRD is the staff colleges, certifications and mentoring that prepare officers for their next role.”</p>
+  <div class="fu"><b>Likely follow-ups</b>
+    <ul>
+      <li><i>What is HRD climate?</i> <b>OCTAPACE</b> (Udai Pareek): openness, confrontation, trust, authenticity, proaction, autonomy, collaboration, experimentation.</li>
+      <li><i>Is HRD only training?</i> No. Training is one mechanism. HRD also covers careers, feedback, potential appraisal and culture.</li>
+    </ul>
+  </div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#d">↑ notes</a></div></article>
+</section>
+
+<!-- ---------- E ---------- -->
+<section class="qsec">
+<h3 class="qg">E. Strategic HRM and the HR models</h3>
+
+<article class="item p3" id="q16" data-p="3"><details class="qa"><summary><span class="badge p3">★★★</span>Q16. What is strategic HRM? How is it different from traditional HRM?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <p class="lbl">Key points</p>
+  <ul>
+    <li><b>Wright and McMahan:</b> the pattern of planned HR deployments and activities that enable an organisation to achieve its goals. In short, HR designed around the business strategy.</li>
+    <li><b>The differences:</b> proactive rather than reactive; shared with line managers rather than left to HR; focused on outcomes, not activities; long term, not short term; people treated as an investment, not a cost.</li>
+    <li><b>Two fits:</b> vertical (HR supports the strategy) and horizontal (HR practices support each other).</li>
+    <li><b>Schools of thought:</b> best practice (Pfeffer), best fit (Schuler and Jackson), and the resource-based view (Barney).</li>
+  </ul>
+  <p class="say"><span class="chip say">Say it like this</span>“Strategic HRM means designing people practices around the business strategy, rather than running HR as a separate administrative function. If a bank’s strategy is to grow deposits and digital banking, strategic HR plans for relationship managers and digital skills, sets KRAs and incentives around those goals, and trains staff accordingly. Traditional HR asks ‘how many people did we train?’. Strategic HR asks ‘did the training move the business?’”</p>
+  <div class="fu"><b>Likely follow-ups</b>
+    <ul>
+      <li><i>What is vertical fit?</i> HR practices aligned with business strategy. <i>Horizontal fit?</i> HR practices that reinforce each other.</li>
+      <li><i>Give an example from your bank.</i> Bank of Maharashtra’s 1,000-branch expansion needs an HR plan for hiring, training and local-language staff (<a href="../current_affairs/master_brief/02_banking_and_psbs.html#bk13">current affairs</a>).</li>
+    </ul>
+  </div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#e">↑ notes</a></div></article>
+
+<article class="item p2" id="q17" data-p="2"><details class="qa"><summary><span class="badge p2">★★</span>Q17. Best practice vs best fit: which is right?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li><b>Best practice</b> says some HR practices work everywhere. Pfeffer’s seven: employment security, selective hiring, self-managed teams, high pay for performance, extensive training, fewer status differences, information sharing.</li>
+    <li><b>Best fit</b> says HR must match the strategy. Schuler and Jackson: cost leadership → efficiency; innovation → creativity and risk-taking; quality → commitment and training.</li>
+    <li><b>A balanced answer:</b> some basics are universal (fairness, training, information sharing), but the mix and the emphasis must fit the strategy and context. Bundles of consistent practices work best.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#e">↑ notes</a></div></article>
+
+<article class="item p2" id="q18" data-p="2"><details class="qa"><summary><span class="badge p2">★★</span>Q18. What is the resource-based view? Why are people a source of competitive advantage?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li><b>Barney (1991):</b> lasting advantage comes from resources that are <b>V</b>aluable, <b>R</b>are and hard to <b>I</b>mitate, in a firm <b>O</b>rganised to use them (VRIO).</li>
+    <li>Technology and products can be copied quickly. Skilled, committed people, their relationships and the culture cannot.</li>
+    <li><b>In a public sector bank:</b> a deep rural network and trusted, local-language staff are a VRIO resource. HR protects it through training, engagement and good postings.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#e">↑ notes</a></div></article>
+
+<article class="item p3" id="q19" data-p="3"><details class="qa"><summary><span class="badge p3">★★★</span>Q19. How can HR be a strategic partner in a bank? How will you align HR with business goals?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <p class="lbl">Key points</p>
+  <ul>
+    <li><b>Start from the business plan:</b> deposits, credit, recovery, digital, financial inclusion. Translate it into a <b>people plan</b>: how many people, with which skills, where, and by when.</li>
+    <li><b>Align the HR levers:</b> recruitment and lateral hiring for scarce skills; training (products, credit, cyber); KRAs and PLI linked to the goals; postings that put staff where the potential is.</li>
+    <li><b>Manage the risks:</b> bulk retirements (succession), attrition of young officers, stress from targets, compliance.</li>
+    <li><b>Measure outcomes:</b> business per employee, attrition, how long it takes to fill critical roles, training linked to performance.</li>
+  </ul>
+  <p class="say"><span class="chip say">Say it like this</span>“HR becomes a strategic partner when it starts from the bank’s business plan, not from HR activities. If the plan is to grow deposits and digital banking, HR works out the people needed, by number, skill and location. It hires and trains for those skills, links KRAs and incentives to the goals, and posts staff where the growth is. It also manages risks like retirements and attrition, and measures success in business terms, such as business per employee.”</p>
+  <div class="fu"><b>Likely follow-ups</b>
+    <ul>
+      <li><i>What is one metric you would track?</i> Business per employee, or attrition of officers in their first three years.</li>
+      <li><i>What stops HR being strategic in public sector banks?</i> Heavy administration, rigid rules and settlements, and limited data. The answers are HR software, analytics and delegating routine work to shared services.</li>
+    </ul>
+  </div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#e">↑ notes</a></div></article>
+
+<article class="item p1" id="q20" data-p="1"><details class="qa"><summary><span class="badge p1">★</span>Q20. What are high-performance work systems? What is the AMO model?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li><b>High-performance work systems</b> are bundles of HR practices (selective hiring, training, involvement, performance-linked pay, information sharing) that together raise performance.</li>
+    <li><b>AMO (Appelbaum and colleagues, 2000):</b> performance = Ability × Motivation × Opportunity. Build ability through hiring and training, motivation through rewards and recognition, and opportunity through involvement and empowerment.</li>
+    <li>Because it is a multiplication, if any one is zero, performance is zero.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#e">↑ notes</a></div></article>
+
+<article class="item p2" id="q21" data-p="2"><details class="qa"><summary><span class="badge p2">★★</span>Q21. Harvard model vs Michigan model: soft vs hard HRM.<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li><b>Harvard (Beer and others, 1984): soft.</b> Stakeholder interests and situational factors shape four policy choices (employee influence, HR flow, rewards, work systems). These produce the <b>4 Cs</b>: commitment, competence, congruence, cost-effectiveness. The long-term results are individual, organisational and societal wellbeing.</li>
+    <li><b>Michigan (Fombrun, Tichy and Devanna, 1984): hard, the “matching” model.</b> The HR cycle runs selection → performance → appraisal → rewards → development, matched to strategy and structure.</li>
+    <li><b>Memory aid:</b> Harvard = Heart, Michigan = Machine.</li>
+    <li><b>Public sector banks</b> combine both: soft on security and welfare, hard on targets and appraisal.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#e">↑ notes</a></div></article>
+</section>
+
+<!-- ---------- F ---------- -->
+<section class="qsec">
+<h3 class="qg">F. HR roles, structure, policies and audit</h3>
+
+<article class="item p3" id="q22" data-p="3"><details class="qa"><summary><span class="badge p3">★★★</span>Q22. Explain Dave Ulrich’s HR roles.<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <p class="lbl">Key points</p>
+  <ul>
+    <li><b>Ulrich (1997)</b> used two axes: strategic vs day-to-day, and processes vs people. These give four roles:
+      <ul>
+        <li><b>Strategic partner:</b> aligns HR with strategy.</li>
+        <li><b>Change agent:</b> leads transformation.</li>
+        <li><b>Administrative expert:</b> runs efficient HR processes.</li>
+        <li><b>Employee champion:</b> listens to employees and builds commitment.</li>
+      </ul>
+    </li>
+    <li><b>The 2005 update:</b> employee advocate, human capital developer, functional expert, strategic partner, HR leader.</li>
+    <li><b>The three-pillar structure</b> (also from Ulrich): HR business partners, centres of expertise and shared services.</li>
+  </ul>
+  <p class="say"><span class="chip say">Say it like this</span>“Ulrich said HR must play four roles. As a strategic partner, it aligns people plans with the business. As a change agent, it leads change, such as integrating staff after a merger. As an administrative expert, it runs efficient processes, like payroll and pension on HR software. As an employee champion, it listens to staff and resolves grievances. In a bank, a good HR officer moves between all four in a single week.”</p>
+  <div class="fu"><b>Likely follow-ups</b>
+    <ul>
+      <li><i>Which role is weakest in public sector banks?</i> Usually strategic partner, because administration takes most of the time. Moving routine work to shared services frees capacity.</li>
+      <li><i>Which role will you play as a new officer?</i> Mostly administrative expert and employee champion, while learning to be a partner.</li>
+    </ul>
+  </div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#f">↑ notes</a></div></article>
+
+<article class="item p2" id="q23" data-p="2"><details class="qa"><summary><span class="badge p2">★★</span>Q23. What is the HR business partner (three-pillar) model? How does it map to a bank?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li><b>HR business partners</b> work alongside business heads. In a bank, these are the zonal and regional HR teams supporting the branches.</li>
+    <li><b>Centres of expertise</b> are specialists in recruitment, learning, IR, pay and analytics. In a bank: head-office HR departments and staff colleges.</li>
+    <li><b>Shared services</b> handle high-volume transactions centrally. In a bank: the HR software system, payroll, pension and NPS processing, and the HR helpdesk.</li>
+    <li><b>The benefit:</b> partners focus on business problems while routine work runs efficiently in one place.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#f">↑ notes</a></div></article>
+
+<article class="item p2" id="q24" data-p="2"><details class="qa"><summary><span class="badge p2">★★</span>Q24. What is an HR policy? What makes a good one? Give examples from a bank.<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li>A <b>policy</b> is a standing guide to decisions that keeps actions consistent with the organisation’s objectives.</li>
+    <li><b>A good policy is:</b> written, clear and communicated; lawful and consistent with the settlements; fair and non-discriminatory; stable but flexible; reviewed periodically; aligned with the mission.</li>
+    <li><b>Examples in a bank:</b>
+      <ul>
+        <li>transfers and rotation, promotions, leave, staff loans;</li>
+        <li>POSH, the whistle-blower (vigil) mechanism, staff accountability;</li>
+        <li>training, recruitment and reservation;</li>
+        <li>social media use;</li>
+        <li>equal opportunity for persons with disabilities;</li>
+        <li>CSR.</li>
+      </ul>
+    </li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#f">↑ notes</a></div></article>
+
+<article class="item p1" id="q25" data-p="1"><details class="qa"><summary><span class="badge p1">★</span>Q25. What is the difference between a policy, a procedure and a rule?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li><b>Policy</b> = a broad guide with room for judgement: “transfers will balance business needs with genuine hardship”.</li>
+    <li><b>Procedure</b> = the steps in order: “apply on the portal by 31 March; orders by May”.</li>
+    <li><b>Rule</b> = a specific must or must-not with no discretion: “no gifts beyond the conduct-rule limit”.</li>
+    <li><b>Memory aid:</b> policy = why and what, procedure = how, rule = must or must not.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#f">↑ notes</a></div></article>
+
+<article class="item p2" id="q26" data-p="2"><details class="qa"><summary><span class="badge p2">★★</span>Q26. What is an HR audit? Why does a bank need one?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li>An <b>HR audit</b> is a systematic review of HR policies, practices, systems and records, to check effectiveness and compliance and find gaps.</li>
+    <li><b>Types:</b> compliance, best-practice, strategic, function-specific.</li>
+    <li><b>Process:</b> plan → collect data → compare with standards → report → act and follow up.</li>
+    <li><b>Why a bank needs one:</b> to check rotation in sensitive posts, reservation rosters, POSH compliance, training coverage, pending disciplinary cases, contractors’ compliance with the Labour Codes, grievance turnaround and attrition. A bank is a large, regulated, unionised employer, so lapses carry legal, reputational and vigilance risk.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#f">↑ notes</a></div></article>
+
+<article class="item p1" id="q27" data-p="1"><details class="qa"><summary><span class="badge p1">★</span>Q27. What is HR accounting?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li>Measuring and reporting the money value of an organisation’s human resources, treating people as assets rather than only as an expense.</li>
+    <li><b>Lev and Schwartz model (1971):</b> values employees at the present value of their future earnings until retirement.</li>
+    <li><b>In India:</b> BHEL (from 1973) and Infosys reported HR values in their annual reports.</li>
+    <li><b>Limitation:</b> putting a number on people is subjective, so it never became mainstream.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#f">↑ notes</a></div></article>
+
+<article class="item p1" id="q28" data-p="1"><details class="qa"><summary><span class="badge p1">★</span>Q28. What is international HRM?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li>Managing people across countries: expatriate selection, training and pay, local laws, and cultural differences.</li>
+    <li><b>Perlmutter’s staffing approaches:</b> ethnocentric (home-country managers), polycentric (local managers), regiocentric (managers from the region), geocentric (the best person, whatever their nationality).</li>
+    <li><b>Banking example:</b> Bank of Baroda, with its large overseas network, posts Indian officers abroad and also hires local staff.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#f">↑ notes</a></div></article>
+</section>
+
+<!-- ---------- G ---------- -->
+<section class="qsec">
+<h3 class="qg">G. HR ethics, CSR and corporate governance</h3>
+
+<article class="item p2" id="q29" data-p="2"><details class="qa"><summary><span class="badge p2">★★</span>Q29. What is HR ethics? Give an example of an ethical dilemma in bank HR.<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li><b>HR ethics</b> means applying fairness, confidentiality, transparency, integrity, privacy and natural justice to every people decision.</li>
+    <li><b>Dilemma:</b> a senior officer asks you to change a transfer order for an employee “close to him”, outside the policy.</li>
+    <li><b>Response:</b> politely explain the policy, offer the employee the proper route (a hardship representation to the committee), record the request if the pressure continues, and escalate if needed.</li>
+    <li>Other dilemmas: keeping POSH cases confidential, not sharing someone’s appraisal, and protecting employee data under the DPDP Act.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#g">↑ notes</a></div></article>
+
+<article class="item p2" id="q30" data-p="2"><details class="qa"><summary><span class="badge p2">★★</span>Q30. What does the CSR law (Section 135) require? Does it apply to public sector banks?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li><b>Who is covered:</b> companies with net worth ≥ ₹500 crore, or turnover ≥ ₹1,000 crore, or net profit ≥ ₹5 crore in the preceding year.</li>
+    <li><b>What they must do:</b>
+      <ul>
+        <li>spend at least <b>2% of the average net profit of the last three years</b>, on Schedule VII activities;</li>
+        <li>have a board CSR committee, unless the obligation is ₹50 lakh or less;</li>
+        <li>transfer unspent money to a Schedule VII fund within 6 months, or to an Unspent CSR Account within 30 days for ongoing projects.</li>
+      </ul>
+    </li>
+    <li><b>Public sector banks: no.</b> Nationalised banks and SBI were constituted under their own Acts and are not Companies Act companies. They follow RBI’s rule permitting donations of up to <b>1% of the previous year’s profit</b>, and have board-approved CSR policies guided by Schedule VII.</li>
+    <li>Private banks that are companies are covered.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#g">↑ notes</a></div></article>
+
+<article class="item p2" id="q31" data-p="2"><details class="qa"><summary><span class="badge p2">★★</span>Q31. What is corporate governance, and what is HR’s role in it?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li><b>Cadbury (1992):</b> “the system by which companies are directed and controlled”. Its principles are accountability, transparency, fairness, responsibility and independence.</li>
+    <li><b>In India:</b> the Kumar Mangalam Birla (1999), Narayana Murthy (2003) and Uday Kotak (2017) committees, and the SEBI Listing Regulations (2015).</li>
+    <li><b>For banks:</b> the P.J. Nayak Committee (2014) led to the Bank Boards Bureau (2016), which became the FSIB (2022). The FSIB recommends the heads of public sector banks.</li>
+    <li><b>HR’s role:</b> the Nomination and Remuneration Committee, succession planning, the code of conduct, whistle-blower mechanisms, staff accountability, and transparent appointments.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#g">↑ notes</a></div></article>
+
+<article class="item p1" id="q32" data-p="1"><details class="qa"><summary><span class="badge p1">★</span>Q32. What is ESG or BRSR, and where does HR fit?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li><b>ESG</b> stands for environmental, social and governance performance.</li>
+    <li><b>BRSR</b> is SEBI’s Business Responsibility and Sustainability Report, required of the top 1,000 listed companies. Listed public sector banks publish one.</li>
+    <li>The <b>“S”</b> is largely HR data: employee wellbeing and benefits, diversity (including women in the workforce), training hours, safety, grievance mechanisms, human rights.</li>
+    <li>So HR data now goes to investors, not just to management.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#g">↑ notes</a></div></article>
+</section>
+
+<!-- ---------- H ---------- -->
+<section class="qsec">
+<h3 class="qg">H. Management thinkers</h3>
+
+<article class="item p2" id="q33" data-p="2"><details class="qa"><summary><span class="badge p2">★★</span>Q33. What is scientific management? Is it relevant to banks today?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li><b>Taylor (1911):</b> science, not rule of thumb; harmony, not discord; cooperation, not individualism; developing each worker.</li>
+    <li><b>Techniques:</b> time and motion study, standardisation, the differential piece rate, functional foremanship.</li>
+    <li><b>Relevance:</b> yes. Standard procedures, loan turnaround norms, centralised processing and workload-based staffing are Taylor’s ideas.</li>
+    <li><b>Limit:</b> it ignores the human side. Service quality and morale need the human relations lessons too.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#h">↑ notes</a></div></article>
+
+<article class="item p2" id="q34" data-p="2"><details class="qa"><summary><span class="badge p2">★★</span>Q34. Explain Fayol’s principles with banking examples.<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li><b>14 principles:</b> 7 about structure (division of work, authority and responsibility, unity of command, unity of direction, centralisation, scalar chain, order) and 7 about people (discipline, subordination of individual interest, remuneration, equity, stability of tenure, initiative, esprit de corps).</li>
+    <li><b>Banking examples:</b>
+      <ul>
+        <li><b>Unity of command:</b> staff report to one branch manager.</li>
+        <li><b>Scalar chain:</b> branch → region → zone → head office, with the “gang plank” for direct coordination.</li>
+        <li><b>Equity:</b> the same rules for all.</li>
+        <li><b>Esprit de corps:</b> branch team spirit.</li>
+      </ul>
+    </li>
+    <li><b>A thoughtful point:</b> banks deliberately trade <b>stability of tenure</b> for rotation in sensitive posts, as a fraud control.</li>
+    <li><b>Five functions:</b> planning, organising, commanding, coordinating, controlling.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#h">↑ notes</a></div></article>
+
+<article class="item p2" id="q35" data-p="2"><details class="qa"><summary><span class="badge p2">★★</span>Q35. What is Weber’s bureaucracy? Are public sector banks bureaucratic, and is that bad?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li><b>Features:</b> hierarchy, division of labour, written rules, impersonality, merit-based selection and promotion, careers, records.</li>
+    <li><b>Public sector banks are bureaucratic</b> in this sense: service regulations, settlements, scales, files.</li>
+    <li><b>Not all bad:</b> it brings fairness, predictability, accountability and protection from favouritism, which matter a lot when handling public money.</li>
+    <li><b>The costs:</b> red tape and slow decisions. The balance is to keep the rules that protect fairness and vigilance, delegate more, and set turnaround times so customers are served quickly.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#h">↑ notes</a></div></article>
+
+<article class="item p3" id="q36" data-p="3"><details class="qa"><summary><span class="badge p3">★★★</span>Q36. What were the Hawthorne studies? What is the Hawthorne effect?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <p class="lbl">Key points</p>
+  <ul>
+    <li>Experiments at <b>Western Electric’s Hawthorne Works</b> near Chicago, <b>1924–32</b>, associated with <b>Elton Mayo</b>.</li>
+    <li><b>Four phases:</b>
+      <ul>
+        <li><b>illumination:</b> output rose even in dim light;</li>
+        <li><b>relay assembly test room:</b> output kept rising whatever changed;</li>
+        <li><b>mass interviews:</b> being listened to lifted morale;</li>
+        <li><b>bank wiring room:</b> informal group norms restricted output.</li>
+      </ul>
+    </li>
+    <li><b>Findings:</b> social and psychological factors (attention, recognition, group belonging, informal norms) affect productivity. This started the human relations movement.</li>
+    <li><b>The Hawthorne effect:</b> people change behaviour when they know they are being observed.</li>
+  </ul>
+  <p class="say"><span class="chip say">Say it like this</span>“The Hawthorne studies, at Western Electric between 1924 and 1932, began as experiments on lighting and rest breaks. They found that output rose almost whatever was changed, because the workers felt noticed and worked as a group. Mayo concluded that social factors, such as recognition, belonging and informal group norms, matter as much as physical conditions. The ‘Hawthorne effect’ is that people behave differently when they know they are being watched. Banks see it when service improves just before an inspection.”</p>
+  <div class="fu"><b>Likely follow-ups</b>
+    <ul>
+      <li><i>What was the bank wiring room?</i> A room where workers wired telephone switchboard “banks”, nothing to do with banking. It showed that informal groups set their own output norms.</li>
+      <li><i>How would you use this in HR?</i> Through regular recognition, listening forums and team-building in branches, and by designing measurements that capture normal behaviour rather than “inspection-day” behaviour.</li>
+    </ul>
+  </div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#h">↑ notes</a></div></article>
+
+<article class="item p2" id="q37" data-p="2"><details class="qa"><summary><span class="badge p2">★★</span>Q37. What are Mintzberg’s managerial roles? Which ones does a branch manager play?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li><b>Ten roles in three groups (1973):</b>
+      <ul>
+        <li><b>interpersonal:</b> figurehead, leader, liaison;</li>
+        <li><b>informational:</b> monitor, disseminator, spokesperson;</li>
+        <li><b>decisional:</b> entrepreneur, disturbance handler, resource allocator, negotiator.</li>
+      </ul>
+    </li>
+    <li><b>A branch manager plays all ten.</b> Examples: opens a branch function (figurehead), shares circulars (disseminator), resolves an angry customer’s complaint (disturbance handler), assigns desks (resource allocator), negotiates with a defaulting borrower (negotiator).</li>
+    <li><b>Memory aid:</b> 3–3–4, and “Every Day Resolve Negotiations” for the decision roles.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#h">↑ notes</a></div></article>
+
+<article class="item p2" id="q38" data-p="2"><details class="qa"><summary><span class="badge p2">★★</span>Q38. What are Katz’s three skills? Which matters most for a new Scale-I officer?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li><b>Katz (1955) named three:</b>
+      <ul>
+        <li><b>technical:</b> knowing the job; matters most at junior levels;</li>
+        <li><b>human:</b> working with people; matters at every level;</li>
+        <li><b>conceptual:</b> seeing the big picture; matters most at the top.</li>
+      </ul>
+    </li>
+    <li><b>For a new HR officer:</b> technical skill (rules, HR software, labour law) is the entry ticket, but <b>human skill</b> matters most, because she will deal with people under stress: transfers, grievances, discipline.</li>
+    <li>Conceptual skill grows with experience.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#h">↑ notes</a></div></article>
+
+<article class="item p2" id="q39" data-p="2"><details class="qa"><summary><span class="badge p2">★★</span>Q39. What is the Peter Principle? How can HR avoid it in bank promotions?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li><b>Peter and Hull (1969):</b> “In a hierarchy, every employee tends to rise to his level of incompetence”, because people are promoted for their current performance, not their ability in the next role.</li>
+    <li><b>In a bank:</b> the best clerk or loan officer may not be the best branch manager.</li>
+    <li><b>HR fixes:</b> assess potential (assessment centres, behavioural interviews); train people before promoting them; use acting or trial charges; offer dual career ladders, so specialists can grow without becoming managers; allow lateral moves.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#h">↑ notes</a></div></article>
+
+<article class="item p1" id="q40" data-p="1"><details class="qa"><summary><span class="badge p1">★</span>Q40. What is Parkinson’s Law? What is POSDCORB?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <ul>
+    <li><b>Parkinson’s Law (1955):</b> “Work expands so as to fill the time available for its completion.” <b>The fix:</b> deadlines, turnaround times, and staffing based on workload data.</li>
+    <li><b>POSDCORB (Gulick and Urwick, 1937):</b> the executive’s functions are Planning, Organising, Staffing, Directing, Coordinating, Reporting and Budgeting.</li>
+  </ul>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#h">↑ notes</a></div></article>
+</section>
+
+<!-- ---------- Opinion ---------- -->
+<section class="qsec">
+<h3 class="qg">Opinion question</h3>
+
+<article class="item p3" id="q41" data-p="3"><details class="qa"><summary><span class="badge p3">★★★</span>Q41. “Employees are our most important asset.” Do you agree?<span class="hint">Try first, then tap</span></summary><div class="ans">
+  <p class="lbl">Key points</p>
+  <ul>
+    <li><b>Agree, with a qualification.</b> In a service business like banking, customers experience the bank through its people. Trust, sales, compliance and fraud prevention all depend on staff. The resource-based view says people are the hardest advantage to copy.</li>
+    <li><b>The qualification:</b> people become an asset only when they are well selected, trained, motivated and well led. An untrained or disengaged workforce is a liability.</li>
+    <li><b>The test is behaviour, not slogans:</b> investment in training, fair transfers and promotions, listening to grievances, recognition, and safety.</li>
+  </ul>
+  <p class="say"><span class="chip say">Say it like this</span>“I agree, with one qualification. In banking, customers experience the bank through its people. Trust, service, sales and even fraud prevention depend on staff, and committed people are the one advantage competitors can’t copy. But people become an asset only when an organisation invests in them, through good selection, training, fair treatment and leadership. So the real test is not the slogan but what the bank does: how it trains, posts, promotes and listens.”</p>
+  <div class="fu"><b>Likely follow-ups</b>
+    <ul>
+      <li><i>Then why do some say “the right people are the most important asset”?</i> That’s Jim Collins’s point: fit and capability matter more than headcount. It supports careful selection.</li>
+      <li><i>Give one way you would show employees they matter.</i> Faster grievance resolution, with timelines that are tracked and reported back to the employee.</li>
+    </ul>
+  </div>
+</div></details><div class="foot"><label class="done"><input type="checkbox"> Practised</label><a class="totop" href="#bank">↑ questions</a></div></article>
+</section>
+
+<!-- =================== RECAP =================== -->
+<div class="box recap" id="recap">
+  <h2>Revision box: Module 1 in 12 lines</h2>
+  <ol>
+    <li><b>HRM</b> = managing people to meet organisational, individual and societal goals. Flippo gives the functions; Armstrong calls people the “most valued assets”.</li>
+    <li><b>Functions:</b> managerial (plan, organise, direct, control) + operative (procurement, development, compensation, integration, maintenance, separation). “Join → Grow → Earn → Belong → Stay → Leave.”</li>
+    <li><b>Objectives</b> (Werther and Davis): societal, organisational, functional, personal (S-O-F-P). <b>Scope</b> (NIPM): personnel, welfare, IR (P-W-I).</li>
+    <li><b>HR is a staff function; every manager is an HR manager.</b> In a bank, the branch manager is the first HR manager.</li>
+    <li><b>Evolution:</b> Welfare → Personnel → HRM → HRD → Strategic. In India: 1931 labour officers, 1948 welfare officers, 1975 L&amp;T’s first HRD department (Pareek and Rao), 1980 NIPM, 1991 liberalisation, 2025 Labour Codes.</li>
+    <li><b>PM administers, HRM manages, HRD develops.</b> HRD is part of HRM. OCTAPACE describes the HRD climate.</li>
+    <li><b>Strategic HRM</b> = HR built around the strategy (Wright and McMahan). Best practice (Pfeffer’s 7), best fit (Schuler and Jackson), RBV (Barney, VRIO), AMO.</li>
+    <li><b>Harvard = Heart</b> (soft, the 4 Cs). <b>Michigan = Machine</b> (hard, the HR cycle).</li>
+    <li><b>Ulrich:</b> strategic partner, change agent, administrative expert, employee champion. Three pillars: HR business partners, centres of expertise, shared services.</li>
+    <li><b>CSR:</b> Section 135 (500 / 1,000 / 5 → 2%) does <b>not</b> apply to public sector banks, which follow RBI’s 1% donation rule. The “S” in BRSR is HR data.</li>
+    <li><b>Thinkers:</b> Taylor 1911 · Fayol 1916 (14 principles = 7 + 7) · Weber (bureaucracy) · Mayo (Hawthorne, 1924–32) · Drucker (MBO, 1954) · Katz (three skills, 1955) · Mintzberg (ten roles, 1973).</li>
+    <li><b>The Peter Principle</b> (rise to incompetence: assess potential before promoting) and <b>Parkinson’s Law</b> (work fills the time: set deadlines).</li>
+  </ol>
+</div>
+
+<div class="box" id="sources">
+  <h2>Sources and further reading</h2>
+  <ul class="src">
+    <li><b>Standard texts:</b> Edwin B. Flippo, <i>Personnel Management</i>; Michael Armstrong, <i>Armstrong’s Handbook of Human Resource Management Practice</i>; Gary Dessler, <i>Human Resource Management</i>; K. Aswathappa, <i>Human Resource Management</i> (Indian context); Udai Pareek and T.V. Rao, <i>Designing and Managing Human Resource Systems</i>.</li>
+    <li><b>Original works:</b> Dave Ulrich, <i>Human Resource Champions</i> (1997); Beer and others, <i>Managing Human Assets</i> (1984); Fombrun, Tichy and Devanna, <i>Strategic Human Resource Management</i> (1984); Jeffrey Pfeffer, <i>The Human Equation</i> (1998); J. Barney, “Firm Resources and Sustained Competitive Advantage”, <i>Journal of Management</i> (1991); P. Wright and G. McMahan (1992).</li>
+    <li><b>CSR and public sector banks:</b> <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=1487178">PIB, 7 Apr 2017</a> (CSR policy not applicable to PSBs) · <a href="https://sbi.bank.in/documents/17826/21183/260724-SBI_CSR_Policy.pdf/310d9423-438b-7dad-04df-5dae7ed58573?t=1722013995047">SBI CSR Policy, June 2026</a> (quotes RBI’s directive of 28 Nov 2025: donations up to 1% of the previous year’s profit) · <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=2665&amp;Mode=0">RBI circular on donations, 2005</a> (the earlier rule, now replaced).</li>
+    <li><b>OSH Code, 2020, Section 24 (welfare facilities):</b> <a href="http://vvgnli.gov.in/en/occupational-safety-health-and-working-conditions-oshwc-code-2020">V.V. Giri National Labour Institute FAQs</a> · <a href="https://labourcodesadvisor.com/bare-act/code-on-osh/section-24-welfare-facilities-in-the-establishment-etc/">bare text of Section 24</a> (trade site).</li>
+  </ul>
+</div>
+
+</div>
+
+<script>
+(function(){
+  var key='mod:01';
+  var items=[].slice.call(document.querySelectorAll('.item'));
+  var btns=[].slice.call(document.querySelectorAll('[data-filter]'));
+  function apply(f){
+    var shown=0;
+    items.forEach(function(it){
+      var p=+it.getAttribute('data-p');
+      var ok=f==='all'||(f==='p3'&&p===3)||(f==='p23'&&p>=2);
+      it.classList.toggle('hidden',!ok); if(ok)shown++;
+    });
+    [].forEach.call(document.querySelectorAll('section.qsec'),function(s){
+      s.classList.toggle('hidden',s.querySelectorAll('.item:not(.hidden)').length===0);
+    });
+    btns.forEach(function(b){b.classList.toggle('on',b.getAttribute('data-filter')===f);});
+    document.getElementById('shown').textContent='Showing '+shown+' of '+items.length;
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.getAttribute('data-filter'));});});
+  document.getElementById('openAll').addEventListener('click',function(){[].forEach.call(document.querySelectorAll('#bank ~ section details, section.qsec details'),function(d){d.open=true;});});
+  document.getElementById('closeAll').addEventListener('click',function(){[].forEach.call(document.querySelectorAll('section.qsec details'),function(d){d.open=false;});});
+  var prev=[];
+  window.addEventListener('beforeprint',function(){prev=[].map.call(document.querySelectorAll('details'),function(d){return d.open;});[].forEach.call(document.querySelectorAll('details'),function(d){d.open=true;});});
+  window.addEventListener('afterprint',function(){[].forEach.call(document.querySelectorAll('details'),function(d,i){d.open=!!prev[i];});});
+  var state={};try{state=JSON.parse(localStorage.getItem(key)||'{}');}catch(e){}
+  var boxes=[].slice.call(document.querySelectorAll('.done input'));
+  function upd(){var n=boxes.filter(function(b){return b.checked;}).length;document.getElementById('progress').textContent='Practised '+n+' of '+boxes.length;}
+  boxes.forEach(function(b){
+    var id=b.closest('.item').id; b.checked=!!state[id];
+    b.addEventListener('change',function(){state[id]=b.checked;try{localStorage.setItem(key,JSON.stringify(state));}catch(e){} upd();});
+  });
+  upd(); apply('all');
+})();
+</script>
+</body>
+</html>

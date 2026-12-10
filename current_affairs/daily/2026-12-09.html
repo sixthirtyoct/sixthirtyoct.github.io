@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily brief: Wednesday 9 December 2026 — Current Affairs</title>
+<style>
+:root{
+  --ink:#1d2433;--muted:#5b6475;--line:#d9dee7;--panel:#f6f7fb;--bg:#fff;
+  --p3:#c0262d;--p3soft:#fff4f3;--p3edge:#f3b4b0;
+  --p2:#b45309;--p2soft:#fff8eb;--p2edge:#f3d19a;
+  --p1:#64748b;--p1soft:#f8fafc;--p1edge:#d5dbe3;
+  --attn:#6d28d9;--attnsoft:#f6f1ff;--attnedge:#d9c9fb;
+  --her:#0f766e;--hersoft:#ecfbf7;--heredge:#a6e1d4;
+  --why:#1d4ed8;--whysoft:#eef4ff;
+  --view:#15803d;--viewsoft:#effaf2;
+  --act:#c2410c;--actsoft:#fff7ed;--actedge:#fdba74;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Nirmala UI","Mangal","Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:940px;margin:0 auto;padding:18px 18px 90px}
+a{color:var(--why)}
+header.page{border-bottom:3px solid var(--ink);padding-bottom:12px;margin-bottom:10px}
+.kicker{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+h1{font-size:30px;line-height:1.2;margin:6px 0 8px}
+.sub{color:var(--muted);font-size:14px}
+.sub b{color:var(--ink)}
+.series{font-size:13px;color:var(--muted);margin-top:10px;line-height:1.9}
+.series .here{background:var(--ink);color:#fff;border-radius:6px;padding:1px 7px}
+.series .soon{border:1px dashed var(--line);border-radius:6px;padding:1px 7px}
+.box{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:14px 0;background:var(--panel)}
+.box h2{border:0;margin:0 0 6px;padding:0;font-size:17px}
+.box ol,.box ul{margin:4px 0 0 20px;padding:0}
+.box li{margin:2px 0}
+.action{background:var(--actsoft);border:1px solid var(--actedge);border-left:7px solid var(--act);border-radius:12px;padding:12px 16px;margin:14px 0}
+.action h2{margin:0 0 4px;font-size:17px;color:var(--act)}
+.action ul{margin:4px 0 0 20px;padding:0}
+.legend{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:center;font-size:14.5px}
+.badge{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.03em;padding:2px 9px;border-radius:999px;border:1px solid transparent;vertical-align:middle;white-space:nowrap;line-height:1.6}
+.badge.p3{background:var(--p3);color:#fff}
+.badge.p2{background:var(--p2soft);color:var(--p2);border-color:var(--p2edge)}
+.badge.p1{background:#f1f5f9;color:var(--p1);border-color:var(--p1edge)}
+.badge.attn{background:var(--attnsoft);color:var(--attn);border-color:var(--attnedge)}
+.badge.her{background:var(--hersoft);color:var(--her);border-color:var(--heredge)}
+.badge.tag{background:#fff;color:var(--muted);border-color:var(--line);font-weight:700}
+.toplist{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.toplist .col{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.toplist .col.red{border-color:var(--p3edge);background:var(--p3soft)}
+.toplist .col.purple{border-color:var(--attnedge);background:var(--attnsoft)}
+.toplist h3{margin:0 0 4px;font-size:15px}
+.toplist a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--muted)}
+.toolbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.97);backdrop-filter:blur(4px);border-bottom:1px solid var(--line);padding:8px 0;margin:10px 0 4px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.toolbar .lab{font-size:12.5px;color:var(--muted);font-weight:700;margin-right:2px}
+.toolbar button{font:inherit;font-size:13px;padding:5px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.toolbar button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.toolbar .sep{width:1px;height:22px;background:var(--line);margin:0 4px}
+.toolbar .count{margin-left:auto;font-size:13px;color:var(--muted)}
+h2.sec{font-size:21px;margin:30px 0 4px;padding-top:12px;border-top:2px solid var(--line)}
+.secnote{color:var(--muted);font-size:14px;margin:0 0 8px}
+.item{border:1px solid var(--line);border-left:7px solid var(--p1edge);border-radius:12px;padding:12px 16px 10px;margin:16px 0;background:#fff;break-inside:avoid}
+.item.p3{border-left-color:var(--p3);background:var(--p3soft);border-color:var(--p3edge)}
+.item.p2{border-left-color:var(--p2)}
+.item .badges{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.item h3{font-size:19px;line-height:1.35;margin:8px 0 2px}
+.meta{font-size:13px;color:var(--muted);margin-bottom:6px}
+.lbl{font-weight:800}
+.item ul{margin:4px 0 6px 20px;padding:0}
+.item li{margin:3px 0}
+.why,.watch,.view,.more{padding:8px 12px;border-radius:8px;margin:9px 0}
+.why{background:var(--whysoft);border-left:4px solid var(--why)}
+.watch{background:var(--attnsoft);border-left:4px solid var(--attn)}
+.view{background:var(--viewsoft);border-left:4px solid var(--view)}
+.more{background:#f8fafc;border:1px dashed var(--line);font-size:14px}
+.note{padding:8px 12px;border-radius:8px;margin:9px 0;background:#f8fafc;border-left:4px solid #94a3b8}
+.note ul{margin:2px 0 0 18px}
+.watch ul,.view ul,.why ul{margin:2px 0 0 18px}
+details.qa{border:1.5px dashed #94a3b8;border-radius:10px;margin:10px 0;background:#fff}
+details.qa>summary{cursor:pointer;list-style:none;padding:9px 12px;font-weight:700}
+details.qa>summary::-webkit-details-marker{display:none}
+details.qa>summary .ql{display:inline-block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:#334155;border-radius:5px;padding:1px 6px;margin-right:6px;vertical-align:2px}
+details.qa>summary .hint{font-weight:500;font-size:12.5px;color:var(--muted);margin-left:6px;white-space:nowrap}
+details.qa[open]>summary .hint{display:none}
+details.qa>summary::after{content:"▸";float:right;color:var(--muted)}
+details.qa[open]>summary::after{content:"▾"}
+.ans{padding:2px 14px 10px;border-top:1px solid var(--line)}
+.say{background:#fffdf3;border:1px solid #f1e3a6;border-radius:8px;padding:8px 10px;margin:8px 0 2px;font-style:italic}
+.say .lbl{font-style:normal}
+.terms{font-size:14px;color:#334155;margin-top:8px}
+.terms span{display:inline-block;background:#f1f5f9;border-radius:6px;padding:0 6px;margin:2px 4px 2px 0}
+.src{font-size:12.5px;color:var(--muted);margin-top:8px;word-break:break-word}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:6px}
+.done{display:inline-flex;gap:6px;align-items:center;font-size:13px;color:var(--muted);cursor:pointer;user-select:none}
+.done input{width:17px;height:17px}
+.totop{font-size:12.5px;color:var(--muted);text-decoration:none}
+.timeline{list-style:none;margin:6px 0 0;padding:0}
+.timeline li{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line)}
+.timeline li:last-child{border-bottom:0}
+.timeline .d{font-weight:800}
+.selftest details{border:1px solid var(--line);border-radius:8px;background:#fff;margin:7px 0}
+.selftest summary{cursor:pointer;padding:8px 12px;font-weight:600}
+.selftest .a{padding:0 12px 10px;color:#1f2937}
+.hidden{display:none!important}
+@media (max-width:680px){
+  body{font-size:15.5px}
+  h1{font-size:24px}
+  .item h3{font-size:17px}
+  .toplist{grid-template-columns:1fr}
+  .toolbar .count{width:100%;margin-left:0}
+  .timeline li{grid-template-columns:72px 1fr}
+}
+@media print{
+  .toolbar,.done,.totop{display:none!important}
+  .item{break-inside:avoid}
+  details.qa>summary .hint{display:none}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body data-page="ca-daily-2026-12-09">
+<div class="wrap">
+
+<header class="page" id="top">
+  <div class="kicker">Current affairs · Daily briefs</div>
+  <h1>Daily brief: Wednesday 9 December 2026</h1>
+  <div class="sub"><b>Read on</b> Day 2 (Thursday 10 December) · <b>Reading time</b> about 20 minutes · <b>Last updated</b> 10 December 2026</div>
+  <div class="sub">Covers the news of Wednesday 9 December (IST), plus the US Fed decision announced just after midnight. Only items a bank panel could plausibly ask about are here. Stories that began earlier appear as updates, with links back to the catch-up and the master brief.</div>
+  <div class="series">Daily briefs:
+    <a href="2026-12-01_to_08_catch_up.html">1–8 Dec catch-up</a>
+    <span class="here">9 Dec</span>
+    <span class="soon">10 Dec</span>
+    <span class="soon">…until the interview</span>
+    · <a href="../../index.html#current-affairs">Home</a>
+  </div>
+</header>
+
+<div class="action">
+  <h2>Action for her first: IBPS interview status</h2>
+  <ul>
+    <li>As of <b>10:30 am on 10 Dec</b>, IBPS had <b>still not released</b> the SO (CRP SPL-XVI) interview call letters or the document-upload link. The newest item on its Specialist Officers XVI page is the mains result of <b>8 Dec</b>. <b>Check ibps.in every morning and evening.</b></li>
+    <li>For PO, the call letters (2 Dec) and the upload link (3 Dec) came a day apart. The upload is <b>mandatory</b>, so keep the PDF scans from the <a href="2026-12-01_to_08_catch_up.html">catch-up’s document list</a> ready now.</li>
+    <li>The notification planned the interviews for “November/December 2026” and provisional allotment for <b>January 2027</b>.</li>
+  </ul>
+  <div class="src">Sources: <a href="https://www.ibps.in/index.php/crp-updates/">IBPS CRP updates, checked 10 Dec 2026, 10:30 am</a> · <a href="https://www.ibps.in/index.php/specialist-officers-xvi/">IBPS Specialist Officers XVI page, checked 10 Dec 2026</a> · <a href="https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf">CRP SPL-XVI notification</a></div>
+</div>
+
+<div class="box">
+  <h2>Before you read: answer the recall questions from the 1–8 Dec catch-up from memory</h2>
+  <ul>
+    <li>Open the <a href="2026-12-01_to_08_catch_up.html#recall">catch-up’s recall questions</a>, answer each one aloud, then tap to check. Re-read any card you got wrong.</li>
+  </ul>
+</div>
+
+<div class="box">
+  <h2>How to use this page</h2>
+  <ol>
+    <li>Do the catch-up recall questions first (box above).</li>
+    <li>Read the three red <b>★★★</b> cards and say each “Say it like this” answer out loud. Then read the ★★ cards, and skim the ★ card.</li>
+    <li>Try each <b>Likely question</b> before you tap to open the answer.</li>
+    <li><b>Tomorrow morning</b>, answer the recall questions at the bottom from memory <em>before</em> you read the 10 December brief.</li>
+  </ol>
+</div>
+
+<div class="box">
+  <h2>What the markers mean</h2>
+  <div class="legend">
+    <span class="badge p3">★★★ MOST LIKELY</span><span>Highest chance of being asked. Know it cold and practise the answer aloud.</span>
+    <span class="badge p2">★★ IMPORTANT</span><span>Likely to come up. Know the gist and one or two numbers.</span>
+    <span class="badge p1">★ GOOD TO KNOW</span><span>Background. Read once.</span>
+    <span class="badge attn">NEEDS ATTENTION</span><span>A trap: a number that changed, something easily confused, or a sensitive topic. Read the purple box.</span>
+    <span class="badge her">LIKELY FOR HER</span><span>Especially likely for her: a woman candidate from Patiala joining Bank of Baroda or Bank of Maharashtra.</span>
+  </div>
+</div>
+
+<div class="toplist">
+  <div class="col red">
+    <h3>Know these cold (★★★)</h3>
+    <ol>
+      <li><a href="#d9a">Women’s reservation amendment: 9 of 14 states</a></li>
+      <li><a href="#d9b">CEA: AI may hit entry-level jobs hardest</a></li>
+      <li><a href="#d9c">HR’s role in stopping staff colluding with fraudsters</a></li>
+    </ol>
+  </div>
+  <div class="col purple">
+    <h3>Traps to avoid</h3>
+    <ul>
+      <li><b>9</b> states have ratified the 132nd Amendment; <b>14</b> are needed. It is <b>not yet law</b>.</li>
+      <li>Delhi may vote too, but only <b>states</b> count towards the 14.</li>
+      <li>The mule-account staff figures come from <b>one news report</b> of RBI’s affidavit. Say “as reported”.</li>
+      <li>The India–EU deal is signed on <b>16 Dec</b>, but signing does <b>not</b> bring it into force.</li>
+      <li>The Fed’s range is <b>4.00–4.25%</b>; RBI’s repo rate is <b>6.00%</b>.</li>
+      <li>Bank of Baroda’s NMC settlement: give the <b>bank’s position only</b>, no politics.</li>
+      <li>The PSPCL strike in Patiala: stay <b>neutral</b> and give both sides.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="toolbar" role="toolbar" aria-label="Filters">
+  <span class="lab">Show:</span>
+  <button data-filter="all" class="on">All</button>
+  <button data-filter="p3">★★★ Most likely</button>
+  <button data-filter="p23">★★★ + ★★</button>
+  <button data-filter="attn">Needs attention</button>
+  <button data-filter="her">Likely for her</button>
+  <span class="sep"></span>
+  <button id="openAll">Open all answers</button>
+  <button id="closeAll">Close all</button>
+  <span class="count"><span id="shown"></span> · <span id="progress"></span></span>
+</div>
+
+<!-- ============ MUST KNOW ============ -->
+<section class="theme">
+<h2 class="sec">Most likely to be asked</h2>
+
+<article class="item p3" id="d9a" data-p="3" data-attn="1" data-her="1">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge her">LIKELY FOR HER</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">Wed 9 Dec</span><span class="badge tag">National · update</span></div>
+  <h3>Women’s reservation amendment: three more states ratify it, taking the count to 9 of the 14 needed</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>On <b>9 Dec</b>, the assemblies of <b>Mizoram, Meghalaya and Arunachal Pradesh</b> ratified the <b>Constitution (132nd Amendment) Bill, 2026</b>, each by voice vote. That makes <b>9 states</b>. At least <b>14</b> (half of the 28 states) must ratify it before it goes to the President.</li>
+    <li>The six earlier ones were Andhra Pradesh, Assam, Bihar, Madhya Pradesh, Manipur and Maharashtra.</li>
+    <li>It was not unanimous. In Mizoram, the opposition MNF and Congress members walked out before the vote; in Meghalaya, the TMC and VPP members opposed it.</li>
+    <li><b>Next:</b> Nagaland, Sikkim and Tripura are due to vote on <b>Friday 11 Dec</b>, which would make 12. Rajasthan’s assembly takes the Bill up the same day, and Chhattisgarh’s government has moved a resolution.</li>
+    <li><b>A number worth quoting:</b> Arunachal’s Chief Minister Pema Khandu pointed out that women hold only <b>74 of the 543</b> Lok Sabha seats, about <b>14%</b>.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> this is the national story a woman candidate is most likely to be asked about, and the count changes almost daily. Quoting the latest number shows she follows the news, and it leads naturally into gender diversity in banks, which is HR’s job.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li>It is <b>not yet law</b>. After 14 states, it needs the President’s assent, and then delimitation.</li>
+      <li>Delhi’s assembly is also due to pass a resolution on 11 Dec, but Delhi is a Union Territory. Only <b>states</b> count towards the 14.</li>
+      <li>Check the count again on the morning of your interview. Stay factual: opposition parties objected in two of the three states.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“How many states have ratified the women’s reservation amendment, and what happens next?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Nine of the 14 needed, after Mizoram, Meghalaya and Arunachal Pradesh on 9 Dec.</li>
+        <li>Nagaland, Sikkim and Tripura vote on 11 Dec; Rajasthan and Chhattisgarh are also taking it up.</li>
+        <li>After 14 states: the President’s assent, then a Delimitation Commission redraws the seats, and one-third are reserved for women.</li>
+        <li>Women hold about 14% of Lok Sabha seats today (74 of 543).</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “Nine states have ratified it so far. Mizoram, Meghalaya and Arunachal Pradesh did so on 9 December, and at least fourteen are needed. Nagaland, Sikkim and Tripura are due to vote on 11 December. Once fourteen states have ratified it and the President signs, delimitation follows, and one-third of seats will be reserved for women. Today women hold only about 14% of Lok Sabha seats.”</p>
+    </div>
+  </details>
+  <div class="more">Background: <a href="2026-12-01_to_08_catch_up.html#r6">Catch-up, Parliament passes the amendment</a> · <a href="../master_brief/06_national_international.html#ni1">Master brief 06, Women’s reservation and delimitation</a></div>
+  <div class="terms">Hindi terms: <span>अनुसमर्थन: ratification</span><span>ध्वनि मत: voice vote</span><span>महिला आरक्षण: women’s reservation</span><span>परिसीमन: delimitation</span></div>
+  <div class="src">Sources: <a href="https://newsonair.gov.in/mizoram-meghalaya-arunachal-pradesh-ratify-constitution-132nd-amendment-bill-2026/">All India Radio, 9 Dec 2026</a> · <a href="https://www.thehindu.com/news/national/meghalaya-arunachal-pradesh-and-mizoram-ratify-delimitation-bill/article71795731.ece">The Hindu, 9 Dec 2026</a> · <a href="https://www.thehindu.com/news/national/arunachal-pradesh/arunachal-assembly-ratifies-132nd-constitutional-amendment-linked-to-womens-quota-delimitation/article71795270.ece">The Hindu (PTI), 9 Dec 2026</a> · <a href="https://timesofindia.indiatimes.com/city/guwahati/mizoram-ratifies-constitution-132nd-amendment-bill-oppn-mlas-protest/articleshow/136592848.cms">Times of India, 9 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p3" id="d9b" data-p="3" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge tag">Wed 9 Dec</span><span class="badge tag">HR, labour &amp; employment</span></div>
+  <h3>The Chief Economic Adviser warns that the shift to AI could be “very painful”, especially for freshers</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>At a webinar on AI and the labour market run by the think-tank ICRIER and the World Bank Group on <b>9 Dec</b>, <b>CEA V. Anantha Nageswaran</b> said AI may create jobs over time, but the losses could come first, in both manual and office (“cognitive”) work.</li>
+    <li>“There is a time lag which can be very painful for a fairly significant section of the society,” he said.</li>
+    <li><b>Entry-level jobs</b> worry him most. Training that employers used to give new recruits may have to move into colleges: “If the on-the-job training doesn’t happen, people cannot parachute themselves into mid-level jobs.”</li>
+    <li>He added that it is not yet clear whether slower IT hiring is caused by AI or by over-hiring in 2021-22 and 2022-23, and cautioned against taking AI companies’ job-loss claims at face value.</li>
+    <li><b>Same day, a banking angle:</b> RBI released the report of its expert committee on quantum-safe finance (Q-SAFE). In its survey, <b>83%</b> of the financial institutions that responded named a shortage of skilled staff as a main obstacle to upgrading their encryption, and the report includes a training curriculum for banks.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> this is the HR expert’s home ground. Banks are automating routine work while hiring specialists from outside; Bank of Baroda, for example, is recruiting more than 100 AI engineers. HR decides who is reskilled, how freshers learn the job, and how specialists are paid and kept.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“The CEA says AI could hurt entry-level jobs. How should a bank’s HR prepare its workforce?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Map which roles AI will change (data entry, back-office processing, routine queries) and reskill those staff for customer, credit and risk work.</li>
+        <li>Redesign induction: if AI does the routine tasks freshers used to learn on, give them structured rotations, mentors and simulations.</li>
+        <li>Build basic AI literacy for everyone, and deep skills (data, cyber security, now quantum-safe security) through specialist hiring and tie-ups with institutes.</li>
+        <li>Keep people accountable for decisions that affect customers, and talk to the unions early about new technology.</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “I agree with the CEA that the transition is the hard part. In a bank, I would first map which roles AI will change, and reskill those people for customer, credit and risk work rather than let them go. Induction also has to change: if AI does the routine tasks freshers used to learn on, they need structured rotations and mentoring. And alongside basic AI literacy for everyone, we must hire and grow specialists, as Bank of Baroda is doing with AI engineers.”</p>
+    </div>
+  </details>
+  <div class="view"><span class="lbl">Balanced view:</span> <b>For fast adoption:</b> AI raises productivity and frees staff for higher-value work. <b>For caution:</b> the first rung of the career ladder may disappear, and AI can be biased or leak data. <b>Sensible stance:</b> adopt AI, but reskill first and keep humans accountable.</div>
+  <div class="more">Background: <a href="../master_brief/01_hr_labour_employment.html#d3">Master brief 01, AI and jobs</a> · <a href="2026-12-01_to_08_catch_up.html#r7">Catch-up, Bank of Baroda’s AI hiring</a></div>
+  <div class="terms">Hindi terms: <span>कृत्रिम बुद्धिमत्ता: artificial intelligence</span><span>पुनर्कौशल: reskilling</span><span>प्रवेश स्तर की नौकरियाँ: entry-level jobs</span><span>मुख्य आर्थिक सलाहकार: Chief Economic Adviser</span></div>
+  <div class="src">Sources: <a href="https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-may-create-jobs-but-transition-could-be-painful-cea-nageswaran/articleshow/136594431.cms">Economic Times (PTI), 9 Dec 2026</a> · <a href="https://www.business-standard.com/economy/news/ai-led-job-disruption-may-outpace-creation-of-new-roles-cautions-cea-126120901318_1.html">Business Standard, 9 Dec 2026</a> · <a href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154">RBI press release (Q-SAFE report), 9 Dec 2026</a> · <a href="https://rbidocs.rbi.org.in/rdocs/PublicationReport/Pdfs/RBIQSAFE09122026F8E3E1F3F509A461081AC08F6341AD723.PDF">RBI Q-SAFE committee report, 9 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p3" id="d9c" data-p="3" data-attn="1" data-her="0">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">Wed 9 Dec</span><span class="badge tag">Banking · vigilance · HR</span></div>
+  <h3>Anti-Corruption Day: RBI’s payments board reviews fraud controls, and a report says staff collusion in mule accounts has jumped</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>9 Dec</b> is the UN’s <b>International Anti-Corruption Day</b>. The UN campaign launched this year is called “Connecting the Dots: Exposing the Links Between Corruption and Crime”, and it stresses financial integrity and tracing illicit money.</li>
+    <li>The same day, RBI’s <b>Payments Regulatory Board</b>, chaired by Governor <b>Sanjay Malhotra</b>, held its second meeting and reviewed the measures RBI is exploring “to safeguard digital payments and curb frauds”.</li>
+    <li><b>The staff angle:</b> ThePrint reported on 9 Dec that RBI’s affidavit to the Supreme Court (filed on 28 Nov in the digital-arrest case) shows cases of bank staff colluding with fraudsters to open mule accounts rising from <b>16</b> in 2024-25 to <b>127</b> in 2025-26 and <b>655</b> in April–September 2026.
+      <ul>
+        <li>Banks sacked 56 of the staff involved and suspended 35.</li>
+        <li>Separately, <b>1,286</b> staff were dismissed over three years for KYC negligence.</li>
+        <li>RBI has told banks, through confidential advisories, to fix accountability for KYC lapses and staff connivance, and to adopt board-approved staff-accountability policies.</li>
+      </ul>
+    </li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> staff accountability, disciplinary action, job rotation and training are HR’s work. A public sector bank panel is very likely to ask how HR can stop insiders from helping fraudsters.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li>The collusion figures come from <b>one outlet’s reading</b> of RBI’s affidavit; RBI has not published them. Say “according to RBI’s affidavit, as reported”.</li>
+      <li>Two trends are true at once: staff-linked frauds overall have <b>fallen</b> in recent years, but collusion in <b>mule accounts</b> is rising.</li>
+      <li>Don’t name banks or people, and say “alleged” for cases still under investigation.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Yesterday was International Anti-Corruption Day. As an HR officer, how would you stop staff from colluding with fraudsters?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li><b>Prevent:</b> background checks at hiring, regular KYC training and certification, and mandatory leave and job rotation in sensitive posts.</li>
+        <li><b>Reward the right things:</b> don’t reward the number of accounts opened alone; check the quality of KYC too.</li>
+        <li><b>Detect:</b> data alerts on unusual account openings, surprise audits, and a safe whistle-blower channel.</li>
+        <li><b>Respond:</b> quick, fair action. Dismissal and a criminal complaint for collusion, but training and proportionate action for honest mistakes.</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “I would work on four fronts. Prevent, through background checks, regular KYC training, and mandatory leave and rotation in sensitive posts. Reward the quality of KYC, not just the number of accounts opened. Detect, through data alerts and a safe whistle-blower channel. And respond quickly and fairly: zero tolerance for collusion, with dismissal and criminal action, but training rather than punishment for honest mistakes.”</p>
+    </div>
+  </details>
+  <div class="view"><span class="lbl">Balanced view:</span> <b>For tough action:</b> insiders make mule accounts possible, and public trust is at stake. <b>Against heavy-handedness:</b> fear makes staff turn away genuine customers and avoid decisions. <b>Sensible stance:</b> treat collusion and honest error differently.</div>
+  <div class="more">Background and fuller figures: <a href="../master_brief/02_banking_and_psbs.html#bk8">Master brief 02, Frauds and the bank-staff problem</a> · <a href="../master_brief/02_banking_and_psbs.html#bk7">Master brief 02, Mule accounts and RBI’s debit-hold rules</a></div>
+  <div class="terms">Hindi terms: <span>भ्रष्टाचार विरोधी दिवस: Anti-Corruption Day</span><span>मिलीभगत: collusion</span><span>कर्मचारी जवाबदेही: staff accountability</span><span>सतर्कता: vigilance</span></div>
+  <div class="src">Sources: <a href="https://www.unodc.org/corruption/en/news/international-anti-corruption-day.html">UNODC, International Anti-Corruption Day 2026</a> · <a href="https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64162">RBI press release, 9 Dec 2026</a> · <a href="https://www.business-standard.com/finance/news/rbi-s-payments-regulatory-board-reviews-steps-to-curb-digital-payment-fraud-126120901194_1.html">Business Standard, 9 Dec 2026</a> · <a href="https://theprint.in/tech/40x-rise-in-bank-staff-collusion-for-digital-arrest-mule-accounts-rbi-penalties-on-banks-remain-modest/3121630/">ThePrint, 9 Dec 2026</a>. ThePrint is the only outlet reporting the affidavit figures, and it is not on the approved list.</div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ IMPORTANT ============ -->
+<section class="theme">
+<h2 class="sec">Important</h2>
+
+<article class="item p2" id="d9d" data-p="2" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge tag">Wed 9 Dec – early Thu 10 Dec</span><span class="badge tag">RBI &amp; economy</span></div>
+  <h3>Rates: SBI’s chairman expects the hike to cool consumer loans, not business loans; the US Fed raises rates again overnight</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>SBI Chairman C.S. Setty</b> told Business Standard on 9 Dec that RBI’s 50 bps hike was “along expected lines” and that “frontloading is an appropriate decision”. He expects “some moderation in consumption credit”, but no effect on lending to companies and small businesses.</li>
+    <li>SBI resets its external-benchmark (EBLR) loan rates from <b>15 Dec</b>. Bank credit was growing <b>19.3%</b> a year as of 15 Nov.</li>
+    <li><b>Overnight</b> (2 pm in Washington, 12:30 am IST on 10 Dec): the <b>US Federal Reserve</b> raised its rate by 25 bps to <b>4.00–4.25%</b>, by a 12–0 vote, and its officials expect at least two more hikes in 2027. Chair Kevin Warsh said: “we are not acting alone: other major central banks appear to be making judgments similar to ours.”</li>
+    <li>Indian markets were flat on 9 Dec while waiting for the Fed: the Sensex closed at 84,512 and the Nifty at 25,963. PSU bank shares gained, and the rupee held at about 92.5 to the dollar.</li>
+    <li>No new rate changes by Bank of Baroda or Bank of Maharashtra were reported on 9 Dec.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> rates drive EMIs, deposit costs and loan quality. Knowing that RBI and the Fed are both tightening lets her explain that India is not alone, and why banks must now watch for stress among retail borrowers.</div>
+  <div class="note"><span class="lbl">Note:</span> the Fed’s range (4.00–4.25%) and RBI’s repo rate (6.00%) are different rates in different economies, so don’t mix them up. SBI’s new rates apply only from 15 Dec.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“RBI has raised rates, and so has the Fed. What does this mean for bank lending?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Repo-linked loans reprice quickly; SBI’s reset comes on 15 Dec.</li>
+        <li>SBI’s chairman expects consumer borrowing to slow, but not business credit.</li>
+        <li>Margins improve for a while, then deposit costs catch up as FDs renew.</li>
+        <li>Higher US rates can pull money towards the dollar and put pressure on the rupee.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Background: <a href="2026-12-01_to_08_catch_up.html#r3">Catch-up, banks pass on the hike</a> · <a href="../master_brief/02_banking_and_psbs.html#bk6">Master brief 02, rate transmission</a> · <a href="../master_brief/03_rbi_and_economy.html#ec14">Master brief 03, the US Fed</a></div>
+  <div class="terms">Hindi terms: <span>उपभोक्ता ऋण: consumer credit</span><span>ब्याज दर: interest rate</span><span>फेडरल रिज़र्व: US Federal Reserve</span></div>
+  <div class="src">Sources: <a href="https://www.business-standard.com/finance/news/repo-hike-may-weigh-on-loans-for-consumption-not-biz-sbi-chairman-setty-126120901427_1.html">Business Standard, 9 Dec 2026</a> · <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">Federal Reserve statement, 9 Dec 2026</a> · <a href="https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf">Federal Reserve, Chair’s press conference, 9 Dec 2026</a> · <a href="https://www.investing.com/news/economy-news/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027-5077188">Reuters (via Investing.com), 9 Dec 2026</a> · <a href="https://www.thehindubusinessline.com/markets/markets-end-marginally-higher-amid-volatility-ahead-of-fed-policy-decision/article71795609.ece">BusinessLine, 9 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="d9e" data-p="2" data-attn="1" data-her="1">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge her">LIKELY FOR HER</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">Wed 9 Dec</span><span class="badge tag">Banking &amp; PSBs</span></div>
+  <h3>Her banks on 9 Dec: Congress questions Bank of Baroda’s NMC settlement; Bank of Maharashtra’s shares hit a 52-week high</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>Bank of Baroda, the row:</b> at a press conference on 9 Dec, the Congress party demanded a probe, monitored by a sitting Supreme Court judge, into the bank’s out-of-court settlement with NMC Health, a collapsed UAE hospital group, and its administrators. PTI reported no immediate response from the bank or the government.</li>
+    <li><b>The bank’s position</b> (its filing to the exchanges, 2 Jul 2026): it paid <b>$600 million</b> (about ₹5,700 crore) to settle the claims in Abu Dhabi and London “without admission of liability or wrongdoing”, to avoid prolonged litigation. The full amount was charged to its April–June 2026 profit.</li>
+    <li><b>Bank of Baroda, the people side:</b> marking the International Day of Persons with Disabilities, it said on 9 Dec that it employs about <b>2,400 people with disabilities</b>, and it held the “Baroda Aseem Talent Hunt” for them.</li>
+    <li><b>Bank of Maharashtra:</b> its shares rose more than 5% on 9 Dec to a 52-week high. Up nearly <b>70%</b> in 2026, it is the best-performing public sector bank stock this year (as of 9 Dec).</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> “What do you know about our bank?” is almost certain. She should know the good news and the awkward news, and handle the awkward news calmly and factually.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li>The NMC matter is now <b>political</b>. Give only the bank’s stated position; don’t comment on the allegations or on any party.</li>
+      <li>About ₹5,700 crore is the settlement payment. It is why Bank of Baroda’s April–June 2026 profit fell 72%.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“There has been criticism of our bank’s NMC settlement. What is your view?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Facts only: $600 million paid in July 2026 to end the cases in Abu Dhabi and London, without admitting liability, and fully absorbed in the June-quarter results.</li>
+        <li>Don’t take a side: the bank’s board and the authorities deal with such questions.</li>
+        <li>Without commenting on the case, say that every bank must keep investing in KYC and compliance training, at home and abroad.</li>
+        <li>Then move to the positives: a record September-quarter profit, low bad loans, AI hiring and disability inclusion.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Background: <a href="../master_brief/02_banking_and_psbs.html#bk12">Master brief 02, Bank of Baroda in 2026</a> · <a href="../master_brief/02_banking_and_psbs.html#bk13">Master brief 02, Bank of Maharashtra in 2026</a></div>
+  <div class="terms">Hindi terms: <span>समझौता: settlement</span><span>दिव्यांगजन: persons with disabilities</span><span>समावेशन: inclusion</span></div>
+  <div class="src">Sources: <a href="https://www.theweek.in/wire-updates/business/2026/12/09/congress-seeks-sc-judge-monitored-probe-into-bank-of-baroda-s-rs-5-700-crore-settlement-with-firm.html">PTI (via The Week), 9 Dec 2026</a> · <a href="https://nsearchives.nseindia.com/corporate/BANKBARODA_02072026140802_SELITIGATION.pdf">Bank of Baroda filing to NSE, 2 Jul 2026</a> · <a href="https://www.psuconnect.in/bank-news/bank-of-baroda-reaffirms-commitment-to-disability-inclusion-on-international-day-of-persons-with-disabilities-2026/69133">Bank of Baroda press release, 9 Dec 2026 (published by PSU Connect, a trade site)</a> · <a href="https://www.cnbctv18.com/market/bank-of-maharashtra-share-price-best-psu-banking-stock-of-2026-set-for-highest-calendar-year-returns-in-17-years-20051354.htm">CNBC-TV18, 9 Dec 2026</a> (not on the approved list; used for share-price figures only)</div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="d9f" data-p="2" data-attn="0" data-her="1">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge her">LIKELY FOR HER</span><span class="badge tag">3–9 Dec</span><span class="badge tag">Punjab &amp; Patiala · IR</span></div>
+  <h3>Patiala: power-utility staff stay on mass leave after talks fail, in a dispute over pensions, DA arrears and contract jobs</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>Employees of the <b>Punjab State Power Corporation (PSPCL)</b>, which has its headquarters in Patiala, have been on <b>mass casual leave since 3 Dec</b>, called by a joint platform of <b>16</b> employee and pensioner unions.</li>
+    <li>On <b>9 Dec</b>, talks with PSPCL’s CMD, Gurkirat Kirpal Singh, failed, and the unions said they would continue until their demands are met.</li>
+    <li>Their <b>33 demands</b> include the Old Pension Scheme, pending DA arrears, regular jobs for contract and outsourced workers, and filling vacant posts. They say commitments made after talks in July have not been kept.</li>
+    <li>Power supply has stayed largely normal, with senior engineers posted at substations, but new connections, meter replacements, bill corrections and complaints have piled up.</li>
+    <li><b>Also in Patiala’s news:</b> the state plans 447 electric buses for five cities within six to eight weeks, <b>50 of them for Patiala</b> (reported 9 Dec).</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> it is a live labour dispute at a big public employer in her home city, and a ready-made HR case: grievances, unkept promises, essential services and contract workers. The same issues, the Old Pension Scheme and contract staff, come up in bank union talks too.</div>
+  <div class="note"><span class="lbl">Note:</span> stay neutral. This is a dispute between unions and a state-owned utility in an election season, so give both sides and don’t blame either.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“There is a strike at PSPCL in your city. If you were in HR there, how would you handle it?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Talk first: meet the unions quickly, with people who can actually decide, and agree on the facts and a timeline.</li>
+        <li>Separate what management can grant now (an arrears schedule, filling posts, promotions) from policy issues that need the government, such as the pension scheme.</li>
+        <li>Keep essential services running safely, and keep consumers informed.</li>
+        <li>Know the law, but use it last: under the Industrial Relations Code, 2020, mass casual leave by 50% or more of workers on a day counts as a “strike”. A strike needs a notice given within the 60 days before it, and it cannot begin until 14 days after that notice.</li>
+        <li>Put any settlement in writing and track it, because unkept promises started this round.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Background: <a href="../master_brief/05_punjab_and_patiala.html#pb3">Master brief 05, Patiala beyond politics</a> · <a href="../master_brief/01_hr_labour_employment.html#b1">Master brief 01, Labour Codes</a></div>
+  <div class="terms">Hindi terms: <span>सामूहिक आकस्मिक अवकाश: mass casual leave</span><span>पुरानी पेंशन योजना: Old Pension Scheme</span><span>संविदा कर्मचारी: contract worker</span><span>शिकायत निवारण: grievance redressal</span></div>
+  <div class="src">Sources: <a href="https://www.tribuneindia.com/news/ludhiana/pspcl-staff-continue-strike-after-talk-fails/">The Tribune, 9 Dec 2026</a> · <a href="https://www.tribuneindia.com/news/jalandhar/pspcl-staff-strike-enters-day-7-consumer-services-hit-hard-in-jalandhar/">The Tribune (Jalandhar), 9 Dec 2026</a> · <a href="https://www.tribuneindia.com/news/patiala/engineers-association-urges-powercom-management-to-resolve-staff-issues/">The Tribune (Patiala), 9 Dec 2026</a> · <a href="https://www.hindustantimes.com/cities/chandigarh-news/punjab-govt-set-to-roll-out-447-ac-e-buses-in-five-cities-101796760081047.html">Hindustan Times, 9 Dec 2026</a> · <a href="https://www.labour.gov.in/static/uploads/2025/06/6ff01e55e0436173baa05bd2f36155fd.pdf">Industrial Relations Code, 2020 (Labour Ministry)</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="d9g" data-p="2" data-attn="1" data-her="0">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">Wed 9 Dec</span><span class="badge tag">Trade · diplomacy</span></div>
+  <h3>Trade: the EU clears the India–EU deal for signing on 16 Dec, while the US deal is still “in the coming days”</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>On <b>9 Dec</b> the <b>Council of the EU</b>, where the member states sit, authorised the signing of the India–EU free trade agreement and its provisional application. Signing is set for <b>16 Dec in Brussels</b>, during the PM’s visit.</li>
+    <li>It is the largest trade deal either side has concluded, covering about <b>€180 billion</b> of trade a year. By trade value, India will remove or cut tariffs on 96.6% of its imports from the EU, and the EU on almost 99% of its imports from India (EU figures). India’s duty on EU cars falls from up to 110% to 10%, within a quota of 2.5 lakh cars a year.</li>
+    <li>It includes binding commitments on labour rights and gender equality.</li>
+    <li><b>The US deal</b> is still not signed. On 8 Dec, Commerce Minister Piyush Goyal said it should be concluded “in the coming days”, with no deadline. The US has proposed a 17% tariff with a deal, against up to 25% without one.</li>
+    <li><b>The PM’s tour began on 10 Dec:</b> Prague (10–11 Dec), Canada (11–12), the G20 in Miami (14–15) and Brussels (16–17).</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> export orders decide whether MSME borrowers can repay, and MSMEs are big employers. A large new market means more demand for export credit, trade finance and forex services, and more staff trained to provide them.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li><b>Signed is not in force.</b> After 16 Dec, the European Parliament must consent and both sides must finish their procedures.</li>
+      <li>The <b>US deal is separate</b>, and it is not signed.</li>
+      <li>The tour started on 10 Dec, so its outcomes come after this brief.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“What does the India–EU trade agreement mean for India and for banks?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Lower or zero EU tariffs on almost all Indian exports, in a market of 27 countries; signing on 16 Dec.</li>
+        <li>India opens up too: duties on EU cars, machinery and wine come down, so some domestic firms face more competition.</li>
+        <li>Commitments on labour rights and gender equality come with it.</li>
+        <li>For banks: more export credit and forex business, and helping MSMEs meet EU standards.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Background: <a href="../master_brief/03_rbi_and_economy.html#ec10">Master brief 03, Trade pacts</a> · <a href="../master_brief/03_rbi_and_economy.html#ec9">Master brief 03, US tariffs</a> · <a href="../master_brief/06_national_international.html#ni4">Master brief 06, the PM’s tour and the G20</a></div>
+  <div class="terms">Hindi terms: <span>मुक्त व्यापार समझौता: free trade agreement</span><span>हस्ताक्षर: signing</span><span>निर्यात ऋण: export credit</span></div>
+  <div class="src">Sources: <a href="https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/">Council of the EU, 9 Dec 2026</a> · <a href="https://www.business-standard.com/economy/news/india-eu-trade-deal-council-clears-pact-pm-modi-sign-brussels-december-16-126121000165_1.html">Business Standard, 10 Dec 2026</a> · <a href="https://www.livemint.com/economy/india-likely-to-conclude-trade-deal-negotiations-with-us-soon-is-new-delhi-seeking-a-discounted-tariff-what-we-know-11796786856726.html">Mint, 9 Dec 2026</a> · <a href="https://www.narendramodi.in/prime-minister-s-departure-statement-on-his-4-nation-visit">PM’s departure statement, 10 Dec 2026</a> · <a href="https://www.thehindu.com/news/national/pm-modi-four-nation-tour-departure-statement-czech-us-canada-belgium/article71798197.ece">The Hindu, 10 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ GOOD TO KNOW ============ -->
+<section class="theme">
+<h2 class="sec">Good to know</h2>
+
+<article class="item p1" id="d9h" data-p="1" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p1">★ GOOD TO KNOW</span><span class="badge tag">Wed 9 Dec</span><span class="badge tag">Government schemes</span></div>
+  <h3>Cabinet, 9 Dec: ₹30,000 crore for the North-East, Sagarmala 2.0 for ports, and private partners for heritage sites</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>North-East:</b> ₹30,000 crore for the North-East ministry’s schemes from 2026-27 to 2030-31. Three schemes merge into <b>PM-DevINE 2.0</b>, fully funded by the Centre. About ₹20,000 crore is approved now, and about ₹10,000 crore more may follow in the third year.</li>
+    <li><b>Sagarmala 2.0:</b> ₹8,872.85 crore over 10 years (2026-27 to 2035-36) for port-led development. It aims to add about 160 million tonnes a year of port capacity and to fund 18 island projects, with the money linked to reforms by states.</li>
+    <li><b>Heritage PPP policy:</b> private partners will run visitor facilities at centrally protected monuments on 15-year concessions. The aim is ₹10,000 crore of private investment in three years and about <b>80,000 direct jobs</b>. Ticketed monuments are to rise from 144 to 500; conservation stays with the government.</li>
+    <li><b>Also:</b> the copra MSP for 2027 rises to ₹12,428 a quintal (milling) and ₹12,917 (ball), and a ₹5,451 crore third and fourth rail line between Gumani and Malda Town was approved.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> large public schemes and PPPs create project loans and supplier finance that banks appraise and fund. The heritage policy’s 80,000 jobs also show how such projects are an employment story.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Name a recent Cabinet decision that matters for banks.”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Sagarmala 2.0: port-linked industrial clusters will need project and working-capital loans.</li>
+        <li>Heritage PPP: concession projects that earn ticket revenue can be financed if they are well structured.</li>
+        <li>MSP increases support farm incomes and loan repayment.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Earlier Cabinet decisions: <a href="../master_brief/04_government_schemes_policy.html#gs13">Master brief 04, Other Cabinet decisions</a></div>
+  <div class="terms">Hindi terms: <span>मंत्रिमंडल: Cabinet</span><span>सार्वजनिक-निजी भागीदारी: public-private partnership</span><span>बंदरगाह: port</span></div>
+  <div class="src">Sources: <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347422&amp;lang=1&amp;reg=48">PIB (North-East schemes), 9 Dec 2026</a> · <a href="https://www.pib.gov.in/PressReleasepage.aspx?PRID=2347430&amp;lang=1&amp;reg=48">PIB (Sagarmala 2.0), 9 Dec 2026</a> · <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347434&amp;lang=1&amp;reg=48">PIB (Heritage PPP), 9 Dec 2026</a> · <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347448&amp;lang=1&amp;reg=48">PIB (copra MSP), 9 Dec 2026</a> · <a href="https://www.hindustantimes.com/india-news/union-cabinet-clears-five-development-proposals-including-30-000-crore-for-northeast-101796823574209.html">Hindustan Times, 9 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ COMING UP ============ -->
+<div class="box" id="coming">
+  <h2>Coming up: watch for these</h2>
+  <ul>
+    <li><b>Any day:</b> IBPS SO interview call letters and the document-upload link.</li>
+    <li><b>10–17 Dec:</b> the PM’s tour: Prague (10–11), Canada (11–12), the G20 summit in Miami (14–15) and Brussels (16–17).</li>
+    <li><b>Fri 11 Dec:</b> Nagaland, Sikkim and Tripura vote on the 132nd Amendment, which would make 12 of the 14 needed; Rajasthan’s assembly also takes it up.</li>
+    <li><b>Mon 14 Dec, 4 pm:</b> November CPI inflation (October’s was 6.1%).</li>
+    <li><b>Tue 15 Dec:</b> SBI’s new external-benchmark lending rates; MoSPI’s monthly jobs data (PLFS) for November.</li>
+    <li><b>Wed 16 Dec:</b> the India–EU trade agreement is due to be signed in Brussels.</li>
+    <li><b>21–30 Dec:</b> Parliament’s Winter Session.</li>
+    <li><b>Pending:</b> the India–US trade deal, and more state ratifications of the 132nd Amendment.</li>
+  </ul>
+  <div class="src">Dates from IBPS, <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335416&amp;lang=1&amp;reg=48&amp;v=1">MoSPI’s CPI release of 12 Nov 2026 (via PIB)</a>, <a href="https://www.mospi.gov.in/uploads/documents/releaseCalender/1774849665042-ADVANCE_RELEASE_CALENDAR_2026_27_FINAL.pdf">MoSPI’s release calendar for 2026-27</a>, the PM’s departure statement, All India Radio, Business Standard and the Council of the EU.</div>
+</div>
+
+<!-- ============ RECALL ============ -->
+<div class="box selftest" id="recall">
+  <h2>Recall questions: answer these tomorrow morning, before the 10 December brief</h2>
+  <details><summary>1. How many states have ratified the 132nd Amendment, which three did so on 9 Dec, and how many are needed?</summary><div class="a">Nine. Mizoram, Meghalaya and Arunachal Pradesh ratified it on 9 Dec. At least 14 of the 28 states are needed, and then the President’s assent.</div></details>
+  <details><summary>2. What did the Chief Economic Adviser warn about AI and jobs on 9 Dec?</summary><div class="a">That AI may create jobs over time, but the transition could be “very painful”, especially for entry-level workers. Colleges may have to take over training that employers used to give.</div></details>
+  <details><summary>3. Name the four fronts on which HR can stop staff colluding with fraudsters.</summary><div class="a">Prevent (background checks, KYC training, mandatory leave and job rotation); reward KYC quality, not just the number of accounts; detect (data alerts, surprise audits, whistle-blower channels); respond quickly and fairly (dismissal and criminal action for collusion, training for honest mistakes).</div></details>
+  <details><summary>4. When will the India–EU trade agreement be signed, and does signing bring it into force?</summary><div class="a">On 16 Dec in Brussels. No: the European Parliament must consent, and both sides must complete their procedures first.</div></details>
+  <details><summary>5. Why are PSPCL employees in Patiala on mass leave, and what would you do as HR?</summary><div class="a">They want the Old Pension Scheme, pending DA arrears, regular jobs for contract workers and vacant posts filled, and say July’s commitments were not kept. As HR: talk early with people who can decide, separate what can be granted now from policy issues, keep essential services running, and put any settlement in writing and track it.</div></details>
+</div>
+
+<p class="sub">Every item was checked against official sources (IBPS, RBI, PIB, MoSPI, the Labour Ministry, the US Federal Reserve, the Council of the EU) or major newspapers. Claims reported by only one outlet, or only by trade sites, are labelled as such. Anything that couldn’t be confirmed was left out.</p>
+
+</div>
+
+<script>
+(function(){
+  var key='ca:'+(document.body.getAttribute('data-page')||location.pathname);
+  var items=[].slice.call(document.querySelectorAll('.item'));
+  var btns=[].slice.call(document.querySelectorAll('[data-filter]'));
+  function apply(f){
+    var shown=0;
+    items.forEach(function(it){
+      var p=+it.getAttribute('data-p'),a=it.getAttribute('data-attn')==='1',h=it.getAttribute('data-her')==='1';
+      var ok=f==='all'||(f==='p3'&&p===3)||(f==='p23'&&p>=2)||(f==='attn'&&a)||(f==='her'&&h);
+      it.classList.toggle('hidden',!ok); if(ok)shown++;
+    });
+    [].forEach.call(document.querySelectorAll('section.theme'),function(s){
+      s.classList.toggle('hidden',s.querySelectorAll('.item:not(.hidden)').length===0);
+    });
+    btns.forEach(function(b){b.classList.toggle('on',b.getAttribute('data-filter')===f);});
+    document.getElementById('shown').textContent='Showing '+shown+' of '+items.length;
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.getAttribute('data-filter'));});});
+  document.getElementById('openAll').addEventListener('click',function(){[].forEach.call(document.querySelectorAll('details'),function(d){d.open=true;});});
+  document.getElementById('closeAll').addEventListener('click',function(){[].forEach.call(document.querySelectorAll('details'),function(d){d.open=false;});});
+  var prev=[];
+  window.addEventListener('beforeprint',function(){prev=[].map.call(document.querySelectorAll('details'),function(d){return d.open;});[].forEach.call(document.querySelectorAll('details'),function(d){d.open=true;});});
+  window.addEventListener('afterprint',function(){[].forEach.call(document.querySelectorAll('details'),function(d,i){d.open=!!prev[i];});});
+  var state={};try{state=JSON.parse(localStorage.getItem(key)||'{}');}catch(e){}
+  var boxes=[].slice.call(document.querySelectorAll('.done input'));
+  function upd(){var n=boxes.filter(function(b){return b.checked;}).length;document.getElementById('progress').textContent='Revised '+n+' of '+boxes.length;}
+  boxes.forEach(function(b){
+    var id=b.closest('.item').id; b.checked=!!state[id];
+    b.addEventListener('change',function(){state[id]=b.checked;try{localStorage.setItem(key,JSON.stringify(state));}catch(e){} upd();});
+  });
+  upd(); apply('all');
+})();
+</script>
+</body>
+</html>
