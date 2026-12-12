@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily brief: Friday 11 December 2026 — Current Affairs</title>
+<style>
+:root{
+  --ink:#1d2433;--muted:#5b6475;--line:#d9dee7;--panel:#f6f7fb;--bg:#fff;
+  --p3:#c0262d;--p3soft:#fff4f3;--p3edge:#f3b4b0;
+  --p2:#b45309;--p2soft:#fff8eb;--p2edge:#f3d19a;
+  --p1:#64748b;--p1soft:#f8fafc;--p1edge:#d5dbe3;
+  --attn:#6d28d9;--attnsoft:#f6f1ff;--attnedge:#d9c9fb;
+  --her:#0f766e;--hersoft:#ecfbf7;--heredge:#a6e1d4;
+  --why:#1d4ed8;--whysoft:#eef4ff;
+  --view:#15803d;--viewsoft:#effaf2;
+  --act:#c2410c;--actsoft:#fff7ed;--actedge:#fdba74;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Nirmala UI","Mangal","Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:940px;margin:0 auto;padding:18px 18px 90px}
+a{color:var(--why)}
+header.page{border-bottom:3px solid var(--ink);padding-bottom:12px;margin-bottom:10px}
+.kicker{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+h1{font-size:30px;line-height:1.2;margin:6px 0 8px}
+.sub{color:var(--muted);font-size:14px}
+.sub b{color:var(--ink)}
+.series{font-size:13px;color:var(--muted);margin-top:10px;line-height:1.9}
+.series .here{background:var(--ink);color:#fff;border-radius:6px;padding:1px 7px}
+.series .soon{border:1px dashed var(--line);border-radius:6px;padding:1px 7px}
+.box{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:14px 0;background:var(--panel)}
+.box h2{border:0;margin:0 0 6px;padding:0;font-size:17px}
+.box ol,.box ul{margin:4px 0 0 20px;padding:0}
+.box li{margin:2px 0}
+.action{background:var(--actsoft);border:1px solid var(--actedge);border-left:7px solid var(--act);border-radius:12px;padding:12px 16px;margin:14px 0}
+.action h2{margin:0 0 4px;font-size:17px;color:var(--act)}
+.action ul{margin:4px 0 0 20px;padding:0}
+.legend{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:center;font-size:14.5px}
+.badge{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.03em;padding:2px 9px;border-radius:999px;border:1px solid transparent;vertical-align:middle;white-space:nowrap;line-height:1.6}
+.badge.p3{background:var(--p3);color:#fff}
+.badge.p2{background:var(--p2soft);color:var(--p2);border-color:var(--p2edge)}
+.badge.p1{background:#f1f5f9;color:var(--p1);border-color:var(--p1edge)}
+.badge.attn{background:var(--attnsoft);color:var(--attn);border-color:var(--attnedge)}
+.badge.her{background:var(--hersoft);color:var(--her);border-color:var(--heredge)}
+.badge.tag{background:#fff;color:var(--muted);border-color:var(--line);font-weight:700}
+.toplist{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.toplist .col{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.toplist .col.red{border-color:var(--p3edge);background:var(--p3soft)}
+.toplist .col.purple{border-color:var(--attnedge);background:var(--attnsoft)}
+.toplist h3{margin:0 0 4px;font-size:15px}
+.toplist a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--muted)}
+.toolbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.97);backdrop-filter:blur(4px);border-bottom:1px solid var(--line);padding:8px 0;margin:10px 0 4px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.toolbar .lab{font-size:12.5px;color:var(--muted);font-weight:700;margin-right:2px}
+.toolbar button{font:inherit;font-size:13px;padding:5px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.toolbar button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.toolbar .sep{width:1px;height:22px;background:var(--line);margin:0 4px}
+.toolbar .count{margin-left:auto;font-size:13px;color:var(--muted)}
+h2.sec{font-size:21px;margin:30px 0 4px;padding-top:12px;border-top:2px solid var(--line)}
+.secnote{color:var(--muted);font-size:14px;margin:0 0 8px}
+.item{border:1px solid var(--line);border-left:7px solid var(--p1edge);border-radius:12px;padding:12px 16px 10px;margin:16px 0;background:#fff;break-inside:avoid}
+.item.p3{border-left-color:var(--p3);background:var(--p3soft);border-color:var(--p3edge)}
+.item.p2{border-left-color:var(--p2)}
+.item .badges{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.item h3{font-size:19px;line-height:1.35;margin:8px 0 2px}
+.meta{font-size:13px;color:var(--muted);margin-bottom:6px}
+.lbl{font-weight:800}
+.item ul{margin:4px 0 6px 20px;padding:0}
+.item li{margin:3px 0}
+.why,.watch,.view,.more{padding:8px 12px;border-radius:8px;margin:9px 0}
+.why{background:var(--whysoft);border-left:4px solid var(--why)}
+.watch{background:var(--attnsoft);border-left:4px solid var(--attn)}
+.view{background:var(--viewsoft);border-left:4px solid var(--view)}
+.more{background:#f8fafc;border:1px dashed var(--line);font-size:14px}
+.note{padding:8px 12px;border-radius:8px;margin:9px 0;background:#f8fafc;border-left:4px solid #94a3b8}
+.note ul{margin:2px 0 0 18px}
+.watch ul,.view ul,.why ul{margin:2px 0 0 18px}
+details.qa{border:1.5px dashed #94a3b8;border-radius:10px;margin:10px 0;background:#fff}
+details.qa>summary{cursor:pointer;list-style:none;padding:9px 12px;font-weight:700}
+details.qa>summary::-webkit-details-marker{display:none}
+details.qa>summary .ql{display:inline-block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:#334155;border-radius:5px;padding:1px 6px;margin-right:6px;vertical-align:2px}
+details.qa>summary .hint{font-weight:500;font-size:12.5px;color:var(--muted);margin-left:6px;white-space:nowrap}
+details.qa[open]>summary .hint{display:none}
+details.qa>summary::after{content:"▸";float:right;color:var(--muted)}
+details.qa[open]>summary::after{content:"▾"}
+.ans{padding:2px 14px 10px;border-top:1px solid var(--line)}
+.say{background:#fffdf3;border:1px solid #f1e3a6;border-radius:8px;padding:8px 10px;margin:8px 0 2px;font-style:italic}
+.say .lbl{font-style:normal}
+.terms{font-size:14px;color:#334155;margin-top:8px}
+.terms span{display:inline-block;background:#f1f5f9;border-radius:6px;padding:0 6px;margin:2px 4px 2px 0}
+.src{font-size:12.5px;color:var(--muted);margin-top:8px;word-break:break-word}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:6px}
+.done{display:inline-flex;gap:6px;align-items:center;font-size:13px;color:var(--muted);cursor:pointer;user-select:none}
+.done input{width:17px;height:17px}
+.totop{font-size:12.5px;color:var(--muted);text-decoration:none}
+.timeline{list-style:none;margin:6px 0 0;padding:0}
+.timeline li{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line)}
+.timeline li:last-child{border-bottom:0}
+.timeline .d{font-weight:800}
+.selftest details{border:1px solid var(--line);border-radius:8px;background:#fff;margin:7px 0}
+.selftest summary{cursor:pointer;padding:8px 12px;font-weight:600}
+.selftest .a{padding:0 12px 10px;color:#1f2937}
+.hidden{display:none!important}
+@media (max-width:680px){
+  body{font-size:15.5px}
+  h1{font-size:24px}
+  .item h3{font-size:17px}
+  .toplist{grid-template-columns:1fr}
+  .toolbar .count{width:100%;margin-left:0}
+  .timeline li{grid-template-columns:72px 1fr}
+}
+@media print{
+  .toolbar,.done,.totop{display:none!important}
+  .item{break-inside:avoid}
+  details.qa>summary .hint{display:none}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body data-page="ca-daily-2026-12-11">
+<div class="wrap">
+
+<header class="page" id="top">
+  <div class="kicker">Current affairs · Daily briefs</div>
+  <h1>Daily brief: Friday 11 December 2026</h1>
+  <div class="sub"><b>Read on</b> Day 4 (Saturday 12 December) · <b>Reading time</b> about 21 minutes · <b>Last updated</b> 12 December 2026</div>
+  <div class="sub">Covers the news of Friday 11 December (IST), plus overnight items: oil’s 6% fall at the New York close, the 12 December reports on Nagaland and Uttar Pradesh, and the IBPS checks at 3:27 pm and 5:27 pm on 12 December. Continuing stories appear as updates, with links back to the 10 December brief and the master brief.</div>
+  <div class="series">Daily briefs:
+    <a href="2026-12-01_to_08_catch_up.html">1–8 Dec catch-up</a>
+    <a href="2026-12-09.html">9 Dec</a>
+    <a href="2026-12-10.html">10 Dec</a>
+    <span class="here">11 Dec</span>
+    <span class="soon">12 Dec</span>
+    <span class="soon">…until the interview</span>
+    · <a href="../../index.html#current-affairs">Home</a>
+  </div>
+</header>
+
+<div class="action">
+  <h2>Action for her first: IBPS interview status</h2>
+  <ul>
+    <li>As of <b>5:27 pm on 12 Dec</b>, IBPS had <b>still not released</b> the SO (CRP SPL-XVI) interview call letters or the document-upload link. Its Specialist Officers XVI page still ends with the mains result of <b>8 Dec</b>; the only newer CRP update is the RRB Officer Scale I preliminary result (11 Dec), a different exam. <b>Check ibps.in every morning and evening, weekends included.</b></li>
+    <li>For PO, the call letters (2 Dec) and the <b>mandatory</b> upload link (3 Dec) came a day apart, with documents uploaded as PDFs, so keep the scans from the <a href="2026-12-01_to_08_catch_up.html">catch-up’s document list</a> ready.</li>
+    <li>The notification planned the interviews for “November/December 2026” and provisional allotment for <b>January 2027</b>, and requests to change the date or centre will not be entertained: plan travel the day the letter is out.</li>
+  </ul>
+  <div class="src">Sources: <a href="https://www.ibps.in/index.php/crp-updates/">IBPS CRP updates, checked 12 Dec 2026, 3:27 pm and 5:27 pm</a> · <a href="https://www.ibps.in/index.php/specialist-officers-xvi/">IBPS Specialist Officers XVI page, checked 12 Dec 2026, 3:27 pm and 5:27 pm</a> · <a href="https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf">CRP SPL-XVI notification</a></div>
+</div>
+
+<div class="box">
+  <h2>Before you read: answer the recall questions from the 10 December brief from memory</h2>
+  <ul>
+    <li>Open the <a href="2026-12-10.html#recall">10 December brief’s recall questions</a>, answer each one aloud, then tap to check. Re-read any card you got wrong.</li>
+    <li>One answer has changed: the 132nd Amendment count went from 14 to <b>19</b> on 11 Dec (third card below).</li>
+  </ul>
+</div>
+
+<div class="box">
+  <h2>How to use this page</h2>
+  <ol>
+    <li>Do the 10 December recall questions first (box above).</li>
+    <li>Read the two red <b>★★★</b> cards and say each “Say it like this” answer out loud. Then read the three ★★ cards, and skim the two ★ cards.</li>
+    <li>Try each <b>Likely question</b> before you tap to open the answer.</li>
+    <li><b>Tomorrow morning</b>, answer the recall questions at the bottom from memory <em>before</em> you read the 12 December brief.</li>
+  </ol>
+</div>
+
+<div class="box">
+  <h2>What the markers mean</h2>
+  <div class="legend">
+    <span class="badge p3">★★★ MOST LIKELY</span><span>Highest chance of being asked. Know it cold and practise the answer aloud.</span>
+    <span class="badge p2">★★ IMPORTANT</span><span>Likely to come up. Know the gist and one or two numbers.</span>
+    <span class="badge p1">★ GOOD TO KNOW</span><span>Background. Read once.</span>
+    <span class="badge attn">NEEDS ATTENTION</span><span>A trap: a number that changed, something easily confused, or a sensitive topic. Read the purple box.</span>
+    <span class="badge her">LIKELY FOR HER</span><span>Especially likely for her: a woman candidate from Patiala joining Bank of Baroda or Bank of Maharashtra.</span>
+  </div>
+</div>
+
+<div class="toplist">
+  <div class="col red">
+    <h3>Know these cold (★★★)</h3>
+    <ol>
+      <li><a href="#d11a">Supreme Court: bank retirees’ pensions to be updated on RBI lines</a></li>
+      <li><a href="#d11b">RBI’s draft rules for handling customer complaints</a></li>
+    </ol>
+  </div>
+  <div class="col purple">
+    <h3>Traps to avoid</h3>
+    <ul>
+      <li>The pension ruling covers retirees under the <b>1995 pension rules</b>, not NPS staff (joined from April 2010), and nothing is paid yet: banks have <b>three months</b>.</li>
+      <li>RBI’s complaint rules are a <b>draft</b> (comments by 1 Jan 2027). The bank’s Internal Ombudsman is not the RBI Ombudsman.</li>
+      <li><b>19</b> states have ratified the 132nd Amendment, but it is <b>not law</b> until the President’s assent. Delhi does not count; Punjab has not voted.</li>
+      <li>India–Canada: trade talks “concluded” is not “signed”. On the 2023 Nijjar allegations, state facts only.</li>
+      <li>Forex reserves are <b>$698.59 billion</b> (4 Dec), still under $700 billion.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="toolbar" role="toolbar" aria-label="Filters">
+  <span class="lab">Show:</span>
+  <button data-filter="all" class="on">All</button>
+  <button data-filter="p3">★★★ Most likely</button>
+  <button data-filter="p23">★★★ + ★★</button>
+  <button data-filter="attn">Needs attention</button>
+  <button data-filter="her">Likely for her</button>
+  <span class="sep"></span>
+  <button id="openAll">Open all answers</button>
+  <button id="closeAll">Close all</button>
+  <span class="count"><span id="shown"></span> · <span id="progress"></span></span>
+</div>
+
+<!-- ============ MUST KNOW ============ -->
+<section class="theme">
+<h2 class="sec">Most likely to be asked</h2>
+
+<article class="item p3" id="d11a" data-p="3" data-attn="1" data-her="1">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge her">LIKELY FOR HER</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">Fri 11 Dec</span><span class="badge tag">HR law · bank pensions</span></div>
+  <h3>Supreme Court: banks must update retired staff’s pensions on the lines of RBI pensioners, as they agreed in 1993</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>On <b>11 Dec</b>, Justices <b>Vikram Nath</b> and <b>Sandeep Mehta</b> allowed appeals by retired Punjab National Bank officers in <i>M.C. Singla v. Union of India</i>, overturning the Punjab and Haryana High Court.</li>
+    <li><b>The background:</b> under the bipartite settlement of <b>29 Oct 1993</b>, bank staff accepted a pension instead of the employer’s provident fund contribution, and the two sides later agreed it would be updated using RBI’s formula. The Pension Regulations of 1995 never wrote that formula in.</li>
+    <li><b>The holding:</b> the banks are bound by that promise. Paying pensions from their own pension funds, not the government budget, does not let them “disown that understanding”.</li>
+    <li><b>The orders:</b> banks must make the regulatory changes within <b>three months</b> and pay the appellants revised pension and arrears from <b>1 Mar 2019</b>. The benefit extends to eligible retirees of <b>all banks that were IBA members in 1993</b>, even those not in court. RBI’s formula adds a notional 10% to pension, with DA, at each wage revision.</li>
+    <li><b>Scale:</b> reports put the beneficiaries at <b>seven to eight lakh</b> retirees. The pensioners’ counsel estimated the extra cost at about <b>₹3,524 crore a year</b>.</li>
+    <li><b>In the court’s words:</b> retirees “cannot be treated as a spent force”, and young aspirants are unlikely to join an institution “that fails to treat those who have devoted their working lives to it with fairness and dignity”.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> pension work sits with HR: tracing eligible pensioners and family pensioners, recomputing pensions and arrears within three months, getting the tax right and answering queries. Pension updation has long been bank retirees’ main demand, and it may figure in the next wage talks too. And the court tied the treatment of retirees to attracting young talent.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li>It covers retirees who draw pension under the <b>1995 pension regulations</b>. Staff who joined from April 2010 are on <b>NPS</b>, and nothing changes for them.</li>
+      <li>Nothing is paid yet; the deadline is about <b>11 Mar 2027</b>. Arrears from 1 Mar 2019 were ordered for the appellants; how banks apply this to other retirees will be settled as they implement it.</li>
+      <li>₹3,524 crore is the <b>pensioners’ estimate</b>, not an official figure. The court also said one pension scheme has no automatic right to copy another; this right flows from the 1993 settlement.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“The Supreme Court has ordered pension updation for bank retirees. What did it decide, and what does it mean for HR?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Banks must honour the 1993 settlement and update pensions on RBI’s formula within three months; the appellants get arrears from 1 Mar 2019.</li>
+        <li>It covers eligible retirees of all banks that were IBA members in 1993.</li>
+        <li>HR’s job: clean pensioner records, recomputed pensions and family pensions, arrears and tax, clear letters and a help desk.</li>
+        <li>Finance’s job: an actuarial valuation and extra provisions for the cost.</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “The Supreme Court has held that banks must keep the promise they made in the 1993 bipartite settlement and update retirees’ pensions on the lines of RBI pensioners, within three months, for all banks that were IBA members then. For HR, that means accurate records, careful arrears calculations and clear communication with lakhs of pensioners. I also agree with the court that the way we treat retirees affects whether young people want to join us.”</p>
+    </div>
+  </details>
+  <div class="view"><span class="lbl">Balanced view:</span> <b>For:</b> a promise made in a settlement must be kept, and a pension that is never updated loses value to inflation. <b>Against:</b> it adds a large recurring cost for banks. <b>Sensible stance:</b> implement it on time with proper actuarial funding, and settle such issues at the bargaining table rather than after decades in court.</div>
+  <div class="more">Background: <a href="../../modules/06_compensation_and_bank_pay.html">Module 06, Compensation and bank pay (pension and NPS)</a> · <a href="../../modules/10_industrial_relations_and_bank_unions.html">Module 10, Industrial relations and bank unions</a> · <a href="../master_brief/01_hr_labour_employment.html#a2">Master brief 01, 13th Bipartite Settlement</a></div>
+  <div class="terms">Hindi terms: <span>पेंशन अद्यतन: pension updation</span><span>द्विपक्षीय समझौता: bipartite settlement</span><span>बकाया राशि: arrears</span><span>सेवानिवृत्त कर्मचारी: retired employee</span></div>
+  <div class="src">Sources: <a href="https://www.thehindubusinessline.com/money-and-banking/banks-that-joined-iba-in-1993-to-revise-retirees-pensions-on-rbi-lines-rules-supreme-court/article71804187.ece">BusinessLine, 11 Dec 2026</a> · <a href="https://www.livelaw.in/top-stories/banks-that-were-iba-members-in-1993-obliged-to-update-retirees-pensions-on-lines-of-scheme-for-rbi-pensioners-supreme-court-562108">LiveLaw, 11 Dec 2026</a> · <a href="https://timesofindia.indiatimes.com/city/delhi/supreme-court-asks-for-pension-revision-for-psu-bank-retirees/articleshow/136674881.cms">The Times of India, 12 Dec 2026</a> · <a href="https://www.deccanherald.com/india/pension-is-deferred-wage-sc-orders-higher-pensions-for-bank-retirees-4251148">Deccan Herald, 11 Dec 2026</a> · <a href="https://www.advocatekhoj.com/library/judgments/index.php?go=2026%2Fdecember%2Fm-c-singla-vs-union-of-india-34">Judgment text, Civil Appeal 7993 of 2023, 11 Dec 2026</a> (copy hosted by AdvocateKhoj). LiveLaw and Deccan Herald are not on the approved list; the legal points were checked against the judgment, and the beneficiary numbers come from news reports.</div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p3" id="d11b" data-p="3" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge tag">Fri 11 Dec</span><span class="badge tag">RBI · customer service &amp; HR</span></div>
+  <h3>RBI proposes tougher rules for handling complaints: a 30-day limit, a monthly day to meet senior officials, and no link to sales targets</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>On <b>11 Dec</b>, RBI issued <b>draft amendments</b> to its Responsible Business Conduct Directions for every type of bank and for NBFCs. They pull its instructions into one framework that follows a complaint from lodging to closure. Comments are due by <b>1 Jan 2027</b>.</li>
+    <li><b>Governance:</b> a board-approved grievance policy. The board’s Customer Service Committee tracks complaint volumes, pending cases, compensation and root causes, and RBI Ombudsman awards left unimplemented for over three months. A <b>Principal Nodal Officer</b> of at least <b>General Manager</b> rank runs the system from head office.</li>
+    <li><b>Timelines:</b> where no other rule applies, <b>30 days</b>, with escalation inside the bank and updates to the customer at least every <b>15 days</b>.</li>
+    <li><b>Access:</b> at least <b>one day a month</b> when customers can meet senior officials without an appointment; in-person and postal channels; forms in English, Hindi and the local language; and help for senior citizens, persons with disabilities and rural customers.</li>
+    <li><b>No gaming:</b> complaints cannot be recorded as enquiries or feedback, and a case closes only after the relief is given. Rejections need a senior review before going to the Internal Ombudsman.</li>
+    <li><b>Independence:</b> grievance handling must be separate from sales and marketing and not influenced by business targets. Customers must be told of their right to approach the RBI Ombudsman.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> most of this is people work: training frontline staff to register every complaint and help vulnerable customers, setting KRAs that do not reward quick closures or mis-selling, staffing grievance cells and holding officers accountable. It follows RBI’s AI guidance of 10 Dec, which also asked for grievance redress that covers AI-assisted decisions.</div>
+  <div class="note"><span class="lbl">Note:</span> it is a <b>draft</b>. The <b>Internal Ombudsman</b> sits inside the bank and reviews complaints the bank rejects; the <b>RBI Ombudsman</b> is the regulator’s free, external scheme.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“RBI wants complaint handling kept apart from sales targets. As an HR officer, how would you make branch staff handle complaints well?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Training: register every complaint with a reference number, listen with empathy, use the local language, and take extra care with vulnerable customers.</li>
+        <li>KRAs: judge quality and repeat complaints, not just speed, and keep complaint staff out of sales targets.</li>
+        <li>Root causes: use complaint data to fix processes and to spot mis-selling driven by incentives.</li>
+        <li>Accountability: clear owners, recognition for good handling, and action against suppressing complaints.</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “I would start with training, so that every staff member registers a complaint, gives a reference number and explains the timeline, with extra help for senior citizens and rural customers. Then I would fix the incentives: complaint handling should be judged on quality and repeat complaints, not on how fast cases are closed, and never tied to sales targets, as RBI now proposes. Finally, I would use complaint data to find root causes, including mis-selling, and act on them.”</p>
+    </div>
+  </details>
+  <div class="view"><span class="lbl">Balanced view:</span> <b>For:</b> faster relief, more trust, and fewer cases reaching the Ombudsman. <b>Against:</b> more reporting and work for branches that are already short of staff. <b>Sensible stance:</b> invest in people and systems, and use complaint data to prevent problems, not just respond to them.</div>
+  <div class="more">Background: <a href="2026-12-10.html#d10b">10 Dec brief, RBI’s AI guidance</a> · <a href="../../modules/17_banking_awareness_essentials.html">Module 17, Banking awareness essentials (the Ombudsman)</a> · <a href="../../modules/05_performance_management.html">Module 05, Performance management (KRAs)</a></div>
+  <div class="terms">Hindi terms: <span>शिकायत निवारण: grievance redress</span><span>नोडल अधिकारी: nodal officer</span><span>लोकपाल: ombudsman</span></div>
+  <div class="src">Sources: <a href="https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64187">RBI press release, 11 Dec 2026</a> · <a href="https://www.business-standard.com/finance/news/rbi-proposes-monthly-grievance-redress-days-30-day-complaint-deadline-126121101178_1.html">Business Standard, 11 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ IMPORTANT ============ -->
+<section class="theme">
+<h2 class="sec">Important</h2>
+
+<article class="item p2" id="d11c" data-p="2" data-attn="1" data-her="1">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge her">LIKELY FOR HER</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">Fri 11 Dec</span><span class="badge tag">National · update</span></div>
+  <h3>Women’s reservation amendment: five more states ratify it, taking the count to 19; Punjab has not voted</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>On <b>11 Dec</b>, <b>Haryana</b> (by <b>49 votes to 38</b>), <b>Rajasthan</b> and <b>Tripura</b> (by voice vote) and <b>Sikkim</b> (unanimously) ratified the Constitution (132nd Amendment) Bill, and <b>Goa</b> followed late at night (<b>30–7</b>). That makes <b>19 of the 28 states</b>, against the 14 needed.</li>
+    <li><b>Not counted, or not yet:</b> Delhi also backed it, but as a Union Territory it does not count. Nagaland sent it to a select committee, seeking three Lok Sabha seats instead of the two proposed. Uttar Pradesh took it up on 12 Dec.</li>
+    <li><b>Punjab</b> has not voted. AAP, which governs the state, and Congress support the women’s quota in principle but oppose linking it to delimitation; SAD and BJP back the Bill. Punjab’s Lok Sabha seats would rise from <b>13 to 20</b>, and its assembly from <b>117 to 176</b> (The Tribune).</li>
+    <li><b>Next:</b> the President’s assent is expected <b>by 16 Dec</b>, and a Delimitation Commission, chaired by a serving or retired Supreme Court judge, by the <b>end of December</b>, starting work by <b>March 2027</b> (government sources, via PTI).</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> the count changed again overnight, and a woman candidate from Punjab may be asked what the amendment means for her state.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li>It is still <b>not law</b>: it needs the President’s assent, and the one-third quota for women applies only after delimitation.</li>
+      <li>Media counts differ (one report called Goa the 15th state). By the list of states it is 19; if unsure, say “well over the 14 needed”.</li>
+      <li>Opposition parties back the women’s quota but object to tying it to delimitation; give both sides neutrally.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“How many states have ratified the women’s reservation amendment, and what would it mean for Punjab?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>19 by the night of 11 Dec, against 14 needed. Keralam rejected it on 10 Dec, and Nagaland has deferred its decision.</li>
+        <li>Next: the President’s assent (expected by 16 Dec), then a Delimitation Commission.</li>
+        <li>For Punjab: 20 Lok Sabha seats instead of 13, and 176 assembly seats instead of 117, with one-third reserved for women after delimitation.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Background: <a href="2026-12-10.html#d10a">10 Dec brief, 14 states</a> · <a href="../master_brief/06_national_international.html#ni1">Master brief 06, Women’s reservation and delimitation</a> · <a href="../master_brief/05_punjab_and_patiala.html#pb2">Master brief 05, the 2027 Punjab election</a></div>
+  <div class="terms">Hindi terms: <span>अनुसमर्थन: ratification</span><span>ध्वनि मत: voice vote</span><span>प्रवर समिति: select committee</span></div>
+  <div class="src">Sources: <a href="https://www.thehindu.com/news/national/delhi-sikkim-tripura-haryana-and-rajasthan-assemblies-ratify-constitution-amendment-bill/article71805170.ece">The Hindu, 11 Dec 2026</a> · <a href="https://www.hindustantimes.com/india-news/goa-assembly-ratifies-132nd-constitutional-amendment-bill-amid-opposition-protest-101797040883925.html">Hindustan Times (Goa), 12 Dec 2026</a> · <a href="https://newsonair.gov.in/nagaland-assembly-refers-resolution-on-132nd-constitution-amendment-bill-to-select-committee-for-further-consultations-with-centre/">All India Radio (Nagaland), 12 Dec 2026</a> · <a href="https://www.indiatoday.in/india/story/delimitation-bill-clears-14-state-threshold-presidents-nod-likely-on-december-16-3058943-2026-12-11">India Today, citing PTI (assent and commission), 11 Dec 2026</a> · <a href="https://www.tribuneindia.com/news/punjab/delimitation-bills-open-fresh-political-fault-line-in-punjab/amp">The Tribune (Punjab), 2 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="d11d" data-p="2" data-attn="1" data-her="1">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge her">LIKELY FOR HER</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">Fri 11 Dec (talks on 12 Dec)</span><span class="badge tag">Diplomacy · trade</span></div>
+  <h3>The PM in Canada: pacts on mobility, customs and food safety, and a trade deal expected to be announced in Ottawa</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>Mr Modi began a two-day visit on <b>11 Dec</b>, the <b>first bilateral visit to Canada by an Indian Prime Minister since 2015</b>. In Toronto, he said the Comprehensive Economic Partnership Agreement (<b>CEPA</b>) had taken “final shape” within a year. The target is two-way trade of <b>C$70 billion</b> by 2030.</li>
+    <li><b>Signed on 11 Dec:</b> a mobility arrangement for business professionals, skilled workers and students; a customs mutual assistance agreement; mutual recognition of trusted traders, for faster clearance; and a food-safety MoU between FSSAI and its Canadian counterpart.</li>
+    <li><b>12 Dec, Ottawa:</b> talks with Prime Minister <b>Mark Carney</b>, where the conclusion of the CEPA talks is expected to be announced, with signing <b>next year</b> (The Times of India). This falls this evening or tonight, India time.</li>
+    <li><b>Background:</b> ties hit a low in 2023, when Canada’s then Prime Minister, Justin Trudeau, alleged a link between Indian agents and the killing of Hardeep Singh Nijjar in Canada; India rejected the charge. They have recovered under Mr Carney, whose visit to India in Feb–Mar 2026 launched the CEPA talks and brought a <b>C$2.6 billion</b> uranium supply deal.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> Canada is home to a large Punjabi community. Students and workers from Punjab go there, and their remittances and NRI deposits flow through Punjab’s bank branches. Easier movement of people and a trade deal shape education loans, forex business and export credit.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li>Talks “concluded” is not “signed”: signing is expected next year, followed by each side’s approvals. The US deal is still unsigned, and the EU deal is due to be signed on 16 Dec.</li>
+      <li>The Nijjar case is sensitive. State only the 2023 allegation, India’s rejection and the recovery since; do not speculate.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“The Prime Minister is in Canada. Why does this relationship matter, especially for Punjab?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>The first bilateral visit since 2015, after the 2023 low and a recovery under Mr Carney.</li>
+        <li>Pacts on mobility, customs, trusted traders and food safety; a trade deal expected to be declared concluded, and signed next year.</li>
+        <li>For Punjab’s banks: diaspora remittances, NRI deposits, education loans, forex services and export credit.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Background: <a href="2026-12-10.html#d10h">10 Dec brief, the tour begins in Prague</a> · <a href="../master_brief/06_national_international.html#ni4">Master brief 06, the PM’s tour and the G20</a> · <a href="../master_brief/06_national_international.html#ni7">Master brief 06, trade deals as diplomacy</a></div>
+  <div class="terms">Hindi terms: <span>प्रवासी भारतीय: Indian diaspora</span><span>विप्रेषण: remittance</span><span>व्यापार समझौता: trade agreement</span></div>
+  <div class="src">Sources: <a href="https://www.business-standard.com/economy/news/india-canada-sign-series-of-agreements-ahead-of-modi-s-visit-126121101135_1.html">Business Standard (PTI), 11 Dec 2026</a> · <a href="https://www.tribuneindia.com/news/world/india-canada-sign-key-agreements-on-customs-food-safety-mobility-ahead-of-pm-modis-visit/">The Tribune (ANI), 11 Dec 2026</a> · <a href="https://www.thehindubusinessline.com/economy/we-dream-we-deliver-modi-says-india-canada-trade-pact-in-final-stages/article71807061.ece">BusinessLine, 12 Dec 2026</a> · <a href="https://timesofindia.indiatimes.com/india/fastest-acceleration-in-any-relationship-set-to-culminate-in-trade-deal-pm-confirms-cepa-taking-final-shape/articleshow/136675466.cms">The Times of India, 12 Dec 2026</a> · <a href="https://www.pm.gc.ca/en/news/news-releases/2026/12/04/prime-minister-carney-welcome-prime-minister-india-narendra-modi">Prime Minister of Canada, 4 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="d11e" data-p="2" data-attn="0" data-her="1">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge her">LIKELY FOR HER</span><span class="badge tag">Fri 11 Dec</span><span class="badge tag">Punjab &amp; Patiala · IR</span></div>
+  <h3>Punjab: the power staff’s mass leave enters its ninth day, and a protest at PSPCL’s Patiala headquarters is called for 15 Dec</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>PSPCL:</b> the mass casual leave that began on <b>3 Dec</b> entered its <b>ninth day</b> on 11 Dec. The joint front of 17 unions has extended it to 12 Dec and warned it could go on. In Ludhiana alone, <b>11,207</b> power complaints were pending, with only clerical staff at work.</li>
+    <li><b>Next:</b> unions have called a state-level protest and a <b>gherao of PSPCL’s headquarters in Patiala on 15 Dec</b>. A PSPCL chief engineer said ending the deadlock needs the state government to step in.</li>
+    <li><b>District offices:</b> the three-day pen-down strike by deputy commissioner and tehsil office staff (9–11 Dec) ran its course; the union was to decide its next step on 12 Dec.</li>
+    <li><b>The money behind it:</b> Punjab pays its staff <b>53% DA</b>, against <b>63%</b> for central employees. The chief secretary told the Punjab and Haryana High Court that DA and dearness relief arrears owed to employees and pensioners came to <b>₹22,818 crore</b> up to 30 Sept 2026.</li>
+    <li><b>Patiala, 11 Dec:</b> the city will get <b>50 air-conditioned electric buses</b> on four routes under the Punjab E-Bus Mission; the first are due in two to three months.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> arrears, pensions and contract jobs are the issues bank unions raise too. A candidate from Patiala should be able to explain this dispute calmly, with the numbers and both sides.</div>
+  <div class="note"><span class="lbl">Note:</span> stay neutral; this is a dispute between employees and the state government in an election season. The Ludhiana figure and the 15 Dec plan come from one newspaper (Hindustan Times).</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Punjab owes its employees large DA arrears. If a bank had to clear a big backlog of staff dues with limited money, how would you go about it?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Acknowledge the dues in writing and publish a dated payment schedule.</li>
+        <li>Set fair priorities: pensioners, the oldest dues and the lowest-paid first.</li>
+        <li>Agree the plan with the unions, then keep to it; unkept agreements started the PSPCL stir.</li>
+        <li>Keep essential services running, and avoid any victimisation.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Background: <a href="2026-12-10.html#d10e">10 Dec brief, PSPCL and the pen-down strike</a> · <a href="../master_brief/05_punjab_and_patiala.html#pb12">Master brief 05, Punjab’s finances</a> · <a href="../../modules/10_industrial_relations_and_bank_unions.html">Module 10, Industrial relations and bank unions</a></div>
+  <div class="terms">Hindi terms: <span>सामूहिक अवकाश: mass leave</span><span>घेराव: gherao</span><span>महंगाई राहत: dearness relief</span></div>
+  <div class="src">Sources: <a href="https://www.hindustantimes.com/cities/chandigarh-news/power-complaints-mount-in-ludhiana-as-mass-leave-stir-continues-101797009797437.html">Hindustan Times (Ludhiana), 11 Dec 2026</a> · <a href="https://www.tribuneindia.com/news/patiala/pspcl-staff-extend-mass-casual-leave-by-2-more-days-in-patiala/">The Tribune (Patiala), 11 Dec 2026</a> · <a href="https://www.tribuneindia.com/news/jalandhar/dc-office-staff-on-strike-till-dec-11/">The Tribune (district offices), 10 Dec 2026</a> · <a href="https://indianexpress.com/article/cities/chandigarh/punjab-da-hike-3-percent-bhagwant-mann-employees-pensioners-10950199/">Indian Express (DA and arrears), 4 Nov 2026</a> · <a href="https://www.tribuneindia.com/news/patiala/50-modern-ac-e-buses-to-cover-81-km-across-four-major-patiala-routes-health-minister-dr-balbir-singh/">The Tribune (Patiala e-buses), 12 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ GOOD TO KNOW ============ -->
+<section class="theme">
+<h2 class="sec">Good to know</h2>
+
+<article class="item p1" id="d11f" data-p="1" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p1">★ GOOD TO KNOW</span><span class="badge tag">10–11 Dec</span><span class="badge tag">Economy · world</span></div>
+  <h3>Oil falls 6% to below $85 as Israel gets a new Prime Minister; the rupee firms, and forex reserves dip again</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>Israel:</b> on <b>10 Dec</b>, former army chief <b>Gadi Eisenkot</b> was sworn in as Israel’s <b>15th Prime Minister</b>, ending Benjamin Netanyahu’s tenure, after the Knesset approved his minority government by <b>58 votes to 50</b>. Mr Modi congratulated him on 11 Dec. Also on 10 Dec, the US House narrowly passed a non-binding resolution to halt the US–Israeli war on Iran unless Congress authorises it.</li>
+    <li><b>Oil:</b> Brent fell <b>6%</b> on 11 Dec to <b>$84.77</b> a barrel, its lowest since August; it had crossed $100 on 9 Sept. An analyst quoted by Reuters said markets were “pricing in the possibility of peace, not peace itself”.</li>
+    <li><b>India:</b> the Sensex rose <b>765 points</b> to 84,605, and the rupee firmed 34 paise to <b>92.42</b> to the dollar. <b>Forex reserves</b> were <b>$698.59 billion</b> in the week to 4 Dec, down $802 million, the fourth weekly fall in a row.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to banking:</span> India imports most of its oil, so cheaper crude eases inflation and supports the rupee, reducing the pressure on RBI to raise rates again. November’s CPI comes on Monday 14 Dec (October: 6.1%).</div>
+  <div class="note"><span class="lbl">Note:</span> reserves are now <b>$698.59 billion</b> (4 Dec), replacing the $699.39 billion (27 Nov) in the master brief; still say “just under $700 billion”.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Crude oil has fallen below $85 a barrel. What does that mean for India and for banks?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>A smaller import bill, a narrower current account deficit and a steadier rupee.</li>
+        <li>Softer inflation, so less need for more RBI hikes after those of October and December.</li>
+        <li>But a fall built on hopes of de-escalation can reverse quickly.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Background: <a href="2026-12-10.html#d10g">10 Dec brief, the rupee and the balance of payments</a> · <a href="../master_brief/03_rbi_and_economy.html#ec7">Master brief 03, the West Asia war and oil</a> · <a href="../master_brief/00_people_and_numbers.html#nu7">Master brief 00, forex reserves</a></div>
+  <div class="terms">Hindi terms: <span>कच्चा तेल: crude oil</span><span>विदेशी मुद्रा भंडार: forex reserves</span></div>
+  <div class="src">Sources: <a href="https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882">Reuters (via Investing.com), 11 Dec 2026</a> · <a href="https://www.hindustantimes.com/india-news/pm-modi-congratulates-gadi-eisenkot-on-becoming-israels-pm-backs-stronger-ties-with-india-101796944195553.html">Hindustan Times (Israel), 11 Dec 2026</a> · <a href="https://www.thehindubusinessline.com/markets/large-caps-lead-recovery-as-falling-crude-lifts-sentiment-nifty-sensex-end-near-days-high/article71803992.ece">BusinessLine (markets and rupee), 11 Dec 2026</a> · <a href="https://www.business-standard.com/finance/news/india-s-forex-kitty-drops-by-802-million-to-698-59-billion-rbi-data-126121100874_1.html">Business Standard (reserves), 11 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p1" id="d11g" data-p="1" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p1">★ GOOD TO KNOW</span><span class="badge tag">Fri 11 Dec</span><span class="badge tag">HR · social security</span></div>
+  <h3>EPFO: the second PM-VBRY instalment for first-time employees will stay locked in their PF account for 777 days</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>On <b>11 Dec</b>, EPFO said in a social media post, reported by Mint, that the second incentive instalment under Part A of the <b>Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY)</b> goes to the employee’s EPF account, stays locked for <b>777 days</b> earning EPF interest, and then moves to the bank account.</li>
+    <li><b>Part A:</b> first-time EPFO members earning up to <b>₹1 lakh</b> a month who join between 1 Aug 2025 and 31 Jul 2027 get one month’s EPF wage, up to <b>₹15,000</b>, in two instalments, after six and 12 months. The second also needs a financial literacy course, and the employer must have filed its monthly returns.</li>
+    <li><b>Still pending:</b> the easier withdrawal rules approved on 19 Nov (a 10% minimum balance instead of 25%) had not been reported as notified by 11 Dec.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> HR onboards first-time employees and files the returns their incentive depends on; explaining the lock-in early avoids confusion.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“A new recruit asks why her PM-VBRY money is in her PF account and not her bank account. What would you tell her?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>The second instalment is locked in the EPF account for 777 days, earning interest, and then paid to her bank account.</li>
+        <li>It depends on 12 months of service, the literacy course and the employer’s returns, so payroll discipline matters.</li>
+        <li>The lock-in encourages saving and staying in a formal job.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Background: <a href="2026-12-10.html#d10i">10 Dec brief, EPFO’s alerts for employers</a> · <a href="../master_brief/01_hr_labour_employment.html#d4">Master brief 01, employment schemes</a></div>
+  <div class="terms">Hindi terms: <span>भविष्य निधि: provident fund</span><span>प्रोत्साहन राशि: incentive</span></div>
+  <div class="src">Sources: <a href="https://www.livemint.com/money/personal-finance/pmvbry-epfo-announces-777-day-lock-in-for-second-instalment-of-employment-incentive-how-will-it-be-paid-11796990049663.html">Mint, 11 Dec 2026</a> (single-outlet report of EPFO’s post) · <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2338667&amp;lang=1&amp;reg=1">PIB (EPFO board decisions), 19 Nov 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ COMING UP ============ -->
+<div class="box" id="coming">
+  <h2>Coming up: watch for these</h2>
+  <ul>
+    <li><b>Any day:</b> IBPS SO interview call letters and the document-upload link.</li>
+    <li><b>Sat 12 Dec (today):</b> the Modi–Carney talks in Ottawa (this evening or tonight, India time); Uttar Pradesh’s vote on the amendment; the Finance Minister’s review of public sector banks in Gangtok; the PSPCL leave is due to end; Bank of Baroda’s new MCLR takes effect.</li>
+    <li><b>Mon 14 Dec, 4 pm:</b> November CPI inflation (October: 6.1%).</li>
+    <li><b>14–15 Dec:</b> the G20 summit in Miami.</li>
+    <li><b>Tue 15 Dec:</b> SBI’s new external-benchmark lending rates; MoSPI’s jobs data (PLFS) for November; the planned protest at PSPCL’s Patiala headquarters.</li>
+    <li><b>By Wed 16 Dec:</b> the President’s assent to the 132nd Amendment is expected, according to sources.</li>
+    <li><b>Wed 16 Dec:</b> the India–EU trade agreement is due to be signed in Brussels; Ursula von der Leyen has confirmed she will meet the PM to sign it.</li>
+    <li><b>Mon 21 Dec:</b> Bank of Baroda’s EGM goes ahead on its two other agenda items; the shareholder-director election was dropped because Nina Nagpal, the only valid nominee, was deemed re-elected for three years.</li>
+    <li><b>21–30 Dec:</b> Parliament’s Winter Session. <b>End of December:</b> the Delimitation Commission is expected.</li>
+    <li><b>1 Jan 2027:</b> comments due on RBI’s draft complaint-handling rules. <b>About 11 Mar 2027:</b> the banks’ deadline for pension updation.</li>
+    <li><b>Pending:</b> the India–US trade deal; RBI’s approval of the IDBI sale; EPFO’s easier withdrawals; UFBU–IBA talks on the five-day week and PLI.</li>
+  </ul>
+  <div class="src">Dates from IBPS, <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335416&amp;lang=1&amp;reg=48&amp;v=1">MoSPI’s CPI release of 12 Nov 2026 (via PIB)</a>, <a href="https://www.mospi.gov.in/uploads/documents/releaseCalender/1774849665042-ADVANCE_RELEASE_CALENDAR_2026_27_FINAL.pdf">MoSPI’s release calendar</a>, <a href="https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/">the Council of the EU</a>, <a href="https://www.hindustantimes.com/india-news/india-eu-free-trade-pact-to-be-signed-next-week-during-pm-modi-visit-to-brussels-european-commission-president-ursula-von-der-leyen-101797054324441.html">Hindustan Times (von der Leyen, 12 Dec)</a>, <a href="https://www.business-standard.com/finance/news/repo-hike-may-weigh-on-loans-for-consumption-not-biz-sbi-chairman-setty-126120901427_1.html">Business Standard (SBI, 9 Dec)</a>, <a href="https://nsearchives.nseindia.in/corporate/BANKBARODA_10122026181509_SEEGM.pdf">Bank of Baroda’s filing to NSE (10 Dec)</a>, PTI, UNI and IANS (the Gangtok review), and the sources in the cards.</div>
+</div>
+
+<!-- ============ RECALL ============ -->
+<div class="box selftest" id="recall">
+  <h2>Recall questions: answer these tomorrow morning, before the 12 December brief</h2>
+  <details><summary>1. What did the Supreme Court decide on 11 Dec about bank retirees’ pensions, and which staff does it not cover?</summary><div class="a">Banks must honour the 1993 bipartite settlement and update pensions on the lines of RBI pensioners, within three months. The appellants get arrears from 1 Mar 2019, and the benefit extends to eligible retirees of all banks that were IBA members in 1993. It does not cover staff on NPS, who joined from April 2010.</div></details>
+  <details><summary>2. Name four things in RBI’s draft complaint-handling rules of 11 Dec.</summary><div class="a">Any four of: a 30-day limit where no other timeline applies, with updates every 15 days; one day a month to meet senior officials without an appointment; a Principal Nodal Officer of at least General Manager rank; no recording complaints as enquiries; closure only after the relief is given; grievance handling kept apart from sales targets; forms in English, Hindi and the local language. Comments are due by 1 Jan 2027.</div></details>
+  <details><summary>3. How many states had ratified the 132nd Amendment by the night of 11 Dec, and which five did so that day?</summary><div class="a">Nineteen, against 14 needed: Haryana (49–38), Rajasthan, Tripura, Sikkim and Goa (30–7) on 11 Dec. Nagaland sent it to a select committee, Punjab has not voted, and Delhi’s vote does not count. The President’s assent is expected by 16 Dec.</div></details>
+  <details><summary>4. What did India and Canada sign on 11 Dec, and what is expected from the Ottawa talks?</summary><div class="a">A mobility arrangement for professionals, skilled workers and students; a customs mutual assistance agreement; mutual recognition of trusted traders; and a food-safety MoU. In Ottawa, the trade deal (CEPA) is expected to be declared concluded, with signing next year. The trade target is C$70 billion by 2030.</div></details>
+  <details><summary>5. Why did oil fall on 11 Dec, and what are India’s forex reserves now?</summary><div class="a">Israel’s new Prime Minister, Gadi Eisenkot, and a US House vote to curb the Iran war raised hopes of de-escalation, so Brent fell 6% to $84.77 a barrel. Reserves were $698.59 billion in the week to 4 Dec, the fourth weekly fall in a row.</div></details>
+</div>
+
+<p class="sub">Every item was checked against official sources (IBPS, RBI, PIB, the Supreme Court’s judgment, MoSPI, the Prime Minister of Canada’s office, the Council of the EU, the banks’ filings to the exchanges) or major newspapers. Claims reported by only one outlet, or only by legal-news or trade sites, are labelled as such. Anything that couldn’t be confirmed was left out.</p>
+
+</div>
+
+<script>
+(function(){
+  var key='ca:'+(document.body.getAttribute('data-page')||location.pathname);
+  var items=[].slice.call(document.querySelectorAll('.item'));
+  var btns=[].slice.call(document.querySelectorAll('[data-filter]'));
+  function apply(f){
+    var shown=0;
+    items.forEach(function(it){
+      var p=+it.getAttribute('data-p'),a=it.getAttribute('data-attn')==='1',h=it.getAttribute('data-her')==='1';
+      var ok=f==='all'||(f==='p3'&&p===3)||(f==='p23'&&p>=2)||(f==='attn'&&a)||(f==='her'&&h);
+      it.classList.toggle('hidden',!ok); if(ok)shown++;
+    });
+    [].forEach.call(document.querySelectorAll('section.theme'),function(s){
+      s.classList.toggle('hidden',s.querySelectorAll('.item:not(.hidden)').length===0);
+    });
+    btns.forEach(function(b){b.classList.toggle('on',b.getAttribute('data-filter')===f);});
+    document.getElementById('shown').textContent='Showing '+shown+' of '+items.length;
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.getAttribute('data-filter'));});});
+  document.getElementById('openAll').addEventListener('click',function(){[].forEach.call(document.querySelectorAll('details'),function(d){d.open=true;});});
+  document.getElementById('closeAll').addEventListener('click',function(){[].forEach.call(document.querySelectorAll('details'),function(d){d.open=false;});});
+  var prev=[];
+  window.addEventListener('beforeprint',function(){prev=[].map.call(document.querySelectorAll('details'),function(d){return d.open;});[].forEach.call(document.querySelectorAll('details'),function(d){d.open=true;});});
+  window.addEventListener('afterprint',function(){[].forEach.call(document.querySelectorAll('details'),function(d,i){d.open=!!prev[i];});});
+  var state={};try{state=JSON.parse(localStorage.getItem(key)||'{}');}catch(e){}
+  var boxes=[].slice.call(document.querySelectorAll('.done input'));
+  function upd(){var n=boxes.filter(function(b){return b.checked;}).length;document.getElementById('progress').textContent='Revised '+n+' of '+boxes.length;}
+  boxes.forEach(function(b){
+    var id=b.closest('.item').id; b.checked=!!state[id];
+    b.addEventListener('change',function(){state[id]=b.checked;try{localStorage.setItem(key,JSON.stringify(state));}catch(e){} upd();});
+  });
+  upd(); apply('all');
+})();
+</script>
+</body>
+</html>
