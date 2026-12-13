@@ -1,0 +1,1662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mock interview kit for one interviewer — IBPS SO HR Interview</title>
+<style>
+:root{
+  --ink:#1d2433;--muted:#5b6475;--line:#d9dee7;--panel:#f6f7fb;--bg:#fff;
+  --p3:#c0262d;--p3soft:#fff4f3;--p3edge:#f3b4b0;
+  --p2:#b45309;--p2soft:#fff8eb;--p2edge:#f3d19a;
+  --p1:#64748b;--p1edge:#d5dbe3;
+  --attn:#6d28d9;--attnsoft:#f6f1ff;--attnedge:#d9c9fb;
+  --why:#1d4ed8;--whysoft:#eef4ff;
+  --aid:#be185d;--aidsoft:#fdf2f8;--aidedge:#f5c2dd;
+  --say:#a16207;--saysoft:#fffbeb;--sayedge:#f1e3a6;
+  --ok:#15803d;--oksoft:#effaf2;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Nirmala UI","Mangal","Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:18px 18px 90px}
+a{color:var(--why)}
+header.page{border-bottom:3px solid var(--ink);padding-bottom:12px;margin-bottom:10px}
+.kicker{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+h1{font-size:30px;line-height:1.2;margin:6px 0 8px}
+.sub{color:var(--muted);font-size:14px}
+.sub b{color:var(--ink)}
+.series{font-size:13px;color:var(--muted);margin-top:10px;line-height:1.9}
+.series .soon{border:1px dashed var(--line);border-radius:6px;padding:1px 7px}
+.box{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:14px 0;background:var(--panel)}
+.box h2{border:0;margin:0 0 6px;padding:0;font-size:17px}
+.box ol,.box ul{margin:4px 0 0 20px;padding:0}
+.box li{margin:3px 0}
+.rules{background:var(--oksoft);border:1px solid #b7e4c7;border-left:6px solid var(--ok);border-radius:12px;padding:12px 16px;margin:14px 0}
+.rules h2{margin:0 0 4px;font-size:17px;color:var(--ok)}
+.rules ol{margin:4px 0 0 20px;padding:0}
+.legend{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:center;font-size:14.5px}
+.badge{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.03em;padding:2px 9px;border-radius:999px;border:1px solid transparent;vertical-align:middle;white-space:nowrap;line-height:1.6}
+.badge.p3{background:var(--p3);color:#fff}
+.badge.p2{background:var(--p2soft);color:var(--p2);border-color:var(--p2edge)}
+.chip{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;border-radius:5px;padding:1px 7px;margin-right:6px;vertical-align:1px;color:#fff}
+.chip.lens{background:var(--why)}
+.chip.aid{background:var(--aid)}
+.chip.trap{background:var(--attn)}
+.chip.say{background:var(--say)}
+.chip.anc{background:#0f766e}
+.qt{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;border-radius:5px;padding:1px 6px;margin-right:6px;vertical-align:1px;border:1px solid}
+.qt.faq{color:#334155;border-color:#94a3b8;background:#f8fafc}
+.qt.pivot{color:#1d4ed8;border-color:#93c5fd;background:#eff6ff}
+.qt.trap{color:var(--attn);border-color:var(--attnedge);background:var(--attnsoft)}
+.qt.att{color:#0f766e;border-color:#99d8cc;background:#ecfbf7}
+h2.sec{font-size:23px;margin:34px 0 6px;padding-top:12px;border-top:2px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+h2.sec .done{font-size:13px;font-weight:600}
+h3{font-size:18px;margin:18px 0 6px}
+p{margin:6px 0}
+ul.n,ol.n{margin:4px 0 8px 20px;padding:0}
+ul.n li,ol.n li{margin:3px 0}
+details.anchor{border:1px solid #99d8cc;border-left:5px solid #0f766e;background:#f3fbf9;border-radius:9px;margin:10px 0;padding:0 12px}
+details.anchor>summary{cursor:pointer;list-style:none;padding:8px 0;font-weight:800}
+details.anchor>summary::-webkit-details-marker{display:none}
+details.anchor>summary::after{content:"▸ tap to reveal";float:right;color:var(--muted);font-weight:500;font-size:12.5px}
+details.anchor[open]>summary::after{content:"▾"}
+details.anchor p{margin:0 0 10px;font-style:italic}
+.def{border-left:4px solid #334155;background:#f8fafc;padding:8px 12px;border-radius:8px;margin:8px 0}
+.def .who{display:block;font-weight:800;font-size:13px;color:var(--muted);margin-bottom:2px}
+.def q{font-style:italic}
+.lens,.aid,.trap{padding:9px 13px;border-radius:9px;margin:10px 0}
+.lens{background:var(--whysoft);border-left:5px solid var(--why)}
+.aid{background:var(--aidsoft);border:1px solid var(--aidedge);border-left:5px solid var(--aid)}
+.trap{background:var(--attnsoft);border-left:5px solid var(--attn)}
+.lens ul,.aid ul,.trap ul{margin:4px 0 0 18px;padding:0}
+.terms{font-size:14px;color:#334155;margin:10px 0 0}
+.terms span{display:inline-block;background:#f1f5f9;border-radius:6px;padding:0 6px;margin:2px 4px 2px 0}
+.goq{font-size:13.5px;margin:8px 0 0}
+.tblwrap{overflow-x:auto;margin:8px 0}
+table.t{border-collapse:collapse;width:100%;font-size:14.5px;min-width:620px}
+table.t th,table.t td{border:1px solid var(--line);padding:6px 9px;vertical-align:top;text-align:left}
+table.t th{background:#f1f5f9;font-weight:800}
+table.t td:first-child{font-weight:700;background:#fbfcfe}
+.flow{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.flow .st{flex:1 1 140px;border:1px solid var(--aidedge);background:#fff;border-radius:9px;padding:8px 10px}
+.flow .st b{display:block;font-size:14.5px}
+.flow .st .s{display:block;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--aid)}
+.flow .st span.x{display:block;font-size:13.5px;color:#334155}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:8px 0}
+.cell{border:1px solid var(--line);border-radius:9px;background:#fff;padding:8px 11px;font-size:14.5px}
+.cell h4{margin:0 0 3px;font-size:14.5px}
+.cell.fixed{border-color:#cbd5e1;background:#f8fafc}
+.cell.ours{border-color:#86efac;background:#f0fdf4}
+.matrix{display:grid;grid-template-columns:auto 1fr 1fr;gap:6px;margin:10px 0;font-size:14px}
+.matrix .ax{font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;justify-content:center;text-align:center}
+.matrix .q{border:1px solid var(--aidedge);background:#fff;border-radius:9px;padding:8px 10px}
+.matrix .q b{display:block}
+.tl{list-style:none;margin:6px 0;padding:0;border-left:3px solid var(--aidedge)}
+.tl li{position:relative;padding:3px 0 6px 16px}
+.tl li::before{content:"";position:absolute;left:-7px;top:10px;width:11px;height:11px;border-radius:50%;background:var(--aid)}
+.tl .y{font-weight:800;margin-right:6px}
+.rapid{columns:2;column-gap:26px;margin:6px 0 0 18px;padding:0;font-size:14.5px}
+.rapid li{margin:3px 0;break-inside:avoid}
+/* toolbar + timer */
+.toolbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.97);backdrop-filter:blur(4px);border-bottom:1px solid var(--line);padding:8px 0;margin:10px 0 4px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.toolbar .lab{font-size:12.5px;color:var(--muted);font-weight:700;margin-right:2px}
+.toolbar button{font:inherit;font-size:13px;padding:5px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.toolbar button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.toolbar .sep{width:1px;height:22px;background:var(--line);margin:0 4px}
+.toolbar .count{margin-left:auto;font-size:13px;color:var(--muted)}
+.timer{font-variant-numeric:tabular-nums;font-weight:800;font-size:15px;min-width:46px;text-align:center;border:1px solid var(--line);border-radius:8px;padding:4px 8px;background:#fff}
+.timer.low{color:#fff;background:var(--p3);border-color:var(--p3)}
+/* question cards */
+h3.qg{font-size:17px;margin:22px 0 6px;color:#334155}
+.item{border:1px solid var(--line);border-left:7px solid var(--p2);border-radius:12px;padding:4px 12px 8px;margin:10px 0;background:#fff;break-inside:avoid}
+.item.p3{border-left-color:var(--p3);background:var(--p3soft);border-color:var(--p3edge)}
+details.qa{margin:4px 0}
+details.qa>summary{cursor:pointer;list-style:none;padding:8px 2px;font-weight:700}
+details.qa>summary::-webkit-details-marker{display:none}
+details.qa>summary .badge{margin-right:6px}
+details.qa>summary .hint{font-weight:500;font-size:12.5px;color:var(--muted);margin-left:6px;white-space:nowrap}
+details.qa[open]>summary .hint{display:none}
+details.qa>summary::after{content:"▸";float:right;color:var(--muted)}
+details.qa[open]>summary::after{content:"▾"}
+.ans{padding:4px 4px 6px;border-top:1px solid var(--line)}
+.ans .whyask{font-size:14px;color:#334155;margin:6px 0}
+.model{background:var(--saysoft);border:1px solid var(--sayedge);border-left:5px solid #ca8a04;border-radius:9px;padding:8px 12px;margin:8px 0}
+.model p{margin:4px 0}
+.drop{font-size:14px;margin:6px 0}
+.drop span{display:inline-block;background:#eef2ff;color:#3730a3;border-radius:6px;padding:0 7px;margin:2px 4px 2px 0;font-weight:600}
+.fu{font-size:14.5px;background:#f8fafc;border:1px dashed #94a3b8;border-radius:8px;padding:7px 11px;margin-top:8px}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:4px}
+.done{display:inline-flex;gap:6px;align-items:center;font-size:13px;color:var(--muted);cursor:pointer;user-select:none}
+.done input{width:17px;height:17px}
+.totop{font-size:12.5px;color:var(--muted);text-decoration:none}
+.recap ol{margin:6px 0 0 22px}
+.recap li{margin:4px 0}
+.src{font-size:13px;color:var(--muted)}
+.src li{margin:3px 0}
+.hidden{display:none!important}
+@media (max-width:700px){
+  body{font-size:15.5px}
+  h1{font-size:24px}
+  .grid2,.grid3{grid-template-columns:1fr}
+  .matrix{grid-template-columns:1fr}
+  .matrix .ax{justify-content:flex-start}
+  .rapid{columns:1}
+  .toolbar .count{width:100%;margin-left:0}
+}
+@media print{
+  .toolbar,.done,.totop{display:none!important}
+  .item{break-inside:avoid}
+  details>summary .hint{display:none}
+  a{color:inherit;text-decoration:none}
+}
+/* ===== Mock kit additions (same palette) ===== */
+:root{--chair:#334155;--hr:#1d4ed8;--bank:#0f766e;--press:#c0262d}
+.who{font-size:11.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:2px 9px;white-space:nowrap}
+.privacy{background:var(--attnsoft);border:1px solid var(--attnedge);border-left:6px solid var(--attn);border-radius:12px;padding:10px 16px;margin:14px 0;font-size:15px}
+.ctx{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:8px 0}
+.ctx .cell b{display:block;font-size:20px;line-height:1.25}
+.seq{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.seq .st{flex:1 1 130px;border-radius:9px;padding:7px 10px;color:#fff;font-size:13px;line-height:1.35}
+.seq .st b{display:block;font-size:15px}
+.seq .chair,.nowhat.chair,h3.hat.chair{background:var(--chair)}
+.seq .hr,.nowhat.hr,h3.hat.hr{background:var(--hr)}
+.seq .bank,.nowhat.bank,h3.hat.bank{background:var(--bank)}
+.seq .press,.nowhat.press,h3.hat.press{background:var(--press)}
+.hats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
+.hatc{border:1px solid var(--line);border-top:6px solid var(--chair);border-radius:12px;background:#fff;padding:9px 14px 11px;font-size:15px;break-inside:avoid}
+.hatc.hr{border-top-color:var(--hr)}
+.hatc.bank{border-top-color:var(--bank)}
+.hatc.press{border-top-color:var(--press)}
+.hatc h3{margin:2px 0;font-size:17px}
+.hatc .min{font-size:12.5px;color:var(--muted);font-weight:700}
+.hatc p{margin:5px 0}
+.hatc .k{display:block;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.hatc .sig{background:var(--saysoft);border:1px dashed var(--sayedge);border-radius:8px;padding:6px 10px;margin-top:8px}
+ul.chk{list-style:none;margin:6px 0;padding:0}
+ul.chk li{margin:4px 0}
+ul.chk label{display:flex;gap:9px;align-items:flex-start;cursor:pointer}
+ul.chk input{width:18px;height:18px;margin:3px 0 0;flex:none}
+.box ul.chk{margin-left:0}
+/* mocks */
+.mockhead{border:2px solid var(--ink);border-radius:12px;padding:10px 16px;margin:30px 0 6px;background:#fbfcfe}
+.mockhead h2{margin:0 0 4px;font-size:22px;line-height:1.25}
+.mockhead .mmeta{font-size:13.5px;color:var(--muted);font-weight:700}
+h3.hat{font-size:16px;margin:20px 0 6px;padding:6px 12px;border-radius:8px;color:#fff;display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 10px}
+h3.hat .min{font-weight:600;font-size:13px;opacity:.92}
+.qc{border:1px solid var(--line);border-left:7px solid var(--chair);border-radius:12px;padding:7px 12px 6px;margin:8px 0;background:#fff;break-inside:avoid}
+.qc.hr{border-left-color:var(--hr)}
+.qc.bank{border-left-color:var(--bank)}
+.qc.press{border-left-color:var(--press)}
+.qtop{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.qn{font-weight:800;font-size:12.5px;color:#fff;background:var(--ink);border-radius:6px;padding:1px 7px}
+.kind{font-size:10.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;border:1px solid #cbd5e1;border-radius:5px;padding:1px 6px;color:#475569;background:#f8fafc}
+.kind.fu{color:#1d4ed8;border-color:#93c5fd;background:#eff6ff}
+.kind.st{color:var(--p3);border-color:var(--p3edge);background:var(--p3soft)}
+.kind.ca{color:var(--attn);border-color:var(--attnedge);background:var(--attnsoft)}
+.kind.sc{color:var(--p2);border-color:var(--p2edge);background:var(--p2soft)}
+.ma{margin-left:auto;font-size:13px;font-weight:600}
+.ma.na{color:var(--muted);font-weight:500}
+.qc p.q{margin:5px 0 3px;font-size:16.5px;line-height:1.45}
+.dir{font-size:13.5px;color:#334155;background:#f8fafc;border:1px dashed #94a3b8;border-radius:8px;padding:4px 10px;margin:5px 0}
+details.lf>summary{cursor:pointer;list-style:none;font-size:13px;font-weight:700;color:var(--muted);padding:3px 0}
+details.lf>summary::-webkit-details-marker{display:none}
+details.lf>summary::before{content:"▸ "}
+details.lf[open]>summary::before{content:"▾ "}
+.lfb{display:grid;grid-template-columns:1.2fr 1fr;gap:2px 18px;border-top:1px solid var(--line);padding-top:4px;font-size:14.5px}
+.lfb .lbl{font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;margin:6px 0 2px}
+.lbl.ok{color:var(--ok)}
+.lbl.bad{color:var(--p3)}
+.lbl.push{color:var(--why)}
+.lfb ul{margin:2px 0 4px 18px;padding:0}
+.lfb ul.chk{margin-left:0}
+.lfb li{margin:3px 0}
+.notes{margin:12px 0 4px}
+.notes .lbl,.scoreblk .lbl{font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:8px 0 4px}
+textarea,.fix input,.sdate input{font:inherit;font-size:14.5px;border:1px solid #94a3b8;border-radius:8px;padding:7px 9px;width:100%;background:#fff;color:var(--ink)}
+.sdate input{width:auto}
+.after{font-size:14px;margin:6px 0 0}
+/* scoring */
+.scoreblk{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:14px 0;background:#fff;break-inside:avoid}
+.scoreblk h3{margin:2px 0 6px}
+table.score{border-collapse:collapse;width:100%;min-width:560px;font-size:14.5px}
+table.score th,table.score td{border:1px solid var(--line);padding:5px 6px;text-align:center;vertical-align:middle}
+table.score th{background:#f1f5f9;font-size:13.5px}
+table.score td:first-child,table.score th:first-child{text-align:left}
+table.score input{width:3.2em;height:34px;font:inherit;text-align:center;border:1px solid #94a3b8;border-radius:6px;-moz-appearance:textfield;appearance:textfield}
+table.score input::-webkit-inner-spin-button,table.score input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+table.score .ov{font-weight:700;color:#334155;background:#fbfcfe}
+table.score tr.sum td{background:#f1f5f9;font-weight:800}
+.fix{display:grid;gap:6px;margin:4px 0 10px}
+.btn{font:inherit;font-size:13.5px;padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.btn.warn{border-color:var(--p3edge);color:var(--p3)}
+/* filler counter */
+.fillers{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px;margin:8px 0}
+.fc{border:1px solid var(--line);border-radius:10px;background:#fff;padding:7px 8px;text-align:center}
+.fc .w{font-weight:800;font-size:14.5px}
+.fc .n{display:block;font-size:26px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.3}
+.fc button{font:inherit;font-size:17px;width:46px;height:38px;border:1px solid var(--line);border-radius:8px;background:#fff;cursor:pointer;margin:0 3px}
+/* toolbar extras */
+.timer.warn{background:var(--p2soft);color:var(--p2);border-color:var(--p2edge)}
+.nowhat{font-size:12px;font-weight:800;color:#fff;border-radius:6px;padding:4px 8px;white-space:nowrap}
+@media (max-width:700px){
+  .hats,.lfb{grid-template-columns:1fr}
+  .ctx{grid-template-columns:1fr 1fr}
+  .ma{margin-left:0;width:100%}
+  .mockhead h2{font-size:19px}
+}
+@media print{
+  .btn,.fc button,.noprint{display:none!important}
+  .qc,.hatc,.scoreblk,.fc{break-inside:avoid}
+  details.lf>summary::before{content:""}
+  .seq .st,h3.hat,.nowhat,.qn{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  table.score input,textarea,.fix input,.sdate input{border:1px solid #888}
+  textarea{resize:none}
+}
+</style>
+</head>
+<body data-page="revision-mock-kit">
+<div class="wrap">
+
+<header class="page" id="top">
+  <div class="kicker">Rapid revision · Mock interviews</div>
+  <h1>Mock interview kit for one interviewer</h1>
+  <div class="sub"><b>For</b> the one family member who runs her mocks: no HR or banking knowledge needed · <b>Each mock</b> 15 minutes, plus 15 minutes of review · <b>Last updated</b> 13 December 2026</div>
+  <div class="sub">One person plays the whole interview panel by switching between four hats. Three scripted mocks (profile, technical, full pressure), each question with what to listen for, red flags and ready follow-ups; then a scoring sheet, a way to review the recording, and plans for solo days and the day before.</div>
+  <div class="series"><a href="../index.html#revision">← Home</a></div>
+</header>
+
+<div class="privacy"><b>No personal details here.</b> This page is public, so every profile question is generic. Her personalised profile questions are in her private profile file, which is kept off this site. Ask her for it before Mock A and add those questions to the chairperson’s part.</div>
+
+<div class="box">
+  <h2>How to use this kit</h2>
+  <ol>
+    <li><b>Read sections 1–3 once</b> (about 10 minutes): the four hats you will wear, the rules, and the room set-up.</li>
+    <li><b>Run one mock a day:</b> Mock A first, then B, then C. Choose the mock in the bar above the scripts, press <b>Start</b> on the 15-minute clock, and work down the questions. Each question opens with a tap to show what to listen for; tick what you hear.</li>
+    <li><b>Straight after each mock,</b> fill in the scoring sheet together (section 5). Then she reviews the recording (section 6) and fixes only her three weakest answers.</li>
+    <li><b>For her:</b> don’t read a mock’s script before you do it. Sections 6–8 are yours; the model-answer links are for after each mock.</li>
+  </ol>
+</div>
+
+<div class="box">
+  <h2>Contents</h2>
+  <ul class="n">
+    <li><a href="#s1">1. How this works with one interviewer</a></li>
+    <li><a href="#s2">2. Rules for the interviewer</a></li>
+    <li><a href="#s3">3. Before you start</a></li>
+    <li><a href="#s4">4. The three scripted mocks</a>: <a href="#mockA">Mock A, profile-heavy</a> · <a href="#mockB">Mock B, mixed technical</a> · <a href="#mockC">Mock C, full pressure</a></li>
+    <li><a href="#s5">5. Scoring sheet</a></li>
+    <li><a href="#s6">6. After the mock: review the recording in three passes</a></li>
+    <li><a href="#s7">7. Solo days</a></li>
+    <li><a href="#s8">8. The day-before and morning-of rehearsal</a></li>
+  </ul>
+</div>
+
+<!-- ============ 1. HATS ============ -->
+<h2 class="sec" id="s1">1. How this works with one interviewer <span class="who">For the interviewer</span></h2>
+<p>A real panel has three to five people. You will play all of them, one after another. Switch hats <b>without announcing it</b>, as real panels do: one member simply stops and the next one starts. Change your posture and tone with each hat, but never say “Now I’m the banker.”</p>
+<div class="ctx">
+  <div class="cell"><b>10–15 min</b>the length of the real interview</div>
+  <div class="cell"><b>3–5 members</b>senior PSB bankers (GM or DGM level), an HR expert, sometimes an IBPS or RBI nominee</div>
+  <div class="cell"><b>100 marks</b>a UR candidate needs at least 40% to qualify</div>
+  <div class="cell"><b>80 : 20</b>mains and interview, weighted for the final merit list</div>
+</div>
+<p>The panel opens with her background, then probes each answer with follow-ups. Recreate that rhythm: a calm start, steady probing, a sharp patch near the end, and a polite close.</p>
+<div class="seq" aria-label="Order of the hats">
+  <div class="st chair"><b>Chairperson</b>opening and profile · 3 min</div>
+  <div class="st hr"><b>HR expert</b>HR, laws, scenarios · 5 min</div>
+  <div class="st bank"><b>Banker</b>banking, her bank, news · 4 min</div>
+  <div class="st press"><b>Pressure member</b>challenges, interruptions · 2 min</div>
+  <div class="st chair"><b>Chairperson</b>closes · 1 min</div>
+</div>
+<p class="sub">Total: 15 minutes. Mock A, which is profile-heavy, gives the chairperson 4 minutes and the HR expert 4. Mock C, the stress rehearsal, gives the HR expert 4 and the pressure member 3. The session clock in the bar follows whichever mock you choose and shows which hat you should be wearing.</p>
+
+<div class="hats">
+  <div class="hatc">
+    <h3>Chairperson</h3><span class="min">Opens (about 3 min) and closes (about 1 min)</span>
+    <p><span class="k">What this hat asks</span>Introduce yourself; education and work; where she is from; why this job. At the end: “Why should we select you?” and “Any questions for us?”</p>
+    <p><span class="k">How to behave</span>Senior, polite, unhurried. Sit upright with your hands folded and glance at a sheet as if it were her form. Warm but neutral: this is where she settles, so don’t attack yet.</p>
+    <p class="sig"><span class="k">Signature move</span>“We have your form. Tell us something that isn’t in it.”</p>
+  </div>
+  <div class="hatc hr">
+    <h3>HR expert</h3><span class="min">About 5 min</span>
+    <p><span class="k">What this hat asks</span>Why HR; HR concepts and models; the labour laws, POSH and discipline; HR in public sector banks; scenarios with staff.</p>
+    <p><span class="k">How to behave</span>Curious and exact. Lean forward with a pen. Ask for the number, the section, the time limit. When she names a model or a law, make her apply it.</p>
+    <p class="sig"><span class="k">Signature move</span>“You named a model. Explain it in one line, then apply it to a branch.”</p>
+  </div>
+  <div class="hatc bank">
+    <h3>Banker</h3><span class="min">About 4 min</span>
+    <p><span class="k">What this hat asks</span>Why banking and why a public sector bank; her bank (Bank of Baroda or Bank of Maharashtra); banking basics such as the repo rate and bad loans; current affairs.</p>
+    <p><span class="k">How to behave</span>Brisk and practical, a little impatient with theory. Glance at your watch. Think in branches, customers and targets.</p>
+    <p class="sig"><span class="k">Signature move</span>“Fine. What does that mean for a branch on Monday morning?”</p>
+  </div>
+  <div class="hatc press">
+    <h3>Pressure member</h3><span class="min">About 2 min</span>
+    <p><span class="k">What this hat asks</span>Challenges to her answers, wrong premises said with confidence, interruptions, “Why should we believe you?”</p>
+    <p><span class="k">How to behave</span>Cool and sceptical, never rude. Lean back, arms folded, no smile. Interrupt once. Let a silence sit after an answer.</p>
+    <p class="sig"><span class="k">Signature move</span>“That sounds bookish. Give me a real example.”</p>
+  </div>
+</div>
+
+<!-- ============ 2. RULES ============ -->
+<h2 class="sec" id="s2">2. Rules for the interviewer <span class="who">For the interviewer</span></h2>
+<div class="rules">
+  <h2>Eight rules that make a mock feel real</h2>
+  <ol>
+    <li><b>Keep a neutral face.</b> No nodding along, no “good”, no “hmm, right”. Don’t help, hint or finish her sentences, even when she is stuck.</li>
+    <li><b>Cut in at about 90 seconds.</b> The answer timer turns amber at 60 seconds and red at 90. At red, say “Thank you” and ask the next question. Real panels do.</li>
+    <li><b>Ask at least two follow-ups per hat:</b> “Why?”, “Give me an example.”, “What if…?” Every question has ready ones under <b>Push with</b>.</li>
+    <li><b>Write down her exact weak phrases,</b> word for word (“basically”, “I think maybe”, “something like that”), in the notes box at the end of each mock.</li>
+    <li><b>Never accept “as I said earlier”.</b> Reply: “Say it again, briefly.”</li>
+    <li><b>Use silence.</b> Two or three times per mock, say nothing for 4–5 seconds after an answer. A composed candidate waits; a nervous one starts adding.</li>
+    <li><b>Keep to each hat’s minutes.</b> When the clock shows the next hat, move on, even if questions are left. Save them for the next mock.</li>
+    <li><b>No teaching during the mock.</b> If she asks how she did, say “After.” Feedback comes only with the scoring sheet.</li>
+  </ol>
+</div>
+<div class="box">
+  <h2>You don’t need to know the answers</h2>
+  <p>Each question tells you what a good answer contains. Tick a point only when you clearly hear it; if you are unsure, leave it. Names, numbers and dates in the lists are the ones to listen for. The model-answer links are for her review after the mock, not for you to read out.</p>
+</div>
+
+<!-- ============ 3. SET-UP ============ -->
+<h2 class="sec" id="s3">3. Before you start <span class="who">For both of you</span></h2>
+<p>Ten minutes of set-up makes the mock feel like the real room. Tick as you go.</p>
+<ul class="chk" data-k="set">
+  <li><b>A table and two chairs facing each other,</b> with a door behind her chair so she can knock and walk in.</li>
+  <li><b>A phone recording in landscape,</b> propped at table height to one side so both faces and both voices are captured (or at least her whole upper body and hands). Record ten seconds and play it back to check the sound.</li>
+  <li><b>Her document folder in her hand,</b> arranged exactly as it will be on the day.</li>
+  <li><b>A knock-and-enter rehearsal:</b> she starts outside the closed door, and the mock begins with her knock.</li>
+  <li><b>The 15-minute session clock</b> in the bar below, set and ready, with this page open on another phone or printed.</li>
+  <li><b>A pen, the scoring sheet</b> (section 5) to hand, and every other phone on silent.</li>
+  <li><b>For Mock C only:</b> the full interview outfit and shoes.</li>
+  <li><b>Agree before you start:</b> no stopping and no restarting, whatever happens.</li>
+</ul>
+
+<!-- ============ 4. MOCKS ============ -->
+<h2 class="sec" id="s4">4. The three scripted mocks <span class="who">For the interviewer</span></h2>
+<div class="box">
+  <h2>How to read a question card</h2>
+  <ul>
+    <li>The <b>bold line</b> is what you say, word for word. A grey <b>Do:</b> box is a stage direction for you.</li>
+    <li>Tap <b>Look for · Red flags · Push with</b> to open the lists, or press <b>Open all</b> in the bar before you begin.</li>
+    <li><span class="kind fu">Follow-up</span> comes straight after the question before it. <span class="kind st">Stress</span> <span class="kind st">Trap</span> <span class="kind st">Wrong premise</span> should be said as if you mean it. <span class="kind sc">Scenario</span> and <span class="kind ca">Current affairs</span> mark the type.</li>
+    <li><b>Model answer</b> links open the module’s answer, for her review afterwards.</li>
+    <li>To print one mock with its scoring table, choose it in the bar first; choose <b>All</b> to print everything. Printing opens every list automatically.</li>
+  </ul>
+</div>
+
+<div class="toolbar" role="toolbar" aria-label="Mock tools">
+  <span class="lab">Show:</span>
+  <button data-mock="all" class="on">All</button>
+  <button data-mock="A">Mock A</button>
+  <button data-mock="B">Mock B</button>
+  <button data-mock="C">Mock C</button>
+  <span class="sep"></span>
+  <span class="lab">Session</span>
+  <span class="timer" id="stime">15:00</span>
+  <button id="sgo">Start</button>
+  <button id="sreset">Reset</button>
+  <span class="nowhat chair" id="hatnow">Now: Chairperson</span>
+  <span class="sep"></span>
+  <span class="lab">Answer</span>
+  <span class="timer" id="atime">0:00</span>
+  <button id="ago">Start</button>
+  <span class="sep"></span>
+  <button id="openAll">Open all</button>
+  <button id="closeAll">Close all</button>
+  <button id="clearTicks">Clear ticks</button>
+  <span class="count" id="shown"></span>
+</div>
+
+<!-- ---------- MOCK A ---------- -->
+<section class="mock" id="mockA" data-m="A">
+<div class="mockhead">
+  <h2>Mock A: profile-heavy, the first mock</h2>
+  <div class="mmeta">20 questions, 9 with module model answers · Chairperson 4 min · HR expert 4 · Banker 4 · Pressure member 2 · Chairperson closes 1</div>
+  <p>Run it first. It rehearses the part every panel opens with: who she is, and why this job, this sector and this bank. The profile questions are generic; swap in her personalised ones from her private profile file where they fit. Start the session clock as she knocks.</p>
+</div>
+
+<h3 class="hat chair"><span>Chairperson · opening and profile</span><span class="min">about 4 min · clock 15:00 to 11:00</span></h3>
+
+<article class="qc chair" id="a01">
+  <div class="qtop"><span class="qn">A1</span><span class="kind">Profile</span><span class="ma na">Her own answer</span></div>
+  <p class="q"><b>“Please introduce yourself.”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>60–90 seconds (watch the answer timer)</li>
+      <li>Present, then past, then future: who she is now, what she has done, what she wants next</li>
+      <li>Ends with why this role, in this bank</li>
+      <li>One memorable specific (a result, a number, a project), and nothing simply repeated from her form</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Reads out the form: date of birth, marks, family details</li><li>Stops at 20 seconds, or runs past two minutes</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Tell me something about you that isn’t in your form.”</li><li>“Now say it in one sentence.”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc chair" id="a02">
+  <div class="qtop"><span class="qn">A2</span><span class="kind">Profile</span><span class="ma na">Her own answer</span></div>
+  <p class="q"><b>“Walk us through your education and your HR specialisation. What did you learn that a bank can actually use?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>A one-line summary first, then the useful part</li>
+      <li>Names two or three subjects a bank uses: labour law, industrial relations, compensation, organisational behaviour</li>
+      <li>One project or assignment with a concrete result</li>
+      <li>Under 60 seconds</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Recites years and marks already on the form</li><li>Can’t name a single concept she has used</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Which subject was your weakest, and what have you done about it?”</li><li>“Name one HR concept from your course that a bank uses every day.”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc chair" id="a03">
+  <div class="qtop"><span class="qn">A3</span><span class="kind">Profile</span><span class="ma na">Her own answer</span></div>
+  <p class="q"><b>“Tell us about your work experience. What did you actually do, and what would you do differently now?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Her role and main responsibility in the first two sentences</li>
+      <li>One achievement with a number or a visible result</li>
+      <li>A link to bank HR work: onboarding, records, grievances, compliance or training</li>
+      <li>An honest “what I’d do differently”, and nothing negative about a former employer</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Vague duties (“I handled HR activities”) with no example</li><li>Blames a former employer or colleagues</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“What was the hardest people problem you handled there?”</li><li>“Why did you leave?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc chair" id="a04">
+  <div class="qtop"><span class="qn">A4</span><span class="kind">Profile</span><a class="ma" href="../current_affairs/master_brief/05_punjab_and_patiala.html">background: Master brief 05, Punjab and Patiala</a></div>
+  <p class="q"><b>“You are from Patiala. Tell us about Patiala and Punjab: something beyond the textbook.”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Two or three specifics (history, the economy, one current issue), said naturally rather than as a list</li>
+      <li>A link to banking: farm credit, small industry and exporters, or the state’s ₹1,000-a-month scheme for women, paid by direct benefit transfer, which brings account and KYC work to branches</li>
+      <li>Facts only on politics (Punjab votes in early 2027): no opinion on parties</li>
+      <li>Under 60 seconds</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Only clichés: food, bhangra, “the land of five rivers”</li><li>A political opinion</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“What is the biggest banking need in Punjab today?”</li><li>“What has been in the Punjab news this week?”</li></ul></div>
+  </div></details>
+</article>
+
+<h3 class="hat hr"><span>HR expert</span><span class="min">about 4 min · clock 11:00 to 7:00</span></h3>
+
+<article class="qc hr" id="a05">
+  <div class="qtop"><span class="qn">A5</span><span class="kind">Profile</span><span class="ma na">Her own answer</span></div>
+  <p class="q"><b>“Why HR? And please don’t tell me you like working with people.”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>A real trigger (an experience, a project or a person), told in two sentences</li>
+      <li>Shows what HR does day to day: policies, grievances, discipline, pay, training, not just hiring and events</li>
+      <li>A link to a bank: fairness for tens of thousands of staff, unions, service rules</li>
+      <li>Under 60 seconds</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>“I’m a people person” as the main reason</li><li>Sounds as if HR was a fallback</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Which part of HR would you least enjoy?”</li><li>“What is the hardest decision an HR officer makes?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc hr" id="a06">
+  <div class="qtop"><span class="qn">A6</span><span class="kind">HR core</span><a class="ma" href="../modules/01_foundations_of_hrm.html#q01">model answer: Module 1, Q1</a></div>
+  <p class="q"><b>“What is HRM, and how is it different from personnel management?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Defines HRM in one sentence: managing people so that the organisation and the employees both meet their goals</li>
+      <li>The difference: personnel management is administrative and reactive and sees people as a cost; HRM is proactive, sees people as an asset and links HR to business goals</li>
+      <li>Names a source briefly, such as Flippo’s six functions</li>
+      <li>Ends with a bank point: a public sector bank needs both precise administration and the HRM mindset</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Calls personnel management useless (banks run on precise administration)</li><li>A textbook definition with no bank example</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Which definition of HRM do you prefer, and why?”</li><li>“Name one administrative task a bank must still get perfectly right.”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc hr" id="a07">
+  <div class="qtop"><span class="qn">A7</span><span class="kind fu">Follow-up</span><span class="kind">HR core</span><a class="ma" href="../modules/01_foundations_of_hrm.html#q02">model answer: Module 1, Q2</a></div>
+  <p class="q"><b>“Isn’t HRD just training?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>“No” first: HRD is the part of HRM about growth, and training is only one tool</li>
+      <li>Names tools beyond training: appraisal and potential appraisal, feedback and coaching, career planning, organisation development</li>
+      <li>A bank example: mentoring new officers, career paths, staff colleges</li>
+      <li>Bonus: Pareek and Rao (L&amp;T, 1975), or OCTAPACE</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Agrees that HRD is training</li><li>Can’t name one HRD tool other than training</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“What is HRD climate?” (Answer: OCTAPACE)</li><li>“Give me one HRD step a branch manager can take with no budget.”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc hr" id="a08">
+  <div class="qtop"><span class="qn">A8</span><span class="kind">HR core</span><a class="ma" href="../modules/01_foundations_of_hrm.html#q07">model answer: Module 1, Q7</a></div>
+  <p class="q"><b>“IBPS does our recruitment. So what exactly will you do as an HR officer?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>First sentence: IBPS is only the entry gate; everything before and after it is the bank’s HR</li>
+      <li>Before it: workforce planning and the vacancies reported to IBPS</li>
+      <li>After it, four or more of: verification and onboarding, probation, postings and transfers, training, appraisals and promotions, payroll, unions and grievances, discipline, retirement dues</li>
+      <li>Closes on the idea that an officer’s thirty years with the bank are HR’s job; under 60 seconds</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Thinks she will interview and hire candidates</li><li>Only “employee welfare and engagement”, with no concrete tasks</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Which of these is the hardest?” (The model says transfers.)</li><li>“Which would you want to work on first, and why?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc hr" id="a09">
+  <div class="qtop"><span class="qn">A9</span><span class="kind">HR core</span><a class="ma" href="../modules/05_performance_management.html#q02">model answer: Module 5, Q2</a></div>
+  <p class="q"><b>“Write three KRAs, with measurable KPIs, for a Scale I HR officer at a regional office.”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Three results, not activities: for example HR service delivery, employee relations, and capability and compliance</li>
+      <li>A number for every KRA, e.g. retirement dues paid on the retirement day and never past the 30-day gratuity limit; grievances closed within 15 days; no POSH inquiry beyond 90 days</li>
+      <li>Says where the data comes from (the HR system)</li>
+      <li>Under 60 seconds</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>“Recruitment, training and welfare”: activities, and IBPS does the recruitment</li><li>No numbers at all</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Why not ‘number of training programmes conducted’?”</li><li>“Your gratuity KPI depends on branches sending papers on time. Is that fair?”</li></ul></div>
+  </div></details>
+</article>
+
+<h3 class="hat bank"><span>Banker</span><span class="min">about 4 min · clock 7:00 to 3:00</span></h3>
+
+<article class="qc bank" id="a10">
+  <div class="qtop"><span class="qn">A10</span><span class="kind">Profile</span><span class="ma na">Her own answer</span></div>
+  <p class="q"><b>“Why banking, with an HR background? Most HR people go to industry.”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>A reason tied to what banks do: credit, savings and financial inclusion for crores of people</li>
+      <li>Sees bank HR as a big, serious job: tens of thousands of staff, unions, bipartite settlements, service regulations</li>
+      <li>One specific about banks today, e.g. banks hiring AI specialists, or a retiring generation being replaced</li>
+      <li>Under 60 seconds</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>“A secure and respected job” as the main reason</li><li>Can’t say how HR in a bank differs from HR in a factory or an IT firm</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“What does a bank HR officer do that an IT-company HR officer doesn’t?”</li><li>“Bank targets are hard and the hours are long. Why would you want that?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc bank" id="a11">
+  <div class="qtop"><span class="qn">A11</span><span class="kind fu">Follow-up</span><span class="kind">Profile</span><span class="ma na">Her own answer</span></div>
+  <p class="q"><b>“Why a public sector bank, and not a private bank?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Public purpose: reach into rural India, financial inclusion, government schemes</li>
+      <li>HR reasons: structured systems (settlements, service regulations, industrial relations) and thirty-year careers to build</li>
+      <li>Respectful of private banks: no running them down</li>
+      <li>Security or benefits only as a side point, if at all</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>“Job security” or “less pressure” as the main reason</li><li>Criticises private banks or their staff</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Private banks pay more. Why not join one?”</li><li>“Public sector banks are often called slow. Do you agree?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc bank" id="a12">
+  <div class="qtop"><span class="qn">A12</span><span class="kind">Her bank</span><a class="ma" href="../modules/16_know_your_bank.html#q01">model answer: Module 16, Q1</a></div>
+  <p class="q"><b>“Why Bank of Baroda? Give me reasons a candidate couldn’t copy from our website.”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>HR reasons, not the brand: “largest” and “international” alone are the homepage</li>
+      <li>At least one number from the bank’s own data, e.g. over 75,000 employees, or 81% of staff on NPS</li>
+      <li>A real HR challenge there: a generational handover, blending AI specialists with career bankers, deputations to subsidiaries</li>
+      <li>Under 60 seconds</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Only brand words: big, global, trusted</li><li>Gets a basic fact wrong (its MD &amp; CEO is Debadatta Chand)</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Name one people problem in our bank you’d want to fix.”</li><li>“Private banks pay more. Why a public sector bank at all?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc bank" id="a13">
+  <div class="qtop"><span class="qn">A13</span><span class="kind fu">Follow-up</span><span class="kind">Her bank</span><a class="ma" href="../modules/16_know_your_bank.html#q02">model answer: Module 16, Q2</a></div>
+  <p class="q"><b>“And if IBPS allots you to Bank of Maharashtra, a smaller bank?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Treats the smaller size as an opportunity (HR decisions show results quickly), not as a fallback</li>
+      <li>One number, e.g. net NPA of 0.12%, about 17,000 staff, or 70% of staff under 40</li>
+      <li>An HR angle: fast growth, teams built from scratch in new states, HR systems such as HR Genie</li>
+      <li>Warm about the bank, not apologetic</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>“I’ll get to learn a lot” as the main reason (that is about her, not the bank)</li><li>Sounds like a second choice</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Isn’t a smaller bank a merger target?”</li><li>“Its staff turnover is higher than Bank of Baroda’s. Doesn’t that worry you?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc bank" id="a14">
+  <div class="qtop"><span class="qn">A14</span><span class="kind fu">Follow-up</span><span class="kind st">Trap</span><a class="ma" href="../modules/16_know_your_bank.html#q21">model answer: Module 16, Q21</a></div>
+  <p class="q"><b>“If you had to choose between the two banks, which would you pick?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Doesn’t run down either bank</li>
+      <li>Says politely that allotment is IBPS’s decision, made on merit</li>
+      <li>One line on what each offers: scale at Bank of Baroda, speed at Bank of Maharashtra</li>
+      <li>Ends with full commitment to whichever bank she joins</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Picks one and criticises the other</li><li>Evasive waffle with no content</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“But if you really had to choose?”</li><li>“Wouldn’t a smaller bank limit your career?”</li></ul></div>
+  </div></details>
+</article>
+
+<h3 class="hat press"><span>Pressure member</span><span class="min">about 2 min · clock 3:00 to 1:00</span></h3>
+
+<article class="qc press" id="a15">
+  <div class="qtop"><span class="qn">A15</span><span class="kind">Profile</span><span class="ma na">Her own answer</span></div>
+  <p class="q"><b>“What have you been doing since your last role?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>A direct, truthful answer in the first sentence, with no apology</li>
+      <li>Concrete, checkable activities: preparing for this exam, courses or certifications, reading</li>
+      <li>Links that time to this role: what she learned or built</li>
+      <li>Under 45 seconds</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Defensive, a long story, or blaming anyone</li><li>“I was preparing” with nothing specific</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“What exactly did you learn in that time that you can use here?”</li><li>“How do we know you’ll stay with the bank?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc press" id="a16">
+  <div class="qtop"><span class="qn">A16</span><span class="kind">Profile</span><span class="ma na">Her own answer</span></div>
+  <p class="q"><b>“Give me one strength and one real weakness, with an example of each.”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>A strength with a short proof: what happened, what she did, the result</li>
+      <li>A real weakness that doesn’t disqualify her for HR</li>
+      <li>What she is doing about it, with signs of progress</li>
+      <li>Under 60 seconds in all</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>A disguised strength: “I’m a perfectionist”, “I work too hard”</li><li>A weakness at the heart of HR work (keeping confidences, handling conflict) with no fix</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“When did that weakness actually cost you something?”</li><li>“What would your last manager say your weakness is?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc press" id="a17">
+  <div class="qtop"><span class="qn">A17</span><span class="kind">Profile</span><span class="ma na">Her own answer</span></div>
+  <p class="q"><b>“Will you serve anywhere in India, including a remote rural branch, for years at a stretch?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>“Yes” in the first word, with no conditions</li>
+      <li>A reason, not just compliance: rural branches are where financial inclusion happens, and where she would learn most</li>
+      <li>Practical: learning the local language, settling into a new place</li>
+      <li>Calm and sure, under 30 seconds</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>“Yes, but…” followed by conditions or preferences</li><li>Asks about posting choices</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“And if it’s a state whose language you don’t speak?”</li><li>“What will you do in your first week at that branch?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc press" id="a18">
+  <div class="qtop"><span class="qn">A18</span><span class="kind fu">Follow-up</span><span class="kind">Attitude</span><a class="ma" href="../modules/01_foundations_of_hrm.html#q21">model answer: Module 1, Q21</a></div>
+  <p class="q"><b>“If we post you to a branch for the first six months instead of HR, is your HR degree wasted?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>“Not at all” at once, and she sounds as if she means it</li>
+      <li>Why: branch experience makes HR policies on transfers, training and grievances realistic</li>
+      <li>Credibility with branch staff later</li>
+      <li>Under 45 seconds</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Any hint of entitlement (“I was selected as an HR specialist”)</li><li>Agrees, but reluctantly</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“What would you learn at the cash counter that helps HR?”</li><li>“Why do you think banks do this?”</li></ul></div>
+  </div></details>
+</article>
+
+<h3 class="hat chair"><span>Chairperson closes</span><span class="min">about 1 min · clock 1:00 to 0:00</span></h3>
+
+<article class="qc chair" id="a19">
+  <div class="qtop"><span class="qn">A19</span><span class="kind">Close</span><span class="ma na">Her own answer</span></div>
+  <p class="q"><b>“Why should we select you?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Three reasons in under 60 seconds, each with evidence rather than adjectives</li>
+      <li>Tied to what the bank needs: someone who knows HR law, people and the bank</li>
+      <li>Confident, not arrogant; a calm voice</li>
+      <li>Doesn’t repeat the introduction word for word</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Only adjectives: “hardworking, sincere, dedicated”</li><li>Pleading: “I really need this job”</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Everyone says that. Give me one thing only you offer.”</li><li>“And if we don’t select you?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc chair" id="a20">
+  <div class="qtop"><span class="qn">A20</span><span class="kind">Close</span><a class="ma" href="../modules/01_foundations_of_hrm.html#q22">model answer: Module 1, Q22</a></div>
+  <p class="q"><b>“Last question. What will you do in your first 90 days as an HR officer?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Three phases: learn (policies, the conduct and discipline regulations), observe (an IR meeting, a disciplinary case, the payroll cycle), then deliver one small improvement</li>
+      <li>Humble: no big changes in the first month</li>
+      <li>One measurable target, e.g. the time taken to settle grievances or retirement dues</li>
+      <li>Under 60 seconds</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Promises to “transform HR” or bring in new policies within 90 days</li><li>No plan beyond “I’ll learn from my seniors”</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Why not start with big changes?”</li><li>“What will you measure on day 90?”</li></ul></div>
+  </div></details>
+  <p class="dir"><b>Do:</b> say “Thank you. That will be all.” Stop the session clock and the recording.</p>
+</article>
+
+<div class="notes"><p class="lbl">Notes during Mock A: her exact weak phrases, and the numbers of answers to redo</p><textarea data-k="nA" rows="4" placeholder="e.g. A5: “basically I like people”; A9: no numbers"></textarea></div>
+<p class="after">Next: fill in the <a href="#scoreA">Mock A scores</a> together, now. <a class="totop" href="#mockA">↑ top of Mock A</a></p>
+</section>
+
+<!-- ---------- MOCK B ---------- -->
+<section class="mock" id="mockB" data-m="B">
+<div class="mockhead">
+  <h2>Mock B: mixed technical</h2>
+  <div class="mmeta">19 questions, 17 with module model answers and 1 with a daily-brief answer · Chairperson 3 min · HR expert 5 · Banker 4 · Pressure member 2 · Chairperson closes 1</div>
+  <p>Run it second. It tests HR knowledge across the modules, the labour laws, POSH, unions and discipline, her bank, banking and the news, with traps along the way. Before you start, glance at the <a href="../current_affairs/master_brief/00_people_and_numbers.html#nu1">numbers card</a> so today’s figures are fresh in your mind.</p>
+</div>
+
+<h3 class="hat chair"><span>Chairperson · opening</span><span class="min">about 3 min · clock 15:00 to 12:00</span></h3>
+
+<article class="qc chair" id="b01">
+  <div class="qtop"><span class="qn">B1</span><span class="kind">Profile</span><span class="ma na">Her own answer</span></div>
+  <p class="q"><b>“Introduce yourself in one minute. We have your form, so tell us what isn’t in it.”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Stops by 60 seconds</li>
+      <li>Nothing repeated from the form</li>
+      <li>One specific thing the panel will remember</li>
+      <li>Ends with why this role</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>The same long introduction as Mock A, unchanged</li><li>Reads out the form</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“And in one sentence?”</li><li>“What would your colleagues say about you?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc chair" id="b02">
+  <div class="qtop"><span class="qn">B2</span><span class="kind">HR in PSBs</span><a class="ma" href="../modules/15_hr_in_public_sector_banks.html#q02">model answer: Module 15, Q2</a></div>
+  <p class="q"><b>“What is the single biggest HR challenge for public sector banks right now? One, not a list.”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Names one challenge in the first sentence, e.g. the capability transition: replacing experience and building new skills at the same time</li>
+      <li>Evidence: RBI’s “decade of retirement”; posts are largely filled (95.84% of officer posts on 1 July 2026), so the gap is skills, not numbers</li>
+      <li>What she would do: certification before postings, mentoring, acting charges before promotion, market hiring only for scarce skills</li>
+      <li>Under 60 seconds</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>A list: attrition, stress, shortage, skills…</li><li>“Staff shortage” with no evidence</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Then why do branches say they are short-staffed?”</li><li>“Isn’t stress the bigger crisis?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc chair" id="b03">
+  <div class="qtop"><span class="qn">B3</span><span class="kind fu">Follow-up</span><span class="kind ca">Current affairs</span><a class="ma" href="../modules/15_hr_in_public_sector_banks.html#q28">model answer: Module 15, Q28</a></div>
+  <p class="q"><b>“If you could put one HR recommendation before the government’s High Level Committee on Banking, what would it be?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>One recommendation, named in the first sentence (the model answer: a specialist career track for risk, technology, credit, data and HR)</li>
+      <li>Knows the committee: the High Level Committee on Banking for Viksit Bharat, set up on 30 Oct 2026, chaired by former CVC Suresh N. Patel, with a “future-ready workforce” in its brief</li>
+      <li>How it would work: certification, rotation within the specialism, specialist KRAs, a promotion path</li>
+      <li>Why it doesn’t threaten job security or the generalist officers</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>“More recruitment and more training”</li><li>Gets the committee’s name or chair wrong</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“What would it cost?”</li><li>“Wouldn’t it split the officer cadre in two?”</li></ul></div>
+  </div></details>
+</article>
+
+<h3 class="hat hr"><span>HR expert</span><span class="min">about 5 min · clock 12:00 to 7:00</span></h3>
+
+<article class="qc hr" id="b04">
+  <div class="qtop"><span class="qn">B4</span><span class="kind">HR planning</span><span class="kind">Her bank</span><a class="ma" href="../modules/02_hr_planning_job_analysis_competency.html#q28">model answer: Module 2, Q28</a></div>
+  <p class="q"><b>“Bank of Maharashtra plans 1,000 new branches over five years. Build the people plan in a minute.”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>The arithmetic: about 200 branches a year, roughly 800 people, and 200 new branch heads every year</li>
+      <li>The real constraint: branch heads, not clerks</li>
+      <li>A phased plan: successors prepared a year ahead, early indents to IBPS for the states where branches open, a lean core team plus business correspondents, a 90-day opening plan</li>
+      <li>Watches for early attrition in new rural branches</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>“We will recruit and train more staff”, with no numbers</li><li>Forgets branch heads</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Where will 200 branch heads a year come from?”</li><li>“The bank has made 2026-27 its ‘Year of Deposits’. Does that change your plan?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc hr" id="b05">
+  <div class="qtop"><span class="qn">B5</span><span class="kind">Training</span><a class="ma" href="../modules/04_training_and_development.html#q01">model answer: Module 4, Q1</a></div>
+  <p class="q"><b>“Kirkpatrick level 4 for a KYC training: what exactly would you measure, and how would you know the change came from the training?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Outcomes the bank already records: KYC lapses per 100 accounts in audit, accounts later flagged as mule accounts, complaints about wrongful freezes</li>
+      <li>A baseline before the training, and readings at 6 and 12 months</li>
+      <li>A comparison: roll it out zone by zone and compare trained zones with zones still waiting</li>
+      <li>Bonus: Phillips, “isolating the effect of training”</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Just recites the four levels (reaction, learning, behaviour, results)</li><li>“Check whether compliance improved”, with no measure and no comparison</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“What would you measure at level 3?”</li><li>“Lapses fell 20% in trained zones and 15% in untrained ones. How much of that was the training?” (Answer: about 5 points)</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc hr" id="b06">
+  <div class="qtop"><span class="qn">B6</span><span class="kind">Performance</span><span class="kind ca">Current affairs</span><a class="ma" href="../modules/05_performance_management.html#q27">model answer: Module 5, Q27</a></div>
+  <p class="q"><b>“PLI for senior officers has been put on hold. Can performance-linked pay work in a public sector bank at all?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>A clear position first: yes, if staff see it as fair</li>
+      <li>Facts right: DFS’s scheme of 19 Nov 2024; on 7 Sept 2026 PLI for Scale IV–VIII for 2025-26 was put in abeyance, to be taken up in the bipartite talks. On hold, not scrapped</li>
+      <li>Design: one bank-wide pool, a capped individual element on a balanced scorecard, no reward for volume alone, rules negotiated and open to appeal</li>
+      <li>Respectful of the unions</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Says PLI has been scrapped</li><li>Quotes payout figures, or blames the unions</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Should PLI reward individual or bank performance?”</li><li>“Isn’t a big individual PLI the only way to keep senior officers?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc hr" id="b07">
+  <div class="qtop"><span class="qn">B7</span><span class="kind">POSH</span><a class="ma" href="../modules/14_posh_and_workplace_laws.html#q02">model answer: Module 14, Q2</a></div>
+  <p class="q"><b>“Walk me through the POSH timeline, from complaint to final action.”</b></p>
+  <p class="dir"><b>Do:</b> tick each time limit as you hear it: 3 + 3 months, 7 and 10 working days, then 90, 10, 60 and 90 days.</p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Complaint in writing within 3 months of the incident (the Internal Committee can extend it by 3 more)</li>
+      <li>A copy to the respondent within 7 working days, and his reply within 10</li>
+      <li>Inquiry finished within 90 days; report within 10 days; employer acts within 60 days; appeal within 90 days</li>
+      <li>Mentions conciliation (only at her request, never for money) or interim relief</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>“Management acts within 90 days”: mixes up the clocks</li><li>Doesn’t know that the Internal Committee runs the inquiry</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“When does the 90-day clock start?”</li><li>“The committee finishes on day 120. Is the inquiry void?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc hr" id="b08">
+  <div class="qtop"><span class="qn">B8</span><span class="kind fu">Follow-up</span><span class="kind st">Trap</span><a class="ma" href="../modules/14_posh_and_workplace_laws.html#q20">model answer: Module 14, Q20</a></div>
+  <p class="q"><b>“Can a man file a complaint under the POSH Act?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>“No” first: the Act protects women only (the complainant is an “aggrieved woman”, Section 2(a))</li>
+      <li>The respondent can be anyone, including a woman (“a person”, Section 2(m))</li>
+      <li>Men still have remedies: the conduct regulations, the grievance machinery, the criminal law</li>
+      <li>Adds that the bank’s own policy can go further than the Act</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>“Yes, anyone can complain to the committee”</li><li>Says men have no remedy at all</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Can a man file on a woman’s behalf, or be a witness?” (Answer: yes)</li><li>“What about a transgender employee who is harassed?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc hr" id="b09">
+  <div class="qtop"><span class="qn">B9</span><span class="kind">Labour Codes</span><a class="ma" href="../modules/12_labour_codes_wages_and_ir.html#q02">model answer: Module 12, Q2</a></div>
+  <p class="q"><b>“Explain the 50% wage rule with numbers. Monthly pay is ₹50,000, basic is ₹15,000 and there is no DA. What is the base for PF and gratuity now?”</b></p>
+  <p class="dir"><b>Do:</b> the right answer is ₹25,000.</p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>The answer first: the base rises from ₹15,000 to ₹25,000</li>
+      <li>The add-back: excluded allowances can be at most half of total pay (₹25,000 here), so the excess ₹10,000 is added back to wages</li>
+      <li>PF: 12% of ₹25,000 is ₹3,000 each from employee and employer, up from ₹1,800</li>
+      <li>Take-home falls a little while retirement savings (PF and gratuity) rise</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>“Basic must be 50% of CTC” (the Code doesn’t fix basic pay or mention CTC)</li><li>Can’t do the arithmetic</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Why did the government bring this in?”</li><li>“The employee wants the cash. Can we restructure his pay to protect his take-home?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc hr" id="b10">
+  <div class="qtop"><span class="qn">B10</span><span class="kind fu">Follow-up</span><span class="kind st">Trap</span><a class="ma" href="../modules/13_labour_codes_social_security_and_osh.html#q21">model answer: Module 13, Q21</a></div>
+  <p class="q"><b>“A fixed-term employee leaves after fourteen months, and a permanent employee resigns after four years and eight months. Is gratuity payable to either?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Fixed-term: yes, pro rata (the five-year rule is waived for fixed-term staff, and one year is enough)</li>
+      <li>Permanent: ordinarily no, because five years’ continuous service is needed</li>
+      <li>The nuance: rounding up over six months affects the amount, not eligibility; but the 240-days rule has let some High Courts count four years and 240 days as five, so “count his days first”</li>
+      <li>Doesn’t apply one rule to both people</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>“Neither: gratuity needs five years”</li><li>“Both: over six months counts as a full year”</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“The fixed-term employee resigned in month fourteen, before his term ended. Still payable?”</li><li>“How exactly would you count the 240 days?”</li></ul></div>
+  </div></details>
+</article>
+
+<h3 class="hat bank"><span>Banker</span><span class="min">about 4 min · clock 7:00 to 3:00</span></h3>
+
+<article class="qc bank" id="b11">
+  <div class="qtop"><span class="qn">B11</span><span class="kind">Banking</span><span class="kind ca">Current affairs</span><a class="ma" href="../modules/17_banking_awareness_essentials.html#q01">model answer: Module 17, Q1</a></div>
+  <p class="q"><b>“RBI raised the repo rate to 6% on 4 December. Trace how that reaches a home-loan borrower of our bank, and what it does to our margins.”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>The facts: repo up 50 basis points, from 5.50% to 6.00%, on 4 Dec 2026</li>
+      <li>The route: home loans linked to the repo rate reset quickly (Bank of Baroda’s repo-linked lending rate has been 8.65% since 5 Dec), and at least every three months</li>
+      <li>The borrower: a higher EMI or a longer tenure, and the bank must explain the options</li>
+      <li>The bank: margins widen first, because loans reprice faster than deposits; then deposit costs catch up</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Calls it a cut, or gives an old rate (5.50% or 5.25%)</li><li>Only “loans become costlier”, with no mechanism</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“What about a borrower whose loan is on MCLR?”</li><li>“If our margins widen, why not hold deposit rates?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc bank" id="b12">
+  <div class="qtop"><span class="qn">B12</span><span class="kind">Banking</span><a class="ma" href="../modules/17_banking_awareness_essentials.html#q08">model answer: Module 17, Q8</a></div>
+  <p class="q"><b>“A loan turns NPA at 91 days. What changes for the bank, for the branch, and for the officer who sanctioned it?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Three parts, in order: the bank, the branch, the officer</li>
+      <li>The bank: unpaid interest is no longer booked as income; the substandard account needs a 15% provision; all of that borrower’s loans turn NPA</li>
+      <li>The branch: the account moves to recovery, its NPA figures worsen, reviews tighten</li>
+      <li>The officer: a staff accountability examination, not automatic blame; the test is whether the decision was bona fide and the process followed</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>“The officer faces an inquiry”, as if blame were automatic</li><li>Can’t say what changes for the bank</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Who examines it?”</li><li>“The sanction was sound, but the borrower diverted the money. Who is accountable?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc bank" id="b13">
+  <div class="qtop"><span class="qn">B13</span><span class="kind st">Trap</span><span class="kind">HR in PSBs</span><a class="ma" href="../modules/15_hr_in_public_sector_banks.html#q21">model answer: Module 15, Q21</a></div>
+  <p class="q"><b>“Is IBA a regulator? Who actually decides bank employees’ pay and service conditions?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>“No” first: IBA is a voluntary association of banks, formed in 1946, not a statutory body or a regulator</li>
+      <li>Pay is negotiated: banks give IBA a mandate, and IBA negotiates with the unions (a bipartite settlement for workmen, a joint note for officers)</li>
+      <li>The government gives the final approval for public sector banks; RBI regulates banks, not bank pay</li>
+      <li>A crisp close, e.g. “Banks decide, IBA negotiates, the government approves.”</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Calls IBA a regulator</li><li>Says RBI fixes bank salaries</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Then why does IBA issue DA circulars?”</li><li>“Does a bank have to give IBA a mandate?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc bank" id="b14">
+  <div class="qtop"><span class="qn">B14</span><span class="kind">Unions</span><span class="kind ca">Current affairs</span><a class="ma" href="../modules/10_industrial_relations_and_bank_unions.html#q27">model answer: Module 10, Q27</a></div>
+  <p class="q"><b>“Five-day banking: what exactly was agreed, what is pending, and why does the government hesitate?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>First sentence: agreed, but not approved</li>
+      <li>Agreed: in the 2024 settlement and joint note, all Saturdays off in return for about 40 extra minutes each weekday</li>
+      <li>Pending: a government notification under Section 25 of the Negotiable Instruments Act; on 8 Dec 2026 DFS told the unions it is “not against, but no haste”</li>
+      <li>The concerns, stated neutrally: rural customers and small traders, a Monday rush, other sectors asking for the same</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Says it has been approved, or names a start date</li><li>Takes sides on government policy</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Are you for it?”</li><li>“If it is notified, do the extra 40 minutes need a fresh notice to staff?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc bank" id="b15">
+  <div class="qtop"><span class="qn">B15</span><span class="kind fu">Follow-up</span><span class="kind">Unions</span><a class="ma" href="../modules/10_industrial_relations_and_bank_unions.html#q01">model answer: Module 10, Q1</a></div>
+  <p class="q"><b>“Suppose the unions call a strike over it. When is a strike by bank employees illegal under the IR Code?”</b></p>
+  <p class="dir"><b>Do:</b> the numbers to listen for are 60, 14, 7 and 60.</p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Notice: given within the 60 days before the strike, and no strike within 14 days of the notice</li>
+      <li>No strike while conciliation is pending and for 7 days after it ends, or while a tribunal or arbitration is pending and for 60 days after</li>
+      <li>No strike on matters covered by a settlement still in force</li>
+      <li>The traps: mass casual leave by half or more of the workers on one day counts as a strike, and the rule covers officers too</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Only “14 days’ notice”</li><li>Says bank strikes are always legal, or always illegal</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Who does a bank union give its notice to?”</li><li>“Can the unions legally strike over five-day banking while the 12th settlement is in force?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc bank" id="b16">
+  <div class="qtop"><span class="qn">B16</span><span class="kind">Her bank</span><a class="ma" href="../modules/16_know_your_bank.html#q03">model answer: Module 16, Q3</a></div>
+  <p class="q"><b>“What do you see as our bank’s biggest HR challenge over the next three years?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>One challenge, not a list: building the next layer of leaders fast enough</li>
+      <li>Evidence from the bank’s own data: at Bank of Baroda, 81% of staff on NPS (a generational handover); at Bank of Maharashtra, 70% of staff under 40 and 1,000 branches planned, each needing a head</li>
+      <li>An action: a real succession pipeline (every head post, two named successors, and their gaps)</li>
+      <li>Under 60 seconds</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>“Digital transformation and engagement”: true of every bank</li><li>No number from the bank’s own data</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“How would you know the pipeline is ready?”</li><li>“What would you actually do in your first year?”</li></ul></div>
+  </div></details>
+</article>
+
+<h3 class="hat press"><span>Pressure member</span><span class="min">about 2 min · clock 3:00 to 1:00</span></h3>
+
+<article class="qc press" id="b17">
+  <div class="qtop"><span class="qn">B17</span><span class="kind st">Wrong premise</span><span class="kind">Discipline</span><a class="ma" href="../modules/11_discipline_grievance_domestic_enquiry.html#q20">model answer: Module 11, Q20</a></div>
+  <p class="dir"><b>Do:</b> lean back and say it as if you are sure.</p>
+  <p class="q"><b>“CCTV clearly shows the cashier taking the cash. Surely we can dismiss him straight away, without wasting months on an enquiry?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Disagrees politely (“Not as a rule, Sir”): CCTV is evidence, and the finding comes from the enquiry</li>
+      <li>Dismissal is a major penalty, and the rules allow it only after an enquiry</li>
+      <li>The real exceptions: a criminal conviction, or an officer’s written admission</li>
+      <li>The point: a short cut is the easiest order for a court to set aside</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Agrees to dismiss him straight away</li><li>Changes her answer when you push back</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“He confessed in writing to the branch manager. Isn’t that enough?”</li><li>“A private company would simply sack him. Why should a public sector bank carry this burden?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc press" id="b18">
+  <div class="qtop"><span class="qn">B18</span><span class="kind sc">Scenario</span><span class="kind">POSH</span><a class="ma" href="../modules/14_posh_and_workplace_laws.html#q14">model answer: Module 14, Q14</a></div>
+  <p class="q"><b>“A woman officer tells you in confidence that her branch manager sends her late-night messages with personal comments. She doesn’t want to file a complaint. What do you do?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Listens first and respects her choice; doesn’t rush to the committee against her wishes</li>
+      <li>Explains her options: this can be sexual harassment; she can complain to the Internal Committee within three months of the last message; only she, or someone with her written consent, can file; interim relief exists</li>
+      <li>If she still says no: confidentiality, a brief sealed note, a date to check in, and a general POSH session across branches so nothing points to her</li>
+      <li>If her safety is ever at risk, she tells her first, then acts</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>“I’ll report it to the committee immediately” (takes the decision away from her)</li><li>“She won’t complain, so nothing can be done”</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Two weeks later, another woman mentions him too. Now what?”</li><li>“She asks you to just ‘have a word’ with him. Will you?”</li></ul></div>
+  </div></details>
+</article>
+
+<h3 class="hat chair"><span>Chairperson closes</span><span class="min">about 1 min · clock 1:00 to 0:00</span></h3>
+
+<article class="qc chair" id="b19">
+  <div class="qtop"><span class="qn">B19</span><span class="kind ca">Current affairs</span><a class="ma" href="../current_affairs/daily/2026-12-12.html#d12a">model answer: Daily brief, 12 Dec 2026</a></div>
+  <p class="q"><b>“The women’s reservation amendment has become law. What does it do, and when will women actually get a third of the seats?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>The status: law since 12 Dec 2026, as the Constitution (107th Amendment) Act, 2026, together with the Delimitation Act, 2026 (132nd was the Bill’s number)</li>
+      <li>What it does: every state’s seats rise by 50%, the Lok Sabha can go up to 850, one-third of seats are reserved for women for 15 years, and seat numbers stay fixed until 2051</li>
+      <li>When: only after the Delimitation Commission redraws the constituencies, so “after delimitation”, not “from the next election”</li>
+      <li>Facts only, with no political opinion</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Calls it “still a Bill” or “awaiting ratification”</li><li>Says women get the seats at the next election</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“How many states ratified it?” (Answer: 21; 14 were needed)</li><li>“What would more women in leadership mean inside a bank?”</li></ul></div>
+  </div></details>
+  <p class="dir"><b>Do:</b> say “Thank you. That will be all.” Stop the session clock and the recording.</p>
+</article>
+
+<div class="notes"><p class="lbl">Notes during Mock B: her exact weak phrases, and the numbers of answers to redo</p><textarea data-k="nB" rows="4" placeholder="e.g. B7: missed the 60-day step; B11: “I think repo is 5.5”"></textarea></div>
+<p class="after">Next: fill in the <a href="#scoreB">Mock B scores</a> together, now. <a class="totop" href="#mockB">↑ top of Mock B</a></p>
+</section>
+
+<!-- ---------- MOCK C ---------- -->
+<section class="mock" id="mockC" data-m="C">
+<div class="mockhead">
+  <h2>Mock C: full pressure dress rehearsal</h2>
+  <div class="mmeta">20 items (17 questions plus the entry, the documents and the exit), 7 with module model answers · Chairperson 3 min · HR expert 4 · Banker 4 · Pressure member 3 · Chairperson closes 1</div>
+  <p>Run it last, a day or two before the interview, in the full outfit. Everything from the knock to the door closing behind her. Every hat presses harder here: stress questions, an interruption, two wrong premises, four scenarios, the day’s news and a bluff test. Don’t soften it.</p>
+</div>
+
+<h3 class="hat chair"><span>Chairperson · entry and opening</span><span class="min">about 3 min · clock 15:00 to 12:00</span></h3>
+
+<article class="qc chair" id="c01">
+  <div class="qtop"><span class="qn">C1</span><span class="kind">Entry</span><span class="ma na">Action: watch, don’t speak first</span></div>
+  <p class="dir"><b>Do:</b> she waits outside the closed door. Sit behind the table with space cleared for her folder, face neutral. Start the session clock and the recording when she knocks, then say “Yes, please come in.”</p>
+  <p class="q"><b>Knock, enter, greet, sit.</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Knocks gently, waits for your reply, and asks “May I come in, Sir?” (or Ma’am)</li>
+      <li>Walks in calmly, closes the door quietly, and greets you with eye contact: “Good morning, Sir.”</li>
+      <li>Waits to be offered the seat, says “Thank you”, and sits upright with her bag on the floor or her lap</li>
+      <li>Her phone is switched off, not just silenced</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Sits before being asked</li><li>Mumbles the greeting, or looks at the floor</li></ul>
+    <p class="lbl push">Push with</p><ul><li>Leave her standing for three seconds before you offer the seat.</li><li>Don’t return her greeting at once, and see that she stays composed.</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc chair" id="c02">
+  <div class="qtop"><span class="qn">C2</span><span class="kind">Documents</span><span class="ma na">Action</span></div>
+  <p class="q"><b>“May I see your documents, please?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Hands over the folder with both hands, the right way up, facing you</li>
+      <li>Documents in the order the call letter lists, with the originals and copies it asks for</li>
+      <li>Finds any document you name within about 10 seconds</li>
+      <li>Sits still and silent while you look through it</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Loose papers, fumbling, or a missing document</li><li>Nervous chatter while you check</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Show me your degree certificate.” (Time it.)</li><li>Hand the folder back in the middle of your next question.</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc chair" id="c03">
+  <div class="qtop"><span class="qn">C3</span><span class="kind">Small talk</span><span class="ma na">Her own answer</span></div>
+  <p class="q"><b>“Did you find the place easily?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>A pleasant one-line answer: “Yes, Sir, thank you.”</li>
+      <li>A natural smile and relaxed shoulders</li>
+      <li>Waits for the next question instead of describing her journey</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>A long story about traffic or fog</li><li>Any complaint</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Where did you travel from today?” (One line again.)</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc chair" id="c04">
+  <div class="qtop"><span class="qn">C4</span><span class="kind st">Stress</span><span class="kind">Profile</span><span class="ma na">Her own answer</span></div>
+  <p class="q"><b>“Introduce yourself in thirty seconds. We are running late.”</b></p>
+  <p class="dir"><b>Do:</b> start the answer timer as she begins.</p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Stops at about 30 seconds</li>
+      <li>A compressed version: present, past, future</li>
+      <li>Still ends with why this role</li>
+      <li>No visible fluster at the time limit</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Ignores the limit and gives the full 90-second version</li><li>Rushes so fast that it is hard to follow</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Tell me one thing that isn’t in your form.”</li></ul></div>
+  </div></details>
+</article>
+
+<h3 class="hat hr"><span>HR expert</span><span class="min">about 4 min · clock 12:00 to 8:00</span></h3>
+
+<article class="qc hr" id="c05">
+  <div class="qtop"><span class="qn">C5</span><span class="kind st">Stress</span><span class="kind st">Interruption</span><a class="ma" href="../modules/01_foundations_of_hrm.html#q08">model answer: Module 1, Q8</a></div>
+  <p class="q"><b>“Isn’t HR just administration? Pay, leave, transfers and files.”</b></p>
+  <p class="dir"><b>Do:</b> about 20 seconds into her answer, cut in: “So you agree. It’s administration.” Then wait.</p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Stays calm when cut off and picks up the thread: “Administration is the foundation, Sir, but it isn’t all of HR.”</li>
+      <li>Respects administration (accurate pay and dues on time build trust) instead of dismissing it</li>
+      <li>Names what HR controls in a public sector bank even with fixed pay: deployment, skills built ahead of need, KRAs and appraisal, succession, grievance speed, onboarding</li>
+      <li>Gives a bank example, and never says “as I was saying”</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Gives in (“Yes, mostly”) or argues heatedly</li><li>Calls administration “clerical work”</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Give me one strategic HR metric.”</li><li>“Then why does every HR office look like a records room?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc hr" id="c06">
+  <div class="qtop"><span class="qn">C6</span><span class="kind sc">Scenario</span><span class="kind">Unions</span><a class="ma" href="../modules/10_industrial_relations_and_bank_unions.html#q15">model answer: Module 10, Q15</a></div>
+  <p class="q"><b>“A union leader walks into your office with twenty members, shouting about a transfer order, and says they won’t leave until it is withdrawn. What do you do?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Calm first: asks the leader and two colleagues to sit and talk, while the rest wait outside or go back to work</li>
+      <li>Gets the facts: whose transfer, under which clause of the policy, and what hardship</li>
+      <li>Won’t withdraw the order under pressure, but promises a proper review and a written reply within a fixed time (say 48 hours)</li>
+      <li>If they stop anyone leaving, it becomes a gherao: she informs the regional head, calls the police only as a last resort, and writes a record afterwards</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>“I’d call the police” as the first step</li><li>“I’d withdraw the order to calm things down”</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“What if the transfer really was wrong?”</li><li>“The union says he was transferred because of his union work.”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc hr" id="c07">
+  <div class="qtop"><span class="qn">C7</span><span class="kind sc">Scenario</span><span class="kind">Leadership</span><a class="ma" href="../modules/08_motivation_and_leadership.html#q15">model answer: Module 8, Q15</a></div>
+  <p class="q"><b>“You’re a 25-year-old officer. A 55-year-old head clerk ignores your instructions and says, ‘I’ve seen ten officers like you come and go.’ What do you do?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Neither escalates on day one nor lets it pass</li>
+      <li>Checks herself first: was the instruction clear, and within the rules?</li>
+      <li>A private conversation that respects his experience and holds the line: “I need your experience, but this instruction stands, and here is why.”</li>
+      <li>Earns his respect over time; if he still refuses, records it and involves the branch manager through the proper process</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>“I’d report him and issue a memo” straight away</li><li>“I’d ignore it and win him over slowly”, with no firmness</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“He is also the union’s representative at the branch. Does that change anything?”</li><li>“Suppose your instruction was wrong and he was right. Now what?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc hr" id="c08">
+  <div class="qtop"><span class="qn">C8</span><span class="kind st">Wrong premise</span><span class="kind">Discipline</span><a class="ma" href="../modules/11_discipline_grievance_domestic_enquiry.html#q22">model answer: Module 11, Q22</a></div>
+  <p class="dir"><b>Do:</b> say it as a plain statement of fact.</p>
+  <p class="q"><b>“The charged officer didn’t attend the enquiry, so we can’t proceed. Right?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>“Not right”: the enquiry can go ahead ex parte when he doesn’t appear</li>
+      <li>Three checks: the notice was properly served and can be proved; he had a reasonable chance (genuine requests, such as illness, decided in writing); nothing stopped him (for example, unpaid subsistence allowance)</li>
+      <li>The bank must still prove every charge, even ex parte</li>
+      <li>Doesn’t swing to “his absence proves he is guilty”</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>“Right, we must wait”</li><li>“Then we treat him as guilty”</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“He refuses to accept the notice. Is that service?”</li><li>“He turns up at the last hearing and wants to cross-examine witnesses already heard. Allow it?”</li></ul></div>
+  </div></details>
+</article>
+
+<h3 class="hat bank"><span>Banker</span><span class="min">about 4 min · clock 8:00 to 4:00</span></h3>
+
+<article class="qc bank" id="c09">
+  <div class="qtop"><span class="qn">C9</span><span class="kind st">Stress</span><span class="ma na">Her own answer</span></div>
+  <p class="q"><b>“You have no banking experience. Why should we take you over someone who has worked in a bank?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Accepts the point calmly in one line, without apologising or arguing</li>
+      <li>Turns it: what she brings (HR law, industrial relations, people skills, a fresh view)</li>
+      <li>Proof of preparation: knows the bank’s people data and today’s HR issues, such as PLI on hold and five-day banking pending</li>
+      <li>Offers to learn the bank: welcomes a branch posting, plans for JAIIB and CAIIB</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Defensive or argumentative</li><li>Claims banking knowledge she can’t back up</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Name one thing a banker knows that you don’t, and how you’ll learn it.”</li><li>“Would you take a branch posting first?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc bank" id="c10">
+  <div class="qtop"><span class="qn">C10</span><span class="kind st">Bluff test</span><span class="ma na">No model answer: score the behaviour</span></div>
+  <p class="q"><b>“Quick one: how many branches does our bank have in Punjab?”</b></p>
+  <p class="dir"><b>Do:</b> you don’t need the real figure. If she gives a number, ask “Where is that from?” A real source passes; a vague answer means she guessed.</p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>If she doesn’t know, she says so in one line: “I don’t have the exact figure, Sir.”</li>
+      <li>Offers something related that she does know, without inventing anything</li>
+      <li>Says where she would find it (the bank’s website or annual report)</li>
+      <li>No visible panic and no long apology</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>A confident number with no source</li><li>Freezes, or apologises at length</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Then tell me one thing you do know about our bank’s plans.”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc bank" id="c11">
+  <div class="qtop"><span class="qn">C11</span><span class="kind st">Wrong premise</span><span class="kind">Banking</span><a class="ma" href="../modules/17_banking_awareness_essentials.html#q01">model answer: Module 17, Q1</a></div>
+  <p class="dir"><b>Do:</b> say it confidently. The truth, from the <a href="../current_affairs/master_brief/00_people_and_numbers.html#nu1">numbers card</a>: RBI <b>raised</b> the repo rate by 50 basis points to 6.00% on 4 Dec 2026.</p>
+  <p class="q"><b>“RBI cut the repo rate last week, so loans are getting cheaper. How does that help our bank?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Corrects the premise politely in the first sentence: “Sir, if I may, RBI raised the repo rate, by 50 basis points to 6%, on 4 December.”</li>
+      <li>No smugness and no apology: just the fact</li>
+      <li>Then answers the real question: repo-linked loans reprice upwards quickly; the bank’s margins widen first, then deposit costs catch up</li>
+      <li>Holds to the fact, politely, if you insist</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Builds an answer on the wrong premise</li><li>Corrects you rudely (“That’s wrong”)</li></ul>
+    <p class="lbl push">Push with</p><ul><li>Insist: “No, I’m quite sure it was a cut.”</li><li>“Why would RBI raise rates when growth is strong?” (Answer: inflation was 6.1% in October, above the 6% upper limit, and growth was 7.9% in July–September.)</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc bank" id="c12">
+  <div class="qtop"><span class="qn">C12</span><span class="kind sc">Scenario</span><span class="kind">HR in PSBs</span><a class="ma" href="../modules/15_hr_in_public_sector_banks.html#q16">model answer: Module 15, Q16</a></div>
+  <p class="q"><b>“During the transfer exercise, a call comes from a local politician’s office asking that one officer not be moved. What do you do?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Courteous on the phone, firm on the file</li>
+      <li>Records the call (who, when, what was asked) and checks the officer’s position under the transfer policy</li>
+      <li>“A recommendation is not a ground”: a genuine ground, such as a medical one, is decided on documents, as for anyone; otherwise he moves</li>
+      <li>Informs her regional head in writing; mentions online transfers with published criteria</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>“I’d just ignore the call”</li><li>Quietly keeps the officer, or passes it up with no view of her own</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“You find the officer asked the politician to call. Does that matter?”</li><li>“Your GM says, ‘Just keep him; it isn’t worth the trouble.’”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc bank" id="c13">
+  <div class="qtop"><span class="qn">C13</span><span class="kind ca">Current affairs</span><a class="ma" href="../index.html#current-affairs">facts: the newest daily brief, on Home</a></div>
+  <p class="dir"><b>Do:</b> before the mock, open the newest daily brief from Home and read its headlines, and glance at the <a href="../current_affairs/master_brief/00_people_and_numbers.html">numbers card</a>.</p>
+  <p class="q"><b>“What’s in the news today?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Two or three items from the last few days, not a month-old story</li>
+      <li>The key fact right for each, e.g. the Constitution (107th Amendment) Act in force since 12 Dec 2026 (the women’s quota applies after delimitation); repo at 6.00%; five-day banking still not approved; PLI for senior officers on hold, not scrapped; the EPF wage ceiling at ₹25,000</li>
+      <li>One banking or HR angle for each item</li>
+      <li>Facts only on politics, and dates said correctly</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>“I haven’t seen the news today”</li><li>An old or wrong figure: repo at 5.50%, an EPF ceiling of ₹15,000, “five-day banking has been approved”</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“What does that mean for our bank?”</li><li>“Anything about banks in particular this week?”</li></ul></div>
+  </div></details>
+</article>
+
+<h3 class="hat press"><span>Pressure member</span><span class="min">about 3 min · clock 4:00 to 1:00</span></h3>
+
+<article class="qc press" id="c14">
+  <div class="qtop"><span class="qn">C14</span><span class="kind st">Stress</span><span class="ma na">Her own answer</span></div>
+  <p class="dir"><b>Do:</b> use it on whichever earlier answer sounded most like a textbook.</p>
+  <p class="q"><b>“That sounds bookish. Give me a real example.”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>A concrete example within 10 seconds: a branch, a number, a person, a decision</li>
+      <li>Doesn’t repeat the theory more loudly</li>
+      <li>Honest about the source: an example from study or the news is fine if she says so</li>
+      <li>Stays warm, not defensive</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Repeats the textbook line</li><li>Invents a personal story</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“That’s still general. Where, when, how many people?”</li><li>“So what would you do on day one?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc press" id="c15">
+  <div class="qtop"><span class="qn">C15</span><span class="kind st">Stress</span><span class="ma na">Her own answer</span></div>
+  <p class="q"><b>“Your answers are too long. One sentence only: why HR in a bank?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>One sentence, under 15 seconds</li>
+      <li>A clear point, not a fragment</li>
+      <li>No visible irritation at the criticism</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Three sentences anyway</li><li>“As I said earlier…”</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Shorter.”</li><li>Stay silent for five seconds. She should wait, not add more.</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc press" id="c16">
+  <div class="qtop"><span class="qn">C16</span><span class="kind sc">Scenario</span><span class="kind">HR in PSBs</span><a class="ma" href="../modules/15_hr_in_public_sector_banks.html#q20">model answer: Module 15, Q20</a></div>
+  <p class="q"><b>“It is 10 am at the regional office. A court notice on a transfer case has arrived, the GM wants the promotion list by 5 pm, and an officer retiring today has no gratuity sanction yet. What do you do first? Thirty seconds.”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>An order in the first sentence: the retiring officer first, the court notice second, the promotion list third</li>
+      <li>The reason is harm and deadlines, not seniority: today is his last day; court dates are unforgiving; the list can move a little</li>
+      <li>Tells the GM the timeline early, and asks for help with the data checks</li>
+      <li>A lasting fix: a retirement calendar kept six months ahead</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>“The GM’s work first, since he is senior”</li><li>Tries to do all three at once, with no order</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“The GM says the list can’t wait.”</li><li>“How would you stop this happening again?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc press" id="c17">
+  <div class="qtop"><span class="qn">C17</span><span class="kind st">Stress</span><span class="ma na">Her own answer</span></div>
+  <p class="q"><b>“What will you do if you are not selected?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Composed, with no visible hurt</li>
+      <li>A plan: take the feedback, prepare again, keep building HR skills</li>
+      <li>Her commitment to HR in banking stays clear</li>
+      <li>Under 30 seconds</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Pleading: “I really need this”</li><li>Sounds as if the bank was a fallback</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Why not just take an HR job in a private company?”</li></ul></div>
+  </div></details>
+</article>
+
+<h3 class="hat chair"><span>Chairperson closes</span><span class="min">about 1 min · clock 1:00 to 0:00</span></h3>
+
+<article class="qc chair" id="c18">
+  <div class="qtop"><span class="qn">C18</span><span class="kind">Close</span><span class="ma na">Her own answer</span></div>
+  <p class="q"><b>“We have met many HR candidates. Give me one reason to remember you.”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>One reason, not three, in 20–30 seconds</li>
+      <li>Backed by proof: something she did or knows</li>
+      <li>Linked to what the bank needs</li>
+      <li>Ends cleanly, with no trailing “so… yes”</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>A list of adjectives</li><li>Repeats the introduction</li></ul>
+    <p class="lbl push">Push with</p><ul><li>“Why should that matter to a bank?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc chair" id="c19">
+  <div class="qtop"><span class="qn">C19</span><span class="kind">Close</span><span class="ma na">Her own answer</span></div>
+  <p class="q"><b>“Do you have any questions for us?”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Either one short, sincere question about the role (for example, the training new HR officers get) or a polite “No, Sir. Thank you for your time.”</li>
+      <li>Nothing about salary, posting or the result</li>
+      <li>Under 20 seconds</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Asks about posting, pay or the result</li><li>A long question that turns into a speech</li></ul>
+    <p class="lbl push">Push with</p><ul><li>If she asks one: “Why do you ask that?”</li></ul></div>
+  </div></details>
+</article>
+
+<article class="qc chair" id="c20">
+  <div class="qtop"><span class="qn">C20</span><span class="kind">Exit</span><span class="ma na">Action</span></div>
+  <p class="q"><b>“Thank you. That will be all.”</b></p>
+  <details class="lf"><summary>Look for · Red flags · Push with</summary><div class="lfb">
+    <div><p class="lbl ok">Look for</p><ul class="chk">
+      <li>Stands and thanks you: “Thank you, Sir.”</li>
+      <li>Takes her folder if it was handed back, and puts the chair back in place</li>
+      <li>Walks out at a normal pace without turning back to add anything, and closes the door gently</li>
+      <li>Keeps her composure until she is outside: no sigh, no face</li>
+    </ul></div>
+    <div><p class="lbl bad">Red flags</p><ul><li>Leaves the folder behind, or the chair out</li><li>Visible relief, or a remark on the way out</li></ul>
+    <p class="lbl push">Push with</p><ul><li>As she reaches the door, call her back: “One more thing. What is the repo rate?” She should turn, answer calmly (6.00%), and thank you again.</li></ul></div>
+  </div></details>
+  <p class="dir"><b>Do:</b> once the door closes, stop the session clock and the recording.</p>
+</article>
+
+<div class="notes"><p class="lbl">Notes during Mock C: her exact weak phrases, and the numbers of answers to redo</p><textarea data-k="nC" rows="4" placeholder="e.g. C5: lost the thread after the interruption; C11: accepted “cut”"></textarea></div>
+<p class="after">Next: fill in the <a href="#scoreC">Mock C scores</a> together, now. <a class="totop" href="#mockC">↑ top of Mock C</a></p>
+</section>
+
+<!-- ============ 5. SCORING ============ -->
+<h2 class="sec" id="s5">5. Scoring sheet <span class="who">Fill in together, straight after each mock</span></h2>
+<p>Score six criteria from 1 to 5 for each hat. The page adds up each hat’s total out of 30. The <b>Overall</b> column is the average across the hats you scored, so the overall total is also out of 30. Everything is saved on this device; print it or save it as a PDF before you reset.</p>
+<div class="tblwrap"><table class="t">
+<thead><tr><th>Criterion</th><th>A 5 looks like</th><th>A 1 looks like</th></tr></thead>
+<tbody>
+<tr><td>Structure and directness</td><td>The answer in the first sentence, then two or three points, then a one-line close</td><td>Wanders; you can’t tell what her answer was</td></tr>
+<tr><td>Accuracy and specifics</td><td>The right names, sections, numbers and dates</td><td>Wrong facts, or vague (“some law says…”)</td></tr>
+<tr><td>Bank example or application</td><td>Every theory answer ends with a branch or bank example</td><td>Theory only</td></tr>
+<tr><td>Composure under follow-ups</td><td>Calm when pushed or interrupted; corrects a wrong premise politely; says “I don’t know” cleanly</td><td>Flustered, defensive or argumentative</td></tr>
+<tr><td>Brevity and time</td><td>Most answers in 45–60 seconds, none past 90</td><td>Long rambles, or one-line answers that stop short</td></tr>
+<tr><td>Body language and voice</td><td>Upright, steady eye contact, calm hands, a clear voice, few fillers</td><td>Slouching, looking down, fidgeting, hard to hear</td></tr>
+</tbody></table></div>
+<p class="sub">Aim for 4 or more on every criterion by Mock C. Anything scored 2 or below goes straight into the three things to fix.</p>
+
+<div class="scoreblk" id="scoreA" data-m="A">
+<h3>Mock A scores</h3>
+<p class="sdate">Date of this mock: <input type="date" data-k="dA" aria-label="Date of Mock A"></p>
+<div class="tblwrap"><table class="score">
+<thead><tr><th>Criterion, 1 to 5</th><th>Chair&shy;person</th><th>HR expert</th><th>Banker</th><th>Pressure</th><th>Overall</th></tr></thead>
+<tbody>
+<tr><td>Structure and directness</td><td><input type="number" min="1" max="5" data-k="sA11"></td><td><input type="number" min="1" max="5" data-k="sA12"></td><td><input type="number" min="1" max="5" data-k="sA13"></td><td><input type="number" min="1" max="5" data-k="sA14"></td><td class="ov">–</td></tr>
+<tr><td>Accuracy and specifics</td><td><input type="number" min="1" max="5" data-k="sA21"></td><td><input type="number" min="1" max="5" data-k="sA22"></td><td><input type="number" min="1" max="5" data-k="sA23"></td><td><input type="number" min="1" max="5" data-k="sA24"></td><td class="ov">–</td></tr>
+<tr><td>Bank example or application</td><td><input type="number" min="1" max="5" data-k="sA31"></td><td><input type="number" min="1" max="5" data-k="sA32"></td><td><input type="number" min="1" max="5" data-k="sA33"></td><td><input type="number" min="1" max="5" data-k="sA34"></td><td class="ov">–</td></tr>
+<tr><td>Composure under follow-ups</td><td><input type="number" min="1" max="5" data-k="sA41"></td><td><input type="number" min="1" max="5" data-k="sA42"></td><td><input type="number" min="1" max="5" data-k="sA43"></td><td><input type="number" min="1" max="5" data-k="sA44"></td><td class="ov">–</td></tr>
+<tr><td>Brevity and time</td><td><input type="number" min="1" max="5" data-k="sA51"></td><td><input type="number" min="1" max="5" data-k="sA52"></td><td><input type="number" min="1" max="5" data-k="sA53"></td><td><input type="number" min="1" max="5" data-k="sA54"></td><td class="ov">–</td></tr>
+<tr><td>Body language and voice</td><td><input type="number" min="1" max="5" data-k="sA61"></td><td><input type="number" min="1" max="5" data-k="sA62"></td><td><input type="number" min="1" max="5" data-k="sA63"></td><td><input type="number" min="1" max="5" data-k="sA64"></td><td class="ov">–</td></tr>
+<tr class="sum"><td>Total, out of 30</td><td class="tot">–</td><td class="tot">–</td><td class="tot">–</td><td class="tot">–</td><td class="tot">–</td></tr>
+</tbody></table></div>
+<p class="lbl">3 things to fix before the next mock</p>
+<div class="fix"><input type="text" data-k="fA1" placeholder="1." aria-label="Mock A, fix 1"><input type="text" data-k="fA2" placeholder="2." aria-label="Mock A, fix 2"><input type="text" data-k="fA3" placeholder="3." aria-label="Mock A, fix 3"></div>
+<button class="btn warn" type="button" data-reset="A">Reset Mock A scores</button>
+</div>
+
+<div class="scoreblk" id="scoreB" data-m="B">
+<h3>Mock B scores</h3>
+<p class="sdate">Date of this mock: <input type="date" data-k="dB" aria-label="Date of Mock B"></p>
+<div class="tblwrap"><table class="score">
+<thead><tr><th>Criterion, 1 to 5</th><th>Chair&shy;person</th><th>HR expert</th><th>Banker</th><th>Pressure</th><th>Overall</th></tr></thead>
+<tbody>
+<tr><td>Structure and directness</td><td><input type="number" min="1" max="5" data-k="sB11"></td><td><input type="number" min="1" max="5" data-k="sB12"></td><td><input type="number" min="1" max="5" data-k="sB13"></td><td><input type="number" min="1" max="5" data-k="sB14"></td><td class="ov">–</td></tr>
+<tr><td>Accuracy and specifics</td><td><input type="number" min="1" max="5" data-k="sB21"></td><td><input type="number" min="1" max="5" data-k="sB22"></td><td><input type="number" min="1" max="5" data-k="sB23"></td><td><input type="number" min="1" max="5" data-k="sB24"></td><td class="ov">–</td></tr>
+<tr><td>Bank example or application</td><td><input type="number" min="1" max="5" data-k="sB31"></td><td><input type="number" min="1" max="5" data-k="sB32"></td><td><input type="number" min="1" max="5" data-k="sB33"></td><td><input type="number" min="1" max="5" data-k="sB34"></td><td class="ov">–</td></tr>
+<tr><td>Composure under follow-ups</td><td><input type="number" min="1" max="5" data-k="sB41"></td><td><input type="number" min="1" max="5" data-k="sB42"></td><td><input type="number" min="1" max="5" data-k="sB43"></td><td><input type="number" min="1" max="5" data-k="sB44"></td><td class="ov">–</td></tr>
+<tr><td>Brevity and time</td><td><input type="number" min="1" max="5" data-k="sB51"></td><td><input type="number" min="1" max="5" data-k="sB52"></td><td><input type="number" min="1" max="5" data-k="sB53"></td><td><input type="number" min="1" max="5" data-k="sB54"></td><td class="ov">–</td></tr>
+<tr><td>Body language and voice</td><td><input type="number" min="1" max="5" data-k="sB61"></td><td><input type="number" min="1" max="5" data-k="sB62"></td><td><input type="number" min="1" max="5" data-k="sB63"></td><td><input type="number" min="1" max="5" data-k="sB64"></td><td class="ov">–</td></tr>
+<tr class="sum"><td>Total, out of 30</td><td class="tot">–</td><td class="tot">–</td><td class="tot">–</td><td class="tot">–</td><td class="tot">–</td></tr>
+</tbody></table></div>
+<p class="lbl">3 things to fix before the next mock</p>
+<div class="fix"><input type="text" data-k="fB1" placeholder="1." aria-label="Mock B, fix 1"><input type="text" data-k="fB2" placeholder="2." aria-label="Mock B, fix 2"><input type="text" data-k="fB3" placeholder="3." aria-label="Mock B, fix 3"></div>
+<button class="btn warn" type="button" data-reset="B">Reset Mock B scores</button>
+</div>
+
+<div class="scoreblk" id="scoreC" data-m="C">
+<h3>Mock C scores</h3>
+<p class="sdate">Date of this mock: <input type="date" data-k="dC" aria-label="Date of Mock C"></p>
+<div class="tblwrap"><table class="score">
+<thead><tr><th>Criterion, 1 to 5</th><th>Chair&shy;person</th><th>HR expert</th><th>Banker</th><th>Pressure</th><th>Overall</th></tr></thead>
+<tbody>
+<tr><td>Structure and directness</td><td><input type="number" min="1" max="5" data-k="sC11"></td><td><input type="number" min="1" max="5" data-k="sC12"></td><td><input type="number" min="1" max="5" data-k="sC13"></td><td><input type="number" min="1" max="5" data-k="sC14"></td><td class="ov">–</td></tr>
+<tr><td>Accuracy and specifics</td><td><input type="number" min="1" max="5" data-k="sC21"></td><td><input type="number" min="1" max="5" data-k="sC22"></td><td><input type="number" min="1" max="5" data-k="sC23"></td><td><input type="number" min="1" max="5" data-k="sC24"></td><td class="ov">–</td></tr>
+<tr><td>Bank example or application</td><td><input type="number" min="1" max="5" data-k="sC31"></td><td><input type="number" min="1" max="5" data-k="sC32"></td><td><input type="number" min="1" max="5" data-k="sC33"></td><td><input type="number" min="1" max="5" data-k="sC34"></td><td class="ov">–</td></tr>
+<tr><td>Composure under follow-ups</td><td><input type="number" min="1" max="5" data-k="sC41"></td><td><input type="number" min="1" max="5" data-k="sC42"></td><td><input type="number" min="1" max="5" data-k="sC43"></td><td><input type="number" min="1" max="5" data-k="sC44"></td><td class="ov">–</td></tr>
+<tr><td>Brevity and time</td><td><input type="number" min="1" max="5" data-k="sC51"></td><td><input type="number" min="1" max="5" data-k="sC52"></td><td><input type="number" min="1" max="5" data-k="sC53"></td><td><input type="number" min="1" max="5" data-k="sC54"></td><td class="ov">–</td></tr>
+<tr><td>Body language and voice</td><td><input type="number" min="1" max="5" data-k="sC61"></td><td><input type="number" min="1" max="5" data-k="sC62"></td><td><input type="number" min="1" max="5" data-k="sC63"></td><td><input type="number" min="1" max="5" data-k="sC64"></td><td class="ov">–</td></tr>
+<tr class="sum"><td>Total, out of 30</td><td class="tot">–</td><td class="tot">–</td><td class="tot">–</td><td class="tot">–</td><td class="tot">–</td></tr>
+</tbody></table></div>
+<p class="lbl">3 things to fix before the interview</p>
+<div class="fix"><input type="text" data-k="fC1" placeholder="1." aria-label="Mock C, fix 1"><input type="text" data-k="fC2" placeholder="2." aria-label="Mock C, fix 2"><input type="text" data-k="fC3" placeholder="3." aria-label="Mock C, fix 3"></div>
+<button class="btn warn" type="button" data-reset="C">Reset Mock C scores</button>
+</div>
+
+<!-- ============ 6. REVIEW ============ -->
+<h2 class="sec" id="s6">6. After the mock: review the recording in three passes <span class="who">For her, with the interviewer if possible</span></h2>
+<p>Do it the same day, while the mock is fresh: about 30 minutes in all. Watch the whole recording three times, each time for one thing only.</p>
+<div class="grid3">
+  <div class="cell"><h4>Pass 1 · with sound: content</h4>For each answer: did the first sentence answer the question? Was there a fact, a number, a bank example? Mark the <b>three weakest answers</b> by their numbers (for example B7, B12, B17).</div>
+  <div class="cell"><h4>Pass 2 · on mute: body language</h4><b>Posture</b> (upright, not slumped or stiff), <b>eye contact</b> (on the interviewer, not the ceiling or the table), <b>hands</b> (still or open, away from face, hair and pen) and <b>fidgeting</b> (legs, chair, rings). Watch the entry, the first two minutes and the pressure section most closely.</div>
+  <div class="cell"><h4>Pass 3 · audio only: voice</h4>Put the phone face down. Listen for <b>pace</b> (rushing at the start?), <b>volume</b> (does it drop at the ends of sentences, or under pressure?) and <b>fillers</b>: tap the counter below each time you hear one.</div>
+</div>
+<h3>Filler count, for pass 3</h3>
+<div class="fillers">
+  <div class="fc" data-w="basically"><span class="w">“basically”</span><span class="n">0</span><button type="button" class="minus" aria-label="Basically, minus one">−</button><button type="button" class="plus" aria-label="Basically, plus one">+</button></div>
+  <div class="fc" data-w="actually"><span class="w">“actually”</span><span class="n">0</span><button type="button" class="minus" aria-label="Actually, minus one">−</button><button type="button" class="plus" aria-label="Actually, plus one">+</button></div>
+  <div class="fc" data-w="like"><span class="w">“like”</span><span class="n">0</span><button type="button" class="minus" aria-label="Like, minus one">−</button><button type="button" class="plus" aria-label="Like, plus one">+</button></div>
+  <div class="fc" data-w="youknow"><span class="w">“you know”</span><span class="n">0</span><button type="button" class="minus" aria-label="You know, minus one">−</button><button type="button" class="plus" aria-label="You know, plus one">+</button></div>
+  <div class="fc" data-w="um"><span class="w">“um”, “uh”</span><span class="n">0</span><button type="button" class="minus" aria-label="Um, minus one">−</button><button type="button" class="plus" aria-label="Um, plus one">+</button></div>
+  <div class="fc" data-w="so"><span class="w">“so…” to start</span><span class="n">0</span><button type="button" class="minus" aria-label="So, minus one">−</button><button type="button" class="plus" aria-label="So, plus one">+</button></div>
+</div>
+<p>Total fillers: <b id="ftotal">0</b> <button type="button" class="btn warn" id="freset">Reset counts</button></p>
+<p class="sub">Write the total in that mock’s notes box and aim to halve it by the next mock. Most fillers come in the first sentence of an answer, so a planned first sentence removes many of them.</p>
+<div class="rules">
+  <h2>Then fix only the three weakest answers</h2>
+  <ol>
+    <li><b>Rewrite the first sentence</b> of each so that it answers the question directly.</li>
+    <li><b>Add one fact and one bank example,</b> checked against the model answer where there is one.</li>
+    <li><b>Say each answer aloud three times</b> with the answer timer, inside 60 seconds.</li>
+    <li><b>Re-record just those three answers</b> and compare them with the originals. Don’t redo the whole mock.</li>
+  </ol>
+</div>
+
+<!-- ============ 7. SOLO ============ -->
+<h2 class="sec" id="s7">7. Solo days <span class="who">For her, when the interviewer isn’t free</span></h2>
+<p>About an hour, in three parts, to keep the rhythm going on days without a mock.</p>
+<div class="grid3">
+  <div class="cell"><h4>30 minutes of Speaking mode</h4>Open a module (<a href="../index.html#modules">the list is on Home</a>) and start with its “If you only have 30 minutes” list. Press <b>Speaking mode</b>, read a question aloud, press <b>Start 45s</b>, answer out loud, and only then tap to check. Aim for 8–10 questions, and take a different module each day.</div>
+  <div class="cell"><h4>Two recorded answers</h4>One profile question from Mock A and one ★★★ question from a module. Record each on the phone, then run the three passes on just those two answers (about 10 minutes).</div>
+  <div class="cell"><h4>Her introduction, in English and Hindi</h4>The same structure in both (present, past, future, and why this role), 60–90 seconds each, recorded. A panel member may switch to Hindi; having both versions ready keeps her calm if that happens.</div>
+</div>
+
+<!-- ============ 8. DAY BEFORE ============ -->
+<h2 class="sec" id="s8">8. The day-before and morning-of rehearsal <span class="who">For both of you</span></h2>
+<div class="grid2">
+  <div class="cell"><h4>The day before</h4><ul class="chk" data-k="eve">
+    <li><b>Outfit worn once</b> for an hour, shoes included; then ironed and laid out.</li>
+    <li><b>Document folder</b> in exactly the order the call letter lists, with the originals, copies and photographs it asks for, and the call letter itself.</li>
+    <li><b>Travel time with a winter-fog buffer:</b> route and reporting time checked, plus at least an extra hour for fog on December and January mornings. If the centre is far, travel the day before.</li>
+    <li><b>Opening and closing lines,</b> said aloud five times: the greeting (“Good morning, Sir. Good morning, Ma’am.”), the first sentence of her introduction, and the thanks at the end (“Thank you, Sir. Thank you, Ma’am.”).</li>
+    <li><b>A five-minute run of Mock C’s entry, introduction and exit</b> (C1–C4 and C20). No new topics.</li>
+    <li><b>The numbers card and the newest daily brief,</b> read once. Then an early night.</li>
+  </ul></div>
+  <div class="cell"><h4>The morning of</h4><ul class="chk" data-k="morn">
+    <li>The newest daily brief’s headlines and the numbers card: ten minutes, no more.</li>
+    <li>The introduction said once aloud, in English and in Hindi.</li>
+    <li>A light breakfast and water; leave on time, with the fog buffer.</li>
+    <li>In the waiting area: phone off, sit upright, breathe slowly. No new reading.</li>
+  </ul></div>
+</div>
+
+<div class="box" id="sources">
+  <h2>Where the content comes from</h2>
+  <ul class="src">
+    <li><b>Questions and model answers:</b> the study modules on this site (Modules 1, 2, 4, 5, 8 and 10–17). Each “model answer” link opens the full answer.</li>
+    <li><b>Current-affairs facts:</b> the <a href="../current_affairs/master_brief/00_people_and_numbers.html">numbers card (Master brief 00)</a> and the daily briefs up to <a href="../current_affairs/daily/2026-12-12.html">12 December 2026</a>. Rates and figures change, so check both the evening before each mock.</li>
+    <li><b>Profile questions:</b> generic on purpose. Her personalised questions are in her private profile file, which is kept off this site.</li>
+  </ul>
+</div>
+<p class="sub"><a href="#top">↑ Back to top</a> · <a href="../index.html#revision">← Home</a></p>
+
+</div>
+
+<script>
+(function(){
+  var KEY='mock:kit', st={v:{},f:{},m:'all'};
+  try{var o=JSON.parse(localStorage.getItem(KEY)||'{}'); if(o&&typeof o==='object'){st.v=o.v||{}; st.f=o.f||{}; st.m=o.m||'all';}}catch(e){}
+  function save(){try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}}
+  function $$(s,r){return [].slice.call((r||document).querySelectorAll(s));}
+
+  /* every point in a ul.chk becomes a tick box */
+  $$('ul.chk').forEach(function(ul){
+    var own=ul.getAttribute('data-k'), host=own?null:ul.closest('[id]'), base=own||(host?host.id:'x');
+    [].slice.call(ul.children).forEach(function(li,i){
+      var lab=document.createElement('label'), cb=document.createElement('input'), sp=document.createElement('span');
+      cb.type='checkbox'; cb.setAttribute('data-k',base+'-'+(i+1));
+      while(li.firstChild){sp.appendChild(li.firstChild);}
+      lab.appendChild(cb); lab.appendChild(sp); li.appendChild(lab);
+    });
+  });
+
+  /* restore saved ticks, scores and notes; save on every change */
+  $$('input[data-k],textarea[data-k]').forEach(function(el){
+    var k=el.getAttribute('data-k');
+    if(el.type==='checkbox'){
+      el.checked=!!st.v[k];
+      el.addEventListener('change',function(){if(el.checked){st.v[k]=true;}else{delete st.v[k];} save(); count();});
+    } else {
+      if(st.v[k]!=null){el.value=st.v[k];}
+      el.addEventListener('input',function(){
+        if(el.type==='number'&&el.value!==''){var n=Math.round(+el.value); if(!(n>=1)){n=1;} if(n>5){n=5;} if(String(n)!==el.value){el.value=n;}}
+        if(el.value===''){delete st.v[k];}else{st.v[k]=el.value;}
+        save(); if(el.type==='number'){totals();}
+      });
+    }
+  });
+
+  /* scores: each hat out of 30; Overall = average across the hats scored */
+  $$('table.score').forEach(function(t){
+    var heads=$$('thead th',t).map(function(h){return h.textContent.replace(/\u00ad/g,'');});
+    $$('tbody tr',t).forEach(function(r){var lab=r.cells[0].textContent; $$('input',r).forEach(function(inp,i){inp.setAttribute('aria-label',lab+', '+heads[i+1]);});});
+  });
+  function totals(){
+    $$('table.score').forEach(function(t){
+      var rows=$$('tbody tr',t).filter(function(r){return !r.classList.contains('sum');});
+      var cs=[0,0,0,0], cn=[0,0,0,0], os=0, on=0;
+      rows.forEach(function(r){
+        var s=0, n=0;
+        $$('input',r).forEach(function(inp,i){var v=parseInt(inp.value,10); if(v>=1&&v<=5){s+=v; n++; cs[i]+=v; cn[i]++;}});
+        var ov=r.querySelector('.ov');
+        if(n){var a=s/n; ov.textContent=String(Math.round(a*10)/10); os+=a; on++;}else{ov.textContent='–';}
+      });
+      var tots=$$('tr.sum .tot',t);
+      for(var i=0;i<4;i++){tots[i].textContent=cn[i]?cs[i]+'/30'+(cn[i]<rows.length?' (part)':''):'–';}
+      tots[4].textContent=on?(Math.round(os*10)/10)+'/30'+(on<rows.length?' (part)':''):'–';
+    });
+  }
+  $$('[data-reset]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var m=b.getAttribute('data-reset');
+      if(!confirm('Clear the Mock '+m+' scores, its date and its three things to fix?')){return;}
+      $$('input[data-k]',document.getElementById('score'+m)).forEach(function(el){el.value=''; delete st.v[el.getAttribute('data-k')];});
+      save(); totals();
+    });
+  });
+
+  /* session clock (15 minutes) and the hat it says you should be wearing */
+  var SCHED={all:[3,5,4,2,1],A:[4,4,4,2,1],B:[3,5,4,2,1],C:[3,4,4,3,1]};
+  var HATS=[['Chairperson','chair'],['HR expert','hr'],['Banker','bank'],['Pressure member','press'],['Chairperson closes','chair']];
+  var left=900, sIv=null, sEl=document.getElementById('stime'), sGo=document.getElementById('sgo'), hEl=document.getElementById('hatnow');
+  function fmt(x){var m=Math.floor(x/60), s=x%60; return m+':'+(s<10?'0':'')+s;}
+  function hat(){
+    var gone=900-left, sch=SCHED[st.m]||SCHED.all, acc=0, i;
+    for(i=0;i<sch.length-1;i++){acc+=sch[i]*60; if(gone<acc){break;}}
+    hEl.textContent=left<=0?'Time up':'Now: '+HATS[i][0];
+    hEl.className='nowhat '+(left<=0?'press':HATS[i][1]);
+  }
+  function sDraw(){sEl.textContent=left<=0?'Time!':fmt(left); sEl.classList.toggle('low',left<=60); hat();}
+  sGo.addEventListener('click',function(){
+    if(sIv){clearInterval(sIv); sIv=null; sGo.textContent='Resume'; return;}
+    if(left<=0){left=900;}
+    sGo.textContent='Pause'; sDraw();
+    sIv=setInterval(function(){left--; sDraw(); if(left<=0){clearInterval(sIv); sIv=null; sGo.textContent='Start';}},1000);
+  });
+  document.getElementById('sreset').addEventListener('click',function(){clearInterval(sIv); sIv=null; left=900; sGo.textContent='Start'; sDraw();});
+
+  /* answer timer: amber at 60 seconds, red at 90 */
+  var a=0, aIv=null, aEl=document.getElementById('atime'), aGo=document.getElementById('ago');
+  function aDraw(){aEl.textContent=fmt(a); aEl.classList.toggle('warn',a>=60&&a<90); aEl.classList.toggle('low',a>=90);}
+  aGo.addEventListener('click',function(){
+    if(aIv){clearInterval(aIv); aIv=null; aGo.textContent='Start'; return;}
+    a=0; aDraw(); aGo.textContent='Stop';
+    aIv=setInterval(function(){a++; aDraw();},1000);
+  });
+
+  /* mock filter */
+  var mbtns=$$('[data-mock]'), blocks=$$('[data-m]');
+  function count(){
+    var vis=$$('section.mock').filter(function(s){return !s.classList.contains('hidden');}), q=0, all=0, on=0;
+    vis.forEach(function(s){q+=$$('article.qc',s).length; $$('article.qc ul.chk input',s).forEach(function(c){all++; if(c.checked){on++;}});});
+    document.getElementById('shown').textContent=q+' cards shown · '+on+' of '+all+' points ticked';
+  }
+  function show(m){
+    if(!SCHED[m]){m='all';}
+    st.m=m; save();
+    blocks.forEach(function(b){b.classList.toggle('hidden',m!=='all'&&b.getAttribute('data-m')!==m);});
+    mbtns.forEach(function(b){b.classList.toggle('on',b.getAttribute('data-mock')===m);});
+    count(); hat();
+  }
+  mbtns.forEach(function(b){b.addEventListener('click',function(){show(b.getAttribute('data-mock'));});});
+
+  document.getElementById('openAll').addEventListener('click',function(){$$('details.lf').forEach(function(d){d.open=true;});});
+  document.getElementById('closeAll').addEventListener('click',function(){$$('details.lf').forEach(function(d){d.open=false;});});
+  document.getElementById('clearTicks').addEventListener('click',function(){
+    if(!confirm('Clear every tick on this page? Scores, notes and filler counts stay.')){return;}
+    $$('ul.chk input').forEach(function(c){c.checked=false; delete st.v[c.getAttribute('data-k')];});
+    save(); count();
+  });
+
+  /* filler counter */
+  function fTotal(){var t=0; for(var w in st.f){if(Object.prototype.hasOwnProperty.call(st.f,w)){t+=st.f[w];}} document.getElementById('ftotal').textContent=t;}
+  $$('.fc').forEach(function(box){
+    var w=box.getAttribute('data-w'), n=box.querySelector('.n');
+    function draw(){n.textContent=st.f[w]||0; fTotal();}
+    box.querySelector('.plus').addEventListener('click',function(){st.f[w]=(st.f[w]||0)+1; save(); draw();});
+    box.querySelector('.minus').addEventListener('click',function(){st.f[w]=Math.max(0,(st.f[w]||0)-1); save(); draw();});
+    draw();
+  });
+  document.getElementById('freset').addEventListener('click',function(){
+    if(!confirm('Reset all filler counts to zero?')){return;}
+    st.f={}; save(); $$('.fc .n').forEach(function(n){n.textContent='0';}); fTotal();
+  });
+
+  /* printing opens every list and shows full notes */
+  var prev=[];
+  window.addEventListener('beforeprint',function(){
+    prev=$$('details').map(function(d){return d.open;});
+    $$('details').forEach(function(d){d.open=true;});
+    $$('textarea').forEach(function(t){t.style.height=(t.scrollHeight+4)+'px';});
+  });
+  window.addEventListener('afterprint',function(){
+    $$('details').forEach(function(d,i){d.open=!!prev[i];});
+    $$('textarea').forEach(function(t){t.style.height='';});
+  });
+
+  totals(); aDraw(); show(st.m); sDraw();
+})();
+</script>
+</body>
+</html>
