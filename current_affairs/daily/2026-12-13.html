@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily brief: Sunday 13 December 2026 — Current Affairs</title>
+<style>
+:root{
+  --ink:#1d2433;--muted:#5b6475;--line:#d9dee7;--panel:#f6f7fb;--bg:#fff;
+  --p3:#c0262d;--p3soft:#fff4f3;--p3edge:#f3b4b0;
+  --p2:#b45309;--p2soft:#fff8eb;--p2edge:#f3d19a;
+  --p1:#64748b;--p1soft:#f8fafc;--p1edge:#d5dbe3;
+  --attn:#6d28d9;--attnsoft:#f6f1ff;--attnedge:#d9c9fb;
+  --her:#0f766e;--hersoft:#ecfbf7;--heredge:#a6e1d4;
+  --why:#1d4ed8;--whysoft:#eef4ff;
+  --view:#15803d;--viewsoft:#effaf2;
+  --act:#c2410c;--actsoft:#fff7ed;--actedge:#fdba74;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Nirmala UI","Mangal","Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:940px;margin:0 auto;padding:18px 18px 90px}
+a{color:var(--why)}
+header.page{border-bottom:3px solid var(--ink);padding-bottom:12px;margin-bottom:10px}
+.kicker{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+h1{font-size:30px;line-height:1.2;margin:6px 0 8px}
+.sub{color:var(--muted);font-size:14px}
+.sub b{color:var(--ink)}
+.series{font-size:13px;color:var(--muted);margin-top:10px;line-height:1.9}
+.series .here{background:var(--ink);color:#fff;border-radius:6px;padding:1px 7px}
+.series .soon{border:1px dashed var(--line);border-radius:6px;padding:1px 7px}
+.box{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:14px 0;background:var(--panel)}
+.box h2{border:0;margin:0 0 6px;padding:0;font-size:17px}
+.box ol,.box ul{margin:4px 0 0 20px;padding:0}
+.box li{margin:2px 0}
+.action{background:var(--actsoft);border:1px solid var(--actedge);border-left:7px solid var(--act);border-radius:12px;padding:12px 16px;margin:14px 0}
+.action h2{margin:0 0 4px;font-size:17px;color:var(--act)}
+.action ul{margin:4px 0 0 20px;padding:0}
+.legend{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:center;font-size:14.5px}
+.badge{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.03em;padding:2px 9px;border-radius:999px;border:1px solid transparent;vertical-align:middle;white-space:nowrap;line-height:1.6}
+.badge.p3{background:var(--p3);color:#fff}
+.badge.p2{background:var(--p2soft);color:var(--p2);border-color:var(--p2edge)}
+.badge.p1{background:#f1f5f9;color:var(--p1);border-color:var(--p1edge)}
+.badge.attn{background:var(--attnsoft);color:var(--attn);border-color:var(--attnedge)}
+.badge.her{background:var(--hersoft);color:var(--her);border-color:var(--heredge)}
+.badge.tag{background:#fff;color:var(--muted);border-color:var(--line);font-weight:700}
+.toplist{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.toplist .col{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.toplist .col.red{border-color:var(--p3edge);background:var(--p3soft)}
+.toplist .col.purple{border-color:var(--attnedge);background:var(--attnsoft)}
+.toplist h3{margin:0 0 4px;font-size:15px}
+.toplist a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--muted)}
+.toolbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.97);backdrop-filter:blur(4px);border-bottom:1px solid var(--line);padding:8px 0;margin:10px 0 4px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.toolbar .lab{font-size:12.5px;color:var(--muted);font-weight:700;margin-right:2px}
+.toolbar button{font:inherit;font-size:13px;padding:5px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.toolbar button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.toolbar .sep{width:1px;height:22px;background:var(--line);margin:0 4px}
+.toolbar .count{margin-left:auto;font-size:13px;color:var(--muted)}
+h2.sec{font-size:21px;margin:30px 0 4px;padding-top:12px;border-top:2px solid var(--line)}
+.secnote{color:var(--muted);font-size:14px;margin:0 0 8px}
+.item{border:1px solid var(--line);border-left:7px solid var(--p1edge);border-radius:12px;padding:12px 16px 10px;margin:16px 0;background:#fff;break-inside:avoid}
+.item.p3{border-left-color:var(--p3);background:var(--p3soft);border-color:var(--p3edge)}
+.item.p2{border-left-color:var(--p2)}
+.item .badges{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.item h3{font-size:19px;line-height:1.35;margin:8px 0 2px}
+.meta{font-size:13px;color:var(--muted);margin-bottom:6px}
+.lbl{font-weight:800}
+.item ul{margin:4px 0 6px 20px;padding:0}
+.item li{margin:3px 0}
+.why,.watch,.view,.more{padding:8px 12px;border-radius:8px;margin:9px 0}
+.why{background:var(--whysoft);border-left:4px solid var(--why)}
+.watch{background:var(--attnsoft);border-left:4px solid var(--attn)}
+.view{background:var(--viewsoft);border-left:4px solid var(--view)}
+.more{background:#f8fafc;border:1px dashed var(--line);font-size:14px}
+.note{padding:8px 12px;border-radius:8px;margin:9px 0;background:#f8fafc;border-left:4px solid #94a3b8}
+.note ul{margin:2px 0 0 18px}
+.watch ul,.view ul,.why ul{margin:2px 0 0 18px}
+details.qa{border:1.5px dashed #94a3b8;border-radius:10px;margin:10px 0;background:#fff}
+details.qa>summary{cursor:pointer;list-style:none;padding:9px 12px;font-weight:700}
+details.qa>summary::-webkit-details-marker{display:none}
+details.qa>summary .ql{display:inline-block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:#334155;border-radius:5px;padding:1px 6px;margin-right:6px;vertical-align:2px}
+details.qa>summary .hint{font-weight:500;font-size:12.5px;color:var(--muted);margin-left:6px;white-space:nowrap}
+details.qa[open]>summary .hint{display:none}
+details.qa>summary::after{content:"▸";float:right;color:var(--muted)}
+details.qa[open]>summary::after{content:"▾"}
+.ans{padding:2px 14px 10px;border-top:1px solid var(--line)}
+.say{background:#fffdf3;border:1px solid #f1e3a6;border-radius:8px;padding:8px 10px;margin:8px 0 2px;font-style:italic}
+.say .lbl{font-style:normal}
+.terms{font-size:14px;color:#334155;margin-top:8px}
+.terms span{display:inline-block;background:#f1f5f9;border-radius:6px;padding:0 6px;margin:2px 4px 2px 0}
+.src{font-size:12.5px;color:var(--muted);margin-top:8px;word-break:break-word}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:6px}
+.done{display:inline-flex;gap:6px;align-items:center;font-size:13px;color:var(--muted);cursor:pointer;user-select:none}
+.done input{width:17px;height:17px}
+.totop{font-size:12.5px;color:var(--muted);text-decoration:none}
+.timeline{list-style:none;margin:6px 0 0;padding:0}
+.timeline li{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line)}
+.timeline li:last-child{border-bottom:0}
+.timeline .d{font-weight:800}
+.selftest details{border:1px solid var(--line);border-radius:8px;background:#fff;margin:7px 0}
+.selftest summary{cursor:pointer;padding:8px 12px;font-weight:600}
+.selftest .a{padding:0 12px 10px;color:#1f2937}
+.hidden{display:none!important}
+@media (max-width:680px){
+  body{font-size:15.5px}
+  h1{font-size:24px}
+  .item h3{font-size:17px}
+  .toplist{grid-template-columns:1fr}
+  .toolbar .count{width:100%;margin-left:0}
+  .timeline li{grid-template-columns:72px 1fr}
+}
+@media print{
+  .toolbar,.done,.totop{display:none!important}
+  .item{break-inside:avoid}
+  details.qa>summary .hint{display:none}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body data-page="ca-daily-2026-12-13">
+<div class="wrap">
+
+<header class="page" id="top">
+  <div class="kicker">Current affairs · Daily briefs</div>
+  <h1>Daily brief: Sunday 13 December 2026</h1>
+  <div class="sub"><b>Read on</b> Monday 14 December · <b>Reading time</b> about 16 minutes (cards about 10; the action box, recall questions and other boxes about 6) · <b>Last updated</b> 14 December 2026</div>
+  <div class="sub">Covers the news of Sunday 13 December (IST), plus overnight items: the PM’s arrival in Miami and his first meetings there (early Monday in India), The Economic Times’ Monday report on deposit rates, and the IBPS check at about 7:00 am on 14 December. Sunday’s news was thin, so this is a short page; continuing stories appear as updates, with links back.</div>
+  <div class="series">Daily briefs:
+    <a href="2026-12-01_to_08_catch_up.html">1–8 Dec catch-up</a>
+    <a href="2026-12-09.html">9 Dec</a>
+    <a href="2026-12-10.html">10 Dec</a>
+    <a href="2026-12-11.html">11 Dec</a>
+    <a href="2026-12-12.html">12 Dec</a>
+    <span class="here">13 Dec</span>
+    <span class="soon">14 Dec</span>
+    <span class="soon">…until the interview</span>
+    · <a href="../../index.html#current-affairs">Home</a>
+  </div>
+</header>
+
+<div class="action">
+  <h2>Action for her first: no SO document-upload link yet, and the call letter is open until 24 Dec</h2>
+  <ul>
+    <li><b>Document upload: not out yet.</b> At about <b>7:00 am on 14 Dec</b>, ibps.in would not load directly (the site dropped the connection), so this check used the search tool’s copies of IBPS’s CRP updates page, its Specialist Officers XVI page and its home page. In all three, the newest SO item is still the <b>12 Dec</b> “Interview Call Letter for CRP-SPL-XVI”. There is <b>no document-upload link for CRP-SPL-XVI</b>; the only upload link listed is for PO, posted on 3 Dec. The search copies may be a few hours old, so <b>check ibps.in yourself this morning and again this evening</b>.</li>
+    <li><b>The upload is mandatory.</b> The SO notification says candidates must upload soft copies of their eligibility documents “in PDF format” through a link on the IBPS website, that “uploading the requisite documents online is mandatory”, and that more details “will be shared at a later stage”. It gives <b>no window, deadline or file sizes</b>; expect those with the link, and upload on the day it appears. For PO, the link came the day after the call letters (2 and 3 Dec); for SO, two days have now passed.</li>
+    <li><b>Call letter:</b> the download window runs from <b>12 Dec to 24 Dec 2026</b>. If it isn’t done, download it today, print two copies, and read the date, time, venue and instructions printed in it; IBPS says requests to change the date or centre “will not be entertained”.</li>
+    <li><b>Documents on the day:</b> originals <b>and</b> self-attested photocopies. The notification warns that without them a candidate “may not be permitted to appear for the interview”, and that “in the absence of valid documents candidature of the candidates shall be cancelled”. Use the full checklist in the <a href="2026-12-12.html#top">12 Dec brief’s action box</a>, and scan each document to PDF now, so the upload takes minutes when the link opens.</li>
+  </ul>
+  <div class="src">Sources: <a href="https://www.ibps.in/index.php/crp-updates/">IBPS CRP updates</a> and <a href="https://www.ibps.in/index.php/specialist-officers-xvi/">IBPS Specialist Officers XVI page</a>, as copied by the search tool and seen on 14 Dec 2026 at about 7:00 am (direct access failed at 6:56 and 7:00 am) · <a href="https://ibpsreg.ibps.in/crpspxvimy26/intgcla_nove26/login.php?appid=48a41c41efd3752f87b2b53ff54c3f50">IBPS call-letter page (download 12–24 Dec 2026)</a> · <a href="https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf">CRP SPL-XVI notification (section I and the document list)</a></div>
+</div>
+
+<div class="box">
+  <h2>Before you read: answer the 12 December recall questions and review quiz from memory</h2>
+  <ul>
+    <li>Open the <a href="2026-12-12.html#recall">12 December brief’s recall questions</a>, answer each one aloud, then tap to check. If you have time, do its <a href="2026-12-12.html#review">review quiz on 9–12 December</a> too. Re-read any card you got wrong.</li>
+    <li>None of those answers changed on Sunday: the Delimitation Commission had still not been notified, and the India–US deal is still not concluded. One number from the master brief has changed: credit growth is now <b>20.3%</b> against deposits at <b>16.8%</b> (first card below).</li>
+  </ul>
+</div>
+
+<div class="box">
+  <h2>How to use this page</h2>
+  <ol>
+    <li>Do the 12 December recall questions first (box above).</li>
+    <li>Read the red <b>★★★</b> card and say its “Say it like this” answer out loud. Then read the two ★★ cards, and skim the ★ card.</li>
+    <li>Try each <b>Likely question</b> before you tap to open the answer.</li>
+    <li>After <b>4 pm today</b>, note the November inflation figure (see <a href="#coming">Coming up</a>); tomorrow’s brief will explain it.</li>
+    <li><b>Tomorrow morning</b>, answer the recall questions at the bottom from memory <em>before</em> you read the 14 December brief.</li>
+  </ol>
+</div>
+
+<div class="box">
+  <h2>What the markers mean</h2>
+  <div class="legend">
+    <span class="badge p3">★★★ MOST LIKELY</span><span>Highest chance of being asked. Know it cold and practise the answer aloud.</span>
+    <span class="badge p2">★★ IMPORTANT</span><span>Likely to come up. Know the gist and one or two numbers.</span>
+    <span class="badge p1">★ GOOD TO KNOW</span><span>Background. Read once.</span>
+    <span class="badge attn">NEEDS ATTENTION</span><span>A trap: a number that changed, something easily confused, or a sensitive topic. Read the purple box.</span>
+    <span class="badge her">LIKELY FOR HER</span><span>Especially likely for her: a woman candidate from Patiala joining Bank of Baroda or Bank of Maharashtra.</span>
+  </div>
+</div>
+
+<div class="toplist">
+  <div class="col red">
+    <h3>Know these cold (★★★)</h3>
+    <ol>
+      <li><a href="#d13a">Loans race ahead of deposits: credit +20.3%, deposits +16.8%</a></li>
+    </ol>
+  </div>
+  <div class="col purple">
+    <h3>Traps to avoid</h3>
+    <ul>
+      <li>Credit growth <b>20.3%</b>, deposits <b>16.8%</b>, a gap of <b>350 bps</b> (30 Nov); not 19.3%, 16.4% and 290 bps (15 Nov).</li>
+      <li>The credit-deposit ratio (<b>82.9%</b>) is not the incremental ratio (about <b>101%</b> this year).</li>
+      <li>India–US deal: <b>not concluded</b>; “substantial completion” would not be a signed deal. The EU signing is on <b>Wed 16 Dec</b>.</li>
+      <li>The UK Prime Minister is <b>Andy Burnham</b> (in office since July 2026).</li>
+      <li>12–24 Dec is the <b>call-letter download window</b>, not the interview period.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="toolbar" role="toolbar" aria-label="Filters">
+  <span class="lab">Show:</span>
+  <button data-filter="all" class="on">All</button>
+  <button data-filter="p3">★★★ Most likely</button>
+  <button data-filter="p23">★★★ + ★★</button>
+  <button data-filter="attn">Needs attention</button>
+  <button data-filter="her">Likely for her</button>
+  <span class="sep"></span>
+  <button id="openAll">Open all answers</button>
+  <button id="closeAll">Close all</button>
+  <span class="count"><span id="shown"></span> · <span id="progress"></span></span>
+</div>
+
+<!-- ============ MUST KNOW ============ -->
+<section class="theme">
+<h2 class="sec">Most likely to be asked</h2>
+
+<article class="item p3" id="d13a" data-p="3" data-attn="1" data-her="1">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge her">LIKELY FOR HER</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">RBI data 11 Dec · ET 14 Dec</span><span class="badge tag">Banking &amp; PSBs · HR · update</span></div>
+  <h3>Loans are racing ahead of deposits: bank credit grows 20.3% against deposits’ 16.8%, and banks may have to raise deposit rates faster</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>The latest RBI data</b> (fortnight to <b>30 Nov</b>, released on 11 Dec): bank credit grew <b>20.3%</b> in a year, to about <b>₹234.9 lakh crore</b>. It is above 20% for the first time in <b>32 months</b>; the last time was in March 2024. Deposits grew <b>16.8%</b>, to about <b>₹283.4 lakh crore</b>. The gap widened to <b>350 bps</b>, from 290 bps on 15 Nov.</li>
+    <li><b>New money:</b> this financial year, banks have added <b>₹21.29 lakh crore</b> of loans but only <b>₹21.06 lakh crore</b> of deposits, an incremental credit-deposit ratio of about <b>101%</b>. In the second half of November alone they lent <b>₹131</b> for every ₹100 of new deposits. The overall credit-deposit ratio is <b>82.9%</b>, close to its record of 83.4% (15 Jun 2026).</li>
+    <li><b>Overnight,</b> The Economic Times (14 Dec) reported that deposit rates may have to rise faster. The average rate on fresh term deposits rose <b>21 bps to 5.82%</b> in October, and three-month certificate-of-deposit rates rose <b>99 bps to 7.33%</b> between the October and December policies. Banks including <b>Bank of Maharashtra</b>, ICICI, Canara and UCO have raised retail FD rates by <b>10–125 bps</b> since the 4 Dec policy.</li>
+    <li><b>Why so fast:</b> a low base (about 11.5% growth a year earlier), borrowers switching from bonds to bank loans before rates rose, and real demand from MSMEs and retail borrowers, including gold loans.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> deposits now limit how much banks can lend, so every branch will be pushed to bring in retail and CASA (current and savings account) deposits. That is HR’s work too: enough staff at the counter, training in deposit products and service, and targets and incentives that reward genuine, lasting deposits rather than mis-selling. Her banks are in the thick of it: Bank of Maharashtra has called 2026-27 its “Year of Deposits” and raised FD rates by up to 125 bps from 5 Dec.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li><b>Updated figures:</b> the master brief gives 19.31% against 16.41% on 15 Nov, a 290 bps gap. Use <b>20.3% against 16.8% (30 Nov)</b>, a <b>350 bps</b> gap.</li>
+      <li><b>Two different ratios:</b> the credit-deposit ratio (<b>82.9%</b>) compares all loans with all deposits; the incremental ratio (<b>about 101%</b>) compares only this year’s additions. The master brief’s “roughly ₹96 of every ₹100” is now <b>slightly over ₹100</b>.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Bank credit is growing much faster than deposits. Why is that a worry, and what can HR do about it?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Credit 20.3% against deposits 16.8% (30 Nov); this year banks have lent slightly more than all their new deposits.</li>
+        <li>The gap is filled with costlier money such as certificates of deposit and bulk deposits, so margins tighten, deposit rates must rise, and liquidity risk grows.</li>
+        <li>The lasting fix is retail and CASA deposits: good service, trust, easy digital account opening, and branches where people are under-banked.</li>
+        <li>HR’s part: staff branches properly, train people in products and service, and set fair team targets.</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “RBI’s latest data show bank credit growing 20.3 per cent, above 20 per cent for the first time since March 2024, while deposits are growing 16.8 per cent. This year banks have lent slightly more than every rupee of new deposits, so they are filling the gap with costlier money, and deposit rates will have to rise. The lasting answer is retail and CASA deposits, which come from good service and trust at the branch. As an HR officer, I would make sure branches are properly staffed and trained, and that deposit targets reward quality and genuine customer need, not mis-selling.”</p>
+    </div>
+  </details>
+  <div class="view"><span class="lbl">Balanced view:</span> <b>For individual deposit targets:</b> clear focus and accountability when deposits are scarce. <b>Against:</b> pressure breeds mis-selling, stress and attrition, and RBI’s draft complaint rules of 11 Dec want grievance handling kept apart from sales targets. <b>Sensible stance:</b> team targets weighted towards CASA and retention, with complaints and conduct in the KRAs.</div>
+  <div class="more">Background: <a href="../master_brief/02_banking_and_psbs.html#bk5">Master brief 02, loans growing faster than deposits</a> · <a href="../master_brief/03_rbi_and_economy.html#ec3">Master brief 03, banks paying more to fund loans</a> · <a href="../master_brief/02_banking_and_psbs.html#bk13">Master brief 02, Bank of Maharashtra in 2026</a> · <a href="2026-12-11.html#d11b">11 Dec brief, RBI’s draft complaint rules</a> · <a href="../../modules/05_performance_management.html">Module 05, Performance management</a></div>
+  <div class="terms">Hindi terms: <span>जमा संग्रहण: deposit mobilisation</span><span>ऋण-जमा अनुपात: credit-deposit ratio</span><span>चालू और बचत खाता (कासा): CASA</span><span>जमा प्रमाणपत्र: certificate of deposit</span></div>
+  <div class="src">Sources: <a href="https://economictimes.indiatimes.com/et-front/faster-deposit-rate-hikes-loom-as-credit-gallops/articleshow/136710224.cms">The Economic Times, 14 Dec 2026</a> · <a href="https://www.business-standard.com/finance/news/bank-credit-growth-tops-20-for-first-time-in-32-months-outpaces-deposits-126121101040_1.html">Business Standard, 11 Dec 2026</a> · <a href="https://timesofindia.indiatimes.com/business/india-business/bank-credit-grows-20-3-highest-in-nearly-3-years/articleshow/136669381.cms">Times of India, 12 Dec 2026</a>. The credit and deposit figures are RBI’s fortnightly data as reported; the ₹131-per-₹100 figure and the deposit-rate details are The Economic Times’ analysis.</div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ IMPORTANT ============ -->
+<section class="theme">
+<h2 class="sec">Important</h2>
+
+<article class="item p2" id="d13b" data-p="2" data-attn="1" data-her="0">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">Sun 13 Dec</span><span class="badge tag">Diplomacy · trade · update</span></div>
+  <h3>The PM reaches Miami for the G20 and meets the German and British leaders; Goyal says consensus on the US trade deal is “on the verge”</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>Mr Modi left Canada for the US on <b>13 Dec</b> and landed in Miami that Sunday, shortly after midnight IST. The <b>21st G20 Leaders’ Summit</b>, hosted by President Trump at his Doral golf resort, runs on <b>14–15 Dec</b>. It is the PM’s 13th G20 summit.</li>
+    <li><b>Two meetings on arrival</b> (13 Dec, Miami time): German Chancellor <b>Friedrich Merz</b>, as the two countries mark <b>75 years</b> of diplomatic relations (“a great meeting, as always”, Mr Merz said); and UK Prime Minister <b>Andy Burnham</b>, in office since July, who called the India–UK trade agreement (in force since <b>15 Jul 2026</b>) “a new chapter” and accepted an invitation to visit India. The UK takes over the G20 presidency in 2027.</li>
+    <li><b>The US deal:</b> on 13 Dec in Ottawa, Commerce Minister <b>Piyush Goyal</b> said “consensus is on the verge of being reached on almost all issues”. President Trump has confirmed he will meet Mr Modi and said “the trade deal is going fine with India”. A senior US official had seen a “good chance” of announcing “substantial completion” at the summit. The US has proposed a <b>17%</b> tariff with a deal, against up to <b>25%</b> without one.</li>
+    <li><b>Next stop:</b> Brussels, where the PM is due to sign the India–EU trade agreement with European Commission President Ursula von der Leyen on <b>16 Dec</b>. The tour ends on <b>17 Dec</b>.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> trade deals decide how much export credit, trade finance and foreign-exchange work banks get, and how many jobs survive in export hubs such as Punjab’s textile and engineering clusters. Banks need trained trade-finance and forex staff where the exporters are.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li><b>Four deals, four stages:</b> UK <b>in force</b> (15 Jul 2026); Canada <b>concluded</b> (12 Dec; signing in 2027); EU <b>to be signed on 16 Dec</b>, after which the European Parliament must consent; US <b>not concluded</b>, and even “substantial completion” would not be a signed deal.</li>
+      <li>The UK Prime Minister is <b>Andy Burnham</b>, who took office in July 2026.</li>
+      <li>Until a deal is announced, say “close, but not concluded”.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“The PM is at the G20 in Miami. Where do India’s trade deals stand, and what would a US deal mean for banks?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>US: negotiated since February 2025; consensus “on the verge” (Goyal, 13 Dec), but not concluded; a 17% tariff with a deal, against up to 25% without.</li>
+        <li>EU signing on 16 Dec; Canada concluded on 12 Dec; the UK deal in force since 15 Jul.</li>
+        <li>For banks: more export credit and trade finance, forex and hedging business, and working capital for MSME exporters.</li>
+        <li>For HR: train and post trade-finance and forex specialists in export clusters, including Punjab’s.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Background: <a href="2026-12-12.html#d12c">12 Dec brief, India–Canada talks concluded</a> · <a href="2026-12-09.html#d9g">9 Dec brief, the EU deal</a> · <a href="../master_brief/06_national_international.html#ni4">Master brief 06, the PM’s tour and the G20</a> · <a href="../master_brief/03_rbi_and_economy.html#ec9">Master brief 03, US tariffs</a></div>
+  <div class="terms">Hindi terms: <span>शिखर सम्मेलन: summit</span><span>द्विपक्षीय व्यापार समझौता: bilateral trade agreement</span><span>शुल्क: tariff</span><span>सहमति: consensus</span></div>
+  <div class="src">Sources: <a href="https://www.thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece">The Hindu (live updates), 13–14 Dec 2026</a> · <a href="https://www.ptinews.com/story/international/pm-modi-arrives-in-miami-for-g20-meeting-trump-tete-a-tete-also-on-cards/4352632">PTI, 13 Dec 2026</a> · <a href="https://timesofindia.indiatimes.com/business/india-business/india-us-trade-pact-piyush-goyal-says-consensus-on-the-verge-of-being-reached-ahead-of-pm-modis-g20-visit/articleshow/136703132.cms">Times of India (Goyal), 13 Dec 2026</a> · <a href="https://www.thehindu.com/news/international/pm-modi-meets-german-chancellor-merz-in-miami/article71811969.ece">The Hindu (PTI, Merz), 14 Dec 2026</a> · <a href="https://www.tribuneindia.com/news/usa-news/pm-modi-holds-bilateral-meeting-with-uk-pm-burnham-on-g20-sidelines/">The Tribune (ANI, Burnham), 14 Dec 2026</a>. The Tribune’s report is ANI’s syndicated copy.</div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="d13c" data-p="2" data-attn="0" data-her="1">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge her">LIKELY FOR HER</span><span class="badge tag">13–15 Dec</span><span class="badge tag">Punjab &amp; Patiala · IR · update</span></div>
+  <h3>Patiala: the power staff’s mass leave reaches its twelfth day ahead of Tuesday’s gherao, as Punjab regularises 30 civic workers in Sangrur</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>PSPCL:</b> the mass casual leave that began on <b>3 Dec</b> continued on Sunday, its <b>eleventh day</b>, and is due to run until today, <b>14 Dec</b>. The joint front of <b>16</b> unions of employees and pensioners is holding division-level demonstrations and marches on <b>13 and 14 Dec</b>, before a state-level dharna and <b>gherao of PSPCL’s head office in Patiala on Tue 15 Dec</b>.</li>
+    <li><b>No talks since 9 Dec,</b> when a meeting with the CMD failed. Union leaders in Sangrur said on 13 Dec that management had not agreed to issue a firm circular implementing the July agreement.</li>
+    <li><b>The demands</b> are unchanged: <b>33</b> in all, led by the Old Pension Scheme for staff recruited after 1 Jan 2004, pending DA, pay revision, regular jobs for contract and outsourced workers, and filling vacant posts.</li>
+    <li><b>Impact:</b> in Jalandhar, officials said about <b>42%</b> of staff stayed away on 12 Dec; unions say turnout is far higher.</li>
+    <li><b>Regularisation the same day:</b> on <b>13 Dec</b>, Cabinet minister <b>Barinder Kumar Goyal</b> handed regularisation letters to <b>30</b> sanitation and sewer workers of the <b>Moonak</b> nagar panchayat in Sangrur district, and five outsourced workers received contractual jobs.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> “regular jobs for contract workers” is the common thread in Punjab’s public-sector disputes, from the power utility to civic bodies, and banks face the same question with outsourced guards, housekeeping staff and drivers. A panel may test whether she knows what the law allows.</div>
+  <div class="note"><span class="lbl">Note:</span> stay neutral: this is a dispute with the state government in an election season. Reports put the number of unions at 16 or 17.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Contract workers across Punjab want regular jobs. What does the law allow, and how should a public sector bank treat its outsourced staff?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li><i>Umadevi</i> (2006): a public employer cannot regularise illegal, back-door appointments; regular posts need open, fair selection, which in banks means IBPS.</li>
+        <li>But on 10 Dec the Supreme Court said an employer cannot keep workers “temporary” for decades for work it needs: <b>irregular</b> appointments against sanctioned posts can be regularised if the conditions are met. The IR Code also lists keeping workers as casuals for years, to deny them permanent status, as an unfair labour practice.</li>
+        <li>For outsourced staff, the bank is the principal employer: central minimum rates apply, and if a contractor fails to pay, the bank must pay the wages and recover them from the contractor (OSH Code, Section 55(3)).</li>
+        <li>In practice: pay contractors’ bills only against monthly proof of wages, PF and ESI, and give outsourced staff a grievance channel.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="view"><span class="lbl">Balanced view:</span> <b>For regularisation:</b> years of service prove the need, and security brings dignity and loyalty. <b>Against:</b> it can bypass open recruitment and reservation, the concern behind <i>Umadevi</i>. <b>Sensible stance:</b> plan posts so the problem doesn’t arise, and decide old cases one by one under clear rules.</div>
+  <div class="more">Background: <a href="2026-12-12.html#d12e">12 Dec brief, the tenth day and the gherao call</a> · <a href="2026-12-10.html#d10c">10 Dec brief, the Supreme Court on “temporary” workers</a> · <a href="../master_brief/05_punjab_and_patiala.html#pb5">Master brief 05, pay in Punjab</a> · <a href="../../modules/12_labour_codes_wages_and_ir.html">Module 12, Labour Codes, wages and IR</a></div>
+  <div class="terms">Hindi terms: <span>नियमितीकरण: regularisation</span><span>ठेका श्रमिक: contract worker</span><span>प्रधान नियोक्ता: principal employer</span><span>सामूहिक अवकाश: mass leave</span></div>
+  <div class="src">Sources: <a href="https://www.tribuneindia.com/news/jalandhar/no-respite-for-consumers-as-pspcl-employees-extend-strike-till-dec-14/">The Tribune (Jalandhar), 13 Dec 2026</a> · <a href="https://www.hindustantimes.com/cities/chandigarh-news/punjab-govt-regularises-30-sanitation-sewer-workers-in-moonak-civic-body-101797184377964.html">Hindustan Times (Moonak), 13 Dec 2026</a> · <a href="https://ajitjalandhar.com/news/2026/21-sangroor/5402356">Ajit (Sangrur), 14 Dec 2026</a> (in Punjabi; not on the approved list; the only source for the point about the circular). The legal points follow Module 12.</div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ GOOD TO KNOW ============ -->
+<section class="theme">
+<h2 class="sec">Good to know</h2>
+
+<article class="item p1" id="d13d" data-p="1" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p1">★ GOOD TO KNOW</span><span class="badge tag">Sun 13 Dec</span><span class="badge tag">National · diplomacy</span></div>
+  <h3>Sri Lanka’s President will be the Republic Day 2027 chief guest, and India marks 25 years since the attack on Parliament</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>Republic Day 2027:</b> India has invited Sri Lankan President <b>Anura Kumara Dissanayake</b> to be chief guest at the <b>78th Republic Day</b> on <b>26 Jan 2027</b>, and he has accepted, Sri Lanka’s Foreign Minister told The Hindu on <b>13 Dec</b>. He will be the first South Asian leader to be chief guest since Bhutan’s King in <b>2013</b>.</li>
+    <li><b>Parliament attack, 25 years on:</b> on <b>13 Dec</b>, President <b>Droupadi Murmu</b>, Vice-President <b>C.P. Radhakrishnan</b>, PM Modi and leaders across parties paid tribute to the security personnel who died defending Parliament on <b>13 Dec 2001</b>, when five terrorists of Lashkar-e-Taiba and Jaish-e-Mohammed attacked the complex; all five were killed.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> chief-guest and anniversary questions are common warm-ups, and India’s help to Sri Lanka in 2022 came partly through credit lines and currency swaps, which is where banking comes in.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Who will be the chief guest at Republic Day 2027, and why is the choice significant?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Sri Lanka’s President Anura Kumara Dissanayake, for the 78th Republic Day on 26 Jan 2027.</li>
+        <li>The first South Asian leader as chief guest since Bhutan’s King in 2013, and the first such invitation from the Modi government.</li>
+        <li>It builds on India’s support of nearly $4 billion during Sri Lanka’s 2022 crisis, and a $450 million pledge after Cyclone Ditwah in late 2025.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="terms">Hindi terms: <span>गणतंत्र दिवस: Republic Day</span><span>मुख्य अतिथि: chief guest</span><span>संसद पर हमला: attack on Parliament</span><span>श्रद्धांजलि: tribute</span></div>
+  <div class="src">Sources: <a href="https://www.thehindu.com/news/national/sri-lankan-president-dissanayake-to-be-chief-guest-at-republic-day-2027/article71809997.ece">The Hindu, 13 Dec 2026</a> · <a href="https://www.business-standard.com/india-news/sri-lankan-president-dissanayake-to-be-india-s-republic-day-chief-guest-126121300633_1.html">Business Standard, 13 Dec 2026</a> · <a href="https://newsonair.gov.in/president-murmu-vp-radhakrishnan-pm-modi-pay-tribute-to-parliament-attack-martyrs/">Akashvani News, 13 Dec 2026</a> · <a href="https://timesofindia.indiatimes.com/india/india-will-remain-indebted-pm-modi-shah-pay-tribute-to-parliament-attack-heroes-on-25th-anniversary/articleshow/136693733.cms">Times of India, 13 Dec 2026</a>. The invitation was confirmed by Sri Lanka’s Foreign Minister and reported by Indian media; no Indian government announcement appeared in the searches for this brief.</div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ COMING UP ============ -->
+<div class="box" id="coming">
+  <h2>Coming up: watch for these</h2>
+  <ul>
+    <li><b>Now:</b> download the SO interview call letter (open until <b>Thu 24 Dec</b>), and check ibps.in morning and evening for the document-upload link; its window and deadline have not been announced.</li>
+    <li><b>Mon 14 Dec:</b> the last scheduled day of PSPCL’s mass leave; RBI’s ₹50,000 crore 14-day repo auction (9:30–10 am).</li>
+    <li><b>Mon 14 Dec, 4 pm:</b> November CPI inflation (October: <b>6.1%</b>). A Reuters poll of 36 economists expects about <b>6.3%</b>, with food inflation near 9.2%; the actual figure will be in tomorrow’s brief.</li>
+    <li><b>14–15 Dec:</b> the G20 summit in Miami, with a Modi–Trump meeting and a possible India–US announcement.</li>
+    <li><b>Tue 15 Dec:</b> SBI’s new external-benchmark lending rates take effect (not yet published when last checked); MoSPI’s jobs data (PLFS) for November; the dharna and gherao at PSPCL’s Patiala headquarters.</li>
+    <li><b>Wed 16 Dec:</b> the India–EU trade agreement is due to be signed in Brussels. <b>Thu 17 Dec:</b> the PM’s tour ends.</li>
+    <li><b>Later in December:</b> the Delimitation Commission (not notified by 13 Dec; expected this month, The Times of India reported); <b>Mon 21 Dec:</b> Bank of Baroda’s EGM; <b>21–30 Dec:</b> Parliament’s Winter Session; <b>Mon 28 Dec:</b> EPFO’s VISHWAS 2026 closes.</li>
+  </ul>
+  <div class="src">Dates from IBPS’s call-letter page, <a href="https://www.business-standard.com/economy/news/india-s-retail-inflation-likely-rose-to-6-3-in-nov-above-rbi-target-poll-126120900305_1.html">Business Standard (Reuters poll, 9 Dec)</a>, <a href="https://www.mospi.gov.in/uploads/documents/releaseCalender/1774849665042-ADVANCE_RELEASE_CALENDAR_2026_27_FINAL.pdf">MoSPI’s release calendar</a>, <a href="https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64189">RBI (11 Dec)</a>, <a href="https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/">the Council of the EU</a>, <a href="https://www.business-standard.com/finance/news/repo-hike-may-weigh-on-loans-for-consumption-not-biz-sbi-chairman-setty-126120901427_1.html">Business Standard (SBI, 9 Dec)</a>, <a href="https://sbi.bank.in/web/interest-rates/external-benchmark-based-lending-rate">SBI’s benchmark-rate page</a>, <a href="https://timesofindia.indiatimes.com/india/govt-notifies-3-bills-all-eyes-now-on-delimitation-panel/articleshow/136691567.cms">Times of India (13 Dec)</a> and the sources in the cards.</div>
+</div>
+
+<!-- ============ RECALL ============ -->
+<div class="box selftest" id="recall">
+  <h2>Recall questions: answer these tomorrow morning, before the 14 December brief</h2>
+  <details><summary>1. How fast were bank credit and deposits growing at the end of November, and how wide is the gap now?</summary><div class="a">Credit grew 20.3% and deposits 16.8% in the year to 30 Nov, a gap of 350 bps (290 bps on 15 Nov). Credit growth is above 20% for the first time in 32 months.</div></details>
+  <details><summary>2. What is the difference between the credit-deposit ratio of 82.9% and the incremental ratio of about 101%?</summary><div class="a">The first compares all outstanding loans with all deposits; the second compares only this financial year’s additions: ₹21.29 lakh crore of new loans against ₹21.06 lakh crore of new deposits.</div></details>
+  <details><summary>3. Whom did the PM meet in Miami on 13 Dec, and what did Piyush Goyal say about the US deal?</summary><div class="a">German Chancellor Friedrich Merz and UK Prime Minister Andy Burnham. Goyal said consensus is “on the verge of being reached on almost all issues”, but the deal is not concluded; the US proposes a 17% tariff with a deal and up to 25% without.</div></details>
+  <details><summary>4. What happens at PSPCL on 15 Dec, and what does the law say about regularising long-serving contract workers?</summary><div class="a">A state-level dharna and gherao of PSPCL’s head office in Patiala. <i>Umadevi</i> bars regularising illegal, back-door appointments, but on 10 Dec the Supreme Court said irregular appointments against sanctioned posts can be regularised. For outsourced staff, the bank as principal employer must pay any unpaid wages and recover them from the contractor.</div></details>
+  <details><summary>5. Who will be the chief guest at Republic Day 2027, and what anniversary did India mark on 13 Dec?</summary><div class="a">Sri Lanka’s President Anura Kumara Dissanayake, the first South Asian leader to be chief guest since Bhutan’s King in 2013. On 13 Dec India marked 25 years since the 2001 terrorist attack on Parliament.</div></details>
+</div>
+
+<p class="sub">Every item was checked against official sources (IBPS, RBI, the Council of the EU, Akashvani) or major newspapers and agencies (The Economic Times, Business Standard, The Times of India, The Hindu, The Tribune, Hindustan Times, PTI, ANI). Claims reported by only one outlet, or only by sites outside the approved list, are labelled as such. Anything that couldn’t be confirmed was left out.</p>
+
+</div>
+
+<script>
+(function(){
+  var key='ca:'+(document.body.getAttribute('data-page')||location.pathname);
+  var items=[].slice.call(document.querySelectorAll('.item'));
+  var btns=[].slice.call(document.querySelectorAll('[data-filter]'));
+  function apply(f){
+    var shown=0;
+    items.forEach(function(it){
+      var p=+it.getAttribute('data-p'),a=it.getAttribute('data-attn')==='1',h=it.getAttribute('data-her')==='1';
+      var ok=f==='all'||(f==='p3'&&p===3)||(f==='p23'&&p>=2)||(f==='attn'&&a)||(f==='her'&&h);
+      it.classList.toggle('hidden',!ok); if(ok)shown++;
+    });
+    [].forEach.call(document.querySelectorAll('section.theme'),function(s){
+      s.classList.toggle('hidden',s.querySelectorAll('.item:not(.hidden)').length===0);
+    });
+    btns.forEach(function(b){b.classList.toggle('on',b.getAttribute('data-filter')===f);});
+    document.getElementById('shown').textContent='Showing '+shown+' of '+items.length;
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.getAttribute('data-filter'));});});
+  document.getElementById('openAll').addEventListener('click',function(){[].forEach.call(document.querySelectorAll('details'),function(d){d.open=true;});});
+  document.getElementById('closeAll').addEventListener('click',function(){[].forEach.call(document.querySelectorAll('details'),function(d){d.open=false;});});
+  var prev=[];
+  window.addEventListener('beforeprint',function(){prev=[].map.call(document.querySelectorAll('details'),function(d){return d.open;});[].forEach.call(document.querySelectorAll('details'),function(d){d.open=true;});});
+  window.addEventListener('afterprint',function(){[].forEach.call(document.querySelectorAll('details'),function(d,i){d.open=!!prev[i];});});
+  var state={};try{state=JSON.parse(localStorage.getItem(key)||'{}');}catch(e){}
+  var boxes=[].slice.call(document.querySelectorAll('.done input'));
+  function upd(){var n=boxes.filter(function(b){return b.checked;}).length;document.getElementById('progress').textContent='Revised '+n+' of '+boxes.length;}
+  boxes.forEach(function(b){
+    var id=b.closest('.item').id; b.checked=!!state[id];
+    b.addEventListener('change',function(){state[id]=b.checked;try{localStorage.setItem(key,JSON.stringify(state));}catch(e){} upd();});
+  });
+  upd(); apply('all');
+})();
+</script>
+</body>
+</html>
