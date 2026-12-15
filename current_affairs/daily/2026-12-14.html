@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily brief: Monday 14 December 2026 — Current Affairs</title>
+<style>
+:root{
+  --ink:#1d2433;--muted:#5b6475;--line:#d9dee7;--panel:#f6f7fb;--bg:#fff;
+  --p3:#c0262d;--p3soft:#fff4f3;--p3edge:#f3b4b0;
+  --p2:#b45309;--p2soft:#fff8eb;--p2edge:#f3d19a;
+  --p1:#64748b;--p1soft:#f8fafc;--p1edge:#d5dbe3;
+  --attn:#6d28d9;--attnsoft:#f6f1ff;--attnedge:#d9c9fb;
+  --her:#0f766e;--hersoft:#ecfbf7;--heredge:#a6e1d4;
+  --why:#1d4ed8;--whysoft:#eef4ff;
+  --view:#15803d;--viewsoft:#effaf2;
+  --act:#c2410c;--actsoft:#fff7ed;--actedge:#fdba74;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Nirmala UI","Mangal","Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:940px;margin:0 auto;padding:18px 18px 90px}
+a{color:var(--why)}
+header.page{border-bottom:3px solid var(--ink);padding-bottom:12px;margin-bottom:10px}
+.kicker{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+h1{font-size:30px;line-height:1.2;margin:6px 0 8px}
+.sub{color:var(--muted);font-size:14px}
+.sub b{color:var(--ink)}
+.series{font-size:13px;color:var(--muted);margin-top:10px;line-height:1.9}
+.series .here{background:var(--ink);color:#fff;border-radius:6px;padding:1px 7px}
+.series .soon{border:1px dashed var(--line);border-radius:6px;padding:1px 7px}
+.box{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:14px 0;background:var(--panel)}
+.box h2{border:0;margin:0 0 6px;padding:0;font-size:17px}
+.box ol,.box ul{margin:4px 0 0 20px;padding:0}
+.box li{margin:2px 0}
+.action{background:var(--actsoft);border:1px solid var(--actedge);border-left:7px solid var(--act);border-radius:12px;padding:12px 16px;margin:14px 0}
+.action h2{margin:0 0 4px;font-size:17px;color:var(--act)}
+.action ul{margin:4px 0 0 20px;padding:0}
+.legend{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:center;font-size:14.5px}
+.badge{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.03em;padding:2px 9px;border-radius:999px;border:1px solid transparent;vertical-align:middle;white-space:nowrap;line-height:1.6}
+.badge.p3{background:var(--p3);color:#fff}
+.badge.p2{background:var(--p2soft);color:var(--p2);border-color:var(--p2edge)}
+.badge.p1{background:#f1f5f9;color:var(--p1);border-color:var(--p1edge)}
+.badge.attn{background:var(--attnsoft);color:var(--attn);border-color:var(--attnedge)}
+.badge.her{background:var(--hersoft);color:var(--her);border-color:var(--heredge)}
+.badge.tag{background:#fff;color:var(--muted);border-color:var(--line);font-weight:700}
+.toplist{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.toplist .col{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.toplist .col.red{border-color:var(--p3edge);background:var(--p3soft)}
+.toplist .col.purple{border-color:var(--attnedge);background:var(--attnsoft)}
+.toplist h3{margin:0 0 4px;font-size:15px}
+.toplist a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--muted)}
+.toolbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.97);backdrop-filter:blur(4px);border-bottom:1px solid var(--line);padding:8px 0;margin:10px 0 4px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.toolbar .lab{font-size:12.5px;color:var(--muted);font-weight:700;margin-right:2px}
+.toolbar button{font:inherit;font-size:13px;padding:5px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.toolbar button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.toolbar .sep{width:1px;height:22px;background:var(--line);margin:0 4px}
+.toolbar .count{margin-left:auto;font-size:13px;color:var(--muted)}
+h2.sec{font-size:21px;margin:30px 0 4px;padding-top:12px;border-top:2px solid var(--line)}
+.secnote{color:var(--muted);font-size:14px;margin:0 0 8px}
+.item{border:1px solid var(--line);border-left:7px solid var(--p1edge);border-radius:12px;padding:12px 16px 10px;margin:16px 0;background:#fff;break-inside:avoid}
+.item.p3{border-left-color:var(--p3);background:var(--p3soft);border-color:var(--p3edge)}
+.item.p2{border-left-color:var(--p2)}
+.item .badges{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.item h3{font-size:19px;line-height:1.35;margin:8px 0 2px}
+.meta{font-size:13px;color:var(--muted);margin-bottom:6px}
+.lbl{font-weight:800}
+.item ul{margin:4px 0 6px 20px;padding:0}
+.item li{margin:3px 0}
+.why,.watch,.view,.more{padding:8px 12px;border-radius:8px;margin:9px 0}
+.why{background:var(--whysoft);border-left:4px solid var(--why)}
+.watch{background:var(--attnsoft);border-left:4px solid var(--attn)}
+.view{background:var(--viewsoft);border-left:4px solid var(--view)}
+.more{background:#f8fafc;border:1px dashed var(--line);font-size:14px}
+.note{padding:8px 12px;border-radius:8px;margin:9px 0;background:#f8fafc;border-left:4px solid #94a3b8}
+.note ul{margin:2px 0 0 18px}
+.watch ul,.view ul,.why ul{margin:2px 0 0 18px}
+details.qa{border:1.5px dashed #94a3b8;border-radius:10px;margin:10px 0;background:#fff}
+details.qa>summary{cursor:pointer;list-style:none;padding:9px 12px;font-weight:700}
+details.qa>summary::-webkit-details-marker{display:none}
+details.qa>summary .ql{display:inline-block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:#334155;border-radius:5px;padding:1px 6px;margin-right:6px;vertical-align:2px}
+details.qa>summary .hint{font-weight:500;font-size:12.5px;color:var(--muted);margin-left:6px;white-space:nowrap}
+details.qa[open]>summary .hint{display:none}
+details.qa>summary::after{content:"▸";float:right;color:var(--muted)}
+details.qa[open]>summary::after{content:"▾"}
+.ans{padding:2px 14px 10px;border-top:1px solid var(--line)}
+.say{background:#fffdf3;border:1px solid #f1e3a6;border-radius:8px;padding:8px 10px;margin:8px 0 2px;font-style:italic}
+.say .lbl{font-style:normal}
+.terms{font-size:14px;color:#334155;margin-top:8px}
+.terms span{display:inline-block;background:#f1f5f9;border-radius:6px;padding:0 6px;margin:2px 4px 2px 0}
+.src{font-size:12.5px;color:var(--muted);margin-top:8px;word-break:break-word}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:6px}
+.done{display:inline-flex;gap:6px;align-items:center;font-size:13px;color:var(--muted);cursor:pointer;user-select:none}
+.done input{width:17px;height:17px}
+.totop{font-size:12.5px;color:var(--muted);text-decoration:none}
+.timeline{list-style:none;margin:6px 0 0;padding:0}
+.timeline li{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line)}
+.timeline li:last-child{border-bottom:0}
+.timeline .d{font-weight:800}
+.selftest details{border:1px solid var(--line);border-radius:8px;background:#fff;margin:7px 0}
+.selftest summary{cursor:pointer;padding:8px 12px;font-weight:600}
+.selftest .a{padding:0 12px 10px;color:#1f2937}
+.hidden{display:none!important}
+@media (max-width:680px){
+  body{font-size:15.5px}
+  h1{font-size:24px}
+  .item h3{font-size:17px}
+  .toplist{grid-template-columns:1fr}
+  .toolbar .count{width:100%;margin-left:0}
+  .timeline li{grid-template-columns:72px 1fr}
+}
+@media print{
+  .toolbar,.done,.totop{display:none!important}
+  .item{break-inside:avoid}
+  details.qa>summary .hint{display:none}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body data-page="ca-daily-2026-12-14">
+<div class="wrap">
+
+<header class="page" id="top">
+  <div class="kicker">Current affairs · Daily briefs</div>
+  <h1>Daily brief: Monday 14 December 2026</h1>
+  <div class="sub"><b>Read on</b> Tuesday 15 December · <b>Reading time</b> about 38 minutes (13 cards about 32; the recall questions and other boxes about 6) · <b>Last updated</b> 15 December 2026</div>
+  <div class="sub">Covers the news of Monday 14 December (IST), plus overnight items: the G20 summit’s first day in Miami, where India and the US announced the “substantial conclusion” of an interim trade deal after the Modi–Trump meeting (about 2 am IST on Tuesday); the Microsoft Azure outage that began late on Sunday night; SBI’s new lending rates, which take effect today; and one Patiala item from Sunday that yesterday’s brief missed. Continuing stories appear as updates, with links back. It is a busy day, so this is a long page: 13 cards.</div>
+  <div class="series">Daily briefs:
+    <a href="2026-12-01_to_08_catch_up.html">1–8 Dec catch-up</a>
+    <a href="2026-12-09.html">9 Dec</a>
+    <a href="2026-12-10.html">10 Dec</a>
+    <a href="2026-12-11.html">11 Dec</a>
+    <a href="2026-12-12.html">12 Dec</a>
+    <a href="2026-12-13.html">13 Dec</a>
+    <span class="here">14 Dec</span>
+    <span class="soon">15 Dec</span>
+    <span class="soon">…until the interview</span>
+    · <a href="../../index.html#current-affairs">Home</a>
+  </div>
+</header>
+
+<div class="box">
+  <h2>Before you read: answer the 13 December recall questions from memory</h2>
+  <ul>
+    <li>Open the <a href="2026-12-13.html#recall">13 December brief’s recall questions</a>, answer each one aloud, then tap to check. Re-read any card you got wrong.</li>
+    <li>Two answers have changed since then: the India–US deal is now <b>“substantially concluded”</b>, though not yet signed or in force (second card below), and the PSPCL mass leave <b>ended on 14 Dec</b>, so the 15 Dec gherao is deferred (eighth card). One number from the master brief has changed: CPI inflation is now <b>6.17%</b>, for November (first card).</li>
+  </ul>
+</div>
+
+<div class="box">
+  <h2>How to use this page</h2>
+  <ol>
+    <li>Do the 13 December recall questions first (box above).</li>
+    <li>Read the two red <b>★★★</b> cards and say each “Say it like this” answer out loud. Then read the eight ★★ cards, and skim the three ★ cards. If time is short, use the toolbar: “★★★ + ★★” first, then “Likely for her”.</li>
+    <li>Try each <b>Likely question</b> before you tap to open the answer.</li>
+    <li>There is no review quiz today; the next one comes on 16 December.</li>
+    <li><b>Tomorrow morning</b>, answer the recall questions at the bottom from memory <em>before</em> you read the 15 December brief.</li>
+  </ol>
+</div>
+
+<div class="box">
+  <h2>What the markers mean</h2>
+  <div class="legend">
+    <span class="badge p3">★★★ MOST LIKELY</span><span>Highest chance of being asked. Know it cold and practise the answer aloud.</span>
+    <span class="badge p2">★★ IMPORTANT</span><span>Likely to come up. Know the gist and one or two numbers.</span>
+    <span class="badge p1">★ GOOD TO KNOW</span><span>Background. Read once.</span>
+    <span class="badge attn">NEEDS ATTENTION</span><span>A trap: a number that changed, something easily confused, or a sensitive topic. Read the purple box.</span>
+    <span class="badge her">LIKELY FOR HER</span><span>Especially likely for her: a woman candidate from Patiala joining Bank of Baroda or Bank of Maharashtra.</span>
+  </div>
+</div>
+
+<div class="toplist">
+  <div class="col red">
+    <h3>Know these cold (★★★)</h3>
+    <ol>
+      <li><a href="#d14a">November inflation: CPI 6.17%, food 9.04%, WPI 11.92%</a></li>
+      <li><a href="#d14b">India–US interim trade deal “substantially concluded” in Miami; a 17% tariff</a></li>
+    </ol>
+  </div>
+  <div class="col purple">
+    <h3>Traps to avoid</h3>
+    <ul>
+      <li>CPI inflation is now <b>6.17%</b> (November), not 6.1% (October); food <b>9.04%</b>; rural 6.74%, urban 5.46%.</li>
+      <li>RBI targets <b>CPI</b> (6.17%, up), not WPI (<b>11.92%</b>, down).</li>
+      <li>India–US: <b>substantially concluded</b>, with a joint statement signed; the agreement itself is <b>not yet signed or in force</b>.</li>
+      <li>SBI’s EBLR is <b>8.65% + CRP + BSP</b>; Bank of Baroda’s BRLLR is <b>8.65%</b>. SBI’s MCLR rose only 10–15 bps.</li>
+      <li>PSPCL’s <b>15 Dec gherao is deferred</b>: the mass leave ended on 14 Dec.</li>
+      <li>The Azure outage and Kotak’s outage were <b>separate incidents</b>; Kotak reported no data compromise or loss so far.</li>
+      <li>UFBU’s ten points are <b>the unions’ proposals</b>, not the banking committee’s recommendations.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="toolbar" role="toolbar" aria-label="Filters">
+  <span class="lab">Show:</span>
+  <button data-filter="all" class="on">All</button>
+  <button data-filter="p3">★★★ Most likely</button>
+  <button data-filter="p23">★★★ + ★★</button>
+  <button data-filter="attn">Needs attention</button>
+  <button data-filter="her">Likely for her</button>
+  <span class="sep"></span>
+  <button id="openAll">Open all answers</button>
+  <button id="closeAll">Close all</button>
+  <span class="count"><span id="shown"></span> · <span id="progress"></span></span>
+</div>
+
+<!-- ============ MUST KNOW ============ -->
+<section class="theme">
+<h2 class="sec">Most likely to be asked</h2>
+
+<article class="item p3" id="d14a" data-p="3" data-attn="1" data-her="0">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">Mon 14 Dec</span><span class="badge tag">RBI &amp; economy · inflation · update</span></div>
+  <h3>Inflation rises to 6.17% in November, above RBI’s 6% limit for a second month; food inflation crosses 9%, while wholesale inflation eases to 11.92%</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>Retail (CPI) inflation</b> was <b>6.17%</b> in November (provisional), up from <b>6.09%</b> in October (now final), MoSPI said at <b>4 pm on 14 Dec</b>. It is the second month running above RBI’s <b>6%</b> upper limit, and the highest reading since the new series (base 2024) began in January. It was still below the <b>6.3%</b> that economists in a Reuters poll had expected.</li>
+    <li><b>Food</b> inflation (the Consumer Food Price Index) rose to <b>9.04%</b>, from 8.94%. Onions cost <b>118%</b> more than a year earlier, garlic 66% and sugar 33%, while tomatoes (−19%) and potatoes (−17%) were cheaper. Restaurants and accommodation rose most (<b>10.73%</b>); health least (2.47%).</li>
+    <li><b>Villages are hit harder:</b> rural inflation was <b>6.74%</b> and urban <b>5.46%</b> (food: 9.20% rural, 8.75% urban).</li>
+    <li><b>Core inflation</b> (excluding food and fuel) is not published by MoSPI. Economists estimate it at about <b>4.5–4.6%</b>, close to October’s 4.5%; Bank of Baroda’s economists put it at 4.6%. Price rises are spreading: <b>21 of 43</b> sub-groups rose 4% or more, against 19 in October (Reuters).</li>
+    <li><b>Wholesale (WPI) inflation</b> eased to <b>11.92%</b> from 12.29% (released at noon). Fuel and power: <b>31.22%</b>; primary articles 9.35%; manufactured products 9.05%.</li>
+    <li><b>What next for rates:</b> RBI forecasts <b>6.3%</b> for October–December and <b>5.3%</b> for 2026-27; October and November average about 6.1%. December’s CPI comes on <b>12 Jan</b>, and the next MPC meeting is on <b>3–5 Feb 2027</b>. Most economists quoted expect one more <b>25 bps</b> hike, in February or April (31 of 54 in a 4–7 Dec Reuters poll said February). ANZ said the figures neither add to nor weaken the case for more tightening.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> inflation sets the path of interest rates, and so the deposit and loan rates that branch staff must explain. It also reaches pay: bank DA follows a related index, the Labour Bureau’s CPI for industrial workers (CPI-IW), and the next DA revision on <b>1 Feb 2027</b> will use its October–December average. Unions cite the cost of living at the wage table. And with rural inflation at 6.74%, small borrowers and savers in villages feel the squeeze first.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li><b>New number:</b> say <b>6.17% for November</b>. The master brief’s <b>6.1%</b> is October’s figure (final: 6.09%).</li>
+      <li>RBI targets <b>CPI</b> (6.17%), not WPI (11.92%). This month CPI rose while WPI fell.</li>
+      <li>Core inflation is an <b>economists’ estimate</b>, not an official figure.</li>
+      <li>One or two months above 6% is not a legal “failure”. That needs average inflation above 6% for <b>three consecutive quarters</b>; RBI must then explain to the government why and what it will do (Section 45ZN of the RBI Act).</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Inflation is above 6% again. What were the November numbers, and what do they mean for RBI and for banks?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>CPI 6.17% (October 6.09%), a second month above the 6% limit but below the 6.3% expected; food 9.04%; rural 6.74%, urban 5.46%.</li>
+        <li>Food leads (onions up 118%), but core inflation of about 4.5–4.6% and more items above 4% show price rises are spreading.</li>
+        <li>WPI eased to 11.92% as fuel inflation cooled.</li>
+        <li>Next MPC on 3–5 Feb 2027; most economists expect one more 25 bps hike, in February or April. For banks, deposit and loan rates stay high, and small borrowers’ repayments need watching.</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “Retail inflation rose to 6.17 per cent in November from 6.09 per cent in October, so it has been above RBI’s 6 per cent upper limit for two months. Food is still the main driver at just over 9 per cent, with onion prices more than doubled, and rural inflation is higher than urban. The positives are that it came in below the 6.3 per cent economists expected, and wholesale inflation eased to about 11.9 per cent. Most economists expect one more rate hike, in February or April, so deposit and loan rates will stay high for a while.”</p>
+    </div>
+  </details>
+  <div class="more">Background: <a href="../master_brief/03_rbi_and_economy.html#ec4">Master brief 03, inflation crosses 6%</a> · <a href="../master_brief/00_people_and_numbers.html#nu3">Master brief 00, the CPI number</a> · <a href="../../modules/17_banking_awareness_essentials.html">Module 17, Banking awareness (inflation targeting)</a> · <a href="../../modules/06_compensation_and_bank_pay.html">Module 06, Compensation and bank pay (DA)</a></div>
+  <div class="terms">Hindi terms: <span>मुद्रास्फीति (महंगाई): inflation</span><span>उपभोक्ता खाद्य मूल्य सूचकांक: consumer food price index</span><span>थोक मूल्य सूचकांक: wholesale price index</span><span>मौद्रिक नीति समिति: monetary policy committee</span></div>
+  <div class="src">Sources: <a href="https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349348&amp;lang=2&amp;reg=48">MoSPI via PIB (CPI), 14 Dec 2026</a> · <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349238&amp;lang=1&amp;reg=3">Commerce Ministry via PIB (WPI), 14 Dec 2026</a> · <a href="https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116">RBI MPC resolution, 4 Dec 2026</a> · <a href="https://finance.yahoo.com/economy/policy/articles/indias-november-retail-inflation-6-105606332.html">Reuters (via Yahoo Finance), 14 Dec 2026</a> · <a href="https://www.business-standard.com/economy/news/retail-inflation-stays-above-rbi-s-6-ceiling-for-2nd-month-at-6-17-in-nov-126121400876_1.html">Business Standard, 14 Dec 2026</a>. The core-inflation figures are economists’ estimates as reported by Reuters; the October–November average is this brief’s arithmetic.</div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p3" id="d14b" data-p="3" data-attn="1" data-her="0">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">Miami, 14 Dec (early 15 Dec IST)</span><span class="badge tag">Trade · diplomacy · update</span></div>
+  <h3>India and the US announce the “substantial conclusion” of an interim trade deal at the G20 in Miami: a 17% tariff on eligible Indian goods, but not yet signed or in force</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>The meeting:</b> PM Modi and President Trump met at Trump National Doral on <b>14 Dec</b> (about <b>2 am IST on 15 Dec</b>), on the sidelines of the <b>21st G20 summit</b>. Their joint statement says the two countries have “reached substantial conclusion” of an <b>Interim Bilateral Trade Agreement</b>, the first part of the wider deal they launched in <b>February 2025</b>. Commerce Minister <b>Piyush Goyal</b> and US Trade Representative <b>Jamieson Greer</b> signed the statement.</li>
+    <li><b>The tariff:</b> eligible Indian goods will face a <b>17%</b> US tariff, against 18% for Bangladesh and Indonesia and <b>20%</b> for Vietnam and China. More than <b>1,850</b> product categories, about <b>$16 billion</b> of exports, will be exempt from additional tariffs (The Indian Express).</li>
+    <li><b>Gains and safeguards</b> (PIB): better access for labour-intensive exports worth about <b>$30 billion</b> (textiles and apparel, leather and footwear, gems and jewellery, toys, home décor), and for marine products, basmati rice, spices, tea and coffee; generic medicines stay tariff-free. India has protected dairy, meat, poultry, GM foods, maize, cereals, millets, fuel ethanol and tobacco.</li>
+    <li><b>Two $500 billion figures:</b> the aim is <b>$500 billion</b> of two-way trade by <b>2030</b>. Separately, India “intends to purchase” <b>$500 billion</b> of US goods over five years (energy, aircraft and engines, GPUs and other data-centre goods, coking coal), subject to availability and commercial terms.</li>
+    <li><b>Not yet in force:</b> PIB says the agreement takes effect only after the final text is signed and domestic legal procedures are complete. Commerce Secretary <b>Rajesh Agrawal</b> said legal scrubbing could take <b>two to three months</b>.</li>
+    <li><b>In the summit itself</b>, Mr Modi proposed three G20 initiatives, on reforms, credit ratings and remittances (<a href="#d14j">tenth card</a>). The summit ends today.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> lower US tariffs mean more export orders, and so more export credit, trade finance and foreign-exchange work, much of it for MSMEs in labour-intensive sectors such as textiles and leather. Banks will need trained trade-finance and forex staff where the exporters are, including Punjab’s textile and engineering clusters.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li><b>Status:</b> a joint statement was signed; the agreement itself is <b>not yet signed or in force</b>. Some headlines say “signed”; say “substantially concluded”.</li>
+      <li><b>Two different $500 billion figures:</b> the trade target for 2030, and India’s intended purchases over five years.</li>
+      <li><b>Four deals, four stages:</b> UK <b>in force</b> (15 Jul 2026); Canada <b>concluded</b> (12 Dec; signing in 2027); EU <b>to be signed on 16 Dec</b>; US interim deal <b>substantially concluded</b> (14 Dec).</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“India and the US have announced a trade deal in Miami. What is in it, and what does it mean for banks?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Substantial conclusion of an interim agreement announced on 14 Dec; Goyal and Greer signed a joint statement; signing and entry into force follow legal scrubbing of two to three months.</li>
+        <li>A 17% US tariff on eligible Indian goods, below Vietnam and China (20%); more than 1,850 product categories exempt from additional tariffs.</li>
+        <li>Sensitive farm sectors protected; labour-intensive exports of about $30 billion gain.</li>
+        <li>For banks: export credit, trade finance, forex and hedging business, and working capital for MSME exporters; for HR, trade-finance skills in export clusters.</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “In Miami on 14 December, India and the US announced the substantial conclusion of an interim trade agreement, and Commerce Minister Piyush Goyal and the US Trade Representative signed a joint statement. Eligible Indian goods will face a 17 per cent US tariff, lower than the 20 per cent on Vietnam and China, while India has protected dairy, cereals and other sensitive farm products. It is not in force yet: the text has to be legally scrubbed and signed, which may take two to three months. For banks, it should mean more export credit and forex business, especially for labour-intensive MSME exporters.”</p>
+    </div>
+  </details>
+  <div class="more">Background: <a href="2026-12-13.html#d13b">13 Dec brief, the PM reaches Miami</a> · <a href="2026-12-12.html#d12c">12 Dec brief, India–Canada talks concluded</a> · <a href="../master_brief/03_rbi_and_economy.html#ec9">Master brief 03, US tariffs</a> · <a href="../master_brief/06_national_international.html#ni4">Master brief 06, the PM’s tour and the G20</a></div>
+  <div class="terms">Hindi terms: <span>अंतरिम व्यापार समझौता: interim trade agreement</span><span>शुल्क: tariff</span><span>श्रम-प्रधान क्षेत्र: labour-intensive sectors</span><span>बाजार पहुंच: market access</span></div>
+  <div class="src">Sources: <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349658&amp;lang=1&amp;reg=48">PIB, 15 Dec 2026</a> · <a href="https://indianexpress.com/article/india/india-us-trade-deal-signed-narendra-modi-donald-trump-11005811/">The Indian Express (joint statement), 15 Dec 2026</a> · <a href="https://indianexpress.com/article/world/us-india-trade-deal-signed-modi-trump-17-percent-tariff-who-benefits-framers-workers-11005844/">The Indian Express (tariff rates), 15 Dec 2026</a> · <a href="https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-sign-long-awaited-trade-agreement-as-pm-modi-president-trump-meet-on-sidelines-of-g20-summit/articleshow/136737222.cms">The Economic Times, 14 Dec 2026</a>. PIB’s release gives no tariff rate; the 17% and the product-category figures are from The Indian Express’s report of the deal’s details.</div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ IMPORTANT ============ -->
+<section class="theme">
+<h2 class="sec">Important</h2>
+
+<article class="item p2" id="d14c" data-p="2" data-attn="1" data-her="1">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge her">LIKELY FOR HER</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">14–15 Dec</span><span class="badge tag">Banking &amp; PSBs · rates · update</span></div>
+  <h3>SBI passes on the full repo hike: its external-benchmark lending rate rises 50 bps from 15 Dec and its MCLR 10–15 bps; Bank of Baroda raises deposit rates by up to 35 bps</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>SBI, from 15 Dec</b> (its website, updated 14 Dec): the external benchmark-based lending rate (EBLR) rises from 8.15% to <b>8.65%</b>, plus a credit risk premium (CRP) and a business strategy premium (BSP); the repo-linked lending rate (RLLR) rises from 7.75% to <b>8.25%</b>, plus CRP. Both are up <b>50 bps</b>, the whole of RBI’s 4 Dec hike. Chairman C.S. Setty had said on 9 Dec that he expects consumer loans, not business loans, to slow.</li>
+    <li><b>SBI’s MCLR</b> rises <b>10–15 bps</b> on the same day: overnight and one month from 7.85% to <b>8.00%</b>; three months 8.50%; six months 8.85%; one year from 8.85% to <b>8.95%</b>; two years 9.00%; three years 9.05%.</li>
+    <li>SBI revises its benchmark rates on the 15th of the month, so it moves later than banks such as Bank of Baroda, whose repo-linked rate (BRLLR) went to 8.65% from <b>5 Dec</b>.</li>
+    <li><b>Bank of Baroda, from 14 Dec:</b> retail term deposits below ₹3 crore for <b>over one year and up to two years</b> now earn <b>6.60%</b>, up 35 bps from 6.25% (6.65% if non-callable). Its <b>555-day “bob Golden Goal”</b> deposit rises 10 bps to <b>6.95%</b> (7% non-callable). Senior citizens get 0.50% more and those over 80 get 0.60% more, up to <b>7.60%</b>.</li>
+    <li><b>Bank of Maharashtra</b> announced no rate change on 14 Dec; it raised FD rates by up to 125 bps from 5 Dec and its MCLR by 5 bps from 10 Dec.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> a rate reset fills branches with borrowers’ questions. RBI’s rules on floating-rate EMI loans require banks to explain a reset clearly and to offer a higher EMI, a longer tenure or a mix, and the option to switch to a fixed rate, so front-line staff need briefing before the calls start. On the deposit side, Bank of Baroda’s move is the latest round in the race for savers, which needs product-trained staff and targets that reward genuine customer need.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li><b>Same number, different rates:</b> SBI’s EBLR is <b>8.65% + CRP + BSP</b> (from 15 Dec); Bank of Baroda’s BRLLR is <b>8.65%</b> (from 5 Dec). A borrower pays the benchmark plus a spread.</li>
+      <li>EBLR and RLLR rose the full <b>50 bps</b>, the MCLR only <b>10–15 bps</b>: the MCLR follows the bank’s cost of funds, which changes slowly as deposits are repriced.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“SBI has raised its EBLR by 50 basis points but its MCLR by only 10 to 15. Why the difference, and what must a bank tell borrowers when their rate changes?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>The EBLR is tied to the repo rate, so a hike passes through in full. Since October 2019, new floating-rate retail loans and loans to small businesses must use an external benchmark, reset at least once every three months.</li>
+        <li>The MCLR is based on the bank’s marginal cost of funds; deposits are repriced gradually, so it moves later and by less.</li>
+        <li>RBI’s 2023 rules on resets: tell the borrower clearly, offer a higher EMI, a longer tenure or a mix, and allow a switch to a fixed rate.</li>
+        <li>For HR: brief staff to explain resets, and staff branches properly for the deposit drive.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Background: <a href="2026-12-10.html#d10d">10 Dec brief, her banks raise their MCLR</a> · <a href="2026-12-01_to_08_catch_up.html#r3">Catch-up, banks pass on the hike</a> · <a href="../master_brief/02_banking_and_psbs.html#bk6">Master brief 02, how banks passed on the hikes</a> · <a href="2026-12-13.html#d13a">13 Dec brief, loans racing ahead of deposits</a></div>
+  <div class="terms">Hindi terms: <span>बाहरी बेंचमार्क आधारित उधार दर: external benchmark-based lending rate</span><span>सावधि जमा: term deposit</span><span>समान मासिक किस्त (ईएमआई): equated monthly instalment</span><span>वरिष्ठ नागरिक: senior citizen</span></div>
+  <div class="src">Sources: <a href="https://sbi.bank.in/web/interest-rates/external-benchmark-based-lending-rate">SBI, EBLR and RLLR from 15 Dec 2026 (page updated 14 Dec)</a> · <a href="https://sbi.bank.in/web/interest-rates/interest-rates/mclr">SBI, MCLR from 15 Dec 2026 (page updated 14 Dec)</a> · <a href="https://www.thehindubusinessline.com/money-and-banking/bank-of-baroda-increases-deposits-rates-in-select-maturity-buckets-by-up-to-35-bps/article71815320.ece">BusinessLine, 14 Dec 2026</a> · <a href="https://www.business-standard.com/industry/banking/bank-of-baroda-icici-bank-revise-deposit-rates-following-rbi-repo-hike-126121401337_1.html">Business Standard, 14 Dec 2026</a> · <a href="https://www.business-standard.com/finance/news/repo-hike-may-weigh-on-loans-for-consumption-not-biz-sbi-chairman-setty-126120901427_1.html">Business Standard (SBI chairman), 9 Dec 2026</a>. SBI’s new rates are from its own rate pages; no report of them by an approved outlet turned up in this brief’s searches.</div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="d14d" data-p="2" data-attn="1" data-her="1">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge her">LIKELY FOR HER</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">Letter dated 14 Dec</span><span class="badge tag">HR · bank unions · banking committee</span></div>
+  <h3>Bank unions send the government’s banking committee their HR agenda: published manpower norms, regular staff for regular work, five-day banking, targets for women, and no forced ranking</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>In a letter dated <b>14 Dec</b> to the Indian Banks’ Association, the <b>United Forum of Bank Unions</b> (UFBU: seven unions, including AIBEA and AIBOC) sent its answers to the <b>High Level Committee on Banking for Viksit Bharat</b>’s consultation on talent acquisition, diversity, retention and management. It asked to present its case orally, and that nothing affecting service conditions be finalised without consulting the unions.</li>
+    <li><b>Its ten main proposals:</b>
+      <ul>
+        <li>scientific, published manpower norms, with vacancies in every cadre filled on time;</li>
+        <li>regular staff for regular banking work, not apprentices or contract staff;</li>
+        <li>five-day banking, regulated working hours for officers and a right to disconnect;</li>
+        <li>competitive pay and retirement benefits;</li>
+        <li>a banking skills framework, with paid learning time and specialist career streams;</li>
+        <li>human oversight of AI and automation, with no job losses because of technology;</li>
+        <li>measurable targets for <b>women’s representation</b> at every level, with published cadre-wise data;</li>
+        <li>an accountability framework that separates <b>bona fide decisions</b> and system failures from misconduct;</li>
+        <li>negotiated, team-based incentives <b>without forced ranking</b>;</li>
+        <li>workman and officer directors on every PSB board, and a standing DFS–IBA–union forum for HR reforms.</li>
+      </ul>
+    </li>
+    <li><b>The figures it cites:</b> PSBs issued <b>50,552</b> offer letters in 2025-26 and 37,860 the year before, yet staff strength rose by only <b>6,550</b> over the two years. Since 2009-10, the number of officers has risen 54% to about <b>4.30 lakh</b>, while clerks have fallen 14.6% to about 2.53 lakh and subordinate staff 47.6% to about 80,000; officers are now <b>56%</b> of the workforce. Business per employee rose from ₹30 crore to <b>₹37.2 crore</b> between March 2024 and March 2026.</li>
+    <li>It also wants recruitment through IBPS kept, calling it transparent and merit-based; structured exit interviews to track early-career attrition; and predictable, negotiated transfer policies.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> this is the employees’ side of the HR agenda the committee will shape, and an HR officer would help put whatever emerges into practice. Almost every point is a live issue in her banks: staffing norms, outsourcing, the five-day week, incentive design, women in leadership and staff accountability.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li>These are <b>the unions’ proposals</b>, not the committee’s recommendations or government policy. The committee was set up on 30 Oct 2026 with six months to report.</li>
+      <li>The staffing figures are <b>UFBU’s</b>. The 50,552 and 37,860 match DFS’s figures for candidates selected through IBPS.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“The unions want published manpower norms, no outsourcing of regular work and no forced ranking. As an HR officer, which of these would you support, and how?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Workload-based staffing norms make sense: count transactions, credit work, scheme delivery and leave cover, and publish vacancies.</li>
+        <li>Keep core work (cash, customer data, credit) with regular staff; use contractors for non-core work, with principal-employer checks on wages, PF and ESI.</li>
+        <li>Incentives: team targets that include conduct and customer outcomes, and calibrated ratings rather than a forced distribution.</li>
+        <li>Women’s representation: publish cadre-wise data, mentor, keep postings safe and promotions transparent.</li>
+        <li>Accountability: protect honest decisions and act on misconduct, the point the Supreme Court also made on 14 Dec (<a href="#d14f">card below</a>).</li>
+      </ul>
+    </div>
+  </details>
+  <div class="view"><span class="lbl">Balanced view:</span> <b>For:</b> adequate staffing cuts stress, errors and fraud, and helps keep young recruits. <b>Against:</b> rigid norms and a ban on outsourcing raise costs just as digital banking reduces counter work. <b>Sensible stance:</b> norms based on measured workload, reviewed as technology changes, with core work kept in-house.</div>
+  <div class="more">Background: <a href="../master_brief/01_hr_labour_employment.html#d1">Master brief 01, record hiring and the banking committee</a> · <a href="../master_brief/02_banking_and_psbs.html#bk2">Master brief 02, the banking committee</a> · <a href="../master_brief/01_hr_labour_employment.html#a1">Master brief 01, five-day banking</a> · <a href="../../modules/15_hr_in_public_sector_banks.html">Module 15, HR in public sector banks</a></div>
+  <div class="terms">Hindi terms: <span>जनशक्ति मानदंड: manpower norms</span><span>आउटसोर्सिंग (बाहरी एजेंसी से काम): outsourcing</span><span>महिला प्रतिनिधित्व: women’s representation</span><span>प्रतिभा प्रतिधारण: talent retention</span></div>
+  <div class="src">Sources: <a href="https://thekanal.in/en-IN/details/ufbu-submits-hr-reform-proposals-to-high-level-committee-on-viksit-bharat-calls-for-five-day-banking-and-employee-rights-1799">The Kanal, 14 Dec 2026</a> (a trade site, not on the approved list; the only report found, citing UFBU’s letter) · <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2330598&amp;lang=1&amp;reg=3">PIB (the committee), 30 Oct 2026</a> · <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2256951&amp;lang=2&amp;reg=3">PIB (PSB hiring), 30 Apr 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="d14e" data-p="2" data-attn="1" data-her="0">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">13–14 Dec</span><span class="badge tag">Banking · technology · operational resilience</span></div>
+  <h3>A 12-hour Microsoft Azure outage grounds 287 IndiGo flights, and Kotak Mahindra Bank suspends net banking, apps and UPI after spotting “suspicious activity” in its cloud systems</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>Azure:</b> a failure in Microsoft’s Azure cloud storage began late on Sunday night (IST) and lasted nearly <b>12 hours</b>, until almost 11 am on <b>14 Dec</b>. Microsoft said it was <b>not a cyberattack</b> and that customer data was not put at risk.</li>
+    <li><b>IndiGo’s</b> reservation and check-in systems went down. It cancelled <b>287</b> of the 2,253 flights scheduled for the day (about 12%), affecting <b>51,264</b> passengers, the Civil Aviation Ministry said. Its backup check-in system was running by 12:30 am and its main systems were stable by 6:30 am. DGCA had advised airlines on <b>10 Dec</b> to keep alternative systems ready for IT outages.</li>
+    <li><b>Kotak Mahindra Bank</b> separately suspended net banking, its mobile apps and UPI on Monday morning after its security monitoring found “suspicious activity in parts of its cloud infrastructure”. It later said all services were restored and that, “based on our assessment so far”, no customer data had been compromised and no money lost.</li>
+    <li>Meta’s Facebook, Instagram and WhatsApp were also disrupted in India and abroad, and outage trackers logged complaints from some SBI and ICICI Bank customers (BusinessLine).</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> banks depend on a handful of technology providers, so one failure can shut digital channels for millions at once. Resilience is partly a people question: a trained incident-response team, branch staff who can switch to fallback procedures, clear and honest messages to customers at branches and call centres, and business continuity drills that are actually rehearsed.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li><b>Two separate incidents:</b> the Azure outage hit IndiGo; Kotak’s suspension followed suspicious activity it found in its own cloud set-up, and the reports established no link between the two.</li>
+      <li>Don’t say Kotak was hacked or lost money: it reported <b>no data compromise or financial loss</b> so far.</li>
+      <li>IndiGo’s cancellations: <b>287</b> in the ministry’s Monday update; Mint later reported 296.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“On Monday a private bank had to suspend its digital channels, and a cloud outage grounded hundreds of flights. What should a bank do to stay resilient?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Know the critical services and what they depend on, including cloud and vendor concentration; under RBI’s IT-outsourcing rules the bank, not the vendor, stays responsible.</li>
+        <li>Tested business continuity and disaster recovery: fallback systems, set recovery times, regular drills.</li>
+        <li>People: an incident-response team, branch staff trained in manual fallback, and cyber-hygiene training for everyone.</li>
+        <li>Communicate early and honestly with customers, and report cyber incidents promptly (to CERT-In within six hours, and to RBI).</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Background: <a href="2026-12-10.html#d10b">10 Dec brief, RBI’s guidance on adopting AI responsibly</a> · <a href="../master_brief/02_banking_and_psbs.html#bk11">Master brief 02, UPI and digital payments</a> · <a href="../../modules/04_training_and_development.html">Module 04, Training and development</a></div>
+  <div class="terms">Hindi terms: <span>व्यावसायिक निरंतरता योजना: business continuity plan</span><span>परिचालन लचीलापन: operational resilience</span><span>साइबर सुरक्षा: cyber security</span><span>क्लाउड सेवा प्रदाता: cloud service provider</span></div>
+  <div class="src">Sources: <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349270&amp;lang=1&amp;reg=48">Civil Aviation Ministry via PIB, 14 Dec 2026</a> · <a href="https://www.business-standard.com/industry/news/a-day-of-tech-outages-puts-indian-business-continuity-plans-to-the-test-126121401580_1.html">Business Standard, 14 Dec 2026</a> · <a href="https://www.livemint.com/technology/azure-outage-disrupts-flights-payments-in-india-showing-cloud-perils-11797249461321.html">Mint, 14 Dec 2026</a> · <a href="https://www.thehindubusinessline.com/info-tech/microsoft-azure-meta-outages-trigger-widespread-disruption-across-indias-digital-ecosystem/article71814174.ece">BusinessLine, 14 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="d14f" data-p="2" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge tag">Mon 14 Dec</span><span class="badge tag">Frauds · staff accountability</span></div>
+  <h3>The Supreme Court asks the CBI why only junior bank staff are being pursued in the builder–bank loan probe, and says it may appoint a former judge to monitor it</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>On <b>14 Dec</b>, a bench of Chief Justice <b>Surya Kant</b> and Justices <b>Joymalya Bagchi</b> and <b>V. Mohana</b> heard the case on alleged collusion between builders and lenders (banks and housing finance companies) over <b>home-loan subvention schemes</b> in the National Capital Region. Under these schemes the builder was to pay the EMIs until the buyer got the flat; when builders defaulted, buyers were left repaying loans for homes they never received.</li>
+    <li>The Chief Justice called the CBI’s probe “a typical mechanical type of investigation” that picks only those who “signed the loan sanctioning documents”, and asked: “Why are you not touching the top management?” He spoke of a “lurking suspicion” that the probe was selective, and said the court may appoint a <b>former judge</b> to monitor it.</li>
+    <li>For the CBI, Additional Solicitor General <b>Aishwarya Bhati</b> said the final decision-maker on the file had been made an accused, and that senior officials would be added if found involved.</li>
+    <li>On the lenders’ sanctions to prosecute their staff, the CBI said one from <b>HDFC Bank</b> did not reflect an independent application of mind. The Chief Justice said the effort seemed aimed at protecting the bank’s officers, and warned that the court could direct their prosecution itself.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> staff accountability after a fraud runs through HR’s disciplinary process. Punishing only the officer who signed, while those who pushed or approved the loan escape, is unfair and demoralises honest staff. It also breeds fear, so officers stop taking reasonable credit decisions. The court’s point is that accountability must follow the real decision chain.</div>
+  <div class="note"><span class="lbl">Note:</span> these were remarks at a hearing; the reports do not say an order appointing a monitor has been passed. The lenders named are private banks. Stay neutral about the CBI and the banks.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“The Supreme Court says the CBI is chasing junior bank officers and sparing senior management. How should a bank fix staff accountability after a fraud?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Examine the whole chain: who proposed, who recommended, who sanctioned, and whether anyone pressured them. Instructions should be in writing, not oral.</li>
+        <li>Separate honest business decisions and genuine mistakes from mala fide acts: protect the first, act firmly on the second.</li>
+        <li>Hold a fair, time-bound domestic enquiry; a sanction to prosecute must show the authority’s own application of mind to the evidence.</li>
+        <li>Prevent it: clear delegation of powers, rotation in sensitive posts, whistle-blower protection, and training in credit appraisal and ethics.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="view"><span class="lbl">Balanced view:</span> <b>For looking higher up:</b> decisions often come from the top, and juniors sign under pressure. <b>Against blaming seniors by default:</b> fear of prosecution makes managers avoid lending, which slows credit. <b>Sensible stance:</b> accountability follows the evidence of who actually decided, with protection for honest commercial judgment.</div>
+  <div class="more">Background: <a href="../master_brief/02_banking_and_psbs.html#bk8">Master brief 02, frauds and the bank-staff problem</a> · <a href="2026-12-09.html#d9c">9 Dec brief, staff collusion in mule accounts</a> · <a href="../../modules/11_discipline_grievance_domestic_enquiry.html">Module 11, Discipline, grievance and domestic enquiry</a></div>
+  <div class="terms">Hindi terms: <span>अभियोजन स्वीकृति: sanction for prosecution</span><span>जवाबदेही: accountability</span><span>मिलीभगत: collusion</span><span>सतर्कता: vigilance</span></div>
+  <div class="src">Sources: <a href="https://indianexpress.com/article/legal-news/supreme-court-pulls-up-cbi-soft-pedalling-builder-bank-nexus-probe-moots-ex-judge-oversight-11005626/">The Indian Express, 14 Dec 2026</a> · <a href="https://www.business-standard.com/india-news/sc-pulls-up-cbi-for-targeting-junior-bank-officials-in-subvention-probe-126121401074_1.html">Business Standard, 14 Dec 2026</a> · <a href="https://www.barandbench.com/news/litigation/supreme-court-slams-cbi-over-selective-probe-into-builder-bank-loan-collusion-moots-oversight-by-ex-judge">Bar &amp; Bench, 14 Dec 2026</a> (not on the approved list; used only for how subvention schemes work).</div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="d14g" data-p="2" data-attn="0" data-her="1">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge her">LIKELY FOR HER</span><span class="badge tag">Mon 14 Dec</span><span class="badge tag">Bank pensions · HR · update</span></div>
+  <h3>PSU bank shares fall 2.6% as markets weigh the cost of the Supreme Court’s pension ruling; Bank of Maharashtra drops more than 3%</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>The <b>Nifty PSU Bank</b> index fell <b>2.6%</b> on <b>14 Dec</b>, the worst of the sector indices, and all 12 of its banks ended lower: Union Bank of India <b>5.05%</b>, Punjab National Bank 4%, Central Bank of India and Canara Bank 3.5% each, <b>Bank of Maharashtra</b> and Bank of India over 3% each, and SBI 1.2%. The Nifty itself was flat, at 25,931.50.</li>
+    <li><b>The trigger:</b> the Supreme Court’s <b>11 Dec</b> ruling that banks which were IBA members in 1993 must update retired staff’s pensions on the lines of RBI pensioners within three months, with arrears from <b>1 Mar 2019</b> for the appellants.</li>
+    <li><b>The cost:</b> the only figure on record is the pensioners’ estimate of about <b>₹3,524 crore a year</b>. One analyst (SAMCO Securities) put that at about <b>1.8%</b> of the <b>₹1.98 lakh crore</b> PSBs earned in 2025-26, and said the sell-off seemed to price in a worst case. Another (Lemonn) called it “a genuine near-term overhang”, likely to show up mainly as a one-time provision; banks with more eligible retirees would need bigger provisions.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> the pension bill comes out of the same profits that pay for wage revisions, dividends and capital, so it will weigh on the next wage talks too. And HR does the work: finding eligible pensioners and family pensioners, recomputing pensions and arrears, getting the tax right and explaining the change to lakhs of retirees within three months.</div>
+  <div class="note"><span class="lbl">Note:</span> ₹3,524 crore is the pensioners’ estimate, not an official figure, and leaves out arrears; the 1.8% is one analyst’s comparison. Nothing has been paid yet; the deadline is about 11 Mar 2027.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Bank shares fell after the Supreme Court’s pension ruling. What will it cost, and what should a bank’s HR department do now?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>The pensioners estimate about ₹3,524 crore a year, around 1.8% of PSBs’ 2025-26 profit by one analyst’s reckoning, plus arrears; banks need an actuarial valuation and provisions.</li>
+        <li>It covers retirees under the 1995 pension regulations of banks that were IBA members in 1993; staff on NPS (who joined from April 2010) are not affected.</li>
+        <li>HR: clean pensioner records, a recomputation plan, arrears and tax, a help desk and clear letters, all within three months.</li>
+        <li>Work through IBA so that all banks apply the RBI formula the same way.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Background: <a href="2026-12-11.html#d11a">11 Dec brief, the Supreme Court’s pension ruling</a> · <a href="../master_brief/02_banking_and_psbs.html#bk4">Master brief 02, PSB profits</a> · <a href="../../modules/06_compensation_and_bank_pay.html">Module 06, Compensation and bank pay (pension and NPS)</a></div>
+  <div class="terms">Hindi terms: <span>पेंशन अद्यतन: pension updation</span><span>बीमांकिक मूल्यांकन: actuarial valuation</span><span>प्रावधान: provision</span><span>बकाया राशि: arrears</span></div>
+  <div class="src">Sources: <a href="https://economictimes.indiatimes.com/markets/stocks/news/sc-pension-ruling-puts-psu-bank-stocks-under-pressure/articleshow/136743436.cms">The Economic Times, 15 Dec 2026</a> · <a href="https://www.thehindubusinessline.com/money-and-banking/banks-that-joined-iba-in-1993-to-revise-retirees-pensions-on-rbi-lines-rules-supreme-court/article71804187.ece">BusinessLine (the ruling), 11 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="d14h" data-p="2" data-attn="0" data-her="1">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge her">LIKELY FOR HER</span><span class="badge tag">Mon 14 Dec</span><span class="badge tag">Punjab &amp; Patiala · IR · update</span></div>
+  <h3>Patiala: power staff end their 12-day mass leave after PSPCL accepts several demands, and Tuesday’s gherao of its headquarters is deferred</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>On <b>14 Dec</b>, after talks with PSPCL’s chairman-cum-managing director <b>Gurkirat Kirpal Singh</b>, the joint platform of <b>16</b> employee and pensioner organisations called off the mass casual leave it began on <b>3 Dec</b>. The state-level dharna and gherao of PSPCL’s <b>Patiala</b> head office, planned for <b>15 Dec</b>, was deferred.</li>
+    <li><b>Orders issued the same day:</b> a monthly petrol allowance of <b>25 litres</b> for linemen and <b>23 litres</b> for assistant linemen; the staff electricity concession extended to newer recruits; an end to a ₹200 monthly “development” deduction from pensioners and to house-rent deductions during probation; and the strike days (<b>3–14 Dec</b>) regularised.</li>
+    <li><b>Promised next:</b> new assistant additional engineer posts at substations (15 Dec); counting contract service towards gratuity, and easing the solatium recruitment policy (upper age limit raised from 45 to 47), by <b>18 Dec</b>; new senior assistant posts by <b>29 Dec</b>. Pay scales for staff recruited after 17 Jul 2020 are before the Punjab Cabinet.</li>
+    <li>The agitation sought to implement an agreement reached on <b>26 Jul 2026</b> at a meeting with Finance Minister <b>Harpal Singh Cheema</b>. The unions warned they could resume if promises are not kept, and their separate campaign on demands pending with the state government continues.</li>
+    <li>A day earlier, the engineers’ association had warned that engineers covering emergency duty for <b>more than 11 days</b> were exhausted.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> the dispute ended the way most do: written orders the same day, dates for the rest, and the strike days regularised. Two lessons carry over to banks. The trigger was an agreement left unimplemented for more than four months, so every commitment needs an owner and a date. And under the IR Code, casual leave taken together by 50% or more of the workers on a day counts as a strike (Section 2(zk)), so the notice rules apply.</div>
+  <div class="note"><span class="lbl">Note:</span> stay neutral: this involves the state government in an election season. The gherao is deferred, not cancelled, and demands addressed to the state government, such as the Old Pension Scheme, remain open.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Punjab’s power staff have just ended a 12-day mass leave. Is mass casual leave a strike in law, and what would you learn from how it ended?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Yes, if 50% or more take casual leave together on a day (IR Code, Section 2(zk)). Every establishment then needs strike notice: given within 60 days before the strike, with no strike within 14 days of it (Section 62).</li>
+        <li>It ended with written orders the same day and dates for the rest; regularising the strike days was a negotiated exception to “no work, no pay”.</li>
+        <li>The cause was a July agreement not implemented: track commitments and report progress to the unions.</li>
+        <li>Plan for continuity: engineers covering emergencies for more than 11 days were exhausted.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Background: <a href="2026-12-13.html#d13c">13 Dec brief, the twelfth day</a> · <a href="2026-12-12.html#d12e">12 Dec brief, the gherao call</a> · <a href="../../modules/12_labour_codes_wages_and_ir.html">Module 12, Labour Codes, wages and IR</a> · <a href="../../modules/10_industrial_relations_and_bank_unions.html">Module 10, Industrial relations and bank unions</a></div>
+  <div class="terms">Hindi terms: <span>सामूहिक आकस्मिक अवकाश: mass casual leave</span><span>हड़ताल: strike</span><span>समझौता: agreement</span><span>उपदान (ग्रेच्युटी): gratuity</span></div>
+  <div class="src">Sources: <a href="https://timesofindia.indiatimes.com/city/chandigarh/employee-unions-call-off-12-day-strike-after-pspcl-accepts-key-demands-issues-orders/articleshow/136739260.cms">The Times of India (Patiala), 15 Dec 2026</a> · <a href="https://www.tribuneindia.com/news/jalandhar/pspcl-staff-call-off-strike-after-mgmt-accepts-some-demands/">The Tribune (Jalandhar), 14 Dec 2026</a> · <a href="https://www.punjabijagran.com/punjab/patiala-punjab-news-electricity-employees-strike-in-the-form-of-mass-leave-has-ended-the-protest-scheduled-for-december-15-has-also-been-postponed-9728807.html">Punjabi Jagran (Patiala), 14 Dec 2026</a> (in Punjabi; not on the approved list). The legal points follow Module 12.</div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="d14i" data-p="2" data-attn="0" data-her="1">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge her">LIKELY FOR HER</span><span class="badge tag">Mon 14 Dec</span><span class="badge tag">Punjab · Union Budget 2027-28</span></div>
+  <h3>Punjab’s pre-Budget wish-list: release ₹11,021 crore of withheld rural development dues, restore ₹2,710 crore of borrowing room, pay farmers ₹15,000 an acre to leave paddy, and capitalise cooperative banks</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>At the Union Finance Minister’s <b>pre-Budget consultation with states</b> in New Delhi on <b>14 Dec</b>, Punjab’s Finance Minister <b>Harpal Singh Cheema</b> presented the state’s memorandum for the Union Budget <b>2027-28</b>.</li>
+    <li><b>Money owed and borrowing:</b> release <b>₹11,021.40 crore</b> of Rural Development Fund (RDF) dues withheld since 2021-22 (Punjab says it amended its law in July 2022 to meet the Centre’s conditions); in future, reimburse the fee regularly at 3% of MSP, settle actual foodgrain procurement costs and pay compound interest on the cash credit limits; restore <b>₹2,710 crore</b> deducted from the state’s borrowing limit; and a <b>special fiscal package</b>, since revenue-deficit and state-specific grants have ended under the 16th Finance Commission.</li>
+    <li><b>Farms:</b> a central scheme paying at least <b>₹15,000 an acre</b> to farmers who move away from paddy, plus compensation for any income gap, and at least <b>₹2,500 an acre</b> for managing crop residue, to save groundwater and curb stubble burning.</li>
+    <li><b>Border and floods:</b> a multi-year package for border policing and anti-drone systems against drone smuggling of drugs and weapons; ₹58.74 crore as the Centre’s share of ₹97.89 crore of police-modernisation proposals; and a multi-year rehabilitation package after the 2025 floods.</li>
+    <li><b>Banks, workers and tax:</b> <b>₹300 crore</b> of capital for six District Central Cooperative Banks and better NABARD refinance terms; a bigger central share of the monthly honorarium for ASHA, anganwadi and mid-day meal workers, revised every year for inflation; and income-tax exemptions under the new regime for leave travel concession, children’s education and hostel allowances, and Sukanya Samriddhi deposits.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> Punjab’s finances (debt heading for about ₹4.48 lakh crore) decide how fast the state can pay its employees, pensioners and suppliers, as the PSPCL dispute showed. Banks are involved directly: they fund the state’s foodgrain procurement through the cash credit limit, and cooperative banks lend to many farmers. The tax asks on LTC and education allowances would matter to every salaried employee and payroll team, if the Centre agreed.</div>
+  <div class="note"><span class="lbl">Note:</span> these are the state’s demands, not decisions; the Union Budget is usually presented on 1 February. Stay neutral: Centre–state funding is contested, and Punjab votes in early 2027.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Punjab says it needs a special package from the Centre. What is it asking for, and why?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>RDF dues of ₹11,021 crore, ₹2,710 crore of borrowing room restored, and a special package now that revenue-deficit grants have ended.</li>
+        <li>Crop diversification at ₹15,000 an acre and residue management at ₹2,500 an acre, for groundwater and cleaner air.</li>
+        <li>Border security against drone smuggling, and flood rehabilitation.</li>
+        <li>For banks: capital for cooperative banks, NABARD refinance, and the cost of the bank-funded procurement credit.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Background: <a href="../master_brief/05_punjab_and_patiala.html#pb12">Master brief 05, Punjab’s finances</a> · <a href="../master_brief/05_punjab_and_patiala.html#pb7">Master brief 05, paddy buying and the bank-funded procurement credit</a> · <a href="../master_brief/05_punjab_and_patiala.html#pb6">Master brief 05, farm fires</a> · <a href="../../modules/19_patiala_and_punjab.html">Module 19, Patiala and Punjab</a></div>
+  <div class="terms">Hindi terms: <span>ग्रामीण विकास निधि: rural development fund</span><span>बजट-पूर्व ज्ञापन: pre-Budget memorandum</span><span>फसल विविधीकरण: crop diversification</span><span>जिला केंद्रीय सहकारी बैंक: district central cooperative bank</span></div>
+  <div class="src">Sources: <a href="https://www.tribuneindia.com/news/punjab/state-seeks-rs11021-crore-rdf-dues-spl-fiscal-package-ahead-of-union-budget/">The Tribune, 15 Dec 2026</a> · <a href="https://www.hindustantimes.com/cities/chandigarh-news/cheema-hands-pre-budget-memo-to-sitharaman-presses-for-farm-aid-border-security-101797279315235.html">Hindustan Times, 15 Dec 2026</a> · <a href="https://timesofindia.indiatimes.com/city/chandigarh/punjab-seeks-rs-11021cr-rdf-dues-special-fiscal-package-ahead-of-union-budget/articleshow/136739242.cms">The Times of India, 15 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="d14j" data-p="2" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge tag">Miami, 14 Dec</span><span class="badge tag">Diplomacy · G20 · update</span></div>
+  <h3>At the G20 in Miami, the PM calls GDP “Growth that Delivers for People” and proposes three initiatives: DEEP for reforms, FAIR for credit ratings and FAST for remittances</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>The <b>21st G20 Leaders’ Summit</b>, hosted by President Trump at his Doral resort near Miami, opened on <b>14 Dec</b> and ends today. Mr Modi noted that the first G20 summit was held in the US after the 2008 financial crisis, and that the group, having completed a full cycle of presidencies, was meeting there again.</li>
+    <li>Speaking in the session on <b>growth and deregulation</b>, he said GDP should now mean “<b>Growth that Delivers for People</b>”, a human-centred approach. He cited India’s 7.9% growth, the PM Gati Shakti planning portal and the motto “Minimum Government, Maximum Governance”, and said 50 crore citizens had been lifted out of poverty.</li>
+    <li><b>Three proposals:</b>
+      <ul>
+        <li><b>G20 DEEP</b> (Deregulation Exchange for Enterprise and Prosperity): a voluntary digital platform for countries to learn from one another’s reforms;</li>
+        <li><b>G20 FAIR</b> (Fair and Accountable International Ratings): more transparent and accountable credit ratings, so that Global South countries don’t pay more to borrow because of “misconceptions”;</li>
+        <li><b>G20 FAST</b> (Fast, Affordable and Secure Transfers Initiative): faster, cheaper and safer cross-border remittances.</li>
+      </ul>
+    </li>
+    <li>India’s biggest result of the day came on the sidelines: the interim trade deal with the US (<a href="#d14b">second card</a>).</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> two of the three proposals are about finance. Credit ratings decide what India’s government, banks and companies pay to borrow abroad, and remittances from Indians overseas reach their families through banks, so faster and cheaper transfers mean better service and more business.</div>
+  <div class="note"><span class="lbl">Note:</span> before the summit, members were reported to be split over US-drafted trade language, so a joint declaration was not certain; check today’s outcome before quoting one (South China Morning Post, 14 Dec; not on the approved list).</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“What did India propose at the G20 summit in Miami?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>GDP as “Growth that Delivers for People”: judge growth by what it does for people.</li>
+        <li>G20 DEEP: a voluntary platform to share deregulation experience.</li>
+        <li>G20 FAIR: transparent, accountable sovereign ratings, so developing countries borrow at a fair cost.</li>
+        <li>G20 FAST: faster, cheaper and safer remittances.</li>
+        <li>Context: the US presidency put growth, deregulation, energy and AI on the agenda.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Background: <a href="../master_brief/06_national_international.html#ni4">Master brief 06, the PM’s tour and the G20</a> · <a href="../master_brief/03_rbi_and_economy.html#ec13">Master brief 03, sovereign ratings</a> · <a href="2026-12-13.html#d13b">13 Dec brief, the PM reaches Miami</a></div>
+  <div class="terms">Hindi terms: <span>शिखर सम्मेलन: summit</span><span>साख निर्धारण (क्रेडिट रेटिंग): credit rating</span><span>प्रेषण: remittance</span><span>विनियमन में ढील: deregulation</span></div>
+  <div class="src">Sources: <a href="https://www.narendramodi.in/prime-minister-narendra-modi-s-remarks-during-g20-session-on-growth-and-deregulation-in-miami-usa-14th-december-twenty-twenty-six-611129">The PM’s website (text of his remarks), 15 Dec 2026</a> · <a href="https://indianexpress.com/article/india/g20-deep-g20-fair-g20-fast-pm-modi-proposes-three-initiatives-to-boost-global-growth-11005856/">The Indian Express, 15 Dec 2026</a> · <a href="https://www.scmp.com/news/china/diplomacy/article/3377924/g20-risks-first-summit-without-joint-declaration-china-developing-nations-defy-us">South China Morning Post, 14 Dec 2026</a> (not on the approved list; used only for the dispute over the declaration)</div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ GOOD TO KNOW ============ -->
+<section class="theme">
+<h2 class="sec">Good to know</h2>
+
+<article class="item p1" id="d14k" data-p="1" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p1">★ GOOD TO KNOW</span><span class="badge tag">Mon 14 Dec</span><span class="badge tag">Social security · ESIC</span></div>
+  <h3>ESIC holds its 200th meeting, the first under the Social Security Code: 4.08 crore insured persons, 94.17 lakh insured women, and new hospitals and medical colleges</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>On <b>14 Dec</b>, Labour Minister <b>Mansukh Mandaviya</b> chaired the <b>200th meeting</b> of the Employees’ State Insurance Corporation in New Delhi, the first since it was reconstituted under <b>Section 5 of the Code on Social Security, 2020</b> (Gazette notification of <b>4 Dec 2026</b>).</li>
+    <li><b>Coverage in 2025-26</b> (its annual report): insured persons or family units up from 3.84 crore to <b>4.08 crore</b>; insured women up from 83.11 lakh to <b>94.17 lakh</b>; employers covered up from 24.84 lakh to <b>29.63 lakh</b>; total beneficiaries <b>15.83 crore</b>. The scheme reached 51 more districts and now covers <b>728 districts</b> in 36 states and UTs.</li>
+    <li><b>New facilities:</b> land for 30-bed hospitals at Leh (Ladakh) and Una (Himachal Pradesh; expandable to 100 beds), and for medical colleges at Haridwar and Pindra (Varanasi). ESIC will also take over the Mirpur Institute of Medical Sciences at Rewari, Haryana.</li>
+    <li><b>Governance:</b> it ratified the ESI (General) Regulations, 2026 (gazetted on 21 Nov), elected an eight-member Standing Committee under the Social Security (Central) Rules, 2026, and approved its budget for 2027-28.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> ESIC covers employees earning up to ₹21,000 a month. Bank officers earn more, but outsourced guards, housekeeping staff and drivers usually qualify, and the bank, as principal employer, should check that contractors deposit their ESI and PF. Insured women grew about 13% in a year, twice as fast as the total.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“What does ESIC provide, and why should a bank’s HR officer care about it?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Medical care and cash benefits (sickness, maternity, disablement, dependants’ benefit) for employees earning up to ₹21,000 a month; contributions are 0.75% from the employee and 3.25% from the employer.</li>
+        <li>4.08 crore insured persons or family units and 15.83 crore beneficiaries in 2025-26; it now runs under the Social Security Code.</li>
+        <li>Bank officers are above the ceiling, but outsourced staff are usually covered, and the bank as principal employer must make sure contractors pay.</li>
+        <li>In practice: pay contractors’ bills only against proof of ESI and PF deposits.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Background: <a href="../master_brief/01_hr_labour_employment.html#c1">Master brief 01, EPFO and ESIC</a> · <a href="../master_brief/00_people_and_numbers.html#nu11">Master brief 00, ESIC numbers</a> · <a href="../../modules/13_labour_codes_social_security_and_osh.html">Module 13, Social security and OSH</a></div>
+  <div class="terms">Hindi terms: <span>कर्मचारी राज्य बीमा निगम: Employees’ State Insurance Corporation</span><span>बीमित व्यक्ति: insured person</span><span>सामाजिक सुरक्षा संहिता: Code on Social Security</span><span>प्रधान नियोक्ता: principal employer</span></div>
+  <div class="src">Sources: <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349449&amp;lang=1&amp;reg=3">Labour Ministry via PIB, 14 Dec 2026</a> · <a href="https://www.theweek.in/wire-updates/business/2026/12/14/esic-to-acquire-land-for-new-esic-hospitals-and-medical-colleges.html">PTI (via The Week), 14 Dec 2026</a>. The 13% is this brief’s arithmetic from the PIB figures.</div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p1" id="d14l" data-p="1" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p1">★ GOOD TO KNOW</span><span class="badge tag">Mon 14 Dec</span><span class="badge tag">Banking · loan recovery</span></div>
+  <h3>DFS launches e-DRT 2.0, an upgraded digital platform for the Debts Recovery Tribunals that hear banks’ larger recovery cases</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>On <b>14 Dec</b>, the Secretary of the <b>Department of Financial Services</b> launched <b>e-DRT 2.0</b>, an upgraded digital platform for the Debts Recovery Tribunals (DRTs) and the Debts Recovery Appellate Tribunals (DRATs).</li>
+    <li>It promises easier e-filing, better access to case information, case processing and monitoring, online inspection of records and management (MIS) reports, with stronger security and data management. DFS says the aim is less manual work and faster case processing.</li>
+    <li><b>Background:</b> DRTs, set up under the RDB Act of 1993, hear banks’ recovery cases of <b>₹20 lakh and above</b> (since 6 Sept 2018), with appeals to the DRATs. Borrowers can also challenge SARFAESI action before a DRT within 45 days.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> faster tribunals mean faster recovery of bad loans. The bank’s legal and recovery staff will need training on the new system, a small but real item in the training plan.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“What legal routes does a bank have to recover a bad loan?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Lok Adalat: settlement by compromise, for cases up to ₹20 lakh.</li>
+        <li>DRT: recovery cases of ₹20 lakh and above, with appeal to the DRAT; e-DRT 2.0 now digitises filing and tracking.</li>
+        <li>SARFAESI: for secured loans above ₹1 lakh that are NPAs, the bank can enforce the security without a court, after a 60-day notice.</li>
+        <li>IBC: insolvency proceedings before the NCLT, for defaults of ₹1 crore or more.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Background: <a href="../../modules/17_banking_awareness_essentials.html">Module 17, Banking awareness essentials (recovery laws)</a></div>
+  <div class="terms">Hindi terms: <span>ऋण वसूली न्यायाधिकरण: Debts Recovery Tribunal</span><span>वसूली: recovery</span><span>अपील अधिकरण: appellate tribunal</span><span>ई-फाइलिंग: e-filing</span></div>
+  <div class="src">Sources: <a href="https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349518&amp;lang=2&amp;reg=48">Finance Ministry via PIB, 14 Dec 2026</a> · <a href="https://www.ptinews.com/story/business/dfs-launches-e-drt-2-0-to-make-debt-recovery-tribunals-more-efficient-transparent/4355517">PTI, 14 Dec 2026</a>. The background thresholds follow Module 17.</div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p1" id="d14m" data-p="1" data-attn="0" data-her="1">
+  <div class="badges"><span class="badge p1">★ GOOD TO KNOW</span><span class="badge her">LIKELY FOR HER</span><span class="badge tag">13–14 Dec</span><span class="badge tag">Punjab &amp; Patiala</span></div>
+  <h3>Patiala and Punjab: the renovated Kali Devi temple opens, and the CM launches a cash-prize video contest for women receiving ₹1,000 a month</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>Kali Devi temple (Sun 13 Dec):</b> Chief Minister <b>Bhagwant Mann</b> and AAP national convener <b>Arvind Kejriwal</b> inaugurated the renovated <b>Kali Devi temple</b> complex in Patiala, rebuilt by the state government for <b>₹100 crore</b>. It has a new entrance gate, the Raj Rajeshwari temple redone in white marble, corridors for up to 1 lakh devotees, an air-conditioned langar hall for 600–700 people, a rooftop amphitheatre and a laser show on a water screen. The CM said about 10,000 devotees visit daily, and about 40,000 a day at weekends. (Yesterday’s brief missed this.)</li>
+    <li><b>Video contest (Mon 14 Dec):</b> Mr Mann invited women receiving the <b>Mukh Mantri Mawan-Dheeyan Satkar Yojna</b> (₹1,000 a month; ₹1,500 for SC women) to post short videos on what the money means to them. The three best entries in each district win <b>₹1 lakh, ₹50,000 and ₹25,000</b>, with smaller prizes in each sub-division. SAD leader Bikram Singh Majithia criticised the contest, saying people need jobs.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> the women’s scheme pays straight into bank accounts, so branches handle the account opening, KYC and queries that come with it. And panels often ask a candidate about her home town; the Kali Devi temple is one of Patiala’s best-known landmarks.</div>
+  <div class="note"><span class="lbl">Note:</span> stay neutral: both come months before the 2027 Assembly election, and the opposition has criticised the contest.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“You are from Patiala. What has been happening in your city and state this month?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>The renovated Kali Devi temple complex opened on 13 Dec, after ₹100 crore of work.</li>
+        <li>PSPCL’s staff ended a 12-day mass leave on 14 Dec after the utility accepted several demands (<a href="#d14h">card above</a>).</li>
+        <li>The municipal re-poll result on 5 Dec: AAP won 25 of 30 wards, BJP 3, Congress 2.</li>
+        <li>The women’s scheme pays ₹1,000 a month (₹1,500 for SC women); 11.60 lakh women were paid on 1 Dec.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Background: <a href="../master_brief/05_punjab_and_patiala.html#pb4">Master brief 05, ₹1,000 a month for women</a> · <a href="../master_brief/05_punjab_and_patiala.html#pb1">Master brief 05, Patiala’s municipal re-poll</a> · <a href="../../modules/19_patiala_and_punjab.html">Module 19, Patiala and Punjab</a></div>
+  <div class="terms">Hindi terms: <span>मंदिर का जीर्णोद्धार: temple renovation</span><span>लाभार्थी: beneficiary</span><span>प्रतियोगिता: contest</span><span>नकद पुरस्कार: cash prize</span></div>
+  <div class="src">Sources: <a href="https://www.tribuneindia.com/news/punjab/eye-on-2027-elections-aap-unveils-rs-100-cr-renovated-kali-devi-temple-in-patiala/">The Tribune (temple), 14 Dec 2026</a> · <a href="https://indianexpress.com/article/cities/chandigarh/punjab-maawan-dheeyan-satkar-yojana-video-contest-bhagwant-mann-cash-prizes-11004680/">The Indian Express (contest), 14 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ COMING UP ============ -->
+<div class="box" id="coming">
+  <h2>Coming up: watch for these</h2>
+  <ul>
+    <li><b>Tue 15 Dec:</b> the G20’s second and final day in Miami (watch whether the leaders agree a joint declaration); SBI’s new EBLR, RLLR and MCLR take effect; MoSPI’s monthly jobs data (PLFS) for November (October: unemployment <b>4.9%</b>, women’s labour force participation <b>35.0%</b>); PSPCL’s promised order on new substation posts. The PSPCL gherao planned for today has been deferred.</li>
+    <li><b>Wed 16 Dec:</b> the India–EU free trade agreement is due to be signed in Brussels, at the PM’s joint meeting with European Council President <b>António Costa</b> and European Commission President <b>Ursula von der Leyen</b>. It then needs the European Parliament’s consent; in India, the Union Cabinet’s approval is the last step.</li>
+    <li><b>Thu 17 Dec:</b> the PM’s tour ends. <b>Fri 18 Dec:</b> PSPCL’s next promised orders (gratuity for contract service, the solatium policy).</li>
+    <li><b>Later:</b> the Delimitation Commission (not yet notified when this brief was written); <b>Mon 21 Dec:</b> Bank of Baroda’s EGM; <b>21–30 Dec:</b> Parliament’s Winter Session; <b>Mon 28 Dec:</b> EPFO’s VISHWAS 2026 closes; <b>Tue 12 Jan 2027:</b> December’s CPI; <b>3–5 Feb 2027:</b> the next MPC meeting; the Union Budget 2027-28 (usually presented on 1 February); <b>by about end-April 2027:</b> the banking committee’s report (six months from 30 Oct).</li>
+  </ul>
+  <div class="src">Dates from <a href="https://www.mospi.gov.in/uploads/documents/releaseCalender/1774849665042-ADVANCE_RELEASE_CALENDAR_2026_27_FINAL.pdf">MoSPI’s release calendar</a>, <a href="https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/">the Council of the EU</a>, <a href="https://www.thehindu.com/news/national/india-eu-fta-clears-final-hurdle-eu-council-confirms-december-16-as-signing-date/article71799546.ece">The Hindu (10 Dec)</a>, <a href="https://timesofindia.indiatimes.com/business/india-business/india-eu-fta-von-der-leyen-confirms-signing-mother-of-all-deals-next-week-with-pm-modi/articleshow/136673496.cms">The Times of India (12 Dec)</a>, <a href="https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&amp;NoteId=161045&amp;lang=1&amp;reg=3">PIB on the delimitation laws (12 Dec)</a>, <a href="https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116">RBI (4 Dec)</a>, the 13 Dec brief and the sources in the cards.</div>
+</div>
+
+<!-- ============ RECALL ============ -->
+<div class="box selftest" id="recall">
+  <h2>Recall questions: answer these tomorrow morning, before the 15 December brief</h2>
+  <details><summary>1. What were November’s CPI, food, rural and urban inflation figures, how did wholesale inflation move, and when does the MPC meet next?</summary><div class="a">CPI 6.17% (October 6.09%), a second month above RBI’s 6% limit but below the 6.3% expected; food 9.04%; rural 6.74%, urban 5.46%. WPI eased to 11.92% from 12.29%. The MPC meets on 3–5 Feb 2027, and most economists expect one more 25 bps hike, in February or April. A legal “failure” needs average inflation above 6% for three consecutive quarters (Section 45ZN).</div></details>
+  <details><summary>2. What did India and the US announce in Miami, what tariff will Indian goods face, and is the deal in force? What did the PM propose at the G20?</summary><div class="a">The substantial conclusion of an interim trade agreement, with a joint statement signed by Piyush Goyal and Jamieson Greer on 14 Dec. Eligible Indian goods face 17% (Vietnam and China 20%). It is not in force: the final text must be legally scrubbed (two to three months) and signed. At the G20, Mr Modi proposed G20 DEEP (deregulation), FAIR (credit ratings) and FAST (remittances).</div></details>
+  <details><summary>3. Banks on Monday: what are SBI’s new rates, what did Bank of Baroda do, and why did Kotak Mahindra Bank suspend its digital channels?</summary><div class="a">SBI: EBLR 8.65% + CRP + BSP and RLLR 8.25% + CRP, both up 50 bps; MCLR up 10–15 bps (one year 8.95%). Bank of Baroda raised deposit rates for over one year to two years by 35 bps to 6.60%, and its 555-day bob Golden Goal deposit to 6.95%. Kotak suspended net banking, apps and UPI after spotting suspicious activity in its cloud set-up; services were restored, with no data compromise or loss reported so far. That was separate from the Azure outage that made IndiGo cancel 287 flights.</div></details>
+  <details><summary>4. Staff questions: name three of UFBU’s proposals to the banking committee, and say what the Supreme Court told the CBI about its subvention-fraud probe.</summary><div class="a">Any three of: published manpower norms; regular staff for regular work; five-day banking and a right to disconnect; targets for women’s representation; an accountability framework separating bona fide decisions from misconduct; team incentives without forced ranking; worker and officer directors. The Chief Justice called the CBI’s probe “mechanical”, asked why top management was not being examined, and said the court may appoint a former judge to monitor it.</div></details>
+  <details><summary>5. Punjab on Monday: how did the PSPCL mass leave end, and what did Punjab ask for in its pre-Budget memorandum?</summary><div class="a">PSPCL staff ended their 12-day mass leave after management issued orders on allowances, concessions and regularising the strike days; the 15 Dec gherao was deferred. (Under the IR Code, casual leave by 50% or more of the workers together counts as a strike, Section 2(zk).) Punjab asked for ₹11,021.40 crore of RDF dues, ₹2,710 crore of borrowing room restored, a special fiscal package, ₹15,000 an acre for crop diversification, ₹2,500 an acre for residue management and ₹300 crore for six cooperative banks.</div></details>
+</div>
+
+<p class="sub">Every item was checked against official sources (MoSPI, PIB, RBI, SBI, the Council of the EU, the Prime Minister’s website) or major newspapers and agencies (The Economic Times, Business Standard, The Indian Express, Mint, BusinessLine, The Hindu, The Times of India, Hindustan Times, The Tribune, Reuters, PTI). Claims reported only by sites outside the approved list (The Kanal, Bar &amp; Bench, Punjabi Jagran, the South China Morning Post) are labelled as such. Anything that couldn’t be confirmed was left out.</p>
+
+</div>
+
+<script>
+(function(){
+  var key='ca:'+(document.body.getAttribute('data-page')||location.pathname);
+  var items=[].slice.call(document.querySelectorAll('.item'));
+  var btns=[].slice.call(document.querySelectorAll('[data-filter]'));
+  function apply(f){
+    var shown=0;
+    items.forEach(function(it){
+      var p=+it.getAttribute('data-p'),a=it.getAttribute('data-attn')==='1',h=it.getAttribute('data-her')==='1';
+      var ok=f==='all'||(f==='p3'&&p===3)||(f==='p23'&&p>=2)||(f==='attn'&&a)||(f==='her'&&h);
+      it.classList.toggle('hidden',!ok); if(ok)shown++;
+    });
+    [].forEach.call(document.querySelectorAll('section.theme'),function(s){
+      s.classList.toggle('hidden',s.querySelectorAll('.item:not(.hidden)').length===0);
+    });
+    btns.forEach(function(b){b.classList.toggle('on',b.getAttribute('data-filter')===f);});
+    document.getElementById('shown').textContent='Showing '+shown+' of '+items.length;
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.getAttribute('data-filter'));});});
+  document.getElementById('openAll').addEventListener('click',function(){[].forEach.call(document.querySelectorAll('details'),function(d){d.open=true;});});
+  document.getElementById('closeAll').addEventListener('click',function(){[].forEach.call(document.querySelectorAll('details'),function(d){d.open=false;});});
+  var prev=[];
+  window.addEventListener('beforeprint',function(){prev=[].map.call(document.querySelectorAll('details'),function(d){return d.open;});[].forEach.call(document.querySelectorAll('details'),function(d){d.open=true;});});
+  window.addEventListener('afterprint',function(){[].forEach.call(document.querySelectorAll('details'),function(d,i){d.open=!!prev[i];});});
+  var state={};try{state=JSON.parse(localStorage.getItem(key)||'{}');}catch(e){}
+  var boxes=[].slice.call(document.querySelectorAll('.done input'));
+  function upd(){var n=boxes.filter(function(b){return b.checked;}).length;document.getElementById('progress').textContent='Revised '+n+' of '+boxes.length;}
+  boxes.forEach(function(b){
+    var id=b.closest('.item').id; b.checked=!!state[id];
+    b.addEventListener('change',function(){state[id]=b.checked;try{localStorage.setItem(key,JSON.stringify(state));}catch(e){} upd();});
+  });
+  upd(); apply('all');
+})();
+</script>
+</body>
+</html>
