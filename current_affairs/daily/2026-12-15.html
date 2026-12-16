@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily brief: Tuesday 15 December 2026 — Current Affairs</title>
+<style>
+:root{
+  --ink:#1d2433;--muted:#5b6475;--line:#d9dee7;--panel:#f6f7fb;--bg:#fff;
+  --p3:#c0262d;--p3soft:#fff4f3;--p3edge:#f3b4b0;
+  --p2:#b45309;--p2soft:#fff8eb;--p2edge:#f3d19a;
+  --p1:#64748b;--p1soft:#f8fafc;--p1edge:#d5dbe3;
+  --attn:#6d28d9;--attnsoft:#f6f1ff;--attnedge:#d9c9fb;
+  --her:#0f766e;--hersoft:#ecfbf7;--heredge:#a6e1d4;
+  --why:#1d4ed8;--whysoft:#eef4ff;
+  --view:#15803d;--viewsoft:#effaf2;
+  --act:#c2410c;--actsoft:#fff7ed;--actedge:#fdba74;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Nirmala UI","Mangal","Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:940px;margin:0 auto;padding:18px 18px 90px}
+a{color:var(--why)}
+header.page{border-bottom:3px solid var(--ink);padding-bottom:12px;margin-bottom:10px}
+.kicker{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+h1{font-size:30px;line-height:1.2;margin:6px 0 8px}
+.sub{color:var(--muted);font-size:14px}
+.sub b{color:var(--ink)}
+.series{font-size:13px;color:var(--muted);margin-top:10px;line-height:1.9}
+.series .here{background:var(--ink);color:#fff;border-radius:6px;padding:1px 7px}
+.series .soon{border:1px dashed var(--line);border-radius:6px;padding:1px 7px}
+.box{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:14px 0;background:var(--panel)}
+.box h2{border:0;margin:0 0 6px;padding:0;font-size:17px}
+.box ol,.box ul{margin:4px 0 0 20px;padding:0}
+.box li{margin:2px 0}
+.action{background:var(--actsoft);border:1px solid var(--actedge);border-left:7px solid var(--act);border-radius:12px;padding:12px 16px;margin:14px 0}
+.action h2{margin:0 0 4px;font-size:17px;color:var(--act)}
+.action ul{margin:4px 0 0 20px;padding:0}
+.legend{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:center;font-size:14.5px}
+.badge{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.03em;padding:2px 9px;border-radius:999px;border:1px solid transparent;vertical-align:middle;white-space:nowrap;line-height:1.6}
+.badge.p3{background:var(--p3);color:#fff}
+.badge.p2{background:var(--p2soft);color:var(--p2);border-color:var(--p2edge)}
+.badge.p1{background:#f1f5f9;color:var(--p1);border-color:var(--p1edge)}
+.badge.attn{background:var(--attnsoft);color:var(--attn);border-color:var(--attnedge)}
+.badge.her{background:var(--hersoft);color:var(--her);border-color:var(--heredge)}
+.badge.tag{background:#fff;color:var(--muted);border-color:var(--line);font-weight:700}
+.toplist{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.toplist .col{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.toplist .col.red{border-color:var(--p3edge);background:var(--p3soft)}
+.toplist .col.purple{border-color:var(--attnedge);background:var(--attnsoft)}
+.toplist h3{margin:0 0 4px;font-size:15px}
+.toplist a{color:var(--ink);text-decoration:none;border-bottom:1px dotted var(--muted)}
+.toolbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.97);backdrop-filter:blur(4px);border-bottom:1px solid var(--line);padding:8px 0;margin:10px 0 4px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.toolbar .lab{font-size:12.5px;color:var(--muted);font-weight:700;margin-right:2px}
+.toolbar button{font:inherit;font-size:13px;padding:5px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+.toolbar button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.toolbar .sep{width:1px;height:22px;background:var(--line);margin:0 4px}
+.toolbar .count{margin-left:auto;font-size:13px;color:var(--muted)}
+h2.sec{font-size:21px;margin:30px 0 4px;padding-top:12px;border-top:2px solid var(--line)}
+.secnote{color:var(--muted);font-size:14px;margin:0 0 8px}
+.item{border:1px solid var(--line);border-left:7px solid var(--p1edge);border-radius:12px;padding:12px 16px 10px;margin:16px 0;background:#fff;break-inside:avoid}
+.item.p3{border-left-color:var(--p3);background:var(--p3soft);border-color:var(--p3edge)}
+.item.p2{border-left-color:var(--p2)}
+.item .badges{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.item h3{font-size:19px;line-height:1.35;margin:8px 0 2px}
+.meta{font-size:13px;color:var(--muted);margin-bottom:6px}
+.lbl{font-weight:800}
+.item ul{margin:4px 0 6px 20px;padding:0}
+.item li{margin:3px 0}
+.why,.watch,.view,.more{padding:8px 12px;border-radius:8px;margin:9px 0}
+.why{background:var(--whysoft);border-left:4px solid var(--why)}
+.watch{background:var(--attnsoft);border-left:4px solid var(--attn)}
+.view{background:var(--viewsoft);border-left:4px solid var(--view)}
+.more{background:#f8fafc;border:1px dashed var(--line);font-size:14px}
+.note{padding:8px 12px;border-radius:8px;margin:9px 0;background:#f8fafc;border-left:4px solid #94a3b8}
+.note ul{margin:2px 0 0 18px}
+.watch ul,.view ul,.why ul{margin:2px 0 0 18px}
+details.qa{border:1.5px dashed #94a3b8;border-radius:10px;margin:10px 0;background:#fff}
+details.qa>summary{cursor:pointer;list-style:none;padding:9px 12px;font-weight:700}
+details.qa>summary::-webkit-details-marker{display:none}
+details.qa>summary .ql{display:inline-block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:#334155;border-radius:5px;padding:1px 6px;margin-right:6px;vertical-align:2px}
+details.qa>summary .hint{font-weight:500;font-size:12.5px;color:var(--muted);margin-left:6px;white-space:nowrap}
+details.qa[open]>summary .hint{display:none}
+details.qa>summary::after{content:"▸";float:right;color:var(--muted)}
+details.qa[open]>summary::after{content:"▾"}
+.ans{padding:2px 14px 10px;border-top:1px solid var(--line)}
+.say{background:#fffdf3;border:1px solid #f1e3a6;border-radius:8px;padding:8px 10px;margin:8px 0 2px;font-style:italic}
+.say .lbl{font-style:normal}
+.terms{font-size:14px;color:#334155;margin-top:8px}
+.terms span{display:inline-block;background:#f1f5f9;border-radius:6px;padding:0 6px;margin:2px 4px 2px 0}
+.src{font-size:12.5px;color:var(--muted);margin-top:8px;word-break:break-word}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:6px}
+.done{display:inline-flex;gap:6px;align-items:center;font-size:13px;color:var(--muted);cursor:pointer;user-select:none}
+.done input{width:17px;height:17px}
+.totop{font-size:12.5px;color:var(--muted);text-decoration:none}
+.timeline{list-style:none;margin:6px 0 0;padding:0}
+.timeline li{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line)}
+.timeline li:last-child{border-bottom:0}
+.timeline .d{font-weight:800}
+.selftest details{border:1px solid var(--line);border-radius:8px;background:#fff;margin:7px 0}
+.selftest summary{cursor:pointer;padding:8px 12px;font-weight:600}
+.selftest .a{padding:0 12px 10px;color:#1f2937}
+.hidden{display:none!important}
+@media (max-width:680px){
+  body{font-size:15.5px}
+  h1{font-size:24px}
+  .item h3{font-size:17px}
+  .toplist{grid-template-columns:1fr}
+  .toolbar .count{width:100%;margin-left:0}
+  .timeline li{grid-template-columns:72px 1fr}
+}
+@media print{
+  .toolbar,.done,.totop{display:none!important}
+  .item{break-inside:avoid}
+  details.qa>summary .hint{display:none}
+  a{color:inherit;text-decoration:none}
+}
+</style>
+</head>
+<body data-page="ca-daily-2026-12-15">
+<div class="wrap">
+
+<header class="page" id="top">
+  <div class="kicker">Current affairs · Daily briefs</div>
+  <h1>Daily brief: Tuesday 15 December 2026</h1>
+  <div class="sub"><b>Read on</b> Wednesday 16 December · <b>Last updated</b> 16 December 2026</div>
+  <div class="sub">Covers the news of Tuesday 15 December (IST), plus overnight items: the G20’s second and final day in Miami (Tuesday evening and night IST), which ended with the “Doral Declaration” before the PM left for Brussels early on Wednesday; the rise in the Bengal coal mine toll to 18; and the fall in Bank of Maharashtra’s shares this morning. It also picks up two items released late on Monday that yesterday’s brief missed (November’s trade data and the Labour Secretary’s update on the Labour Codes), and a Karnataka High Court gratuity ruling that was widely reported on 15–16 Dec. The India–EU signing is due tonight (IST) and will be in tomorrow’s brief. Continuing stories appear as updates, with links back. 14 cards.</div>
+  <div class="series">Daily briefs:
+    <a href="2026-12-01_to_08_catch_up.html">1–8 Dec catch-up</a>
+    <a href="2026-12-09.html">9 Dec</a>
+    <a href="2026-12-10.html">10 Dec</a>
+    <a href="2026-12-11.html">11 Dec</a>
+    <a href="2026-12-12.html">12 Dec</a>
+    <a href="2026-12-13.html">13 Dec</a>
+    <a href="2026-12-14.html">14 Dec</a>
+    <span class="here">15 Dec</span>
+    <span class="soon">16 Dec</span>
+    <span class="soon">…until the interview</span>
+    · <a href="../../index.html#current-affairs">Home</a>
+  </div>
+</header>
+
+<div class="box">
+  <h2>Before you read: answer the 14 December recall questions from memory</h2>
+  <ul>
+    <li>Open the <a href="2026-12-14.html#recall">14 December brief’s recall questions</a>, answer each one aloud, then tap to check. Re-read any card you got wrong.</li>
+    <li>Those answers still stand, but three stories have moved on: the G20 ended with the <b>Doral Declaration</b>, which India endorsed and Brazil did not (<a href="#d15h">G20 card</a>); SBI’s higher loan rates are now in force and its deposit rates have risen too (<a href="#d15f">SBI card</a>); and PSPCL’s staff now await the orders promised for 18 and 29 Dec (<a href="#d15n">Patiala card</a>). One number from the master brief has changed: the jobs data, now <b>4.7%</b> unemployment and <b>36.1%</b> female labour force participation, for November (<a href="#d15a">first card</a>).</li>
+  </ul>
+</div>
+
+<div class="box">
+  <h2>How to use this page</h2>
+  <ol>
+    <li>Do the 14 December recall questions first (box above).</li>
+    <li>Read the four red <b>★★★</b> cards and say each “Say it like this” answer out loud. Then read the nine ★★ cards, and skim the one ★ card. If time is short, use the toolbar: “★★★ + ★★” first, then “Likely for her”.</li>
+    <li>Try each <b>Likely question</b> before you tap to open the answer.</li>
+    <li>There is no review quiz today; the next one comes with the 16 December brief.</li>
+    <li><b>Tomorrow morning</b>, answer the recall questions at the bottom from memory <em>before</em> you read the 16 December brief.</li>
+  </ol>
+</div>
+
+<div class="box">
+  <h2>What the markers mean</h2>
+  <div class="legend">
+    <span class="badge p3">★★★ MOST LIKELY</span><span>Highest chance of being asked. Know it cold and practise the answer aloud.</span>
+    <span class="badge p2">★★ IMPORTANT</span><span>Likely to come up. Know the gist and one or two numbers.</span>
+    <span class="badge p1">★ GOOD TO KNOW</span><span>Background. Read once.</span>
+    <span class="badge attn">NEEDS ATTENTION</span><span>A trap: a number that changed, something easily confused, or a sensitive topic. Read the purple box.</span>
+    <span class="badge her">LIKELY FOR HER</span><span>Especially likely for her: a woman candidate from Patiala joining Bank of Baroda or Bank of Maharashtra.</span>
+  </div>
+</div>
+
+<div class="toplist">
+  <div class="col red">
+    <h3>Know these cold (★★★)</h3>
+    <ol>
+      <li><a href="#d15a">Jobs data for November: unemployment 4.7%, women’s participation 36.1%</a></li>
+      <li><a href="#d15b">Maharashtra’s ₹57,557 crore drought package; Bank of Maharashtra’s shares fall up to 11.5%</a></li>
+      <li><a href="#d15c">RBI’s new rules for business correspondents, from 1 Apr 2027</a></li>
+      <li><a href="#d15d">India–EU trade agreement to be signed today; US deal follow-ups</a></li>
+    </ol>
+  </div>
+  <div class="col purple">
+    <h3>Traps to avoid</h3>
+    <ul>
+      <li>Jobs: <b>4.7%</b> unemployment and <b>36.1%</b> female participation are <b>November</b> figures (October: 4.9% and 35.0%); urban women’s unemployment is <b>8.2%</b>.</li>
+      <li>Maharashtra’s package is drought relief plus a power-bill arrears waiver, <b>not a farm-loan waiver</b>; the concessions on loans are restructuring and a pause on recovery.</li>
+      <li>Bank of Maharashtra’s fall is a <b>market reaction</b>, not a loss the bank has reported.</li>
+      <li>RBI’s BC rules take effect on <b>1 Apr 2027</b>; the separate Business Facilitator category goes; fixed pay at BC outlets will be set through an <b>IBA committee</b>.</li>
+      <li>India–EU: <b>signing today</b>; in force only after the European Parliament’s consent. US: <b>substantially concluded</b>, not signed.</li>
+      <li>November’s goods trade deficit: a record <b>$49.63 billion</b>; goods and services together: <b>$33.54 billion</b>.</li>
+      <li>Gratuity: dismissal does <b>not</b> forfeit it automatically; only actual loss caused, violence or moral turpitude (now Section 53(6) of the Code on Social Security).</li>
+      <li>107th Amendment: <b>in force</b>; Supreme Court hearing on <b>6 Jan</b>; <b>no stay</b>. The Delimitation Commission is not yet set up.</li>
+      <li>Bank of Baroda’s 13–15% loan-growth guidance was <b>retained</b>, not raised (it was raised on 30 Oct).</li>
+    </ul>
+  </div>
+</div>
+
+<div class="toolbar" role="toolbar" aria-label="Filters">
+  <span class="lab">Show:</span>
+  <button data-filter="all" class="on">All</button>
+  <button data-filter="p3">★★★ Most likely</button>
+  <button data-filter="p23">★★★ + ★★</button>
+  <button data-filter="attn">Needs attention</button>
+  <button data-filter="her">Likely for her</button>
+  <span class="sep"></span>
+  <button id="openAll">Open all answers</button>
+  <button id="closeAll">Close all</button>
+  <span class="count"><span id="shown"></span> · <span id="progress"></span></span>
+</div>
+
+<!-- ============ MUST KNOW ============ -->
+<section class="theme">
+<h2 class="sec">Most likely to be asked</h2>
+
+<article class="item p3" id="d15a" data-p="3" data-attn="1" data-her="1">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge her">LIKELY FOR HER</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">Released Tue 15 Dec</span><span class="badge tag">HR · jobs data · update</span></div>
+  <h3>Jobs data for November: unemployment falls to 4.7%, and women’s labour force participation rises to 36.1%, its highest in a year</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>MoSPI’s monthly <b>Periodic Labour Force Survey (PLFS)</b> bulletin for <b>November 2026</b>, released on <b>15 Dec</b>, puts unemployment at <b>4.7%</b>, down from <b>4.9%</b> in October and the same as a year earlier. The figures use the current weekly status measure for people aged <b>15 and above</b>, from a sample of 3,70,889 people.</li>
+    <li><b>Towns and villages:</b> urban unemployment fell to <b>6.3%</b> (from 6.7%), its lowest since November 2025; rural unemployment fell to <b>3.9%</b> (from 4.2%).</li>
+    <li><b>Women:</b> female labour force participation rose <b>1.1 points</b> to <b>36.1%</b> (October 35.0%; November 2025 35.1%), the highest in the past year. Rural women: <b>40.8%</b>; urban women: <b>26.4%</b>. The share of women actually in work (the female worker population ratio) rose 1.1 points to <b>34.4%</b>.</li>
+    <li><b>Women’s unemployment</b> fell to <b>4.7%</b> (from 5.0%): <b>8.2%</b> in towns (from 8.7%) and 3.6% in villages (from 3.8%). Men’s unemployment fell to 4.6% (from 4.9%).</li>
+    <li><b>Overall:</b> labour force participation rose to <b>56.3%</b> (from 55.7%), and the worker population ratio reached a one-year high of <b>53.7%</b>.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> it is a standard interview question, and the women’s numbers matter to a bank twice over. As a lender, more women in work means more demand for accounts, self-help group loans and credit for women entrepreneurs, especially in villages, where participation is rising fastest. As an employer, the low participation of urban women (about one in four) and their higher unemployment (8.2%) show why safe postings, crèches, flexible arrangements and fair promotions matter for recruiting and keeping women staff.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li><b>New numbers:</b> say <b>4.7%</b> unemployment and <b>36.1%</b> female participation <b>for November</b>. The master brief’s 4.9% and 35.0% are October’s.</li>
+      <li>Always name the survey, the month and the measure (monthly PLFS, current weekly status, age 15+). Quarterly and annual “usual status” figures are different numbers.</li>
+      <li>Year on year, overall unemployment is <b>unchanged</b> at 4.7%; the fall is against October.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“What does the latest jobs data show, especially for women?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Monthly PLFS for November (released 15 Dec): unemployment 4.7% (October 4.9%); urban 6.3%, rural 3.9%.</li>
+        <li>Female labour force participation 36.1%, a one-year high, led by rural women (40.8%); urban women only 26.4%.</li>
+        <li>Urban women’s unemployment is still 8.2%, well above the overall 4.7%.</li>
+        <li>Banks help as lenders (self-help groups, Stand-Up India, Mudra loans for women) and as employers (safe postings, crèches, mentoring, transparent promotions).</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “The latest monthly labour force survey, for November, shows unemployment down to 4.7 per cent from 4.9 per cent in October. Women’s labour force participation rose to 36.1 per cent, the highest in a year, mainly because more rural women are working. But only about a quarter of urban women are in the labour force, and 8.2 per cent of them are unemployed. So banks can help twice: as lenders to women entrepreneurs and self-help groups, and as employers that make it easier for women to stay and grow.”</p>
+    </div>
+  </details>
+  <div class="more">Background: <a href="../master_brief/01_hr_labour_employment.html#d2">Master brief 01, jobs data</a> · <a href="../master_brief/00_people_and_numbers.html#nu9">Master brief 00, the jobs numbers</a> · <a href="../master_brief/04_government_schemes_policy.html#gs7">Master brief 04, Stand-Up India</a> · <a href="../../modules/07_talent_engagement_retention_analytics.html">Module 07, Talent, engagement and retention</a></div>
+  <div class="terms">Hindi terms: <span>आवधिक श्रम बल सर्वेक्षण: Periodic Labour Force Survey</span><span>बेरोज़गारी दर: unemployment rate</span><span>श्रम बल भागीदारी दर: labour force participation rate</span><span>कामगार जनसंख्या अनुपात: worker population ratio</span></div>
+  <div class="src">Sources: <a href="https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/dec/doc_10762_20261215_15481101.pdf">MoSPI press note (PLFS monthly bulletin, November 2026), 15 Dec 2026</a> · <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349810&amp;lang=1&amp;reg=3">MoSPI via PIB, 15 Dec 2026</a> · <a href="https://www.business-standard.com/economy/news/india-s-unemployment-rate-eases-to-4-7-in-november-shows-govt-data-126121500984_1.html">Business Standard, 15 Dec 2026</a> · <a href="https://www.livemint.com/economy/unemployment-rate-plfs-rural-urban-nso-mospi-economy-data-11797333752215.html">Mint, 15 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p3" id="d15b" data-p="3" data-attn="1" data-her="1">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge her">LIKELY FOR HER</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">15–16 Dec</span><span class="badge tag">Her banks · Bank of Maharashtra · farm credit</span></div>
+  <h3>Maharashtra announces a ₹57,557 crore drought package, with crop-loan restructuring and a pause on recoveries in 316 talukas; Bank of Maharashtra’s shares fall as much as 11.5%</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>The package:</b> on <b>15 Dec</b>, Chief Minister <b>Devendra Fadnavis</b> announced it in the Assembly in Nagpur for the <b>316</b> of the state’s 358 talukas declared drought-hit; rainfall was 19% below average. Farmers in drought-hit villages get <b>₹2,000 a month for five months, January to May 2027</b>, paid straight into their bank accounts (₹10,000 crore set aside), plus <b>₹19,972 crore</b> of crop-loss compensation under the revised national disaster-relief norms. The ₹5,000 per farmer paid before Diwali will not be adjusted against it.</li>
+    <li><b>Other items:</b> free foodgrain for six months (₹1,110 crore), fodder camps (₹5,250 crore), water tankers and other scarcity measures (₹3,763 crore), and <b>₹6,728 crore</b> for rural jobs under VB-G RAM G (3.53 crore person-days). Separately, <b>₹69,450 crore</b> of unpaid farm power bills is waived for pumps of up to 7.5 HP.</li>
+    <li><b>What touches lenders:</b> drought talukas get 12 concessions, including <b>restructuring of crop loans</b> and <b>suspension of loan recovery</b>. A law will be brought in this session to stop microfinance firms charging compound interest and recovering loans by force; recovery would be allowed only through civil courts. Of 25 lakh farmers eligible under the state’s loan waiver, 20 lakh have been paid (The Times of India).</li>
+    <li><b>The shares:</b> on <b>16 Dec</b>, Bank of Maharashtra’s shares fell as much as <b>11.5%</b> in morning trade, to ₹92.25 (Moneycontrol), their steepest one-day fall since June 2024; Business Standard reported a 10.3% fall to ₹93.4. The Nifty PSU Bank index was down 2.7%.</li>
+    <li><b>Why the market worried:</b> SBI Securities’ Sunny Agrawal said about <b>40%</b> of the bank’s branches are in the state and its farm loans could deteriorate, and also cited the Supreme Court’s pension ruling (Business Standard). CNBC-TV18 reports that <b>₹1.71 lakh crore</b> of its loans, <b>52%</b> of the total, are in Maharashtra, and its farm book is <b>₹44,408 crore</b>. After its September-quarter results, management had said it saw no significant farm stress, and that historically 10–15% of eligible farmers opt for restructuring, needing about 5% extra provisioning.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> for Bank of Maharashtra the home state is most of the business, so a drought there is a people problem as much as a credit one. Branches in drought districts will need staff trained to restructure eligible loans quickly and fairly under RBI’s calamity-relief rules, to handle the rush that monthly benefit payments bring, and to switch recovery teams from collection to counselling. Workloads and stress in those branches need watching, and the proposed microfinance law is a reminder that coercive recovery is under scrutiny, so the bank’s own recovery agents must follow fair-practice rules.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li><b>Not a farm-loan waiver:</b> the package is relief payments, compensation and a power-bill arrears waiver. On loans, the concessions are <b>restructuring</b> and a <b>pause on recovery</b> in drought talukas.</li>
+      <li>The share fall is a <b>market reaction</b>, not a loss the bank has reported.</li>
+      <li>Say <b>₹57,557 crore</b> (The Hindu, The Times of India); a few reports print ₹57,757 crore.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Maharashtra has announced drought relief and a pause on farm-loan recoveries, and Bank of Maharashtra’s shares fell. What does it mean for the bank, and what would you do as its HR officer?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>₹57,557 crore for 316 drought-hit talukas: ₹2,000 a month for farmers (January to May), ₹19,972 crore of crop-loss compensation, food, fodder, water and rural jobs; separately a ₹69,450 crore power-arrears waiver.</li>
+        <li>For lenders: restructuring of crop loans and a pause on recovery; a proposed law against coercive microfinance recovery.</li>
+        <li>The bank has about half its loans in Maharashtra and a ₹44,408 crore farm book, so the market fears higher restructuring and provisions; management had said it saw no significant farm stress.</li>
+        <li>HR: train branch staff on restructuring under RBI’s rules, staff up for benefit-payment rushes, shift recovery teams to counselling, and watch workloads and stress in drought districts.</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “On 15 December Maharashtra announced a ₹57,557 crore drought package for 316 talukas: ₹2,000 a month for farmers from January to May, crop-loss compensation, and concessions such as restructuring crop loans and pausing recoveries. Bank of Maharashtra’s shares fell about 11 per cent the next morning because roughly half its loans are in the state, though that is a market worry, not a loss the bank has reported. Its task now is to restructure eligible loans quickly under RBI’s rules while keeping its farm book healthy. As HR, I would train branch staff for the restructuring and the rush of benefit payments, move recovery teams towards counselling, and watch workloads in the drought districts.”</p>
+    </div>
+  </details>
+  <div class="view"><span class="lbl">Balanced view:</span> <b>For relief:</b> forcing repayment from farmers who have lost a crop pushes them to moneylenders and turns stress into bad loans. <b>Against blanket relief:</b> long pauses and repeated relief can weaken the habit of repaying and raise banks’ provisions. <b>Sensible stance:</b> targeted, time-bound restructuring under RBI’s norms, with direct cash support to farmers, rather than blanket waivers.</div>
+  <div class="more">Background: <a href="../master_brief/02_banking_and_psbs.html#bk13">Master brief 02, Bank of Maharashtra in 2026</a> · <a href="../master_brief/03_rbi_and_economy.html#ec8">Master brief 03, the driest monsoon in 11 years</a> · <a href="../master_brief/06_national_international.html#ni14">Master brief 06, disasters and RBI’s relief rules</a> · <a href="2026-12-14.html#d14g">14 Dec brief, PSU bank shares and the pension ruling</a></div>
+  <div class="terms">Hindi terms: <span>सूखा राहत पैकेज: drought relief package</span><span>ऋण पुनर्गठन: loan restructuring</span><span>वसूली स्थगन: suspension of recovery</span><span>प्रत्यक्ष लाभ अंतरण: direct benefit transfer</span></div>
+  <div class="src">Sources: <a href="https://www.thehindu.com/news/national/maharashtra/maharashtra-government-announces-57557-crore-relief-package-for-drought-hit-farmers/article71818906.ece">The Hindu, 15 Dec 2026</a> · <a href="https://timesofindia.indiatimes.com/city/nagpur/fadnavis-announces-rs-57557cr-drought-relief-package-rs-2000-monthly-aid-for-farmers/articleshow/136770526.cms">The Times of India, 16 Dec 2026</a> · <a href="https://www.business-standard.com/markets/news/bom-shares-plunge-10-as-state-announces-farmer-relief-package-126121600220_1.html">Business Standard, 16 Dec 2026</a> · <a href="https://www.cnbctv18.com/market/bank-of-maharashtra-share-price-fall-explained-key-factors-maharashtra-drought-relief-package-exposure-impact-20055365.htm">CNBC-TV18, 16 Dec 2026</a> · <a href="https://www.moneycontrol.com/news/business/markets/bank-of-maharashtra-shares-plunge-11-5-suffer-biggest-single-day-fall-in-two-and-a-half-years-psu-banks-fall-14105085.html">Moneycontrol, 16 Dec 2026</a>. CNBC-TV18 and Moneycontrol are not on the approved list; they are used only for the bank’s exposure figures and the size of the share fall.</div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p3" id="d15c" data-p="3" data-attn="1" data-her="0">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">Issued Tue 15 Dec · in force 1 Apr 2027</span><span class="badge tag">RBI · financial inclusion · outsourced workforce</span></div>
+  <h3>RBI rewrites the rules for business correspondents: two kinds of outlet, a fixed-plus-variable pay structure with the fixed part set through IBA, pay linked to customer satisfaction, and no sharing of credit risk, from 1 Apr 2027</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>On <b>15 Dec</b>, RBI issued final <b>Branch Authorisation Amendment Directions</b> for seven kinds of bank (commercial, small finance, payments, local area, regional rural, urban co-operative and rural co-operative banks), after reviewing the business correspondent (BC) framework and consulting on a draft from <b>6 Apr 2026</b>. They take effect on <b>1 Apr 2027</b>.</li>
+    <li><b>Only two structures:</b>
+      <ul>
+        <li><b>BC Banking Outlet (BC-BO):</b> a fixed-point outlet, open at least <b>4 hours a day, 5 days a week</b>, offering only the bank’s authorised services, online only. It can open accounts, take cash deposits and withdrawals, make transfers, enrol people in social security schemes, do preliminary processing of loan applications, disburse small loans, monitor loans and help recover them, sell insurance, mutual funds, pension products and credit cards, update KYC and take complaints.</li>
+        <li><b>BC Banking Touchpoint (BC-BT):</b> a smaller point limited to biometric e-KYC account opening, cash deposits, withdrawals and transfers within the bank’s limits, scheme enrolment and KYC updates, all end-to-end digital.</li>
+      </ul>
+    </li>
+    <li><b>Pay:</b> every person running a BC-BO must get a <b>fixed and a variable</b> component. The fixed part will be set by the <b>Indian Banks’ Association</b> through a standing committee (which includes BCs) and benchmarked to an external indicator; the variable part must reflect <b>customer satisfaction</b>, not merely the volume of transactions. Banks decide pay at touchpoints. Bank boards must review BC operations, including what BCs are paid.</li>
+    <li><b>Guardrails:</b> no BC may take on or share the bank’s <b>credit risk</b>, whether by guarantee, credit enhancement or anything similar. Individual BCs and fixed-point outlets must work for <b>one bank only</b> (corporate BCs may serve several, with safeguards). BCs may not operate inside branches run by bank employees, except at Digital Banking Units. Banks must vet BCs, inspect outlets by surprise and monitor transactions, and remain responsible for what BCs do.</li>
+    <li><b>Business Facilitators go:</b> RBI says their work is similar to BCs’, so the separate category ends; banks must bring them into the BC framework or treat them as other outsourcing.</li>
+    <li><b>Other points:</b> banks may convert employee-run branches into BC outlets, and back, in rural centres and for sole outlets in semi-urban centres without district committee approval (Business Standard). A BC with no logins or transactions for <b>60 days</b> is marked inactive on IBA’s BC registry and must be re-checked before transacting again (BusinessLine).</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> business correspondents are a bank’s extended, outsourced workforce in villages: they open Jan Dhan accounts, pay out benefits and enrol people in insurance and pension schemes. A predictable fixed income reduces churn and the pressure to mis-sell, and tying incentives to customer satisfaction rewards good service rather than volume. HR and operations will have to help redesign BC pay, set training and certification, manage the agencies under the outsourcing rules, and decide which rural outlets are run by staff and which by BCs.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li><b>Not in force yet:</b> the rules apply from <b>1 Apr 2027</b>; banks must realign existing BC arrangements by then.</li>
+      <li><b>BC vs BF:</b> the Business Facilitator category is being abolished; only the two BC structures remain.</li>
+      <li>The fixed pay for BC outlets is set through an <b>IBA standing committee</b>, not by RBI and not by each bank; banks set pay only at touchpoints.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“What is a business correspondent, and what has RBI changed? How should a bank pay its BCs?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>A BC is a person or firm that delivers banking services on the bank’s behalf, mostly where there is no branch; the bank stays responsible for its conduct.</li>
+        <li>From 1 Apr 2027: only BC Banking Outlets (at least 4 hours a day, 5 days a week, wide services) and BC Banking Touchpoints (limited, fully digital).</li>
+        <li>Pay at outlets: a fixed part set through an IBA committee and benchmarked externally, plus a variable part that includes customer satisfaction; no sharing of credit risk; one bank per individual BC.</li>
+        <li>Business Facilitators are abolished as a separate category.</li>
+        <li>For HR: fair and predictable pay, training and certification, service-based incentives, and monitoring of agencies.</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “A business correspondent is a person or firm that delivers banking services for a bank, mostly in villages without a branch. On 15 December RBI issued final rules, effective 1 April 2027, that allow only two set-ups: a full banking outlet open at least four hours a day, five days a week, and a smaller digital touchpoint. People running outlets must get a fixed amount, set through an IBA committee, plus a variable part that reflects customer satisfaction rather than just volumes, and BCs can no longer share the bank’s credit risk. For HR, it means treating BCs as part of our service chain, with fair pay, proper training and incentives that reward good service.”</p>
+    </div>
+  </details>
+  <div class="more">Background: <a href="../master_brief/04_government_schemes_policy.html#gs4">Master brief 04, Jan Dhan at 12</a> · <a href="../master_brief/04_government_schemes_policy.html#gs5">Master brief 04, Jan Suraksha and DBT</a> · <a href="2026-12-12.html#d12b">12 Dec brief, the Finance Minister on local staff for last-mile banking</a> · <a href="2026-12-14.html#d14d">14 Dec brief, unions on regular staff and incentives</a> · <a href="../../modules/06_compensation_and_bank_pay.html">Module 06, Compensation and bank pay</a></div>
+  <div class="terms">Hindi terms: <span>व्यवसाय प्रतिनिधि (बिज़नेस करेस्पॉन्डेंट): business correspondent</span><span>वित्तीय समावेशन: financial inclusion</span><span>नियत और परिवर्तनशील भुगतान: fixed and variable pay</span><span>ग्राहक संतुष्टि: customer satisfaction</span></div>
+  <div class="src">Sources: <a href="https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64201">RBI, 15 Dec 2026</a> · <a href="https://www.business-standard.com/finance/news/rbi-overhauls-business-correspondent-norms-prohibits-credit-risk-sharing-126121501443_1.html">Business Standard, 15 Dec 2026</a> · <a href="https://www.thehindubusinessline.com/money-and-banking/rbi-creates-two-tier-bc-structure-proposes-fixed-pay-framework/article71819202.ece">BusinessLine, 15 Dec 2026</a> · <a href="https://bfsi.economictimes.indiatimes.com/articles/rbi-mandates-two-operating-models-for-business-correspondents-asks-banks-to-realign-networks/136767520">ETBFSI (The Economic Times’ banking site), 15 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p3" id="d15d" data-p="3" data-attn="1" data-her="1">
+  <div class="badges"><span class="badge p3">★★★ MOST LIKELY</span><span class="badge her">LIKELY FOR HER</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">Brussels, Wed 16 Dec</span><span class="badge tag">Trade · diplomacy · update</span></div>
+  <h3>The PM flies to Brussels to sign the India–EU free trade agreement today; at home, Goyal says the US deal guards against future tariffs, and industry names Punjab among the likely gainers</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>The trip:</b> after the G20, the PM left Miami early on <b>16 Dec</b> (IST) for an official visit to <b>Belgium on 16–17 Dec</b>, the last leg of his tour, at the invitation of European Council President <b>António Costa</b>, European Commission President <b>Ursula von der Leyen</b> and Belgian Prime Minister <b>Bart De Wever</b>. His programme includes a joint meeting with Mr Costa and Ms von der Leyen to review the strategic partnership, a meeting with European Parliament President <b>Roberta Metsola</b>, an interaction with leaders of all <b>27</b> EU countries and an India–EU Business Roundtable.</li>
+    <li><b>The signing:</b> the free trade agreement is due to be signed today in the margins of the EU–India leaders’ meeting (indicative time <b>18:30 in Brussels, about 11 pm IST</b>), followed by dinner with EU leaders. Talks were concluded on <b>27 Jan 2026</b>, and the EU Council authorised the signing on <b>9 Dec</b>. It is the largest trade deal either side has concluded, covering trade of about <b>€180 billion</b> a year.</li>
+    <li><b>What is in it</b> (Council of the EU): India fully removes duties on <b>93%</b> of EU imports by value (96.6% with partial cuts), and the EU on <b>91.4%</b> of imports from India (almost <b>99%</b> with partial cuts). Some cuts are phased over three, five or seven years. Duties on EU cars fall from up to 110% to <b>10%</b> within a quota of 2,50,000 cars a year; machinery, medicines and chemicals go to zero; wine falls from 150% to 20–30%. It includes binding commitments on labour rights and gender equality. Investment protection and geographical indications are being negotiated separately.</li>
+    <li><b>After signing:</b> it goes to the <b>European Parliament for consent</b>, then the Council concludes it; it can apply provisionally once both sides complete their internal procedures.</li>
+    <li><b>US deal follow-ups (15 Dec):</b> Commerce Minister <b>Piyush Goyal</b> said labour-intensive, MSME-led sectors with about <b>$30 billion</b> of exports to the US gain, that India’s tariff will be lower than its competitors’, and that the deal has safeguards against future tariffs; cereals, rice, wheat, millets, poultry, meat, maize and GM foods stay out. The PHD Chamber said Tamil Nadu, Gujarat, Uttar Pradesh, Haryana, Maharashtra and <b>Punjab</b> are likely to gain, especially in knitwear, ready-made garments, man-made fibre textiles and home furnishings; auto-parts makers welcomed a preferential tariff quota. The deal is still not signed or in force.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> two big markets opening at once means more export orders, and so more export credit, trade finance, forex and hedging work, much of it for MSMEs in labour-intensive sectors. Punjab’s textile and garment units are among the expected gainers, so branches in Punjab’s industrial centres will need staff trained in trade finance and forex. The EU deal’s labour and gender commitments also matter to exporters’ compliance, which lenders increasingly check.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li><b>Signed is not in force:</b> after today’s signing, the EU deal still needs the European Parliament’s consent and both sides’ procedures.</li>
+      <li><b>Four deals, four stages:</b> UK <b>in force</b> (15 Jul 2026); Canada <b>concluded</b> (12 Dec); EU <b>signing today</b>; US interim deal <b>substantially concluded</b> (14 Dec), with only a joint statement signed.</li>
+      <li>The EU percentages are by <b>value of trade</b>, and the higher figures include partial cuts.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“India signs its free trade agreement with the EU today. What is in it, and when will it take effect?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Concluded 27 Jan 2026; signing today in Brussels at the PM’s meeting with Costa and von der Leyen; covers about €180 billion of trade a year.</li>
+        <li>EU removes duties fully on 91.4% of imports from India (almost 99% with partial cuts); India on 93% (96.6%), including cars cut to 10% within a quota.</li>
+        <li>In force only after the European Parliament’s consent and both sides’ procedures; provisional application is possible before full entry into force.</li>
+        <li>US deal: substantially concluded, not signed; Goyal says it protects farm products and guards against future tariffs.</li>
+        <li>For banks: export credit and forex business for MSME exporters, including Punjab’s textile units.</li>
+      </ul>
+      <p class="say"><span class="lbl">Say it like this:</span> “The India–EU free trade agreement, concluded in January, is due to be signed today in Brussels at the Prime Minister’s meeting with António Costa and Ursula von der Leyen. It covers about 180 billion euros of trade a year: the EU will fully remove duties on about 91 per cent of imports from India, almost 99 per cent with partial cuts, and India on 93 per cent, including cutting car duties from up to 110 per cent to 10 per cent within a quota. Signing is not entry into force, because the European Parliament must consent first, and the US deal is a step behind: substantially concluded but not yet signed. For banks, both mean more export credit and forex work for labour-intensive MSMEs, including Punjab’s garment and textile units.”</p>
+    </div>
+  </details>
+  <div class="more">Background: <a href="2026-12-14.html#d14b">14 Dec brief, the US deal “substantially concluded”</a> · <a href="2026-12-09.html#d9g">9 Dec brief, the EU clears the deal for signing</a> · <a href="../master_brief/03_rbi_and_economy.html#ec10">Master brief 03, trade pacts</a> · <a href="../master_brief/06_national_international.html#ni7">Master brief 06, trade deals as diplomacy</a> · <a href="../master_brief/05_punjab_and_patiala.html#pb11">Master brief 05, Punjab’s exporters</a></div>
+  <div class="terms">Hindi terms: <span>मुक्त व्यापार समझौता: free trade agreement</span><span>हस्ताक्षर: signature</span><span>अनंतिम रूप से लागू करना: provisional application</span><span>यूरोपीय संसद की सहमति: European Parliament’s consent</span></div>
+  <div class="src">Sources: <a href="https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/">Council of the EU, 9 Dec 2026</a> · <a href="https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/16/">Council of the EU (leaders’ meeting page), 16 Dec 2026</a> · <a href="https://ddnews.gov.in/en/pm-modi-departs-for-belgium-after-concluding-g20-summit-engagements-in-miami/">DD News (MEA’s programme), 16 Dec 2026</a> · <a href="https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-provides-safeguards-against-future-tariffs-trade-minister-piyush-goyal-says/articleshow/136745108.cms">The Economic Times (Goyal), 15 Dec 2026</a> · <a href="https://www.thehindu.com/business/Industry/indian-and-us-industry-bodies-hail-trade-deal-point-to-sectoral-state-wise-benefits/article71817548.ece">The Hindu (industry bodies), 15 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ IMPORTANT ============ -->
+<section class="theme">
+<h2 class="sec">Important</h2>
+
+<article class="item p2" id="d15e" data-p="2" data-attn="0" data-her="1">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge her">LIKELY FOR HER</span><span class="badge tag">Notice dated 15 Dec · apply 16–31 Dec</span><span class="badge tag">Her banks · recruitment</span></div>
+  <h3>Bank of Maharashtra advertises 500 posts of Generalist Officer in Scale II for experienced bankers, to fill leadership roles in its expanding branch network</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>On <b>15 Dec</b>, Bank of Maharashtra issued a notification (Project 2026-27, Phase II) for <b>500 permanent posts</b> of Generalist Officer in <b>Scale II</b>. Online applications run from <b>16 to 31 Dec 2026</b>. The bank says it is “expanding its national footprints” and wants professionals “for its leadership roles at Branches”.</li>
+    <li><b>Who qualifies:</b> graduates in any discipline, or chartered accountants (CMA, CFA or ICWA desirable), with at least <b>three years’ experience as an officer</b> in a scheduled public or private sector bank after qualifying; experience in credit or as a branch head is preferred. Age 22–35, with the usual relaxations; eligibility is reckoned as on 31 Oct 2026.</li>
+    <li><b>Reservation:</b> SC 75, ST 37, OBC 135, EWS 50 and unreserved 203, with 20 posts for persons with benchmark disabilities (five in each of four groups).</li>
+    <li><b>The job:</b> running branch operations and customer service, and appraising, processing, monitoring and recovering retail, farm and MSME loans. Postings can be anywhere in India.</li>
+    <li><b>Terms:</b> Scale II basic pay starts at <b>₹64,820</b> (rising to ₹93,960); probation of <b>six months</b>; a service bond of <b>₹3 lakh</b> for at least <b>two years</b>.</li>
+    <li><b>Selection:</b> an online test (150 questions in two hours, with a quarter mark deducted for each wrong answer), screening and an interview; the minimum is 50% for unreserved and EWS candidates and 45% for SC, ST, OBC and PwBD candidates.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> this is lateral hiring: bringing experienced officers straight into middle management to staff branches quickly. Bank of Maharashtra plans 1,000 new branches over five years (its annual report), and new branches need ready branch heads and credit officers. HR’s job is to balance that speed against the promotion hopes of its own staff, to onboard officers from other banks into its systems and credit culture, and to use probation and the bond to assess and keep them.</div>
+  <div class="note"><span class="lbl">Note:</span> this is the bank’s own recruitment of experienced officers, not an entry-level drive. Vacancy numbers are provisional, as the notification says.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Bank of Maharashtra is hiring 500 experienced officers directly into Scale II. Why would a bank hire laterally instead of promoting from within, and how would you make it work?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Speed and skills: expansion needs branch heads and credit officers now, faster than internal promotion can supply them.</li>
+        <li>Fairness inside: keep promotion channels predictable, explain why lateral hiring is limited to specific gaps, and don’t block internal candidates.</li>
+        <li>Onboarding: a short induction on the bank’s credit policy and systems, a mentor for each new officer, and early check-ins.</li>
+        <li>Retention and assessment: six months’ probation, a two-year bond, and tracking of early exits.</li>
+        <li>Compliance: follow the reservation roster and a transparent, merit-based process.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="view"><span class="lbl">Balanced view:</span> <b>For:</b> lateral hires bring ready skills and fresh practice from other banks, and fill gaps quickly for expansion. <b>Against:</b> they can demoralise internal staff waiting for promotion, and outsiders may take time to fit in. <b>Sensible stance:</b> a blend: lateral hiring for specific skills and growth areas, alongside regular, predictable internal promotions.</div>
+  <div class="more">Background: <a href="2026-12-01_to_08_catch_up.html#r7">Catch-up, Bank of Maharashtra plans 1,000 branches</a> · <a href="../master_brief/02_banking_and_psbs.html#bk13">Master brief 02, Bank of Maharashtra in 2026</a> · <a href="../master_brief/01_hr_labour_employment.html#d1">Master brief 01, record hiring in PSBs</a> · <a href="../../modules/03_recruitment_selection_onboarding.html">Module 03, Recruitment, selection and onboarding</a></div>
+  <div class="terms">Hindi terms: <span>पार्श्व भर्ती (लेटरल हायरिंग): lateral hiring</span><span>मध्य प्रबंधन ग्रेड स्केल-II: middle management grade Scale II</span><span>परिवीक्षा अवधि: probation period</span><span>सेवा बंधपत्र (बॉन्ड): service bond</span></div>
+  <div class="src">Sources: <a href="https://wpmedia.prabhatkhabar.com/uploads/2026/12/15/1797322302131/bank-of-maharashtra-d95b43.pdf">Bank of Maharashtra’s notification, 15 Dec 2026</a> (a copy hosted by Prabhat Khabar) · <a href="https://www.hindustantimes.com/education/employment-news/bank-of-maharashtra-generalist-officer-recruitment-2026-apply-for-500-posts-at-bankofmaharashtrabankin-101797322693604.html">Hindustan Times, 15 Dec 2026</a> · <a href="https://www.ndtv.com/education/bank-of-maharashtra-recruitment-2026-notification-out-for-500-generalist-officer-posts-apply-from-december-16-12467856">NDTV, 15 Dec 2026</a> (not on the approved list)</div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="d15f" data-p="2" data-attn="0" data-her="1">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge her">LIKELY FOR HER</span><span class="badge tag">15–16 Dec</span><span class="badge tag">Banking &amp; PSBs · rates · her banks · update</span></div>
+  <h3>SBI raises deposit rates by up to 30 bps and launches a 777-day deposit as its higher loan rates take effect; a brokerage says Bank of Baroda may lift IT spending to 15% of operating profit</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>SBI’s deposits, from 15 Dec</b> (retail, below ₹3 crore): 46–90 days <b>5.00%</b> (from 4.90%); 91–179 days <b>5.20%</b> (from 4.90%, the biggest rise, 30 bps); one year to under two years <b>6.50%</b> (from 6.25%); two years to under three years <b>6.65%</b> (from 6.40%). Other tenors are unchanged, for example three to five years at 6.30% and five to ten years at 6.05%. Senior citizens get 0.50% more.</li>
+    <li><b>Special schemes:</b> a new <b>Sapta Nidhi-777</b> deposit (777 days) at <b>6.75%</b> (7.25% for senior citizens, 7.35% for those over 80); the 444-day <b>Amrit Vrishti</b> rises from 6.45% to <b>6.60%</b>.</li>
+    <li><b>SBI’s loan rates</b> rose the same day, as reported yesterday: EBLR <b>8.65%</b> plus premiums, RLLR 8.25% plus premium, one-year MCLR 8.95%.</li>
+    <li><b>Bank of Baroda</b> (ETBFSI, 16 Dec, citing a Motilal Oswal Financial Services report): the bank has room to raise IT spending to as much as <b>15% of operating profit</b>, from about 10%, as it expands its AI and digital work; it has set up a dedicated AI department and hired AI engineers. It is aiming for a return on assets above 1% (close to 1% for 2026-27), has <b>kept</b> its 2026-27 loan-growth guidance at <b>13–15%</b>, led by retail, farm and MSME loans (64% of its domestic book), and expects margins near the top of its 2.75–2.95% range in the second half. Gross bad loans were 1.78% and net 0.37% in the September quarter. The report adds that a <b>wage revision</b> in January–March 2028 could raise operating expenses by <b>10–12%</b>.</li>
+    <li>Bank of Baroda had <b>raised</b> its guidance on <b>30 Oct</b>, from 12–14% to 13–15% for loans and from 10–12% to 11–13% for deposits (BusinessLine).</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> with loans growing faster than deposits, banks are competing for savers with special-tenor schemes, and staff need to explain them honestly, without mis-selling. Bank of Baroda’s numbers show where the money is going next: technology and AI, which need new skills and reskilling, and the next wage settlement (the present one runs to October 2027), whose cost HR has to plan for and justify with productivity.</div>
+  <div class="note"><span class="lbl">Note:</span> Bank of Baroda’s guidance was <b>kept</b> at 13–15%, not raised again; the IT and wage-cost figures are a brokerage’s reading of management’s comments, as reported by ETBFSI.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Banks are launching special deposit schemes such as SBI’s 777-day deposit. Why, and what should staff be told about selling them?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Why: the repo rate is up, and loans are growing faster than deposits, so banks need longer-term deposits; special tenors raise rates for chosen maturities without repricing the whole book.</li>
+        <li>SBI from 15 Dec: one to two years 6.50%, two to three years 6.65%, Sapta Nidhi-777 at 6.75%, Amrit Vrishti 6.60%.</li>
+        <li>Selling: explain lock-in, premature-withdrawal penalties and tax clearly; match the product to the customer’s need; no pressure tactics.</li>
+        <li>Targets: include conduct and customer outcomes, not just volumes.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Background: <a href="2026-12-14.html#d14c">14 Dec brief, SBI’s loan rates and Bank of Baroda’s deposit rates</a> · <a href="2026-12-13.html#d13a">13 Dec brief, loans racing ahead of deposits</a> · <a href="../master_brief/02_banking_and_psbs.html#bk12">Master brief 02, Bank of Baroda in 2026</a> · <a href="../master_brief/01_hr_labour_employment.html#a2">Master brief 01, the next wage settlement</a></div>
+  <div class="terms">Hindi terms: <span>सावधि जमा: term deposit</span><span>विशेष अवधि जमा योजना: special-tenor deposit scheme</span><span>परिचालन व्यय: operating expenses</span><span>वेतन संशोधन: wage revision</span></div>
+  <div class="src">Sources: <a href="https://sbi.bank.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits">SBI, retail term deposit rates from 15 Dec 2026 (page updated 14 Dec)</a> · <a href="https://economictimes.indiatimes.com/wealth/invest/sbi-hikes-fd-interest-rates-by-up-to-30-bps-from-today-december-15-2026-introduces-sapta-nidhi-777special-deposit-scheme/articleshow/136746952.cms">The Economic Times, 15 Dec 2026</a> · <a href="https://www.business-standard.com/finance/personal-finance/fixed-deposit-rates-up-to-8-75-sbi-bob-dcb-bank-and-nbfcs-revise-rates-126121500462_1.html">Business Standard, 15 Dec 2026</a> · <a href="https://bfsi.economictimes.indiatimes.com/articles/bank-of-baroda-steps-up-ai-push-may-raise-it-spending-to-15-of-operating-profit/136775696">ETBFSI (The Economic Times’ banking site), 16 Dec 2026</a> · <a href="https://www.thehindubusinessline.com/money-and-banking/bank-of-baroda-logs-highest-quarterly-net-profit-at-6532-cr-in-q2fy27/article71645747.ece">BusinessLine, 30 Oct 2026</a>. ETBFSI’s Bank of Baroda figures come from a Motilal Oswal report, not from the bank.</div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="d15g" data-p="2" data-attn="1" data-her="0">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">Reported 11–16 Dec</span><span class="badge tag">HR · gratuity · discipline</span></div>
+  <h3>Karnataka High Court: a bank cannot forfeit a dismissed officer’s gratuity over the “risk” of loss without proving actual loss, or seize it to recover his staff loans</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>A division bench of Justices <b>M. Nagaprasanna</b> and <b>Hema Kulkarni</b> dismissed <b>Canara Bank</b>’s appeal. LiveLaw reported the judgment on 11 Dec; Deccan Herald and The Times of India reported it on 15 and 16 Dec.</li>
+    <li><b>The case:</b> a former manager of Syndicate Bank (now part of Canara Bank) was dismissed after disciplinary proceedings begun just before his retirement, for allegedly sanctioning loans said to be fictitious and without adequate security. The bank proposed to forfeit his gratuity because his acts had exposed it to the <b>risk</b> of financial loss. The Controlling Authority under the gratuity law set the notice aside; the appellate authority and a single judge (14 Mar 2024) agreed.</li>
+    <li><b>The ruling:</b> gratuity is “neither a bounty” nor an act of benevolence; it flows from the statute, and dismissal and forfeiture “operate in distinct legal spheres”. Section 4(6) of the Payment of Gratuity Act allows forfeiture only to the extent of the loss caused, or for specified grave misconduct, and the disciplinary order contained no finding of actual loss. As the court put it, “What the statute predicates is loss caused and not loss contemplated.”</li>
+    <li><b>Staff dues:</b> the bank said he owed about <b>₹14 lakh</b> on a credit card and an education loan and wanted to adjust his gratuity. The court said the bank must recover such debts through proceedings known to law; gratuity cannot become “a convenient instrument of debt recovery”.</li>
+    <li><b>Today’s law:</b> the Payment of Gratuity Act has been folded into the Code on Social Security, 2020; the same forfeiture rule is now in <b>Section 53(6)</b> of the Code (Module 13).</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> HR settles terminal benefits, and this is a common mistake. Dismissing an officer does not by itself allow the bank to keep his gratuity: forfeiture needs its own notice and a reasoned order that quantifies the actual loss caused (or records violence or an offence involving moral turpitude). Staff loans and card dues must be recovered by lawful means, not by quietly setting them off against a statutory benefit. Disciplinary orders should therefore record clear findings on loss.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li><b>Dismissal is not forfeiture:</b> dismissal forfeits <b>pension</b> for pension optees under the bank pension regulations (Regulation 22), but <b>not</b> gratuity automatically.</li>
+      <li><b>“Risk of loss” is not “loss caused”:</b> forfeiture for loss is limited to the actual, quantified loss.</li>
+      <li><b>Two laws:</b> the case was decided under Section 4(6) of the 1972 Act; today’s equivalent is Section 53(6) of the Code on Social Security. It is a High Court ruling.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“A dismissed officer’s loans caused problems, and he still owes the bank on a credit card. Can HR withhold his gratuity?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Only under Section 53(6) of the Code on Social Security: to the extent of the actual loss caused, or wholly or partly for violence or an offence involving moral turpitude in the course of employment.</li>
+        <li>Forfeiture is a separate step from dismissal: a notice, his reply, and a reasoned order quantifying the loss.</li>
+        <li>Card dues and staff loans: recover through lawful means, not by unilateral set-off against gratuity.</li>
+        <li>Pay whatever is not forfeited within 30 days of it becoming due, or the bank owes interest.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Background: <a href="../../modules/07_talent_engagement_retention_analytics.html">Module 07, exits, pension and gratuity</a> · <a href="../../modules/13_labour_codes_social_security_and_osh.html">Module 13, gratuity under the Code on Social Security</a> · <a href="../../modules/11_discipline_grievance_domestic_enquiry.html">Module 11, Discipline and domestic enquiry</a> · <a href="2026-12-14.html#d14f">14 Dec brief, the Supreme Court on staff accountability</a></div>
+  <div class="terms">Hindi terms: <span>उपदान (ग्रेच्युटी): gratuity</span><span>ज़ब्ती: forfeiture</span><span>पदच्युति (बर्खास्तगी): dismissal</span><span>वास्तविक हानि: actual loss</span></div>
+  <div class="src">Sources: <a href="https://timesofindia.indiatimes.com/city/bengaluru/employer-cant-withhold-gratuity-to-recover-staff-dues-hc/articleshow/136770438.cms">The Times of India, 16 Dec 2026</a> · <a href="https://www.deccanherald.com/india/karnataka/gratuity-is-a-statutory-terminal-benefit-it-cant-be-an-instrument-of-debt-recovery-karnataka-high-court-4255366">Deccan Herald, 15 Dec 2026</a> · <a href="https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-bank-claim-employee-exposing-financial-loss-562173">LiveLaw, 11 Dec 2026</a>. Deccan Herald and LiveLaw are not on the approved list; the Section 53(6) point follows Module 13.</div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="d15h" data-p="2" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge tag">Miami, 15 Dec (night IST)</span><span class="badge tag">Diplomacy · G20 · update</span></div>
+  <h3>The G20 ends in Miami with a “Doral Declaration” that India endorsed but Brazil did not; the PM proposes partnerships on clean cooking, power-grid equipment and AI computing</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>The <b>21st G20 summit</b>, hosted by President Trump at Trump National Doral near Miami, ended on <b>15 Dec</b> (night IST). The presidency passed to the <b>United Kingdom</b> for 2027; Korea (2028), Mexico (2029) and Saudi Arabia (2030) follow.</li>
+    <li><b>The Doral Declaration</b> (text published by the White House) backs growth through “regulatory modernization”, “energy abundance”, innovation and trade, and each country’s sovereign right to choose its energy mix. It commits to upskilling, reskilling and lifelong learning for an AI-powered job market and to raising labour force participation; stresses free, safe navigation through the Strait of Hormuz, the Bab al-Mandab and the Black Sea; condemns “food weaponization”; and says forced labour “has no place in global supply chains”. It calls AI “Super Intelligence (SI)”; a footnote says this is “out of respect for the Presidency”.</li>
+    <li><b>Who signed on:</b> the text lists <b>19 members</b> (17 countries, the EU and the African Union), including <b>India</b>, plus 17 guest countries. <b>Brazil</b> is not on the list: it said the text was “completely silent” on climate change and renewable energy, and objected that South Africa, a founding member, had not been invited (DW). DW also notes that the text makes no explicit mention of climate change or of the war in Ukraine.</li>
+    <li><b>India’s view</b> (the PM’s website): the declaration reflects Indian priorities: energy and food security, the sovereign choice of energy mix, the safety of seafarers, condemnation of terrorism in all its forms, and the critical minerals circularity initiative.</li>
+    <li><b>The PM’s day-two proposals:</b>
+      <ul>
+        <li><b>Energy:</b> noting that non-fossil sources are about <b>55%</b> of India’s power capacity, and the target of <b>100 GW</b> of nuclear power by 2047, he proposed a G20 <b>Clean Cooking Partnership</b>, a <b>Grid Equipment Supply Chain</b> initiative, joint <b>critical-minerals recycling centres</b> in the Global South (building on India’s initiative at the Johannesburg summit) and concrete steps for the safety and welfare of seafarers.</li>
+        <li><b>Innovation:</b> an <b>AI Compute Access Partnership</b> for researchers and start-ups in the Global South, a <b>G20 Start-up Innovation Fund</b>, AI skilling for young people in the Global South, and child-safe AI.</li>
+      </ul>
+    </li>
+    <li><b>On the sidelines</b> he chaired the first leaders’ summit of the Australia–Canada–India Technology and Innovation (<b>ACITI</b>) Partnership with Anthony Albanese and Mark Carney; they agreed an action plan on AI, semiconductor design and innovation (PTI, via The Hindu).</li>
+    <li><b>Also at the summit:</b> on 14 Dec, Mr Trump announced that Russia had agreed to a Christmas ceasefire in Ukraine; Russia’s defence ministry announced three 48-hour pauses, from <b>24–26 Dec</b>, 31 Dec–2 Jan and 6–8 Jan (AP). Mr Trump and China’s Xi Jinping met for dinner on 15 Dec (DW).</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> the declaration’s language on skills (upskilling, reskilling and lifelong learning for an AI-driven job market) is the agenda banks face as they adopt AI themselves. India’s proposals on clean cooking and grid supply chains point to future lending for energy projects, and its day-one proposals on credit ratings and remittances (<a href="2026-12-14.html#d14j">14 Dec brief</a>) bear directly on banks.</div>
+  <div class="note"><span class="lbl">Note:</span> the declaration was <b>not unanimous</b>: Brazil is not among the endorsing members, and South Africa was not invited. India <b>did</b> endorse it. The detail on Brazil’s objections comes from DW.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“What came out of the G20 summit in Miami, and what did India propose?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>The Doral Declaration: growth through less red tape, energy abundance (each country chooses its energy mix), innovation and AI (“Super Intelligence”), and skills; safe navigation through Hormuz, the Bab al-Mandab and the Black Sea; no explicit mention of climate change.</li>
+        <li>Endorsed by 19 members including India; Brazil stayed out, and South Africa was not invited.</li>
+        <li>India’s priorities in it: energy and food security, seafarers’ safety, condemnation of terrorism, critical minerals circularity.</li>
+        <li>India’s proposals: on day one DEEP (deregulation), FAIR (credit ratings) and FAST (remittances); on day two a Clean Cooking Partnership, grid equipment supply chains, critical-minerals recycling centres, an AI Compute Access Partnership, a start-up fund, AI skilling and child-safe AI.</li>
+        <li>The UK holds the presidency in 2027.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Background: <a href="2026-12-14.html#d14j">14 Dec brief, the PM’s three initiatives on day one</a> · <a href="../master_brief/06_national_international.html#ni4">Master brief 06, the PM’s tour and the G20</a> · <a href="../master_brief/01_hr_labour_employment.html#d3">Master brief 01, AI and jobs</a></div>
+  <div class="terms">Hindi terms: <span>घोषणा-पत्र: declaration</span><span>स्वच्छ खाना पकाने की साझेदारी: clean cooking partnership</span><span>महत्वपूर्ण खनिज: critical minerals</span><span>नाविक: seafarer</span></div>
+  <div class="src">Sources: <a href="https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/">The White House (text of the Doral Declaration), 15 Dec 2026</a> · <a href="https://www.narendramodi.in/prime-minister-narendra-modi-participates-in-plenary-sessions-on-day-2-of-the-g20-leaders-summit-in-miami--611165">The PM’s website, 15 Dec 2026</a> · <a href="https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece">The Hindu (live updates, with PTI on ACITI), 16 Dec 2026</a> · <a href="https://www.dw.com/en/g20-no-mention-of-ukraine-in-final-doral-declaration/live-80214236">DW, 15–16 Dec 2026</a> · <a href="https://apnews.com/article/russia-escalate-ukraine-war-nato-intelligence-cfb9b9cb8f9743284b4db78fe8a37f8f">AP, 14 Dec 2026</a>. DW and AP are not on the approved list; they are used only for Brazil’s position, what the text leaves out, the Trump–Xi dinner and the ceasefire dates.</div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="d15i" data-p="2" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge tag">Released Mon 14 Dec, 5:35 pm</span><span class="badge tag">Economy · trade · rupee</span></div>
+  <h3>A record $49.63 billion goods trade deficit in November as oil and gold imports surge; on Tuesday the rupee firms to about 92 a dollar as crude falls to a four-month low</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>The data</b> (Commerce Ministry, released at 5:35 pm on 14 Dec; yesterday’s brief missed it): merchandise exports were <b>$42.08 billion</b>, up <b>11.2%</b> on a year earlier ($37.85 billion) but down from October’s record $49.47 billion. Imports were <b>$91.71 billion</b>, up <b>45.6%</b> (from $62.97 billion).</li>
+    <li><b>A record deficit:</b> the goods trade deficit was <b>$49.63 billion</b>, against $39.88 billion in October and $25.12 billion a year earlier, and far above the $33.5 billion economists expected in a Reuters poll (Business Standard).</li>
+    <li><b>Why:</b> crude oil imports rose about <b>90%</b> and gold imports about <b>140%</b> on a year earlier, Commerce Secretary Rajesh Agrawal said; gold imports reached <b>$9.68 billion</b>, from $5.51 billion in October, as buyers took advantage of lower prices (Business Standard).</li>
+    <li><b>Exports that grew:</b> petroleum products (up 59.5% to $5.87 billion), electronic goods (up 45.2% to $6.98 billion) and rice (up 32.5% to $1.05 billion).</li>
+    <li><b>Services and the wider picture:</b> services exports are estimated at $37.40 billion and imports at $21.31 billion, so the goods-and-services deficit was <b>$33.54 billion</b> (a year earlier: $7.74 billion). For April–November, goods exports rose 20.5% to <b>$350.85 billion</b>, and the goods deficit widened to $267.97 billion from $224.58 billion.</li>
+    <li><b>Tuesday’s markets:</b> the rupee rose 17 paise to settle at about <b>92.00</b> a dollar (provisional), helped by a sharp fall in crude and the US deal (PTI). Brent crude fell 1.9% to <b>$83.17</b> a barrel, its lowest close since 6 Aug (Reuters). The Sensex fell 142.64 points to 84,459.91 and the Nifty 30.90 points to 25,900.60 as the trade-deal cheer faded (BusinessLine).</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> a wide trade deficit puts pressure on the rupee and the current account, and costlier imports feed inflation, which is already above 6%. For banks it means busy import-finance, forex and hedging desks and working-capital needs for exporters, so branches in trading and industrial centres need staff skilled in trade finance. The surge in gold imports also shows how households shift their savings when prices move, which affects deposits.</div>
+  <div class="note"><span class="lbl">Note:</span> two deficits get quoted: the <b>goods</b> deficit ($49.63 billion, the record) and the <b>goods-and-services</b> deficit ($33.54 billion). November’s services figures are estimates, because RBI’s latest services data is for October.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“India’s trade deficit hit a record in November. Why, and should we worry?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Goods deficit a record $49.63 billion: imports up 45.6% to $91.71 billion, driven by crude oil (about +90%) and gold (about +140%); exports up 11.2% to $42.08 billion.</li>
+        <li>The services surplus offsets part of it: the goods-and-services deficit was $33.54 billion.</li>
+        <li>Some relief ahead: crude is at a four-month low ($83.17 for Brent), and the US and EU deals should help exports.</li>
+        <li>The rupee held at about 92 a dollar; watch the current account and RBI’s forex reserves.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Background: <a href="../master_brief/03_rbi_and_economy.html#ec10">Master brief 03, trade pacts and October’s record exports</a> · <a href="../master_brief/03_rbi_and_economy.html#ec11">Master brief 03, the rupee and reserves</a> · <a href="../master_brief/03_rbi_and_economy.html#ec7">Master brief 03, the West Asia war and oil</a> · <a href="2026-12-14.html#d14a">14 Dec brief, November inflation</a></div>
+  <div class="terms">Hindi terms: <span>व्यापार घाटा: trade deficit</span><span>वाणिज्यिक वस्तु निर्यात: merchandise exports</span><span>चालू खाता घाटा: current account deficit</span><span>कच्चा तेल: crude oil</span></div>
+  <div class="src">Sources: <a href="https://www.pib.gov.in/PressReleasepage.aspx?PRID=2349456&amp;lang=1&amp;reg=3">Commerce Ministry via PIB, 14 Dec 2026</a> · <a href="https://www.business-standard.com/economy/news/india-s-november-merchandise-trade-deficit-widens-to-49-63-billion-126121400757_1.html">Business Standard, 14 Dec 2026</a> · <a href="https://www.thehindu.com/business/Industry/rupee-rises-17-paise-to-settle-at-92-against-us-dollar/article71817791.ece">PTI (via The Hindu), 15 Dec 2026</a> · <a href="https://www.thehindubusinessline.com/markets/nifty-slips-below-26000-again-as-trade-deal-cheer-fades/article71817824.ece">BusinessLine, 15 Dec 2026</a> · <a href="https://www.investing.com/news/commodities-news/oil-prices-fall-to-fourmonth-low-as-demand-worries-outweigh-shipping-threats-5088032">Reuters (via Investing.com), 15 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="d15j" data-p="2" data-attn="1" data-her="0">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">13–16 Dec</span><span class="badge tag">Labour · workplace safety</span></div>
+  <h3>Bengal coal mine explosion: at least 18 workers dead and about 40 still trapped at Chinakuri, and a contract workers’ union says it warned of danger two days earlier</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>An explosion tore through the <b>Chinakuri No. 3</b> underground colliery of <b>Eastern Coalfields Ltd (ECL)</b>, in the Kulti area near Asansol in West Bengal’s Paschim Bardhaman district, on the evening of <b>Sun 13 Dec</b>. It is thought to have been caused by a build-up of methane (The Hindu). Earlier briefs missed this story.</li>
+    <li><b>The toll:</b> on 15 Dec, Chief Minister <b>Suvendu Adhikari</b> told the state Assembly that one worker had died and <b>57</b> were trapped. ECL’s bulletin at 8:30 am on <b>16 Dec</b> put the confirmed dead at <b>18</b>: eight bodies recovered and ten located. About <b>40</b> miners were still trapped after nearly 63 hours.</li>
+    <li><b>The rescue:</b> 11 mine rescue teams and four NDRF teams worked through Tuesday night; the Army has sent 85 personnel, with a special forces team to join, and Coal Minister <b>G. Kishan Reddy</b> said Australian expert <b>Arnold Dix</b>, who helped in the 2023 Silkyara tunnel rescue, was on his way. The blast wrecked the ventilation system and filled the mine with carbon monoxide and methane; the trapped workers are thought to be about 3,000 metres from the incline mouth (Business Standard). Reuters reported that it could be India’s worst coal mine disaster in two decades.</li>
+    <li><b>A warning:</b> the Chinakuri Mine Contract Workers’ Union says it wrote to senior officials on <b>11 Dec</b> flagging deteriorating safety conditions and possible danger, and that it was ignored (The Hindu).</li>
+    <li>Families protested at the mine, demanding a list of those who had died (The Hindu).</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> workplace safety is an HR duty everywhere, not only in mines. The Occupational Safety, Health and Working Conditions Code, which now covers mines, puts the duty of a safe workplace on the employer, including for contract workers. If the union’s claim holds, the lesson is that warnings must reach decision-makers and be acted on. Banks have their own risks (fire, cash handling, remote branches), and they also serve victims’ families, for example by settling Jan Suraksha insurance claims quickly.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li>The <b>toll is still rising</b>: say “at least 18 dead and about 40 trapped, as of the morning of 16 Dec”.</li>
+      <li>The cause (“thought to be methane”) and the union’s warning are <b>not yet established</b> by any inquiry; don’t assign blame.</li>
+      <li>It is a tragedy for many families: speak about it with care.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“A coal mine explosion in Bengal has killed at least 18 workers. What lessons does it hold for workplace safety, even in a bank?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>The employer’s duty under the OSH Code: a safe workplace, hazard assessment, safety committees and training, and the same protection for contract workers.</li>
+        <li>Listen to warnings: grievance and whistle-blower channels must reach people who can act, with a record of the response.</li>
+        <li>Drills and preparedness: evacuation, first aid and emergency contacts.</li>
+        <li>In a bank: fire safety, safe cash handling and transport, security at remote branches, and support for staff after any incident.</li>
+        <li>For families: quick settlement of insurance and other claims.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Background: <a href="../../modules/13_labour_codes_social_security_and_osh.html">Module 13, social security and OSH</a> · <a href="../master_brief/06_national_international.html#ni14">Master brief 06, disasters in 2026</a> · <a href="../master_brief/04_government_schemes_policy.html#gs5">Master brief 04, Jan Suraksha insurance</a></div>
+  <div class="terms">Hindi terms: <span>खान दुर्घटना: mine accident</span><span>व्यावसायिक सुरक्षा और स्वास्थ्य: occupational safety and health</span><span>बचाव अभियान: rescue operation</span><span>ठेका श्रमिक: contract worker</span></div>
+  <div class="src">Sources: <a href="https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece">The Hindu (live updates), 16 Dec 2026</a> · <a href="https://www.business-standard.com/india-news/bengal-coal-mine-blast-death-toll-rises-to-18-ten-more-bodies-located-126121600253_1.html">Business Standard, 16 Dec 2026</a> · <a href="https://timesofindia.indiatimes.com/city/kolkata/weve-reached-level-28-but-still-no-sign-of-miners/articleshow/136769624.cms">The Times of India (a rescue team leader’s account), 16 Dec 2026</a> · <a href="https://www.thehindu.com/news/top-news-of-the-day-protesters-storm-chhattisgarh-assembly-premises-vandalise-building-india-us-sign-joint-statement-on-interim-bilateral-trade-deal-and-more/article71817965.ece">The Hindu (the union’s warning), 15 Dec 2026</a> · <a href="https://www.channelnewsasia.com/asia/india-coal-mine-blast-death-toll-rises-west-bengal-6719541">Reuters (via CNA), 16 Dec 2026</a>. CNA is not on the approved list; it carries the Reuters report.</div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="d15k" data-p="2" data-attn="1" data-her="1">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge her">LIKELY FOR HER</span><span class="badge attn">NEEDS ATTENTION</span><span class="badge tag">Tue 15 Dec</span><span class="badge tag">Women’s reservation · Supreme Court · update</span></div>
+  <h3>The Supreme Court will hear a challenge to the 50% enlargement of Parliament and the assemblies on 6 Jan, but refuses an early hearing or interim orders; the Delimitation Commission is still to be set up</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>On <b>15 Dec</b>, a bench of Chief Justice <b>Surya Kant</b> and Justices <b>Joymalya Bagchi</b> and <b>V. Mohana</b> listed for <b>6 Jan 2027</b> a writ petition by advocate <b>Priyanka Dwivedi</b>, filed on 14 Dec, against the <b>Constitution (107th Amendment) Act, 2026</b> and the <b>Delimitation Act, 2026</b>.</li>
+    <li><b>What it challenges:</b> not women’s reservation itself, which the petitioner supports, but making a <b>50% increase</b> in Lok Sabha and assembly seats a compulsory condition for it. It targets the proviso to the new Article 334A, the higher ceilings in Articles 81 and 170 (the Lok Sabha from 550 to 850; assemblies from 500 to 650) and Section 10 of the Delimitation Act, and asks that the one-third quota apply within the present strength (about 181 of the 543 Lok Sabha seats). It argues that the enlargement affects federalism and the equal value of votes (LiveLaw; The Hindu).</li>
+    <li><b>In court:</b> Senior Advocate <b>Vikas Singh</b> asked for a hearing this week, saying some interim orders were needed; the bench did not agree. Justice Bagchi said, “We are not the third chamber of Parliament,” and that judicial review of constitutional amendments is “very limited”. The Chief Justice said he wanted to be physically present for the hearing.</li>
+    <li><b>The Delimitation Commission</b> had not been notified by the morning of 16 Dec, as far as this brief’s searches found. Under the Act it will be chaired by a serving or former Supreme Court judge appointed by the Centre, with the Chief Election Commissioner (or an Election Commissioner he nominates) and the state election commissioner concerned, helped by five MPs and five MLAs from each state as associate members without votes (Hindustan Times).</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> women’s reservation is a likely question for a woman candidate, and its status must be stated correctly. The wider aim, more women in decision-making, is the same diversity goal banks set for their boards and senior management.</div>
+  <div class="watch"><span class="lbl">Watch out</span>
+    <ul>
+      <li>The laws are <b>in force</b> (from 12 Dec); there is <b>no stay</b>. The court has only listed the case.</li>
+      <li>The petition <b>supports</b> women’s reservation; it challenges only the compulsory 50% enlargement.</li>
+      <li>The quota applies only after delimitation, and the commission is <b>not yet set up</b>.</li>
+    </ul>
+  </div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“The women’s reservation law has been challenged in the Supreme Court. What is the challenge, and is the law in force?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>The 107th Amendment and the Delimitation Act took effect on 12 Dec: one-third of seats for women after delimitation, with seats raised by 50%.</li>
+        <li>A petition argues the 50% enlargement should not be a condition: reserve one-third within today’s 543 seats.</li>
+        <li>The Supreme Court listed it for 6 Jan 2027, refused an early hearing and interim orders, and noted that its review of constitutional amendments is limited.</li>
+        <li>Next step for the law: the Centre notifying the Delimitation Commission.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Background: <a href="2026-12-12.html#d12a">12 Dec brief, women’s reservation becomes law</a> · <a href="../master_brief/06_national_international.html#ni1">Master brief 06, women’s reservation and delimitation</a></div>
+  <div class="terms">Hindi terms: <span>परिसीमन आयोग: Delimitation Commission</span><span>रिट याचिका: writ petition</span><span>न्यायिक पुनर्विलोकन: judicial review</span><span>अंतरिम आदेश: interim order</span></div>
+  <div class="src">Sources: <a href="https://indianexpress.com/article/legal-news/womens-quota-laws-supreme-court-plea-january-6-lok-sabha-delimitation11006273-11006273/">The Indian Express, 15 Dec 2026</a> · <a href="https://www.thehindu.com/news/national/sc-lists-plea-against-constitutional-amendment-new-delimitation-law-on-january-6/article71816677.ece">The Hindu, 15 Dec 2026</a> · <a href="https://economictimes.indiatimes.com/news/india/supreme-court-to-hear-challenge-to-delimitation-laws-on-january-6/articleshow/136770389.cms">The Economic Times, 15 Dec 2026</a> · <a href="https://www.livelaw.in/top-stories/supreme-court-to-hear-plea-challenging-delimitation-law-on-jan-6-says-judicial-review-over-constitution-amendment-is-limited-562581">LiveLaw, 15 Dec 2026</a> (not on the approved list; used for the petition’s details) · <a href="https://www.hindustantimes.com/india-news/delimitation-women-reservation-bills-become-law-from-setting-up-commission-to-redrawing-constituencies-what-s-next-101797077957956.html">Hindustan Times (the commission), 12 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="d15l" data-p="2" data-attn="0" data-her="0">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge tag">14–15 Dec</span><span class="badge tag">Labour Codes · EPFO · gig workers · update</span></div>
+  <h3>Labour Codes: all 36 states and UTs have now notified or pre-published rules, says the Labour Secretary; a social security model for gig workers is being worked out, and EPFO wants tax and GST data to find employers who skip PF</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>At the FICCI–NITI Aayog conclave on <b>14 Dec</b> (reported on 15 Dec), Labour Secretary <b>Chandra Bhushan Kumar</b> said all <b>36 states and union territories</b> have now either pre-published draft rules or notified rules under the four Codes. He said simpler compliance could cut business costs by <b>30–40%</b> and support about <b>77 lakh</b> jobs.</li>
+    <li><b>Gig and platform workers:</b> data from <b>22</b> aggregators covers about <b>80 lakh</b> workers, and the government is examining <b>contributory</b> social security models for them, including arrangements along the lines of EPFO and ESIC.</li>
+    <li><b>Awareness drive:</b> since September the ministry has identified 316 districts with industrial clusters and held sessions in about 60 districts in nine states, with about 900 master trainers.</li>
+    <li><b>EPFO</b> (Business Standard, citing two people aware of the plan): it wants to use data from the GST authorities, the Income Tax department, the corporate affairs ministry, RBI and the Government e-Marketplace (GeM) to find establishments that should be registered for PF but are not. It already receives GST data through three interfaces and has signed an agreement with GeM. The scheme awaits the Labour Ministry’s approval; it builds on the Code on Social Security’s provision for a notified inspection scheme that can run online (Section 122(2)).</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> a bank follows the Central Rules (notified on 8 May 2026), but its borrowers, vendors and contractors follow state rules, so the states’ progress matters to it too. As EPFO moves to checking data rather than relying on inspections, contractors that skip PF or ESI will be caught more often, and a bank as principal employer should already insist on proof of their deposits before paying bills.</div>
+  <div class="note"><span class="lbl">Note:</span> “notified or pre-published” is not the same as implemented: earlier counts found only a few states had notified and implemented rules under all four Codes (master brief 01). The EPFO plan is a proposal reported by Business Standard, not yet approved.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Where do the Labour Codes stand now, and what is being done for gig workers?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>In force since 21 Nov 2025; the Central Rules, which apply to banks, were notified on 8 May 2026.</li>
+        <li>All 36 states and UTs have notified or pre-published their rules (Labour Secretary, 14 Dec); implementation is still uneven.</li>
+        <li>Gig workers: recognised in the Code on Social Security; about 80 lakh on 22 platforms; a contributory scheme along EPFO or ESIC lines is under study.</li>
+        <li>EPFO is moving towards data-led compliance using tax and GST data (a proposal awaiting approval).</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Background: <a href="../master_brief/01_hr_labour_employment.html#b1">Master brief 01, Labour Codes one year on</a> · <a href="../master_brief/01_hr_labour_employment.html#c2">Master brief 01, gig and platform workers</a> · <a href="../master_brief/01_hr_labour_employment.html#c1">Master brief 01, EPFO and ESIC</a> · <a href="2026-12-12.html#d12d">12 Dec brief, EPFO’s draft inspection scheme</a> · <a href="2026-12-10.html#d10i">10 Dec brief, EPFO’s alert-response portal</a></div>
+  <div class="terms">Hindi terms: <span>श्रम संहिताएँ: Labour Codes</span><span>गिग और प्लेटफ़ॉर्म कामगार: gig and platform workers</span><span>अंशदायी सामाजिक सुरक्षा: contributory social security</span><span>अनुपालन: compliance</span></div>
+  <div class="src">Sources: <a href="https://economictimes.indiatimes.com/news/economy/policy/labour-codes-may-cut-business-costs-by-up-to-40-secretary/articleshow/136739447.cms">The Economic Times, 15 Dec 2026</a> · <a href="https://www.rediff.com/business/report/epfo-to-use-government-databases-for-data-led-compliance/20261215.htm">Business Standard (via Rediff), 15 Dec 2026</a>. The EPFO plan is reported only by Business Standard, from unnamed sources.</div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+
+<article class="item p2" id="d15m" data-p="2" data-attn="0" data-her="1">
+  <div class="badges"><span class="badge p2">★★ IMPORTANT</span><span class="badge her">LIKELY FOR HER</span><span class="badge tag">Tue 15 Dec</span><span class="badge tag">Punjab · pay · women workers</span></div>
+  <h3>Punjab raises mid-day meal workers’ pay from ₹3,000 to ₹5,500 a month, with ₹500 tied to parents’ feedback, after similar performance-linked rises for ASHA and anganwadi workers</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li>On <b>15 Dec</b>, Finance Minister <b>Harpal Singh Cheema</b> and Education Minister <b>Harjot Singh Bains</b> announced that the monthly honorarium of <b>44,684</b> mid-day meal workers in government schools, all of them women, rises from <b>₹3,000 to ₹5,500</b>: ₹2,000 more in fixed pay (so <b>₹5,000</b> is assured) plus a <b>₹500</b> incentive paid on certification by the School Management Committee, which includes parents of the children who eat the meals. Mr Bains called this “Parent Feedback System” the first of its kind; parents will judge meal quality through the committees and parent–teacher meetings. The workers serve hot meals to about 14 lakh students a day.</li>
+    <li><b>Who pays:</b> the state ₹4,900 and the Centre ₹600, according to Mr Cheema, who said the central share has not risen in 15 years and that he raised it with the Union Finance Minister at the pre-Budget meeting on 14 Dec.</li>
+    <li><b>A pattern:</b> on 11 Dec, ASHA workers’ fixed pay rose from ₹2,500 to <b>₹3,500</b>, plus up to ₹1,000 in performance incentives, for 20,520 ASHAs (facilitators: ₹9,500 to ₹10,500) (Hindustan Times). On 3 Dec, anganwadi workers’ honorarium went to <b>₹13,500</b> and helpers’ to ₹7,100, including performance-based incentives (PTI).</li>
+    <li><b>Criticism:</b> the BJP’s state Mahila Morcha president, <b>Jai Inder Kaur</b>, said the rises fall short of the AAP’s 2022 promise to double honorariums, called them an election-year exercise and objected to linking part of the pay to performance (The Tribune).</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> it is a live example of a pay-design question HR handles: a guaranteed floor plus a small incentive judged by the people served. RBI has just applied the same idea to business correspondents, whose variable pay must reflect customer satisfaction (<a href="#d15c">third card</a>). These women are also bank customers who receive their pay into accounts, and a woman candidate from Punjab may well be asked about them.</div>
+  <div class="note"><span class="lbl">Note:</span> stay neutral: these come weeks before the 2027 Assembly election, and the Centre–state cost split is the state Finance Minister’s statement.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Punjab now links part of mid-day meal workers’ pay to parents’ feedback. Is that a good way to pay frontline workers?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>The design: ₹5,000 assured plus ₹500 on the School Management Committee’s certification; 44,684 workers; state ₹4,900, Centre ₹600.</li>
+        <li>Good incentive design keeps most pay fixed and fair, ties a small part to clear, measurable quality, and gives an appeal route.</li>
+        <li>Risks: biased or uneven feedback, and pay that stays low overall.</li>
+        <li>In banks the same logic applies to incentives: reward service quality and conduct, not just volumes.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="view"><span class="lbl">Balanced view:</span> <b>For:</b> linking a little pay to the users’ feedback gives an incentive to keep quality high, and the fixed part still rises sharply. <b>Against:</b> the base remains small, and feedback can be uneven or influenced by local politics. <b>Sensible stance:</b> a fair, guaranteed base with a small, transparent incentive judged on clear criteria, with a way to appeal.</div>
+  <div class="more">Background: <a href="../master_brief/05_punjab_and_patiala.html#pb5">Master brief 05, pay in Punjab</a> · <a href="2026-12-14.html#d14i">14 Dec brief, Punjab’s pre-Budget wish-list</a> · <a href="../../modules/06_compensation_and_bank_pay.html">Module 06, Compensation and bank pay</a> · <a href="../../modules/19_patiala_and_punjab.html">Module 19, Patiala and Punjab</a></div>
+  <div class="terms">Hindi terms: <span>मानदेय: honorarium</span><span>मध्याह्न भोजन कर्मी: mid-day meal worker</span><span>प्रदर्शन-आधारित प्रोत्साहन: performance-linked incentive</span><span>विद्यालय प्रबंधन समिति: school management committee</span></div>
+  <div class="src">Sources: <a href="https://timesofindia.indiatimes.com/city/chandigarh/punjab-raises-pay-of-45k-mid-day-meal-workers-from-rs-3000-to-rs-5500/articleshow/136769596.cms">The Times of India, 16 Dec 2026</a> · <a href="https://www.tribuneindia.com/news/punjab/punjab-raises-mid-day-meal-workers-honorarium-from-rs-3000-to-rs-5500/">The Tribune, 16 Dec 2026</a> · <a href="https://www.hindustantimes.com/cities/chandigarh-news/punjab-raises-monthly-wages-of-asha-workers-facilitators-by-up-to-2000-101797018198938.html">Hindustan Times (ASHA workers), 12 Dec 2026</a> · <a href="https://www.ptinews.com/detail/national/punjab-govt-hikes-anganwadi-workers-honorarium-by-rs-2-000/4320129">PTI (anganwadi workers), 3 Dec 2026</a> · <a href="https://www.tribuneindia.com/news/patiala/anganwadi-asha-hikes-fall-short-of-promises-says-bjp/">The Tribune (BJP’s criticism), 16 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ GOOD TO KNOW ============ -->
+<section class="theme">
+<h2 class="sec">Good to know</h2>
+
+<article class="item p1" id="d15n" data-p="1" data-attn="0" data-her="1">
+  <div class="badges"><span class="badge p1">★ GOOD TO KNOW</span><span class="badge her">LIKELY FOR HER</span><span class="badge tag">Tue 15 Dec</span><span class="badge tag">Punjab &amp; Patiala · jobs · IR · update</span></div>
+  <h3>Patiala: trained apprentice linemen march for the PSPCL jobs they were promised, outsourced municipal workers demand contract status, and power staff await the next promised orders</h3>
+  <p class="lbl">What happened</p>
+  <ul>
+    <li><b>Apprentices:</b> hundreds of young people who completed apprenticeship training as linemen with PSPCL under the <b>Apprentices Act, 1961</b> marched through Patiala on <b>15 Dec</b>, demanding joining orders for regular posts, and warned they would oppose the AAP in the 2027 election if they were not appointed (The Tribune). They say they have met every condition, including the Punjabi language test. They belong to the “2,600 Apprenticeship Lineman Union”.</li>
+    <li><b>Background:</b> in June, PSPCL’s board approved absorbing <b>2,437</b> apprentice trainees as Assistant Linemen, with a one-time Punjabi test (The Tribune, 20 Jun). Joining letters are held up by a <b>High Court stay</b> obtained by candidates linked to the Bhakra Beas Management Board (The Times of India, 18 Nov). In November some protesters climbed a 440 kV tower; in June, police lathi-charged them outside PSPCL’s head office.</li>
+    <li><b>Outsourced municipal workers:</b> about <b>200</b> outsourced staff of the Patiala Municipal Corporation’s electrical, roads, water supply, fire and horticulture wings protested on 15 Dec for contractual employment. The state has approved posts to move outsourced sanitation and sewer workers to direct contracts, but other wings were left out; some have worked for the corporation for more than 20 years (The Tribune).</li>
+    <li><b>PSPCL:</b> after the 14 Dec settlement, the unions await orders promised by <b>18 Dec</b> (waiving a 12% interest clause, raising the age limit under the solatium policy to 47, and counting contract service for gratuity) and by <b>29 Dec</b> (new senior assistant posts) (The Times of India). This brief found no report on the order on substation posts promised for 15 Dec.</li>
+  </ul>
+  <div class="why"><span class="lbl">Why it matters to a bank HR officer:</span> banks also engage apprentices under the same Act, and use outsourced staff. Two lessons carry over: be clear from the first day about what an apprenticeship does and does not promise, and fill regular posts through open, fair recruitment, which is why the High Court stay matters. Long-serving outsourced workers doing regular work is also the issue the unions raised with the banking committee.</div>
+  <div class="note"><span class="lbl">Note:</span> stay neutral: this is election season, and the apprentices’ case is before the High Court.</div>
+  <details class="qa"><summary><span class="ql">Likely question</span>“Banks take apprentices too. Should an apprentice expect a permanent job at the end of the training?”<span class="hint">Try first, then tap</span></summary>
+    <div class="ans">
+      <p class="lbl">Key points</p>
+      <ul>
+        <li>Under Section 22 of the Apprentices Act, an employer need not offer a job after training unless the apprenticeship contract says so.</li>
+        <li>In a public sector bank, regular posts must be filled through open, merit-based recruitment that follows the reservation rules.</li>
+        <li>Say this clearly at the start, so expectations are realistic.</li>
+        <li>Apprentices are a trained pool who can compete in regular recruitment, but they should not be used to do regular jobs on the cheap.</li>
+      </ul>
+    </div>
+  </details>
+  <div class="more">Background: <a href="2026-12-14.html#d14h">14 Dec brief, PSPCL’s mass leave ends</a> · <a href="2026-12-14.html#d14d">14 Dec brief, unions on regular staff for regular work</a> · <a href="../../modules/03_recruitment_selection_onboarding.html">Module 03, Recruitment, selection and onboarding</a> · <a href="../../modules/19_patiala_and_punjab.html">Module 19, Patiala and Punjab</a></div>
+  <div class="terms">Hindi terms: <span>प्रशिक्षु (अप्रेंटिस): apprentice</span><span>नियुक्ति पत्र: appointment letter</span><span>आउटसोर्स कर्मचारी: outsourced worker</span><span>संविदा रोज़गार: contractual employment</span></div>
+  <div class="src">Sources: <a href="https://www.tribuneindia.com/news/patiala/hundreds-of-powercom-apprentices-take-to-the-streets-over-employment/">The Tribune (apprentices), 16 Dec 2026</a> · <a href="https://www.tribuneindia.com/news/patiala/outsourced-mc-workers-protest-demand-contractual-employment/amp/">The Tribune (municipal workers), 16 Dec 2026</a> · <a href="https://www.tribuneindia.com/news/patiala/from-water-tank-protest-in-patiala-to-jobs-pspcl-to-absorb-2437-apprentice-linemen/">The Tribune (absorption decision), 20 Jun 2026</a> · <a href="https://timesofindia.indiatimes.com/city/chandigarh/apprentice-linemen-climb-440kv-tower-in-patiala-village-over-stalled-joining-process/articleshow/135937964.cms">The Times of India (the court stay), 18 Nov 2026</a> · <a href="https://timesofindia.indiatimes.com/city/chandigarh/employee-unions-call-off-12-day-strike-after-pspcl-accepts-key-demands-issues-orders/articleshow/136739260.cms">The Times of India (PSPCL’s promised orders), 15 Dec 2026</a></div>
+  <div class="foot"><label class="done"><input type="checkbox"> Revised</label><a class="totop" href="#top">↑ top</a></div>
+</article>
+</section>
+
+<!-- ============ COMING UP ============ -->
+<div class="box" id="coming">
+  <h2>Coming up: watch for these</h2>
+  <ul>
+    <li><b>Wed 16 Dec (today):</b> the India–EU free trade agreement is due to be signed in Brussels at the PM’s joint meeting with António Costa and Ursula von der Leyen (indicative time 18:30 Brussels, about 11 pm IST), followed by dinner with EU leaders; it then needs the European Parliament’s consent. Applications open for Bank of Maharashtra’s 500 Scale II officer posts (until 31 Dec). Watch the Chinakuri rescue and the toll.</li>
+    <li><b>Thu 17 Dec:</b> the PM’s Belgium visit (16–17 Dec) and his tour end; his programme includes European Parliament President Roberta Metsola, the leaders of the 27 EU countries and an India–EU Business Roundtable.</li>
+    <li><b>Fri 18 Dec:</b> RBI’s weekly data, including forex reserves (published every Friday); PSPCL’s promised orders on gratuity for contract service, the solatium age limit and the 12% interest clause.</li>
+    <li><b>Later:</b> the Delimitation Commission (not yet notified); <b>Mon 21 Dec:</b> Bank of Baroda’s EGM; <b>21–30 Dec:</b> Parliament’s Winter Session; <b>24–26 Dec:</b> Russia’s announced Christmas ceasefire in Ukraine; <b>Mon 28 Dec:</b> EPFO’s VISHWAS 2026 closes; <b>Tue 29 Dec:</b> PSPCL’s senior assistant posts due; <b>Thu 31 Dec:</b> Bank of Maharashtra’s applications close; <b>Wed 6 Jan 2027:</b> the Supreme Court hears the challenge to the 50% seat increase; <b>Tue 12 Jan:</b> December’s CPI; <b>January–May 2027:</b> Maharashtra’s ₹2,000 monthly drought aid; <b>3–5 Feb 2027:</b> the next MPC meeting; <b>1 Apr 2027:</b> RBI’s new BC rules take effect; the UK hosts the G20 in 2027.</li>
+  </ul>
+  <div class="src">Dates from <a href="https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/16/">the Council of the EU</a>, <a href="https://ddnews.gov.in/en/pm-modi-departs-for-belgium-after-concluding-g20-summit-engagements-in-miami/">DD News (the MEA’s programme)</a>, <a href="https://indianexpress.com/article/legal-news/womens-quota-laws-supreme-court-plea-january-6-lok-sabha-delimitation11006273-11006273/">The Indian Express (6 Jan hearing)</a>, <a href="https://timesofindia.indiatimes.com/city/chandigarh/employee-unions-call-off-12-day-strike-after-pspcl-accepts-key-demands-issues-orders/articleshow/136739260.cms">The Times of India (PSPCL)</a>, <a href="https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64201">RBI (BC rules)</a>, <a href="2026-12-14.html#coming">the 14 Dec brief</a> and the sources in the cards.</div>
+</div>
+
+<!-- ============ RECALL ============ -->
+<div class="box selftest" id="recall">
+  <h2>Recall questions: answer these tomorrow morning, before the 16 December brief</h2>
+  <details><summary>1. What did November’s PLFS show for unemployment and for women, and how does it compare with October?</summary><div class="a">Unemployment 4.7% (October 4.9%; the same as in November 2025); urban 6.3%, rural 3.9%. Female labour force participation 36.1% (October 35.0%), a one-year high; rural women 40.8%, urban women 26.4%. Urban women’s unemployment is 8.2%. These are monthly PLFS figures (current weekly status, age 15+).</div></details>
+  <details><summary>2. What did Maharashtra announce on 15 Dec, why did Bank of Maharashtra’s shares fall, and whom is the bank recruiting?</summary><div class="a">A ₹57,557 crore drought package for 316 talukas: ₹2,000 a month for farmers from January to May 2027, ₹19,972 crore of crop-loss compensation, food, fodder, water and rural jobs, and separately a ₹69,450 crore power-arrears waiver. For lenders, crop-loan restructuring and a pause on recovery; it is not a loan waiver. The shares fell up to 11.5% on 16 Dec because about half the bank’s loans (52%, ₹1.71 lakh crore) are in Maharashtra and its farm book is ₹44,408 crore. It is recruiting 500 Generalist Officers in Scale II with three years’ experience as bank officers (apply 16–31 Dec; six months’ probation; a ₹3 lakh bond for two years).</div></details>
+  <details><summary>3. What are the two structures in RBI’s new business correspondent rules, how must people running BC outlets be paid, and when do the rules apply?</summary><div class="a">BC Banking Outlets (fixed point, at least 4 hours a day and 5 days a week, wide services) and BC Banking Touchpoints (limited services, fully digital). Outlet operators get fixed pay, set through an IBA standing committee and benchmarked to an external indicator, plus variable pay that must reflect customer satisfaction, not just volumes. BCs may not share credit risk, and the Business Facilitator category is abolished. The rules apply from 1 Apr 2027.</div></details>
+  <details><summary>4. What is in the India–EU agreement being signed today, what must happen before it takes effect, and what was November’s trade deficit?</summary><div class="a">About €180 billion of trade a year; the EU removes duties fully on 91.4% of imports from India (almost 99% with partial cuts) and India on 93% (96.6%), including cars cut to 10% within a quota of 2,50,000. After signing it needs the European Parliament’s consent and both sides’ procedures, though it can apply provisionally first. The US deal is substantially concluded, not signed. November’s goods trade deficit was a record $49.63 billion, driven by oil and gold imports; goods and services together, $33.54 billion.</div></details>
+  <details><summary>5. What did the Karnataka High Court tell Canara Bank about gratuity, what did the Supreme Court do on 15 Dec about the 107th Amendment, and who stayed out of the Doral Declaration?</summary><div class="a">Gratuity cannot be forfeited for a mere risk of loss, only to the extent of actual loss caused (or for violence or moral turpitude), and cannot be seized to recover staff loans; the case was under Section 4(6) of the old Act, now Section 53(6) of the Code on Social Security. The Supreme Court listed the challenge to the compulsory 50% seat increase for 6 Jan 2027 and refused early hearing and interim orders; the laws remain in force. Brazil did not endorse the Doral Declaration, and South Africa was not invited; India endorsed it.</div></details>
+</div>
+
+<p class="sub">Every item was checked against official sources (MoSPI, PIB, RBI, SBI, Bank of Maharashtra’s notification, the Council of the EU, the White House, the Prime Minister’s website, and the MEA’s programme via DD News) or major newspapers and agencies (The Economic Times, Business Standard, The Indian Express, Mint, BusinessLine, The Hindu, The Times of India, Hindustan Times, The Tribune, Reuters, PTI). Claims reported only by sites outside the approved list (CNBC-TV18, Moneycontrol, NDTV, Deccan Herald, LiveLaw, DW, AP, and Business Standard’s report as carried by Rediff) are labelled as such, as are the Bank of Baroda figures that come from a brokerage report. Anything that couldn’t be confirmed was left out.</p>
+
+</div>
+
+<script>
+(function(){
+  var key='ca:'+(document.body.getAttribute('data-page')||location.pathname);
+  var items=[].slice.call(document.querySelectorAll('.item'));
+  var btns=[].slice.call(document.querySelectorAll('[data-filter]'));
+  function apply(f){
+    var shown=0;
+    items.forEach(function(it){
+      var p=+it.getAttribute('data-p'),a=it.getAttribute('data-attn')==='1',h=it.getAttribute('data-her')==='1';
+      var ok=f==='all'||(f==='p3'&&p===3)||(f==='p23'&&p>=2)||(f==='attn'&&a)||(f==='her'&&h);
+      it.classList.toggle('hidden',!ok); if(ok)shown++;
+    });
+    [].forEach.call(document.querySelectorAll('section.theme'),function(s){
+      s.classList.toggle('hidden',s.querySelectorAll('.item:not(.hidden)').length===0);
+    });
+    btns.forEach(function(b){b.classList.toggle('on',b.getAttribute('data-filter')===f);});
+    document.getElementById('shown').textContent='Showing '+shown+' of '+items.length;
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.getAttribute('data-filter'));});});
+  document.getElementById('openAll').addEventListener('click',function(){[].forEach.call(document.querySelectorAll('details'),function(d){d.open=true;});});
+  document.getElementById('closeAll').addEventListener('click',function(){[].forEach.call(document.querySelectorAll('details'),function(d){d.open=false;});});
+  var prev=[];
+  window.addEventListener('beforeprint',function(){prev=[].map.call(document.querySelectorAll('details'),function(d){return d.open;});[].forEach.call(document.querySelectorAll('details'),function(d){d.open=true;});});
+  window.addEventListener('afterprint',function(){[].forEach.call(document.querySelectorAll('details'),function(d,i){d.open=!!prev[i];});});
+  var state={};try{state=JSON.parse(localStorage.getItem(key)||'{}');}catch(e){}
+  var boxes=[].slice.call(document.querySelectorAll('.done input'));
+  function upd(){var n=boxes.filter(function(b){return b.checked;}).length;document.getElementById('progress').textContent='Revised '+n+' of '+boxes.length;}
+  boxes.forEach(function(b){
+    var id=b.closest('.item').id; b.checked=!!state[id];
+    b.addEventListener('change',function(){state[id]=b.checked;try{localStorage.setItem(key,JSON.stringify(state));}catch(e){} upd();});
+  });
+  upd(); apply('all');
+})();
+</script>
+</body>
+</html>
