@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Day card: numbers, banks, headlines</title>
+<style>
+:root{--ink:#1c2333;--muted:#5d6678;--line:#dde2ea;--soft:#f5f7fb;--red:#c0262d;--bob:#e35205;--bom:#1d4ed8}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:15.5px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:14px 14px 60px}
+.top{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px}
+h1{font-size:24px;margin:4px 0}
+.sub{color:var(--muted);font-size:13.5px}
+.nav{font-size:13.5px;margin:4px 0 10px}
+a{color:#1d4ed8}
+h2{font-size:16.5px;margin:14px 0 6px;padding:4px 8px;background:var(--ink);color:#fff;border-radius:6px}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+td{border:1px solid var(--line);padding:5px 8px;vertical-align:top}
+td.n{width:4%;text-align:center;font-weight:800;color:var(--muted)}
+td.k{width:27%;font-weight:800}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.bank{border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--soft)}
+.bank h3{margin:0 0 4px;font-size:16px}
+.bank.bob h3{color:var(--bob)}
+.bank.bom h3{color:var(--bom)}
+.bank ol,.heads ol{margin:2px 0 2px 18px;padding:0}
+.bank li,.heads li{margin:3px 0}
+.heads{border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.coming{margin:6px 0 0;font-size:14px;color:#7f1d1d}
+b.hot{color:var(--red)}
+.printbtn{font:inherit;font-size:13px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:3px 10px;cursor:pointer}
+@media (max-width:700px){.grid{grid-template-columns:1fr}}
+@media print{
+  @page{size:A4;margin:9mm}
+  body{font-size:9.6pt;line-height:1.32}
+  .wrap{max-width:none;padding:0}
+  .nav,.printbtn{display:none}
+  h1{font-size:15pt}
+  h2{font-size:10.5pt;margin:6px 0 4px;padding:2px 6px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  table{font-size:9.2pt} td{padding:2px 5px}
+  .bank,.heads{padding:4px 8px}
+  .bank h3{font-size:10.5pt}
+}
+</style>
+</head>
+<body data-page="rev-day-card">
+<div class="wrap">
+
+<div class="top">
+  <h1>Day card: the numbers, her two banks, December’s headlines</h1>
+  <button class="printbtn" type="button" onclick="window.print()">Print</button>
+</div>
+<div class="sub">Last updated 18 December 2026 · one A4 page · facts from the cheat sheets and <a href="../current_affairs/final_revision/december_2026.html">December 2026 in one page</a></div>
+<div class="nav"><a href="../index.html#revision">← Home</a></div>
+
+<h2>10 numbers</h2>
+<table>
+  <tr><td class="n">1</td><td class="k">Repo rate <b class="hot">6.00%</b></td><td>Raised 50 bps on 4 Dec, the second hike in a row (+75 bps since Oct). SDF 5.75%, MSF 6.25%; CRR 3%, SLR 18%</td></tr>
+  <tr><td class="n">2</td><td class="k">Inflation <b class="hot">6.17%</b> (Nov)</td><td>Above RBI’s 6% limit for a second month; food 9.04%. RBI’s forecast for 2026-27: 5.3%</td></tr>
+  <tr><td class="n">3</td><td class="k">GDP growth <b class="hot">7.9%</b> (Jul–Sep)</td><td>April–June 7.8%. RBI’s forecast for 2026-27: 7.5%</td></tr>
+  <tr><td class="n">4</td><td class="k">Unemployment <b class="hot">4.7%</b>; women’s participation <b class="hot">36.1%</b></td><td>PLFS, November. Urban women’s unemployment 8.2%</td></tr>
+  <tr><td class="n">5</td><td class="k">Loans <b class="hot">+20.3%</b>, deposits <b class="hot">+16.8%</b></td><td>Fortnight to 30 Nov; credit-deposit ratio 82.9%, so banks are raising deposit rates</td></tr>
+  <tr><td class="n">6</td><td class="k">Rupee about <b class="hot">92.3</b> a dollar</td><td>17 Dec; record low 96.96 (May). Forex reserves $698.59 bn. November trade deficit a record $49.63 bn</td></tr>
+  <tr><td class="n">7</td><td class="k">EPF ceiling <b class="hot">₹25,000</b></td><td>From 17 Sept 2026 (was ₹15,000); EPF interest 8.25%; ESIC ceiling ₹21,000</td></tr>
+  <tr><td class="n">8</td><td class="k">Labour Codes: in force <b class="hot">21 Nov 2025</b></td><td>Central Rules (apply to banks) 8 May 2026; all 36 states and UTs have rules notified or pre-published; “wages” at least 50% of pay</td></tr>
+  <tr><td class="n">9</td><td class="k">Bank pay: Scale I basic <b class="hot">₹48,480</b></td><td>12th Bipartite Settlement +17%, runs to 31 Oct 2027; NPS 10% + 14%; gratuity ceiling ₹20 lakh (fixed-term staff after 1 year)</td></tr>
+  <tr><td class="n">10</td><td class="k"><b class="hot">50,552</b> selected through IBPS</td><td>In 2025-26 (37,860 the year before). Jan Dhan: about 59 crore accounts</td></tr>
+</table>
+
+<div class="grid">
+  <div class="bank bob">
+    <h2 style="margin-top:12px">Bank of Baroda in five lines</h2>
+    <ol>
+      <li><b>Founded 20 Jul 1908</b> by Maharaja Sayajirao Gaekwad III; nationalised 1969; Vijaya Bank and Dena Bank merged in 2019. Registered office Vadodara, corporate office Mumbai.</li>
+      <li><b>MD &amp; CEO Debadatta Chand</b>; about 77,000 staff; “India’s International Bank”: 80 overseas offices in 15 countries.</li>
+      <li><b>Results:</b> record profit ₹20,021 crore in 2025-26 and ₹6,532 crore in July–September 2026; gross NPA 1.78%.</li>
+      <li><b>People:</b> Baroda Apex Academy (Ahmedabad); HR Connect app; Baroda Samadhan for grievances; bob Pankh and Prerna for women; 81% of staff on NPS; turnover 1.02%.</li>
+      <li><b>December:</b> repo-linked rate 8.65% (5 Dec); hiring 100+ AI engineers; ED Beena Vaheed recommended to head UCO Bank (16 Dec); digital outage 16–17 Dec. <b>50 HR officer posts</b> in this recruitment.</li>
+    </ol>
+  </div>
+  <div class="bank bom">
+    <h2 style="margin-top:12px">Bank of Maharashtra in five lines</h2>
+    <ol>
+      <li><b>Registered 16 Sept 1935</b> in Pune; nationalised 1969; head office “Lokmangal”, Pune.</li>
+      <li><b>MD &amp; CEO Nidhu Saxena</b>; about 17,100 staff, average age 37, 70% under 40; 2,859 branches, 59% outside Maharashtra.</li>
+      <li><b>Results:</b> record profit ₹7,019 crore in 2025-26; loans up 29.6%; gross NPA 1.25%, net 0.12%.</li>
+      <li><b>Plans and people:</b> 2026-27 is its “Year of Deposits”; 1,000 new branches in five years; government stake 73.60%; HRMS, “HR Genie” AI assistant, 5,494 mentors.</li>
+      <li><b>December:</b> deposit rates up to 1.25 points higher (5 Dec); 500 experienced Scale II officers for branch leadership (15 Dec); shares fell about 9% on 16 Dec over drought-hit farm loans. <b>10 HR officer posts</b> in this recruitment.</li>
+    </ol>
+  </div>
+</div>
+
+<h2>Six December headlines</h2>
+<div class="heads">
+  <ol>
+    <li><b>RBI raised the repo rate by 50 bps to 6.00%</b> (4 Dec); banks raised loan and deposit rates.</li>
+    <li><b>Women’s reservation became law:</b> the 107th Amendment Act took effect on 12 Dec; seats are reserved only after delimitation; Supreme Court hearing on 6 Jan.</li>
+    <li><b>Supreme Court:</b> banks must update retired staff’s pensions on RBI lines (11 Dec); workers kept “temporary” for years on regular work must be regularised (10 and 16–17 Dec).</li>
+    <li><b>Five-day banking:</b> the government is “not against, but no haste” (8 Dec); the unions sent their HR agenda (manpower norms, regular staff for regular work) to the government’s banking committee (14 Dec).</li>
+    <li><b>Labour Codes:</b> all 36 states and UTs have rules out (14 Dec); unemployment fell to 4.7% (15 Dec).</li>
+    <li><b>Trade:</b> EU agreement signed (16 Dec), US interim deal substantially concluded (14 Dec), Canada talks concluded (12 Dec); the G20 ended with the Doral Declaration (15 Dec).</li>
+  </ol>
+  <p class="coming"><b>Coming up:</b> the Banking Corporate Governance Reforms Bill in Parliament’s Winter Session (21–30 Dec); RBI’s new business correspondent rules from 1 Apr 2027.</p>
+</div>
+
+</div>
+</body>
+</html>
